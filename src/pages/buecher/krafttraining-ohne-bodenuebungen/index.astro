@@ -1,0 +1,169 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+// Buchseite „Krafttraining ohne Bodenübungen für Frauen ab 40“ (Callidus, KDP 2026, Reihe „Stark auf Dauer“ ohne Bandnummer).
+// Das Buch verweist auf keinen Download; das E-Book empfiehlt ein eigenes Trainingsheft.
+const asset = '/assets/books/krafttraining-ohne-bodenuebungen';
+const readingSample = `${asset}/leseprobe.pdf`;
+const amazonUrl = 'https://www.amazon.de/dp/B0HT8DR4XL'; // Taschenbuch, Kindle: B0HM673L7F
+
+const inside = [
+  { title: '40 Übungen ohne Boden', text: 'Im Stehen, am Stuhl, an der Wand und an der Arbeitsplatte. Kein Liegen, kein Knien, kein Springen. Für Beine und Po, Rücken, Arme, Rumpf, Gleichgewicht und Beweglichkeit.', accent: 'mint' },
+  { title: 'Jede Übung in drei Stufen', text: 'Eine leichtere und eine anspruchsvollere Variante zu jeder Übung. Benötigter Halt darf bleiben.', accent: 'coral' },
+  { title: 'Einstiegscheck', text: 'Gesundheitsfragen und zwei kurze Kennenlerntermine helfen dir, zwischen drei Startwegen zu wählen. Er ersetzt keine ärztliche Abklärung.', accent: 'gold' },
+  { title: 'Ein 12-Wochen-Plan', text: 'Zwei Einheiten pro Woche, sechs Plan-Karten, eine leichtere Woche 8 und eine klare Regel: immer nur eine Änderung auf einmal.', accent: 'mint' },
+  { title: 'Stoppzeichen auf jeder Karte', text: 'Warnzeichen und Notfallhinweise stehen direkt bei der Übung, nach Dringlichkeit geordnet.', accent: 'coral' },
+  { title: 'Vergleiche statt Tests', text: 'In Woche 0, 4, 8 und 12 vergleichst du dich mit dir selbst. Keine Leistungstests, kein Abnehmversprechen.', accent: 'gold' },
+];
+const examples = [
+  { src: `${asset}/ex-OB01.jpg`, title: 'Vom Stuhl aufstehen', label: 'Beine' },
+  { src: `${asset}/ex-OB19.jpg`, title: 'Liegestütz an der Wand', label: 'Arme & Brust' },
+  { src: `${asset}/ex-OB25.jpg`, title: 'Unterarmstütz an der Wand', label: 'Rumpf' },
+  { src: `${asset}/ex-OB30.jpg`, title: 'Einbeinstand mit Halt', label: 'Gleichgewicht' },
+];
+const editions = [
+  { name: 'Taschenbuch', detail: '128 Seiten · 17,8 × 25,4 cm · 12 Wochenprotokolle zum Eintragen', price: '16,99 €' },
+  { name: 'Kindle E-Book', detail: 'Wochenhinweise zum Mitschreiben in einem eigenen Heft · auch in Kindle Unlimited', price: '6,99 €' },
+];
+---
+<BaseLayout
+  lang="de"
+  title="Krafttraining ohne Bodenübungen für Frauen ab 40 | Callidus"
+  description="40 illustrierte Übungen im Stehen, am Stuhl und an der Wand – ohne Hinlegen, Knien oder Springen. Mit Einstiegscheck, drei Einstiegsstufen, 12-Wochen-Plan und Anpassungen auch bei Übergewicht."
+  ogImage={`${asset}/og.jpg`}
+>
+  <section class="section">
+    <div class="container st-hero">
+      <figure class="st-cover" data-reveal>
+        <img src={`${asset}/cover.jpg`} alt="Buchcover: Krafttraining ohne Bodenübungen für Frauen ab 40, 40 Übungen im Stehen und am Stuhl, von Callidus" width="600" height="857" loading="eager" />
+      </figure>
+      <div>
+        <p class="eyebrow" data-reveal>Stark auf Dauer · ohne Boden</p>
+        <h1 data-reveal="2">Krafttraining ohne Bodenübungen für Frauen ab 40</h1>
+        <p class="st-sub" data-reveal="2">40 Übungen im Stehen und am Stuhl – mit 12-Wochen-Plan, drei Einstiegsstufen und Anpassungen auch bei Übergewicht</p>
+        <p class="lede" data-reveal="3">
+          Vielleicht machen Knie oder Rücken das Hinlegen schwer, vielleicht ist das Aufstehen vom Boden mühsam,
+          vielleicht willst du es einfach nicht. Hier trainierst du ausschließlich im Stehen, am Stuhl, an der Wand und
+          an der Arbeitsplatte: zwei Einheiten pro Woche, in deinem Tempo. Ausdrücklich auch für Frauen mit Übergewicht.
+        </p>
+        <div class="actions" data-reveal="3">
+          <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
+          <a class="button" href={readingSample} target="_blank" rel="noopener">Kostenlose Leseprobe (PDF)</a>
+        </div>
+        <ul class="st-facts" data-reveal="3">
+          <li><strong>40</strong><span>Übungen</span></li>
+          <li><strong>3</strong><span>Einstiegsstufen</span></li>
+          <li><strong>12</strong><span>Wochen</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container st-honest" data-reveal>
+      <p class="eyebrow">Was du brauchst</p>
+      <h2>Einen festen Stuhl und eine freie Wand</h2>
+      <p>
+        Der Stuhl sollte stabil sein und keine Rollen haben. Eine fest eingebaute Arbeitsplatte, ein Widerstandsband und
+        leichte Hanteln oder Wasserflaschen sind optional. Eine Matte brauchst du nicht. Wenn du lieber mit Kurzhanteln
+        und auch auf der Matte trainierst, passt <a href="/buecher/krafttraining-frauen-ab-40/">„Krafttraining für Frauen ab 40“</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Das steckt im Buch</p>
+      <h2 data-reveal="2">Kraft für den Alltag: aufstehen, tragen, Treppen steigen</h2>
+      <div class="st-grid">
+        {inside.map((item, index) => (
+          <article class={`st-card ${item.accent}`} data-reveal={String((index % 3) + 1)}>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Ein Blick ins Buch</p>
+      <h2 data-reveal="2">Jede Übung in zwei Phasen gezeigt</h2>
+      <div class="st-gallery">
+        {examples.map((ex) => (
+          <figure class="st-ex" data-reveal>
+            <img src={ex.src} alt={`Abbildung: ${ex.title}, Ausgangs- und Endposition`} loading="lazy" />
+            <figcaption><span>{ex.label}</span><strong>{ex.title}</strong></figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Ausgaben</p>
+      <h2 data-reveal="2">Taschenbuch oder Kindle</h2>
+      <div class="st-editions">
+        {editions.map((ed) => (
+          <div class="st-edition" data-reveal>
+            <h3>{ed.name}</h3>
+            <p>{ed.detail}</p>
+            <span class="st-price">{ed.price}</span>
+          </div>
+        ))}
+      </div>
+      <div class="actions" style="margin-top:1.2rem">
+        <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
+      </div>
+      <p class="st-note">Preise für Amazon.de. Taschenbuch und Kindle findest du auf derselben Amazon-Seite.</p>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container st-honest" data-reveal>
+      <h2>Ehrlich, was dieses Buch ist</h2>
+      <p>
+        Dieses Buch bietet allgemeine Informationen und ist keine medizinische Beratung. Für das Buch wurde Quellenarbeit
+        geleistet; eine fachliche Prüfung durch eine Trainerin, Physiotherapeutin oder Ärztin hat nicht stattgefunden, und
+        der Plan wurde als Gesamtprogramm nicht wissenschaftlich getestet. Text und Abbildungen entstanden mit Unterstützung
+        von KI-Werkzeugen und wurden redaktionell bearbeitet. Wenn du eine Erkrankung oder Beschwerden hast, sprich vor dem
+        Start mit deiner Ärztin oder deinem Arzt.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .st-hero { display: grid; grid-template-columns: minmax(200px, 340px) 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+  @media (max-width: 760px) { .st-hero { grid-template-columns: 1fr; } .st-cover { max-width: 260px; } }
+  .st-hero > *, .st-grid > *, .st-editions > * { min-width: 0; }
+  .st-hero .actions { flex-wrap: wrap; }
+  .st-cover img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 24px 60px rgba(47, 75, 58, 0.38); }
+  .st-hero h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.08; }
+  .st-sub { font-size: 1.2rem; font-weight: 700; margin: -0.3rem 0 0.8rem; color: var(--coral); }
+  .st-facts { display: flex; gap: 1.6rem; list-style: none; padding: 0; margin: 1.4rem 0 0; flex-wrap: wrap; }
+  .st-facts li { display: grid; }
+  .st-facts strong { font-size: 1.8rem; line-height: 1; color: var(--mint); }
+  .st-facts span { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.2rem; margin-top: 1.5rem; }
+  .st-card { padding: 1.4rem; border-radius: 10px; background: var(--bg-soft); border-top: 4px solid var(--mint); }
+  .st-card.coral { border-top-color: var(--coral); }
+  .st-card.gold { border-top-color: var(--gold); }
+  .st-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+  .st-card p { margin: 0; }
+  .st-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .st-ex { margin: 0; overflow: hidden; border-radius: 10px; background: #fff; border: 1px solid var(--line); }
+  .st-ex img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: contain; background: #fff; }
+  .st-ex figcaption { padding: 0.8rem 0.9rem; background: var(--bg-soft); }
+  .st-ex span { display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--gold); }
+  .st-ex strong { color: var(--text); }
+  .st-editions { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; margin-top: 1.5rem; }
+  .st-edition { padding: 1.4rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--line); }
+  .st-edition h3 { margin: 0 0 0.4rem; }
+  .st-edition p { margin: 0 0 0.8rem; color: var(--muted); }
+  .st-price { font-size: 1.5rem; font-weight: 800; color: var(--mint); }
+  .st-note { margin-top: 1rem; font-size: 0.85rem; color: var(--muted); max-width: 720px; }
+  .st-honest { max-width: 820px; }
+  .st-honest p { color: var(--muted); }
+</style>

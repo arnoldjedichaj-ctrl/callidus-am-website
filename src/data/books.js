@@ -5,6 +5,18 @@
 // das Bücherregal fasst sie zu einer Reihen-Karte zusammen (Angaben in `series` unten).
 export const books = [
   {
+    id: 'krafttraining-ohne-bodenuebungen',
+    lang: 'de',
+    group: 'ratgeber',
+    title: 'Krafttraining ohne Bodenübungen für Frauen ab 40',
+    subtitle: '40 Übungen im Stehen und am Stuhl – mit 12-Wochen-Plan, drei Einstiegsstufen und Anpassungen auch bei Übergewicht',
+    teaser: 'Kein Hinlegen, kein Knien, kein Springen: 40 illustrierte Übungen im Stehen, am Stuhl und an der Wand, drei Einstiegsstufen und ein 12-Wochen-Plan.',
+    href: '/buecher/krafttraining-ohne-bodenuebungen/',
+    cover: '/assets/books/krafttraining-ohne-bodenuebungen/cover.jpg',
+    status: 'Neu erschienen',
+    isNew: true,
+  },
+  {
     id: 'heute-mal-nicht-ja-sagen',
     series: 'heute-mal-nicht',
     band: 3,
