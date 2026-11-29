@@ -6,8 +6,7 @@ import { bonusFor } from '../../../data/book-bonus.js';
 const asset = '/assets/books/krafttraining-frauen-ab-40-die-naechste-stufe';
 const readingSample = `${asset}/leseprobe.pdf`;
 const companionPdf = '/downloads/krafttraining-frauen-ab-40-naechste-stufe-vorlagen.pdf';
-// Amazon.de-Suche nach Titel, bis das Buch eine ASIN hat.
-const amazonUrl = 'https://www.amazon.de/s?k=Krafttraining+f%C3%BCr+Frauen+ab+40+Die+n%C3%A4chste+Stufe+Callidus';
+const amazonUrl = 'https://www.amazon.de/dp/B0HT84RY6G'; // Taschenbuch, Kindle: B0HJFHLF4B
 
 const inside = [
   { title: 'Einstiegscheck statt Sprung ins kalte Wasser', text: 'Eine Checkliste und zwei kurze Probeeinheiten helfen dir, zwischen Aufbauplan und vierwöchigem Grundlagenpfad zu wählen.', accent: 'mint' },
@@ -139,7 +138,7 @@ const bonus = bonusFor('de');
       <div class="actions" style="margin-top:1.2rem">
         <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
       </div>
-      <p class="st-note">Preise für Amazon.de. Neue Titel erscheinen erst nach einigen Tagen in der Amazon-Suche.</p>
+      <p class="st-note">Preise für Amazon.de. Taschenbuch und Kindle findest du auf derselben Amazon-Seite.</p>
     </div>
   </section>
 
