@@ -803,6 +803,50 @@
     "summary": "NIH-Fachinformation zu Eisen, Eisenstatus, Risikogruppen, Zufuhr und Sicherheit."
   },
   {
+    "id": "robinson-eating-rate-2014",
+    "title": "A systematic review and meta-analysis examining the effect of eating rate on energy intake and hunger",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24847856/",
+    "type": "Review",
+    "topics": [
+      "Essverhalten",
+      "Essen"
+    ],
+    "summary": "Vergleicht Esstempo und Energieaufnahme während experimenteller Mahlzeiten. Für danach berichteten Hunger fand sich kein eindeutiger Unterschied."
+  },
+  {
+    "id": "distraction-eating-meta-2026",
+    "title": "Eating while distracted: a systematic review and meta-analysis of the effect of distraction on concurrent and later energy intake in adults",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41999952/",
+    "type": "Review",
+    "topics": [
+      "Essverhalten",
+      "Aufmerksamkeit"
+    ],
+    "summary": "Zeigt uneinheitliche Befunde während einer Mahlzeit und im Durchschnitt höhere Aufnahme bei einer späteren Essgelegenheit."
+  },
+  {
+    "id": "gesund-bund-essstoerungen",
+    "title": "Essstörungen: Wenn Essen zur Belastung wird",
+    "url": "https://gesund.bund.de/essstoerungen",
+    "type": "Behörde",
+    "topics": [
+      "Essverhalten",
+      "Gesundheitsversorgung"
+    ],
+    "summary": "Ordnet stark belastendes Essverhalten und Behandlungsmöglichkeiten ein und verweist auf spezialisierte Beratungsangebote."
+  },
+  {
+    "id": "mindful-food-intake-appetite-2026",
+    "title": "Effects of mindfulness and mindful eating on food intake and appetite: a systematic review and meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42341365/",
+    "type": "Review",
+    "topics": [
+      "Essverhalten",
+      "Achtsamkeit"
+    ],
+    "summary": "Vergleicht verschiedene Achtsamkeitsinterventionen und untersucht unter anderem die kurzfristige Nahrungsaufnahme und das berichtete Hungergefühl."
+  },
+  {
     "id": "nih-zinc",
     "title": "Zinc - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",

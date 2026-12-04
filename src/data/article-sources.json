@@ -1118,5 +1118,42 @@
       "type": "Behörde",
       "claimNote": "Belegt, dass starke Brustschmerzen und schwere Atemnot Gründe für den Notruf 112 sind."
     }
+  ],
+  "der-unsichtbare-teller": [
+    {
+      "sourceId": "dge-gut-essen-trinken-2024",
+      "title": "Gut essen und trinken – die DGE-Empfehlungen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Empfiehlt, sich für Mahlzeiten Zeit zu nehmen und sie bewusst zu genießen."
+    },
+    {
+      "sourceId": "robinson-eating-rate-2014",
+      "title": "A systematic review and meta-analysis examining the effect of eating rate on energy intake and hunger",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24847856/",
+      "type": "Review",
+      "claimNote": "Vergleicht Esstempo und Energieaufnahme während experimenteller Mahlzeiten. Für danach berichteten Hunger fand sich kein eindeutiger Unterschied."
+    },
+    {
+      "sourceId": "distraction-eating-meta-2026",
+      "title": "Eating while distracted: a systematic review and meta-analysis of the effect of distraction on concurrent and later energy intake in adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41999952/",
+      "type": "Review",
+      "claimNote": "Zeigt uneinheitliche Befunde während einer Mahlzeit und im Durchschnitt höhere Aufnahme bei einer späteren Essgelegenheit."
+    },
+    {
+      "sourceId": "gesund-bund-essstoerungen",
+      "title": "Essstörungen: Wenn Essen zur Belastung wird",
+      "url": "https://gesund.bund.de/essstoerungen",
+      "type": "Behörde",
+      "claimNote": "Ordnet stark belastendes Essverhalten und Behandlungsmöglichkeiten ein und verweist auf spezialisierte Beratungsangebote."
+    },
+    {
+      "sourceId": "mindful-food-intake-appetite-2026",
+      "title": "Effects of mindfulness and mindful eating on food intake and appetite: a systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42341365/",
+      "type": "Review",
+      "claimNote": "Vergleicht verschiedene Achtsamkeitsinterventionen und untersucht unter anderem die kurzfristige Nahrungsaufnahme und das berichtete Hungergefühl."
+    }
   ]
 }
