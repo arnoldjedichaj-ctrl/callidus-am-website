@@ -289,8 +289,8 @@ export const categoryTranslations = {
 export const articleTranslations = {
   en: {
     '10-minuten-morgen-workout': {
-      title: '10-Minute Morning Workout for More Energy | callidus A&M',
-      description: 'Short on time? Start your day with an effective 10-minute workout for more energy, better focus, and a fitter body, with no equipment required.',
+      title: 'A 10-Minute Morning Workout at Home',
+      description: 'Follow a short beginner routine with a wall, a chair and no exercise equipment.',
     },
     '3-atemtechniken-fur-mehr-energie': {
       title: '3 Simple Breathing Techniques for Energy & Stress Relief | callidus A&M',
@@ -317,12 +317,12 @@ export const articleTranslations = {
       description: 'Learn how to challenge limiting beliefs, steer negative thoughts, and regain more control over your inner dialogue.',
     },
     'das-protokoll-zur-neuro-resilienz': {
-      title: 'Preventing Dementia & Depression: The Neuro-Resilience Protocol | callidus A&M',
-      description: 'Losing control of the mind is one of today\'s greatest fears. Science increasingly shows how lifestyle can help protect cognitive and emotional resilience.',
+      title: 'Brain Health in Daily Life: Dementia Risk and Mood',
+      description: 'Learn what influences dementia risk, how movement can support treatment for depression, and when to seek help.',
     },
     'der-digitale-detox': {
-      title: 'How a Conscious Digital Break Gives Your Brain New Strength',
-      description: 'Digital detox, mental clarity, better focus, creativity, and healthier screen habits: why a deliberate break can reset your nervous system.',
+      title: 'A Digital Detox That Keeps You Reachable',
+      description: 'Try a seven-day experiment to reduce digital interruptions while staying available for important calls and messages.',
     },
     'der-energie-reset': {
       title: 'Tired During the Day? Movement, Sleep and Meals',

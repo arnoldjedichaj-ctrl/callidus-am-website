@@ -12,6 +12,318 @@
     "summary": "Originalarbeit zur Perceived Stress Scale als Fragebogen für subjektiv erlebten Stress."
   },
   {
+    "id": "social-media-abstinence-meta-2025",
+    "title": "The effects of social media abstinence on affective well-being and life satisfaction",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40038410/",
+    "type": "Review",
+    "topics": [
+      "Digitale Medien",
+      "Wohlbefinden"
+    ],
+    "summary": "Findet in zehn Studien zur Social-Media-Abstinenz keinen eindeutigen mittleren Effekt auf positive Gefühle, negative Gefühle oder Lebenszufriedenheit."
+  },
+  {
+    "id": "castelo-mobile-internet-block-2025",
+    "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
+    "type": "Primärstudie",
+    "topics": [
+      "Digitale Medien",
+      "Aufmerksamkeit",
+      "Wohlbefinden"
+    ],
+    "summary": "Belegt gemessene Veränderungen nach einer zweiwöchigen Internetsperre am Smartphone und beschreibt die begrenzte Einhaltung bei 119 von 467 Teilnehmenden."
+  },
+  {
+    "id": "electronic-media-sleep-meta-2024",
+    "title": "Electronic Media Use and Sleep Quality: Updated Systematic Review and Meta-Analysis",
+    "url": "https://www.jmir.org/2024/1/e48356/",
+    "type": "Review",
+    "topics": [
+      "Digitale Medien",
+      "Schlaf"
+    ],
+    "summary": "Belegt den statistischen Zusammenhang zwischen Mediennutzung und Schlafproblemen und erläutert die Grenzen für Aussagen zu Ursache und Wirkung."
+  },
+  {
+    "id": "who-dementia-risk-guidelines-2",
+    "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition",
+    "url": "https://www.who.int/publications/i/item/9789240123557",
+    "type": "Leitlinie",
+    "topics": [
+      "Gehirngesundheit",
+      "Demenz",
+      "Prävention"
+    ],
+    "summary": "Ordnet Kombinationen aus gesunden Gewohnheiten, der Behandlung relevanter Gesundheitsprobleme und der Verringerung von Umweltrisiken über das Erwachsenenleben ein."
+  },
+  {
+    "id": "lancet-dementia-commission-2024",
+    "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission",
+    "url": "https://doi.org/10.1016/S0140-6736(24)01296-0",
+    "type": "Review",
+    "topics": [
+      "Demenz",
+      "Risikofaktoren",
+      "Bevölkerungsgesundheit"
+    ],
+    "summary": "Beschreibt 14 potenziell veränderbare Risikofaktoren und die modellierte Größenordnung auf Bevölkerungsebene. Die Schätzung ist keine individuelle Prognose."
+  },
+  {
+    "id": "who-dementia-factsheet",
+    "title": "Dementia – WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+    "type": "Behörde",
+    "topics": [
+      "Demenz",
+      "Kognition",
+      "Gesundheitsversorgung"
+    ],
+    "summary": "Belegt Beispiele für alltagsrelevante Veränderungen und ordnet soziale und körperliche Aktivität, Stoffwechselgesundheit und Luftverschmutzung ein."
+  },
+  {
+    "id": "baker-us-pointer-2025",
+    "title": "Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40720610/",
+    "type": "Primärstudie",
+    "topics": [
+      "Demenzrisiko",
+      "Kognition",
+      "Lebensstil"
+    ],
+    "summary": "Belegt den kleinen mittleren Vorteil des stärker begleiteten Programms in kognitiven Tests nach einer zweijährigen Studienphase. Demenzerkrankungen waren nicht der primäre Endpunkt."
+  },
+  {
+    "id": "noetel-exercise-depression-2024",
+    "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/",
+    "type": "Review",
+    "topics": [
+      "Depression",
+      "Bewegung",
+      "Therapie"
+    ],
+    "summary": "Belegt die beobachtete Linderung depressiver Beschwerden durch mehrere Bewegungsformen und die geringe bis sehr geringe Sicherheit vieler Vergleiche."
+  },
+  {
+    "id": "iqwig-depression",
+    "title": "Depression",
+    "url": "https://www.gesundheitsinformation.de/depression.html",
+    "type": "Fachinformation",
+    "topics": [
+      "Depression",
+      "Beschwerden",
+      "Gesundheitsversorgung"
+    ],
+    "summary": "Ordnet anhaltende Niedergeschlagenheit, Interessenverlust und fehlenden Antrieb als Beschwerden ein, die eine fachliche Abklärung verdienen."
+  },
+  {
+    "id": "dgsm-insomnie-s3-2025",
+    "title": "S3-Leitlinie Insomnie bei Erwachsenen – Update 2025",
+    "url": "https://register.awmf.org/assets/guidelines/063-003l_S3_Insomnie-bei-Erwachsenen_2025-04.pdf",
+    "type": "Leitlinie",
+    "topics": [
+      "Schlaf",
+      "Insomnie",
+      "Verhaltenstherapie"
+    ],
+    "summary": "Belegt die Abklärung mit Schlaftagebuch und kognitive Verhaltenstherapie für Insomnie als erste Behandlungsoption bei anhaltender Insomnie."
+  },
+  {
+    "id": "iqwig-schlafgewohnheiten",
+    "title": "Was tun bei Schlafproblemen?",
+    "url": "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html",
+    "type": "Fachinformation",
+    "topics": [
+      "Schlaf",
+      "Schlafgewohnheiten",
+      "Stimuluskontrolle"
+    ],
+    "summary": "Ordnet veränderbare Gewohnheiten ein und erklärt das Aufstehen bei längerem Wachliegen und die Rückkehr ins Bett bei Schläfrigkeit."
+  },
+  {
+    "id": "nhlbi-healthy-sleep-habits",
+    "title": "Sleep Deprivation and Deficiency – Healthy Sleep Habits",
+    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+    "type": "Behörde",
+    "topics": [
+      "Schlaf",
+      "Schlafgewohnheiten",
+      "Licht"
+    ],
+    "summary": "Stützt regelmäßige Zeiten, weniger helles Kunstlicht vor dem Schlafen und eine möglichst dunkle, ruhige und kühle Umgebung."
+  },
+  {
+    "id": "gesund-bund-schlafapnoe",
+    "title": "Obstruktive Schlafapnoe (OSA)",
+    "url": "https://gesund.bund.de/obstruktive-schlafapnoe-osa",
+    "type": "Behörde",
+    "topics": [
+      "Schlaf",
+      "Atemaussetzer"
+    ],
+    "summary": "Belegt, dass beobachtete Atemaussetzer und ausgeprägte Tagesschläfrigkeit Anlass zur ärztlichen Abklärung sein können."
+  },
+  {
+    "id": "nhs-home-strength-exercises",
+    "title": "Strength exercises – NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+    "type": "Behörde",
+    "topics": [
+      "Krafttraining",
+      "Heimtraining"
+    ],
+    "summary": "Belegt die Bewegungsanleitungen zum Aufstehen vom Stuhl, Fersenheben und Wandliegestütz sowie den Hinweis auf einen stabilen Stuhl ohne Rollen."
+  },
+  {
+    "id": "acsm-resistance-training-update-2026",
+    "title": "ACSM Unveils Landmark 2026 Resistance Training Guidelines",
+    "url": "https://acsm.org/resistance-training-guidelines-update-2026/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Krafttraining",
+      "Heimtraining"
+    ],
+    "summary": "Fasst den Nutzen von Training mit Körpergewicht und die Empfehlung zur regelmäßigen Kräftigung der großen Muskelgruppen zusammen."
+  },
+  {
+    "id": "janssen-physical-activity-time-health-2022",
+    "title": "Timing of physical activity within the 24-hour day and its influence on health",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9116725/",
+    "type": "Review",
+    "topics": [
+      "Bewegung",
+      "Tageszeit"
+    ],
+    "summary": "Findet bei uneinheitlicher und meist schwacher Evidenz keinen konsistenten gesundheitlichen Vorteil für eine bestimmte Tageszeit."
+  },
+  {
+    "id": "who-activity-guidelines-at-a-glance",
+    "title": "WHO guidelines on physical activity and sedentary behaviour: at a glance",
+    "url": "https://www.who.int/europe/publications/i/item/9789240014886",
+    "type": "Leitlinie",
+    "topics": [
+      "Bewegung",
+      "Ausdauer",
+      "Krafttraining"
+    ],
+    "summary": "Belegt den Wochenumfang von 150 bis 300 Minuten moderater Ausdauerbewegung und die Ergänzung durch Muskelkräftigung."
+  },
+  {
+    "id": "nhs-adult-activity-intensity",
+    "title": "Physical activity guidelines for adults aged 19 to 64 – NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+    "type": "Behörde",
+    "topics": [
+      "Bewegung",
+      "Intensität",
+      "Sprechtest"
+    ],
+    "summary": "Belegt den Sprechtest zur Einschätzung mittlerer Anstrengung und erklärt die Bedeutung von Übungen für die großen Muskelgruppen."
+  },
+  {
+    "id": "nhs-strength-flex-safety",
+    "title": "Strength and Flex exercise plan: How-to videos – NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/",
+    "type": "Behörde",
+    "topics": [
+      "Krafttraining",
+      "Verträglichkeit"
+    ],
+    "summary": "Ordnet allgemeine Übungen ein und empfiehlt, bei Schmerzen oder Unwohlsein abzubrechen und bei gesundheitlichen Einschränkungen vorher Rat einzuholen."
+  },
+  {
+    "id": "gesund-bund-notruf-notaufnahme",
+    "title": "Notruf und Notaufnahme",
+    "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme",
+    "type": "Behörde",
+    "topics": [
+      "Notfall",
+      "Brustschmerzen",
+      "Atemnot"
+    ],
+    "summary": "Belegt, dass starke Brustschmerzen und schwere Atemnot Gründe für den Notruf 112 sind."
+  },
+  {
+    "id": "dge-intervallfasten",
+    "title": "Intervallfasten – DGE",
+    "url": "https://www.dge.de/gesunde-ernaehrung/diaeten-und-fasten/intervallfasten/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Intervallfasten",
+      "Essen"
+    ],
+    "summary": "Unterscheidet Intervallfasten-Formen und erläutert, dass das Zeitfenster die Lebensmittelauswahl und eine abwechslungsreiche Ernährung nicht vorgibt."
+  },
+  {
+    "id": "semnani-azad-fasting-2025",
+    "title": "Intermittent fasting strategies and their effects on body weight and other cardiometabolic risk factors",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12175170/",
+    "type": "Review",
+    "topics": [
+      "Intervallfasten",
+      "Gewicht"
+    ],
+    "summary": "Ordnet den Gewichtsverlust im Vergleich mit kontinuierlicher Kalorienreduktion ein und unterscheidet den kleinen Vorteil von Fasten an wechselnden Tagen vom zeitlich begrenzten Essen."
+  },
+  {
+    "id": "liu-time-restricted-eating-2022",
+    "title": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss",
+    "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2114833",
+    "type": "Primärstudie",
+    "topics": [
+      "Intervallfasten",
+      "Gewicht"
+    ],
+    "summary": "Belegt, dass ein zusätzliches Essensfenster von 8 bis 16 Uhr bei vorgegebener Kalorienreduktion nach zwölf Monaten keinen eindeutigen Gewichtsvorteil zeigte."
+  },
+  {
+    "id": "eating-window-timing-2026",
+    "title": "Effects of timing and eating duration of time restricted eating on metabolic outcomes",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829361/",
+    "type": "Review",
+    "topics": [
+      "Intervallfasten",
+      "Mahlzeiten",
+      "Insulin"
+    ],
+    "summary": "Belegt kleine mittlere Gewichtsunterschiede für frühe Essensfenster und niedrigere Nüchtern-Insulinwerte gegenüber späten Fenstern. Die Ergebnisse zur Dauer des Fensters waren uneinheitlich."
+  },
+  {
+    "id": "hopkins-intermittent-fasting-guide",
+    "title": "Intermittent Fasting: What Is It, and How Does It Work?",
+    "url": "https://www.hopkinsmedicine.org/health/expert-qa/intermittent-fasting-what-is-it-and-how-does-it-work",
+    "type": "Fachinformation",
+    "topics": [
+      "Intervallfasten",
+      "Essstörungen"
+    ],
+    "summary": "Beschreibt den 16:8-Rhythmus und kalorienfreie Getränke und nennt Schwangerschaft, Stillzeit, Minderjährigkeit und Essstörungen als Gründe gegen eigenständiges Fasten."
+  },
+  {
+    "id": "niddk-diabetes-fasting",
+    "title": "Fasting Safely with Diabetes – NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/fasting-safely-with-diabetes",
+    "type": "Behörde",
+    "topics": [
+      "Diabetes",
+      "Intervallfasten",
+      "Unterzuckerung"
+    ],
+    "summary": "Belegt das Unterzuckerungsrisiko beim Fasten mit Insulin und Sulfonylharnstoffen und erläutert, warum Medikamentenfragen vorab medizinisch besprochen werden sollten."
+  },
+  {
+    "id": "jama-intermittent-fasting-patient-page",
+    "title": "Intermittent Fasting – JAMA Patient Page",
+    "url": "https://jamanetwork.com/journals/jama/articlepdf/2784658/jama_li_2021_pg_200045_1633385121.13988.pdf",
+    "type": "Fachinformation",
+    "topics": [
+      "Intervallfasten",
+      "Gebrechlichkeit"
+    ],
+    "summary": "Nennt unter anderem Gebrechlichkeit im höheren Alter, Schwangerschaft, Stillzeit und Essstörungen als Gründe gegen eigenständiges Intervallfasten."
+  },
+  {
     "id": "who-stress-guide",
     "title": "Doing what matters in times of stress",
     "url": "https://www.who.int/publications/i/item/9789240003927",

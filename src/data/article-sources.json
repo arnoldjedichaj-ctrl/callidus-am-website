@@ -81,22 +81,83 @@
   ],
   "das-protokoll-zur-neuro-resilienz": [
     {
-      "sourceId": "physical-activity-mental-health-review",
-      "claimNote": "Bewegung wird als ein Baustein mentaler Gesundheit eingeordnet."
+      "sourceId": "who-dementia-risk-guidelines-2",
+      "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition",
+      "url": "https://www.who.int/publications/i/item/9789240123557",
+      "type": "Leitlinie",
+      "claimNote": "Ordnet Kombinationen aus gesunden Gewohnheiten, der Behandlung relevanter Gesundheitsprobleme und der Verringerung von Umweltrisiken über das Erwachsenenleben ein."
     },
     {
-      "sourceId": "cdc-sleep",
-      "claimNote": "Schlafqualität und Schlafdauer als Regenerationsfaktoren."
+      "sourceId": "lancet-dementia-commission-2024",
+      "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission",
+      "url": "https://doi.org/10.1016/S0140-6736(24)01296-0",
+      "type": "Review",
+      "claimNote": "Beschreibt 14 potenziell veränderbare Risikofaktoren und die modellierte Größenordnung auf Bevölkerungsebene. Die Schätzung ist keine individuelle Prognose."
+    },
+    {
+      "sourceId": "who-dementia-factsheet",
+      "title": "Dementia – WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+      "type": "Behörde",
+      "claimNote": "Belegt Beispiele für alltagsrelevante Veränderungen und ordnet soziale und körperliche Aktivität, Stoffwechselgesundheit und Luftverschmutzung ein."
+    },
+    {
+      "sourceId": "baker-us-pointer-2025",
+      "title": "Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40720610/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt den kleinen mittleren Vorteil des stärker begleiteten Programms in kognitiven Tests nach einer zweijährigen Studienphase. Demenzerkrankungen waren nicht der primäre Endpunkt."
+    },
+    {
+      "sourceId": "noetel-exercise-depression-2024",
+      "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/",
+      "type": "Review",
+      "claimNote": "Belegt die beobachtete Linderung depressiver Beschwerden durch mehrere Bewegungsformen und die geringe bis sehr geringe Sicherheit vieler Vergleiche."
+    },
+    {
+      "sourceId": "iqwig-depression",
+      "title": "Depression",
+      "url": "https://www.gesundheitsinformation.de/depression.html",
+      "type": "Fachinformation",
+      "claimNote": "Ordnet anhaltende Niedergeschlagenheit, Interessenverlust und fehlenden Antrieb als Beschwerden ein, die eine fachliche Abklärung verdienen."
     }
   ],
   "der-digitale-detox": [
     {
-      "sourceId": "cdc-sleep",
-      "claimNote": "Schlaf und Regeneration als Ziel digitaler Entlastung."
+      "sourceId": "social-media-abstinence-meta-2025",
+      "title": "The effects of social media abstinence on affective well-being and life satisfaction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40038410/",
+      "type": "Review",
+      "claimNote": "Findet in zehn Studien zur Social-Media-Abstinenz keinen eindeutigen mittleren Effekt auf positive Gefühle, negative Gefühle oder Lebenszufriedenheit."
     },
     {
-      "sourceId": "who-stress-guide",
-      "claimNote": "Stressbewältigung durch bewusste Aufmerksamkeit und alltagstaugliche Routinen."
+      "sourceId": "castelo-mobile-internet-block-2025",
+      "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt gemessene Veränderungen nach einer zweiwöchigen Internetsperre am Smartphone und beschreibt die begrenzte Einhaltung bei 119 von 467 Teilnehmenden."
+    },
+    {
+      "sourceId": "electronic-media-sleep-meta-2024",
+      "title": "Electronic Media Use and Sleep Quality: Updated Systematic Review and Meta-Analysis",
+      "url": "https://www.jmir.org/2024/1/e48356/",
+      "type": "Review",
+      "claimNote": "Belegt den statistischen Zusammenhang zwischen Mediennutzung und Schlafproblemen und erläutert die Grenzen für Aussagen zu Ursache und Wirkung."
+    },
+    {
+      "sourceId": "evening-light-chang-2015",
+      "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt, dass abendliches Licht eines E-Readers im Labor die Ausschüttung von Melatonin bremsen und das Einschlafen verzögern kann."
+    },
+    {
+      "sourceId": "cdc-sleep",
+      "title": "About Sleep",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "type": "Behörde",
+      "claimNote": "Empfiehlt als mögliche Schlafgewohnheit, elektronische Geräte mindestens eine halbe Stunde vor dem Zubettgehen auszuschalten."
     }
   ],
   "der-energie-reset": [
@@ -479,26 +540,97 @@
   ],
   "intervallfasten-16-8-anleitung": [
     {
-      "sourceId": "nejm-intermittent-fasting-2019",
-      "claimNote": "Einordnung zu metabolischem Umschalten, Ketonkörpern und Studienlage beim Menschen."
+      "sourceId": "dge-intervallfasten",
+      "title": "Intervallfasten – DGE",
+      "url": "https://www.dge.de/gesunde-ernaehrung/diaeten-und-fasten/intervallfasten/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Unterscheidet Intervallfasten-Formen und erläutert, dass das Zeitfenster die Lebensmittelauswahl und eine abwechslungsreiche Ernährung nicht vorgibt."
     },
     {
-      "sourceId": "patterson-if-2017",
-      "claimNote": "Grundlage für den Vergleich verschiedener Fasten-Protokolle und metabolischer Effekte."
+      "sourceId": "semnani-azad-fasting-2025",
+      "title": "Intermittent fasting strategies and their effects on body weight and other cardiometabolic risk factors",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12175170/",
+      "type": "Review",
+      "claimNote": "Ordnet den Gewichtsverlust im Vergleich mit kontinuierlicher Kalorienreduktion ein und unterscheidet den kleinen Vorteil von Fasten an wechselnden Tagen vom zeitlich begrenzten Essen."
+    },
+    {
+      "sourceId": "liu-time-restricted-eating-2022",
+      "title": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss",
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2114833",
+      "type": "Primärstudie",
+      "claimNote": "Belegt, dass ein zusätzliches Essensfenster von 8 bis 16 Uhr bei vorgegebener Kalorienreduktion nach zwölf Monaten keinen eindeutigen Gewichtsvorteil zeigte."
+    },
+    {
+      "sourceId": "eating-window-timing-2026",
+      "title": "Effects of timing and eating duration of time restricted eating on metabolic outcomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829361/",
+      "type": "Review",
+      "claimNote": "Belegt kleine mittlere Gewichtsunterschiede für frühe Essensfenster und niedrigere Nüchtern-Insulinwerte gegenüber späten Fenstern. Die Ergebnisse zur Dauer des Fensters waren uneinheitlich."
+    },
+    {
+      "sourceId": "hopkins-intermittent-fasting-guide",
+      "title": "Intermittent Fasting: What Is It, and How Does It Work?",
+      "url": "https://www.hopkinsmedicine.org/health/expert-qa/intermittent-fasting-what-is-it-and-how-does-it-work",
+      "type": "Fachinformation",
+      "claimNote": "Beschreibt den 16:8-Rhythmus und kalorienfreie Getränke und nennt Schwangerschaft, Stillzeit, Minderjährigkeit und Essstörungen als Gründe gegen eigenständiges Fasten."
+    },
+    {
+      "sourceId": "niddk-diabetes-fasting",
+      "title": "Fasting Safely with Diabetes – NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/fasting-safely-with-diabetes",
+      "type": "Behörde",
+      "claimNote": "Belegt das Unterzuckerungsrisiko beim Fasten mit Insulin und Sulfonylharnstoffen und erläutert, warum Medikamentenfragen vorab medizinisch besprochen werden sollten."
+    },
+    {
+      "sourceId": "jama-intermittent-fasting-patient-page",
+      "title": "Intermittent Fasting – JAMA Patient Page",
+      "url": "https://jamanetwork.com/journals/jama/articlepdf/2784658/jama_li_2021_pg_200045_1633385121.13988.pdf",
+      "type": "Fachinformation",
+      "claimNote": "Nennt unter anderem Gebrechlichkeit im höheren Alter, Schwangerschaft, Stillzeit und Essstörungen als Gründe gegen eigenständiges Intervallfasten."
     }
   ],
   "abendroutine-besser-schlafen": [
     {
-      "sourceId": "sleep-hygiene-irish-2015",
-      "claimNote": "Evidenz zu Schlafhygiene-Bausteinen: Koffein, Regelmäßigkeit, Umgebung."
+      "sourceId": "dgsm-insomnie-s3-2025",
+      "title": "S3-Leitlinie Insomnie bei Erwachsenen – Update 2025",
+      "url": "https://register.awmf.org/assets/guidelines/063-003l_S3_Insomnie-bei-Erwachsenen_2025-04.pdf",
+      "type": "Leitlinie",
+      "claimNote": "Belegt die Abklärung mit Schlaftagebuch und kognitive Verhaltenstherapie für Insomnie als erste Behandlungsoption bei anhaltender Insomnie."
+    },
+    {
+      "sourceId": "iqwig-schlafgewohnheiten",
+      "title": "Was tun bei Schlafproblemen?",
+      "url": "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html",
+      "type": "Fachinformation",
+      "claimNote": "Ordnet veränderbare Gewohnheiten ein und erklärt das Aufstehen bei längerem Wachliegen und die Rückkehr ins Bett bei Schläfrigkeit."
+    },
+    {
+      "sourceId": "gardiner-caffeine-sleep-2023",
+      "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt den Zusammenhang von Koffein mit kürzerem Schlaf und späterem Einschlafen. Die Modellrechnung für etwa 107 mg Koffein ergab knapp neun Stunden Abstand zur Schlafenszeit."
     },
     {
       "sourceId": "evening-light-chang-2015",
-      "claimNote": "Grundlage für Aussagen zu Bildschirmlicht, Melatonin-Verzögerung und morgendlicher Wachheit."
+      "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+      "type": "Primärstudie",
+      "claimNote": "Die Laborstudie beobachtete unter Licht eines abends genutzten E-Readers weniger Melatonin und späteres Einschlafen als beim gedruckten Buch."
     },
     {
-      "sourceId": "cdc-sleep",
-      "claimNote": "Allgemeine Empfehlungen zu Schlafdauer und Schlafumgebung."
+      "sourceId": "nhlbi-healthy-sleep-habits",
+      "title": "Sleep Deprivation and Deficiency – Healthy Sleep Habits",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "type": "Behörde",
+      "claimNote": "Stützt regelmäßige Zeiten, weniger helles Kunstlicht vor dem Schlafen und eine möglichst dunkle, ruhige und kühle Umgebung."
+    },
+    {
+      "sourceId": "gesund-bund-schlafapnoe",
+      "title": "Obstruktive Schlafapnoe (OSA)",
+      "url": "https://gesund.bund.de/obstruktive-schlafapnoe-osa",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass beobachtete Atemaussetzer und ausgeprägte Tagesschläfrigkeit Anlass zur ärztlichen Abklärung sein können."
     }
   ],
   "eisbaden-wirkung-risiken-anleitung": [
@@ -689,6 +821,57 @@
     {
       "sourceId": "food4me-celis-morales-2017",
       "claimNote": "Einordnung von Gen-Diäten."
+    }
+  ],
+  "10-minuten-morgen-workout": [
+    {
+      "sourceId": "nhs-home-strength-exercises",
+      "title": "Strength exercises – NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "type": "Behörde",
+      "claimNote": "Belegt die Bewegungsanleitungen zum Aufstehen vom Stuhl, Fersenheben und Wandliegestütz sowie den Hinweis auf einen stabilen Stuhl ohne Rollen."
+    },
+    {
+      "sourceId": "acsm-resistance-training-update-2026",
+      "title": "ACSM Unveils Landmark 2026 Resistance Training Guidelines",
+      "url": "https://acsm.org/resistance-training-guidelines-update-2026/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Fasst den Nutzen von Training mit Körpergewicht und die Empfehlung zur regelmäßigen Kräftigung der großen Muskelgruppen zusammen."
+    },
+    {
+      "sourceId": "janssen-physical-activity-time-health-2022",
+      "title": "Timing of physical activity within the 24-hour day and its influence on health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9116725/",
+      "type": "Review",
+      "claimNote": "Findet bei uneinheitlicher und meist schwacher Evidenz keinen konsistenten gesundheitlichen Vorteil für eine bestimmte Tageszeit."
+    },
+    {
+      "sourceId": "who-activity-guidelines-at-a-glance",
+      "title": "WHO guidelines on physical activity and sedentary behaviour: at a glance",
+      "url": "https://www.who.int/europe/publications/i/item/9789240014886",
+      "type": "Leitlinie",
+      "claimNote": "Belegt den Wochenumfang von 150 bis 300 Minuten moderater Ausdauerbewegung und die Ergänzung durch Muskelkräftigung."
+    },
+    {
+      "sourceId": "nhs-adult-activity-intensity",
+      "title": "Physical activity guidelines for adults aged 19 to 64 – NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+      "type": "Behörde",
+      "claimNote": "Belegt den Sprechtest zur Einschätzung mittlerer Anstrengung und erklärt die Bedeutung von Übungen für die großen Muskelgruppen."
+    },
+    {
+      "sourceId": "nhs-strength-flex-safety",
+      "title": "Strength and Flex exercise plan: How-to videos – NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/",
+      "type": "Behörde",
+      "claimNote": "Ordnet allgemeine Übungen ein und empfiehlt, bei Schmerzen oder Unwohlsein abzubrechen und bei gesundheitlichen Einschränkungen vorher Rat einzuholen."
+    },
+    {
+      "sourceId": "gesund-bund-notruf-notaufnahme",
+      "title": "Notruf und Notaufnahme",
+      "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass starke Brustschmerzen und schwere Atemnot Gründe für den Notruf 112 sind."
     }
   ]
 }
