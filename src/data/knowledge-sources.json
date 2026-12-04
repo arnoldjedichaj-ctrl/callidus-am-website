@@ -12,6 +12,85 @@
     "summary": "Originalarbeit zur Perceived Stress Scale als Fragebogen für subjektiv erlebten Stress."
   },
   {
+    "id": "dge-intervallfasten",
+    "title": "Intervallfasten – DGE",
+    "url": "https://www.dge.de/gesunde-ernaehrung/diaeten-und-fasten/intervallfasten/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Intervallfasten",
+      "Essen"
+    ],
+    "summary": "Unterscheidet Intervallfasten-Formen und erläutert, dass das Zeitfenster die Lebensmittelauswahl und eine abwechslungsreiche Ernährung nicht vorgibt."
+  },
+  {
+    "id": "semnani-azad-fasting-2025",
+    "title": "Intermittent fasting strategies and their effects on body weight and other cardiometabolic risk factors",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12175170/",
+    "type": "Review",
+    "topics": [
+      "Intervallfasten",
+      "Gewicht"
+    ],
+    "summary": "Ordnet den Gewichtsverlust im Vergleich mit kontinuierlicher Kalorienreduktion ein und unterscheidet den kleinen Vorteil von Fasten an wechselnden Tagen vom zeitlich begrenzten Essen."
+  },
+  {
+    "id": "liu-time-restricted-eating-2022",
+    "title": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss",
+    "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2114833",
+    "type": "Primärstudie",
+    "topics": [
+      "Intervallfasten",
+      "Gewicht"
+    ],
+    "summary": "Belegt, dass ein zusätzliches Essensfenster von 8 bis 16 Uhr bei vorgegebener Kalorienreduktion nach zwölf Monaten keinen eindeutigen Gewichtsvorteil zeigte."
+  },
+  {
+    "id": "eating-window-timing-2026",
+    "title": "Effects of timing and eating duration of time restricted eating on metabolic outcomes",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829361/",
+    "type": "Review",
+    "topics": [
+      "Intervallfasten",
+      "Mahlzeiten",
+      "Insulin"
+    ],
+    "summary": "Belegt kleine mittlere Gewichtsunterschiede für frühe Essensfenster und niedrigere Nüchtern-Insulinwerte gegenüber späten Fenstern. Die Ergebnisse zur Dauer des Fensters waren uneinheitlich."
+  },
+  {
+    "id": "hopkins-intermittent-fasting-guide",
+    "title": "Intermittent Fasting: What Is It, and How Does It Work?",
+    "url": "https://www.hopkinsmedicine.org/health/expert-qa/intermittent-fasting-what-is-it-and-how-does-it-work",
+    "type": "Fachinformation",
+    "topics": [
+      "Intervallfasten",
+      "Essstörungen"
+    ],
+    "summary": "Beschreibt den 16:8-Rhythmus und kalorienfreie Getränke und nennt Schwangerschaft, Stillzeit, Minderjährigkeit und Essstörungen als Gründe gegen eigenständiges Fasten."
+  },
+  {
+    "id": "niddk-diabetes-fasting",
+    "title": "Fasting Safely with Diabetes – NIDDK",
+    "url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/fasting-safely-with-diabetes",
+    "type": "Behörde",
+    "topics": [
+      "Diabetes",
+      "Intervallfasten",
+      "Unterzuckerung"
+    ],
+    "summary": "Belegt das Unterzuckerungsrisiko beim Fasten mit Insulin und Sulfonylharnstoffen und erläutert, warum Medikamentenfragen vorab medizinisch besprochen werden sollten."
+  },
+  {
+    "id": "jama-intermittent-fasting-patient-page",
+    "title": "Intermittent Fasting – JAMA Patient Page",
+    "url": "https://jamanetwork.com/journals/jama/articlepdf/2784658/jama_li_2021_pg_200045_1633385121.13988.pdf",
+    "type": "Fachinformation",
+    "topics": [
+      "Intervallfasten",
+      "Gebrechlichkeit"
+    ],
+    "summary": "Nennt unter anderem Gebrechlichkeit im höheren Alter, Schwangerschaft, Stillzeit und Essstörungen als Gründe gegen eigenständiges Intervallfasten."
+  },
+  {
     "id": "who-stress-guide",
     "title": "Doing what matters in times of stress",
     "url": "https://www.who.int/publications/i/item/9789240003927",
