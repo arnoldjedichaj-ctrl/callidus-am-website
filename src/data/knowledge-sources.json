@@ -211,6 +211,109 @@
     "summary": "Ordnet anhaltende Niedergeschlagenheit und Interessenverlust als mögliche Beschwerden ein und beschreibt den Zugang zu Behandlung."
   },
   {
+    "id": "nhs-breathing-stress",
+    "title": "Breathing exercises for stress – NHS",
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+    "type": "Behörde",
+    "topics": [
+      "Atmung",
+      "Stress"
+    ],
+    "summary": "Belegt den Einstieg mit mehreren Minuten sanfter, gleichmäßiger Atmung ohne erzwungenen Atemzug."
+  },
+  {
+    "id": "balban-structured-respiration-2023",
+    "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+    "url": "https://doi.org/10.1016/j.xcrm.2022.100895",
+    "type": "Primärstudie",
+    "topics": [
+      "Atmung",
+      "Stimmung",
+      "Box-Atmung"
+    ],
+    "summary": "Untersucht fünfminütige Atemübungen einschließlich Box-Atmung und seufzerbasierter Übungen mit langem Ausatmen im Vergleich zur Meditation."
+  },
+  {
+    "id": "slow-breathing-extending-exhale-2023",
+    "title": "Slow breathing for reducing stress: The effect of extending exhale",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36871835/",
+    "type": "Primärstudie",
+    "topics": [
+      "Atmung",
+      "Stress"
+    ],
+    "summary": "Vergleicht längeres mit gleich langem Ausatmen und findet keinen eindeutigen Unterschied zwischen den Gruppen."
+  },
+  {
+    "id": "fincham-coherent-breathing-placebo-2023",
+    "title": "Effect of coherent breathing on mental health and wellbeing: a randomised placebo-controlled trial",
+    "url": "https://www.nature.com/articles/s41598-023-49279-8",
+    "type": "Primärstudie",
+    "topics": [
+      "Atmung",
+      "Stress"
+    ],
+    "summary": "Vergleicht langsames und schnelleres angeleitetes Atmen bei 400 Personen. Für empfundenen Stress zeigte sich kein eindeutiger Unterschied."
+  },
+  {
+    "id": "vierra-478-breathing-2022",
+    "title": "Effects of sleep deprivation and 4-7-8 breathing control on heart rate variability, blood pressure, blood glucose, and endothelial function in healthy young adults",
+    "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.14814/phy2.15389",
+    "type": "Primärstudie",
+    "topics": [
+      "Atmung",
+      "Schlaf",
+      "Herzratenvariabilität"
+    ],
+    "summary": "Belegt kurzfristige Messungen bei 43 jungen Erwachsenen. Die Studie prüfte nicht, ob die Übung das Einschlafen verbessert."
+  },
+  {
+    "id": "asph-nhs-gentle-breathing",
+    "title": "Relaxation, Breathing, and Mindful Movement",
+    "url": "https://www.asph.nhs.uk/nervous-system-regulation",
+    "type": "Fachinformation",
+    "topics": [
+      "Atmung",
+      "Schwindel",
+      "Verträglichkeit"
+    ],
+    "summary": "Empfiehlt, bei Schwindel oder Unwohlsein die Atemübung zu beenden und zum natürlichen Atemrhythmus zurückzukehren."
+  },
+  {
+    "id": "nhs-shortness-of-breath",
+    "title": "Shortness of breath – NHS",
+    "url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+    "type": "Behörde",
+    "topics": [
+      "Atemnot",
+      "Abklärung"
+    ],
+    "summary": "Ordnet ungewöhnliche oder wiederkehrende Atemnot ein und nennt Anzeichen, die eine sofortige Abklärung benötigen."
+  },
+  {
+    "id": "gesund-bund-notaufnahme",
+    "title": "Notaufnahme",
+    "url": "https://gesund.bund.de/notaufnahme",
+    "type": "Behörde",
+    "topics": [
+      "Atemnot",
+      "Notruf"
+    ],
+    "summary": "Belegt die Notrufnummer 112 in Deutschland bei akuten schweren Beschwerden wie starker Atemnot oder starkem Brustschmerz."
+  },
+  {
+    "id": "rlss-extended-breath-holding",
+    "title": "Swimming Pool Activities involving Extended Breath-Holding (GS012)",
+    "url": "https://www.rlss.org.uk/swimming-pool-activities-involving-extended-breath-holding-gs012",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Schwimmen",
+      "Atemanhalten",
+      "Ertrinken"
+    ],
+    "summary": "Belegt das Risiko von Bewusstlosigkeit und Ertrinken bei längerem Atemanhalten oder Hyperventilation im Zusammenhang mit dem Aufenthalt im Wasser."
+  },
+  {
     "id": "nih-magnesium",
     "title": "Magnesium - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",

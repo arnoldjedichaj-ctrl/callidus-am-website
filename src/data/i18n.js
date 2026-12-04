@@ -293,8 +293,8 @@ export const articleTranslations = {
       description: 'Short on time? Start your day with an effective 10-minute workout for more energy, better focus, and a fitter body, with no equipment required.',
     },
     '3-atemtechniken-fur-mehr-energie': {
-      title: '3 Simple Breathing Techniques for Energy & Stress Relief | callidus A&M',
-      description: 'Discover how simple breathing exercises can reduce stress and restore energy quickly. Learn three techniques for more calm and clarity in everyday life.',
+      title: 'Three Gentle Breathing Exercises for a Pause',
+      description: 'Try even breathing, a longer exhale or a short box-breathing exercise without forcing your breathing.',
     },
     ashwagandha: {
       title: 'Ashwagandha: Benefits & Uses for Stress and Sleep | callidus A&M',
