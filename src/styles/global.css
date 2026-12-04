@@ -2180,7 +2180,7 @@ html[data-theme="dark"] .planet-meta {
   .home-check-panel { grid-template-columns: 1fr; }
   .home-check-actions { justify-content: flex-start; }
   .hero, .split { grid-template-columns: 1fr; min-height: auto; }
-  .article-layout, .legal-layout, .article-video-card { grid-template-columns: 1fr; }
+  .article-layout, .legal-layout, .article-video-card { grid-template-columns: minmax(0, 1fr); }
   .article-trust-strip,
   .article-bridge-grid {
     grid-template-columns: 1fr;

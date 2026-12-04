@@ -81,6 +81,12 @@ for (const article of [...readArticles('./src/data/articles.json'), ...readArtic
     articleLastmod.set(`/en/guide/${article.slug}/`, date);
   }
 }
+// Faktenchecks unter Satiretexten aktualisieren nur die deutsche Seite.
+const momusFactchecks = readArticles('./src/data/momus-factchecks.json');
+for (const article of readArticles('./src/data/momus-articles.json')) {
+  const factcheck = momusFactchecks[article.slug];
+  if (factcheck?.updatedAt && article.path) articleLastmod.set(article.path, factcheck.updatedAt);
+}
 // MOMUS-Satire ist eigene Rubrik und nicht der Kern des Gesundheitsangebots.
 const satirePaths = new Set(
   readArticles('./src/data/momus-articles.json').flatMap((article) => [article.path, `/en/guide/${article.slug}/`])

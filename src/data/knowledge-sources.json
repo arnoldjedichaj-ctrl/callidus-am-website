@@ -2490,5 +2490,302 @@
       "Atemnot"
     ],
     "summary": "Belegt den Notruf 112 in Deutschland bei akuten schweren Symptomen wie starkem Brustschmerz oder Atemnot."
+  },
+  {
+    "id": "who-social-connection-2025",
+    "title": "Social connection linked to improved health and reduced risk of early death – WHO",
+    "url": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+    "type": "Behörde",
+    "topics": [
+      "Einsamkeit",
+      "Soziale Kontakte"
+    ],
+    "summary": "WHO-Kommission 2025: Einsamkeit betrifft etwa jeden sechsten Menschen und ist mit geschätzt über 871.000 Todesfällen pro Jahr verbunden."
+  },
+  {
+    "id": "holt-lunstad-social-relationships-2010",
+    "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+    "url": "https://doi.org/10.1371/journal.pmed.1000316",
+    "type": "Meta-Analyse",
+    "topics": [
+      "Einsamkeit",
+      "Soziale Kontakte",
+      "Sterblichkeit"
+    ],
+    "summary": "148 Studien, rund 309.000 Teilnehmende: Menschen mit stärkeren sozialen Beziehungen hatten eine um etwa 50 Prozent höhere Überlebenswahrscheinlichkeit."
+  },
+  {
+    "id": "who-sodium-factsheet",
+    "title": "Sodium reduction – WHO Fact Sheet",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/salt-reduction",
+    "type": "Behörde",
+    "topics": [
+      "Salz",
+      "Natrium",
+      "Blutdruck"
+    ],
+    "summary": "WHO empfiehlt Erwachsenen weniger als 2.000 mg Natrium (unter 5 g Salz) pro Tag; der weltweite Durchschnitt liegt bei etwa 11 g Salz."
+  },
+  {
+    "id": "who-elena-sodium",
+    "title": "Reducing sodium intake to reduce blood pressure and risk of cardiovascular diseases in adults – WHO eLENA",
+    "url": "https://www.who.int/tools/elena/interventions/sodium-cvd-adults",
+    "type": "Behörde",
+    "topics": [
+      "Salz",
+      "Blutdruck"
+    ],
+    "summary": "Fasst die Evidenz zusammen, dass weniger Natrium den Blutdruck bei Erwachsenen deutlich senkt."
+  },
+  {
+    "id": "dge-speisesalz-faq",
+    "title": "Speisesalz – FAQs der DGE",
+    "url": "https://www.dge.de/fileadmin/dok/presse/meldungen/2011-2018/Speisesalz_FAQs.pdf",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Salz",
+      "Blutdruck"
+    ],
+    "summary": "DGE-Orientierungswert: bis zu 6 g Speisesalz pro Tag; rund 70 Prozent der Frauen und 80 Prozent der Männer in Deutschland liegen darüber."
+  },
+  {
+    "id": "ekelund-sitting-activity-2016",
+    "title": "Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality?",
+    "url": "https://doi.org/10.1016/S0140-6736(16)30370-1",
+    "type": "Meta-Analyse",
+    "topics": [
+      "Sitzen",
+      "Bewegung",
+      "Sterblichkeit"
+    ],
+    "summary": "Daten von über einer Million Menschen: 60 bis 75 Minuten moderate Bewegung pro Tag hoben das höhere Sterberisiko durch viel Sitzen weitgehend auf."
+  },
+  {
+    "id": "shrestha-sitting-work-cochrane-2018",
+    "title": "Workplace interventions for reducing sitting at work – Cochrane",
+    "url": "https://www.cochrane.org/CD010912",
+    "type": "Cochrane-Review",
+    "topics": [
+      "Sitzen",
+      "Büro",
+      "Steh-Sitz-Tisch"
+    ],
+    "summary": "Steh-Sitz-Tische verringern die Sitzzeit bei der Arbeit kurzfristig um etwa 84 bis 116 Minuten pro Tag; die Evidenz zum Gesundheitsnutzen ist unsicher."
+  },
+  {
+    "id": "osullivan-back-pain-facts-2020",
+    "title": "Back to basics: 10 facts every person should know about back pain",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31892534/",
+    "type": "Fachinformation",
+    "topics": [
+      "Rückenschmerzen",
+      "Haltung"
+    ],
+    "summary": "Editorial im British Journal of Sports Medicine, das verbreitete Mythen zu Rückenschmerzen und Haltung mit Studienwissen einordnet."
+  },
+  {
+    "id": "acosta-colon-cleansing-2009",
+    "title": "Clinical effects of colonic cleansing for general health promotion: a systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19724266/",
+    "type": "Review",
+    "topics": [
+      "Darmreinigung",
+      "Einlauf",
+      "Detox"
+    ],
+    "summary": "Systematische Übersicht: keine methodisch soliden kontrollierten Studien, die Darmreinigung zur allgemeinen Gesundheitsförderung stützen."
+  },
+  {
+    "id": "mishori-colon-cleansing-2011",
+    "title": "The dangers of colon cleansing – Journal of Family Practice",
+    "url": "https://www.mdedge.com/familymedicine/article/64413/gastroenterology/dangers-colon-cleansing",
+    "type": "Übersichtsarbeit",
+    "topics": [
+      "Darmreinigung",
+      "Einlauf",
+      "Nebenwirkungen"
+    ],
+    "summary": "Fasst Nebenwirkungen von Darmreinigungen zusammen, darunter Übelkeit, Austrocknung, Elektrolytstörungen, Nierenversagen und Darmverletzungen."
+  },
+  {
+    "id": "vujovic-late-eating-2022",
+    "title": "Late isocaloric eating increases hunger, decreases energy expenditure, and modifies metabolic pathways",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10184753/",
+    "type": "Randomisierte Studie",
+    "topics": [
+      "Essenszeiten",
+      "Hunger",
+      "Stoffwechsel"
+    ],
+    "summary": "Kontrollierte Crossover-Studie mit 16 Erwachsenen: dieselben Mahlzeiten vier Stunden später erhöhten den Hunger und senkten den Energieverbrauch im Wachzustand."
+  },
+  {
+    "id": "lane-upf-umbrella-2024",
+    "title": "Ultra-processed food exposure and adverse health outcomes: umbrella review of epidemiological meta-analyses",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10899807/",
+    "type": "Umbrella-Review",
+    "topics": [
+      "Hochverarbeitete Lebensmittel",
+      "Ernährung"
+    ],
+    "summary": "Hoher Verzehr hochverarbeiteter Lebensmittel ist mit 32 ungünstigen Gesundheitsfolgen verbunden, etwa höherer Sterblichkeit, Typ-2-Diabetes und Depression; überwiegend Beobachtungsdaten."
+  },
+  {
+    "id": "hall-upf-rct-2019",
+    "title": "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31105044/",
+    "type": "Randomisierte Studie",
+    "topics": [
+      "Hochverarbeitete Lebensmittel",
+      "Kalorien"
+    ],
+    "summary": "20 Erwachsene unter Klinikbedingungen aßen bei hochverarbeiteter Kost im Schnitt rund 500 kcal pro Tag mehr und nahmen in zwei Wochen etwa 0,9 kg zu."
+  },
+  {
+    "id": "efsa-food-additives",
+    "title": "Food additives – EFSA",
+    "url": "https://www.efsa.europa.eu/en/topics/topic/food-additives",
+    "type": "Behörde",
+    "topics": [
+      "Zusatzstoffe",
+      "Konservierungsstoffe",
+      "E-Nummern"
+    ],
+    "summary": "E-Nummern kennzeichnen in der EU zugelassene Zusatzstoffe, deren Sicherheit vor der Zulassung bewertet und laufend neu geprüft wird."
+  },
+  {
+    "id": "esc-stair-climbing-2024",
+    "title": "Climb stairs to live longer – European Society of Cardiology",
+    "url": "https://www.escardio.org/The-ESC/Press-Office/Press-releases/climb-stairs-to-live-longer",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Treppensteigen",
+      "Herz",
+      "Sterblichkeit"
+    ],
+    "summary": "Kongress-Metaanalyse mit neun Studien und rund 480.000 Teilnehmenden: Treppensteigen war mit 24 Prozent geringerer Gesamt- und 39 Prozent geringerer Herz-Kreislauf-Sterblichkeit verbunden."
+  },
+  {
+    "id": "stamatakis-vilpa-2022",
+    "title": "Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274/",
+    "type": "Kohortenstudie",
+    "topics": [
+      "Alltagsbewegung",
+      "Sterblichkeit"
+    ],
+    "summary": "UK Biobank, 25.241 Nicht-Sportler: drei kurze, intensive Alltagsbewegungen von ein bis zwei Minuten pro Tag gingen mit 38 bis 40 Prozent geringerer Sterblichkeit einher."
+  },
+  {
+    "id": "ophir-media-multitasking-2009",
+    "title": "Cognitive control in media multitaskers",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19706386/",
+    "type": "Primärstudie",
+    "topics": [
+      "Multitasking",
+      "Aufmerksamkeit"
+    ],
+    "summary": "Stanford-Experimente: Menschen, die viel Medien-Multitasking betreiben, ließen sich leichter ablenken und schnitten beim Aufgabenwechsel schlechter ab."
+  },
+  {
+    "id": "apa-multitasking-switching-costs",
+    "title": "Multitasking: Switching costs – American Psychological Association",
+    "url": "https://www.apa.org/topics/research/multitasking",
+    "type": "Fachorganisation",
+    "topics": [
+      "Multitasking",
+      "Produktivität"
+    ],
+    "summary": "Erklärt Wechselkosten beim Aufgabenwechsel; kleine Verzögerungen summieren sich und können nach Schätzungen bis zu 40 Prozent der produktiven Zeit kosten."
+  },
+  {
+    "id": "holman-media-stress-2014",
+    "title": "Media's role in broadcasting acute stress following the Boston Marathon bombings",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3890785/",
+    "type": "Bevölkerungsstudie",
+    "topics": [
+      "Nachrichten",
+      "Medienkonsum",
+      "Stress"
+    ],
+    "summary": "4.675 Erwachsene: sechs oder mehr Stunden täglicher Medienkonsum zum Anschlag hingen mit stärkerem akutem Stress zusammen als die direkte Anwesenheit vor Ort."
+  },
+  {
+    "id": "who-sugars-guideline-2015",
+    "title": "Guideline: Sugars intake for adults and children – WHO",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK285538/",
+    "type": "Leitlinie",
+    "topics": [
+      "Zucker",
+      "Ernährung"
+    ],
+    "summary": "WHO empfiehlt, freie Zucker auf weniger als 10 Prozent der Energiezufuhr zu senken; unter 5 Prozent, etwa 25 g pro Tag, bringt zusätzlichen Nutzen."
+  },
+  {
+    "id": "mantantzis-sugar-mood-2019",
+    "title": "Sugar rush or sugar crash? A meta-analysis of carbohydrate effects on mood",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30951762/",
+    "type": "Meta-Analyse",
+    "topics": [
+      "Zucker",
+      "Stimmung",
+      "Müdigkeit"
+    ],
+    "summary": "31 Studien, rund 1.260 Teilnehmende: Zucker verbesserte die Stimmung zu keinem Zeitpunkt, ging aber nach etwa einer Stunde mit mehr Müdigkeit und weniger Wachheit einher."
+  },
+  {
+    "id": "vz-trinkmenge",
+    "title": "Wie viel sollte man am Tag trinken? – Verbraucherzentrale",
+    "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/wie-viel-sollte-man-am-tag-trinken-24202",
+    "type": "Verbraucher-/Risikohinweis",
+    "topics": [
+      "Trinken",
+      "Wasser"
+    ],
+    "summary": "Nennt den DGE-Richtwert von etwa 1,5 Litern Getränken pro Tag, der bei Hitze, Sport oder körperlicher Arbeit deutlich steigen kann."
+  },
+  {
+    "id": "adan-dehydration-cognition-2012",
+    "title": "Cognitive performance and dehydration",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22855911/",
+    "type": "Review",
+    "topics": [
+      "Trinken",
+      "Konzentration"
+    ],
+    "summary": "Übersicht: Schon etwa 2 Prozent Wasserverlust des Körpergewichts kann Aufmerksamkeit und Kurzzeitgedächtnis beeinträchtigen."
+  },
+  {
+    "id": "goodman-hypohydration-meta-2019",
+    "title": "The effect of active hypohydration on cognitive function: A systematic review and meta-analysis",
+    "url": "https://hdl.handle.net/1959.11/26652",
+    "type": "Meta-Analyse",
+    "topics": [
+      "Trinken",
+      "Konzentration"
+    ],
+    "summary": "Fand über alle Studien hinweg keinen eindeutigen Leistungseinbruch durch leichten Flüssigkeitsmangel nach Belastung und stellt die feste 2-Prozent-Grenze infrage."
+  },
+  {
+    "id": "wittbrodt-dehydration-2018",
+    "title": "As We Get Parched, Cognition Can Sputter – Georgia Tech (zur Metaanalyse von Wittbrodt & Millard-Stafford 2018)",
+    "url": "https://news.gatech.edu/news/2018/07/16/we-get-parched-cognition-can-sputter-dehydration-study-says",
+    "type": "Studienbeschreibung",
+    "topics": [
+      "Trinken",
+      "Konzentration"
+    ],
+    "summary": "Beschreibt eine Metaanalyse, nach der vor allem Aufmerksamkeit und komplexe Aufgaben ab etwa 2 Prozent Flüssigkeitsverlust leiden, einfache Reaktionszeit kaum."
+  },
+  {
+    "id": "who-social-connection-qa-2025",
+    "title": "Social connection – WHO Questions and answers",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+    "type": "Behörde",
+    "topics": [
+      "Einsamkeit",
+      "Soziale Kontakte"
+    ],
+    "summary": "Erklärt soziale Verbundenheit und nennt Folgen von Isolation und Einsamkeit wie ein höheres Risiko für Herzerkrankungen, Typ-2-Diabetes, Depression und Angst."
   }
 ]
