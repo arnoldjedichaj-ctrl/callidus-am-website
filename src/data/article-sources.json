@@ -1301,99 +1301,196 @@
   "organoide-intelligenz-biocomputing": [
     {
       "sourceId": "dishbrain-neuron-2022",
-      "claimNote": "Grundlage der Darstellung des Pong-Experiments und der Zahl von rund 800.000 Nervenzellen."
+      "title": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+      "url": "https://www.cell.com/neuron/fulltext/S0896-6273(22)00806-6",
+      "type": "Primärstudie",
+      "claimNote": "Beschreibt die Anpassung der Aktivität flacher Nervenzellkulturen in einem vereinfachten Pong-Versuch mit Rückmeldung."
     },
     {
       "sourceId": "organoid-intelligence-2023",
+      "title": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
+      "url": "https://www.frontiersin.org/journals/science/articles/10.3389/fsci.2023.1017235/full",
+      "type": "Review",
       "claimNote": "Einordnung des Forschungsfelds, seiner Ziele und der technischen Voraussetzungen."
     },
     {
       "sourceId": "finalspark-neuroplatform-2024",
+      "title": "Open and remotely accessible Neuroplatform for research in wetware computing",
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2024.1376042/full",
+      "type": "Primärstudie",
       "claimNote": "Angaben zur Neuroplatform und zum behaupteten Energievorteil gegenüber digitalen Prozessoren."
     },
     {
       "sourceId": "iea-energy-and-ai-2025",
+      "title": "Energy and AI: Energy demand from AI",
+      "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+      "type": "Behörde",
       "claimNote": "Zahlen zum Stromverbrauch von Rechenzentren 2024 und zur Projektion für 2030."
     },
     {
       "sourceId": "fda-animal-testing-roadmap-2025",
+      "title": "FDA Announces Plan to Phase Out Animal Testing Requirement for Monoclonal Antibodies and Other Drugs",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-announces-plan-phase-out-animal-testing-requirement-monoclonal-antibodies-and-other-drugs",
+      "type": "Behörde",
       "claimNote": "Basis für die Aussage zum schrittweisen Ersatz von Tierversuchen durch menschenbasierte Methoden."
     },
     {
       "sourceId": "brain-organoid-limits-2024",
+      "title": "Limitations of human brain organoids to study neurodegenerative diseases",
+      "url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2024.1419526/full",
+      "type": "Review",
       "claimNote": "Belegt die methodischen Grenzen von Hirnorganoiden wie fehlende Gefäße und Variabilität."
     },
     {
       "sourceId": "organoid-ethics-framework-2024",
+      "title": "The ethical landscape of human brain organoids and a mindful innovation framework",
+      "url": "https://www.nature.com/articles/s44222-024-00211-3",
+      "type": "Review",
       "claimNote": "Grundlage für Bewusstseinsdebatte, Spenderfragen und Governance-Bedarf."
     },
     {
-      "sourceId": "everlast-ai-oi-video-2026",
-      "claimNote": "Medienbeitrag, der den Anstoß für diesen Artikel gab."
+      "sourceId": "isscr-stem-cell-guidelines",
+      "title": "Guidelines for Stem Cell Research and Clinical Translation",
+      "url": "https://www.isscr.org/resources/guidelines-for-stem-cell-research",
+      "type": "Leitlinie",
+      "claimNote": "Ordnet Stammzell- und Organoidforschung unter dem Gesichtspunkt ethischer Aufsicht und transparenter Kommunikation ein."
+    },
+    {
+      "sourceId": "fda-nam-regulatory-update-2026",
+      "title": "FDA Updates Regulations to Advance Innovative Alternatives to Animal Testing",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-updates-regulations-advance-innovative-alternatives-animal-testing",
+      "type": "Behörde",
+      "claimNote": "Konkretisiert den Einsatz validierter Alternativen bei passenden präklinischen Sicherheitsfragen ohne Änderung der Evidenzstandards."
     }
   ],
   "nervensystem-regulieren": [
     {
       "sourceId": "laborde-slow-breathing-2022",
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis",
+      "url": "https://doi.org/10.1016/j.neubiorev.2022.104711",
+      "type": "Meta-Analyse",
       "claimNote": "Grundlage für die Wirkung langsamen Atmens auf HRV und Puls."
     },
     {
-      "sourceId": "balban-cyclic-sighing-2023",
-      "claimNote": "Beleg für Cyclic Sighing und lange Ausatmung."
-    },
-    {
       "sourceId": "grossman-polyvagal-2023",
+      "title": "Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37230290/",
+      "type": "Übersichtsarbeit",
       "claimNote": "Einordnung der Polyvagal-Theorie."
     },
     {
       "sourceId": "singh-activity-mental-health-2023",
+      "title": "Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews",
+      "url": "https://doi.org/10.1136/bjsports-2022-106195",
+      "type": "Umbrella-Review",
       "claimNote": "Beleg für Bewegung als Stress- und Angstreduktion."
     },
     {
       "sourceId": "manzoni-relaxation-anxiety-2008",
+      "title": "Relaxation training for anxiety: a ten-years systematic review with meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2427027/",
+      "type": "Meta-Analyse",
       "claimNote": "Beleg für Progressive Muskelentspannung und Entspannungsverfahren."
     },
     {
       "sourceId": "dippel-worry-postponement-2023",
+      "title": "Worry postponement: a meta-analysis of randomized trials (Dippel, Brosschot, Verkuil)",
+      "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A4105123/view",
+      "type": "Meta-Analyse",
       "claimNote": "Beleg für die feste Grübelzeit."
     },
     {
-      "sourceId": "ackermann-diving-response-2022",
-      "claimNote": "Grundlage für die Akut-Hilfe mit kaltem Wasser."
+      "sourceId": "mcewen-allostatic-load-1998",
+      "title": "Protective and damaging effects of stress mediators (McEwen, NEJM 1998)",
+      "url": "https://doi.org/10.1056/NEJM199801153380307",
+      "type": "Übersichtsarbeit",
+      "claimNote": "Erklärung von Daueranspannung als allostatische Last."
     },
     {
-      "sourceId": "mcewen-allostatic-load-1998",
-      "claimNote": "Erklärung von Daueranspannung als allostatische Last."
+      "sourceId": "who-stress-guide",
+      "title": "Doing what matters in times of stress",
+      "url": "https://www.who.int/publications/i/item/9789240003927",
+      "type": "Behörde",
+      "claimNote": "Beschreibt Orientierung und Bodenkontakt als Übungen für den Umgang mit belastenden Situationen."
+    },
+    {
+      "sourceId": "slow-breathing-extending-exhale-2023",
+      "title": "Slow breathing for reducing stress: The effect of extending exhale",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36871835/",
+      "type": "Primärstudie",
+      "claimNote": "Vergleicht längere und gleichmäßige Ausatmung ohne eindeutigen Vorteil der verlängerten Ausatmung für empfundenen Stress."
+    },
+    {
+      "sourceId": "fincham-coherent-breathing-placebo-2023",
+      "title": "Effect of coherent breathing on mental health and wellbeing: a randomised placebo-controlled trial",
+      "url": "https://www.nature.com/articles/s41598-023-49279-8",
+      "type": "Primärstudie",
+      "claimNote": "Vergleicht langsamere und schneller getaktete Atmung und findet beim subjektiven Stress keinen eindeutigen Unterschied zwischen den Gruppen."
+    },
+    {
+      "sourceId": "gesund-bund-notaufnahme",
+      "title": "Notaufnahme",
+      "url": "https://gesund.bund.de/notaufnahme",
+      "type": "Behörde",
+      "claimNote": "Ordnet schwere akute Beschwerden ein, bei denen 112 angemessen ist."
     }
   ],
   "krafttraining-ab-40": [
     {
       "sourceId": "momma-muscle-strengthening-2022",
+      "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35228201/",
+      "type": "Meta-Analyse",
       "claimNote": "Zahlen zu Krafttraining, Lebenserwartung und Erkrankungsrisiken."
     },
     {
       "sourceId": "liftmor-watson-2018",
+      "title": "High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial",
+      "url": "https://doi.org/10.1002/jbmr.3284",
+      "type": "Randomisierte Studie",
       "claimNote": "Beleg für Krafttraining bei niedriger Knochendichte."
     },
     {
       "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
       "claimNote": "Empfohlene Trainingsmenge."
     },
     {
-      "sourceId": "borde-rt-dose-older-2015",
-      "claimNote": "Grundlage für Sätze, Wiederholungen und Häufigkeit."
-    },
-    {
       "sourceId": "morton-protein-rt-2018",
+      "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+      "type": "Meta-Analyse",
       "claimNote": "Obergrenze sinnvoller Proteinzufuhr beim Muskelaufbau."
     },
     {
-      "sourceId": "dge-protein-2017",
-      "claimNote": "Offizielle Proteinempfehlung in Deutschland."
+      "sourceId": "issn-protein-exercise",
+      "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28642676/",
+      "type": "Review",
+      "claimNote": "Einordnung von Proteinmenge und -verteilung beim Training."
     },
     {
-      "sourceId": "issn-protein-exercise",
-      "claimNote": "Einordnung von Proteinmenge und -verteilung beim Training."
+      "sourceId": "acsm-resistance-training-2026",
+      "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+      "url": "https://doi.org/10.1249/MSS.0000000000003897",
+      "type": "Fachgesellschaft",
+      "claimNote": "Fasst Evidenz zu Auswirkungen von Krafttraining und der Gestaltung von Krafttraining für gesunde Erwachsene zusammen."
+    },
+    {
+      "sourceId": "dge-protein-reference",
+      "title": "Protein – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/protein/",
+      "type": "Referenzwert",
+      "claimNote": "Gibt Referenzwerte für die tägliche Proteinzufuhr bei Erwachsenen unter und ab 65 Jahren an."
+    },
+    {
+      "sourceId": "iqwig-ernaehrung-niere",
+      "title": "Ernährung und Bewegung bei einer chronischen Nierenkrankheit",
+      "url": "https://www.gesundheitsinformation.de/ernaehrung-und-bewegung-bei-einer-chronischen-nierenkrankheit.html",
+      "type": "Fachinformation",
+      "claimNote": "Erklärt, dass Empfehlungen zur Proteinzufuhr bei einer Nierenerkrankung und bei einer Dialyse unterschiedlich sind."
     }
   ],
   "die-biologische-uhr-verlangsamen": [
