@@ -945,6 +945,61 @@
     "summary": "Die aktualisierte Auswertung zeigt in der Gesamtanalyse keinen statistisch eindeutigen Infektionsschutz."
   },
   {
+    "id": "efsa-dietary-fats-reference-2010",
+    "title": "Scientific Opinion on Dietary Reference Values for fats",
+    "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1461",
+    "type": "Referenzwert",
+    "topics": [
+      "Omega-3",
+      "Nährstoffzufuhr"
+    ],
+    "summary": "Gibt 250 mg EPA und DHA zusammen für Erwachsene, den separaten ALA-Schätzwert und die zusätzliche DHA-Zufuhr bei Schwangerschaft und Stillzeit an."
+  },
+  {
+    "id": "reduce-it-bhatt-2019",
+    "title": "Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/",
+    "type": "Studie",
+    "topics": [
+      "Omega-3",
+      "Herz-Kreislauf"
+    ],
+    "summary": "In dieser randomisierten Studie hatten mit einem Statin behandelte Personen mit erhöhten Triglyceriden unter Icosapent-Ethyl weniger schwere Herz-Kreislauf-Ereignisse."
+  },
+  {
+    "id": "strength-nicholls-2020",
+    "title": "Effect of High-Dose Omega-3 Fatty Acids vs Corn Oil on Major Adverse Cardiovascular Events in Patients at High Cardiovascular Risk: The STRENGTH Randomized Clinical Trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33190147/",
+    "type": "Studie",
+    "topics": [
+      "Omega-3",
+      "Herz-Kreislauf"
+    ],
+    "summary": "Fand unter dem untersuchten kombinierten EPA- und DHA-Präparat keinen Vorteil bei schweren Herz-Kreislauf-Ereignissen."
+  },
+  {
+    "id": "bfr-omega-3-faq-2026",
+    "title": "Omega-3-Fettsäuren: Wichtig – aber in Maßen",
+    "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/omega-3-fettsaeuren-wichtig-aber-in-massen/",
+    "type": "Behörde",
+    "topics": [
+      "Omega-3",
+      "Herzrhythmus"
+    ],
+    "summary": "Ordnet Quellen, Nutzen und Risiken hoch dosierter EPA- und DHA-Präparate ein und empfiehlt bei Herzrisiken ärztliche Rücksprache."
+  },
+  {
+    "id": "dge-fisch-jede-woche",
+    "title": "Fisch jede Woche",
+    "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/fisch",
+    "type": "Empfehlung",
+    "topics": [
+      "Fisch",
+      "Ernährung"
+    ],
+    "summary": "Empfiehlt ein- bis zweimal wöchentlich Fisch und nennt fettreiche Arten als Quellen für Omega-3-Fettsäuren."
+  },
+  {
     "id": "nih-probiotics",
     "title": "Probiotics - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",

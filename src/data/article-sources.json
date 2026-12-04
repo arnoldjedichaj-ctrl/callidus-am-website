@@ -804,31 +804,80 @@
   "omega-3-fettsaeuren": [
     {
       "sourceId": "nih-omega3",
+      "title": "Omega-3 Fatty Acids - Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+      "type": "Referenzwert",
       "claimNote": "Grundlage für Formen (ALA/EPA/DHA), Umwandlungsrate, Quellen und Gehalt in Lebensmitteln."
     },
     {
       "sourceId": "efsa-dha-epa-claims",
+      "title": "EFSA: Scientific Opinion on health claims related to EPA and DHA",
+      "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1796",
+      "type": "Behörde",
       "claimNote": "Zugelassene Health Claims zu EPA/DHA (Herzfunktion, Triglyceride)."
     },
     {
-      "sourceId": "efsa-omega3-safety-2012",
-      "claimNote": "Sicherheitsgrenze für Omega-3-Präparate."
-    },
-    {
       "sourceId": "vital-omega3-2019",
+      "title": "Marine n-3 Fatty Acids and Prevention of Cardiovascular Disease and Cancer (VITAL)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6392053/",
+      "type": "Randomisierte Studie",
       "claimNote": "Einordnung von Kapseln zur Herzinfarkt-Vorbeugung."
     },
     {
       "sourceId": "gencer-omega3-af-2021",
+      "title": "Effect of Long-Term Marine Omega-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials of Cardiovascular Outcomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9109217/",
+      "type": "Meta-Analyse",
       "claimNote": "Risiko hochdosierter Omega-3-Präparate."
     },
     {
       "sourceId": "liao-omega3-depression-2019",
+      "title": "Efficacy of omega-3 PUFAs in depression: A meta-analysis",
+      "url": "https://doi.org/10.1038/s41398-019-0515-5",
+      "type": "Meta-Analyse",
       "claimNote": "Omega-3 und Stimmung."
     },
     {
       "sourceId": "harris-omega3-index-2004",
+      "title": "The Omega-3 Index: a new risk factor for death from coronary heart disease?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15208005/",
+      "type": "Übersichtsarbeit",
       "claimNote": "Zielwerte des Omega-3-Index."
+    },
+    {
+      "sourceId": "bfr-omega-3-faq-2026",
+      "title": "Omega-3-Fettsäuren: Wichtig – aber in Maßen",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/omega-3-fettsaeuren-wichtig-aber-in-massen/",
+      "type": "Behörde",
+      "claimNote": "Ordnet Quellen, Nutzen und Risiken hoch dosierter EPA- und DHA-Präparate ein und empfiehlt bei Herzrisiken ärztliche Rücksprache."
+    },
+    {
+      "sourceId": "dge-fisch-jede-woche",
+      "title": "Fisch jede Woche",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/fisch",
+      "type": "Empfehlung",
+      "claimNote": "Empfiehlt ein- bis zweimal wöchentlich Fisch und nennt fettreiche Arten als Quellen für Omega-3-Fettsäuren."
+    },
+    {
+      "sourceId": "efsa-dietary-fats-reference-2010",
+      "title": "Scientific Opinion on Dietary Reference Values for fats",
+      "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1461",
+      "type": "Referenzwert",
+      "claimNote": "Gibt 250 mg EPA und DHA zusammen für Erwachsene, den separaten ALA-Schätzwert und die zusätzliche DHA-Zufuhr bei Schwangerschaft und Stillzeit an."
+    },
+    {
+      "sourceId": "reduce-it-bhatt-2019",
+      "title": "Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/",
+      "type": "Studie",
+      "claimNote": "In dieser randomisierten Studie hatten mit einem Statin behandelte Personen mit erhöhten Triglyceriden unter Icosapent-Ethyl weniger schwere Herz-Kreislauf-Ereignisse."
+    },
+    {
+      "sourceId": "strength-nicholls-2020",
+      "title": "Effect of High-Dose Omega-3 Fatty Acids vs Corn Oil on Major Adverse Cardiovascular Events in Patients at High Cardiovascular Risk: The STRENGTH Randomized Clinical Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33190147/",
+      "type": "Studie",
+      "claimNote": "Fand unter dem untersuchten kombinierten EPA- und DHA-Präparat keinen Vorteil bei schweren Herz-Kreislauf-Ereignissen."
     }
   ],
   "intervallfasten-16-8-anleitung": [
