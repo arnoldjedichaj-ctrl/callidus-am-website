@@ -547,31 +547,59 @@
   "die-kraft-des-magnesiums": [
     {
       "sourceId": "nih-magnesium",
+      "title": "Magnesium - Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "type": "Referenzwert",
       "claimNote": "Referenzdaten zu Funktionen, Lebensmitteln, Mangelursachen, Wechselwirkungen und Sicherheit."
     },
     {
       "sourceId": "bfr-max-supplements",
+      "title": "Aktualisierte Höchstmengenvorschläge für Vitamine und Mineralstoffe",
+      "url": "https://www.bfr.bund.de/stellungnahme/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln/",
+      "type": "Verbraucher-/Risikohinweis",
       "claimNote": "Höchstmenge von 250 mg Magnesium in Nahrungsergänzungsmitteln."
     },
     {
       "sourceId": "dge-magnesium-2022",
+      "title": "DGE: Ausgewählte Fragen und Antworten zu Magnesium",
+      "url": "https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/faq/DGE-FAQ-Magnesium-2022.pdf",
+      "type": "Fachgesellschaft",
       "claimNote": "Offizielle Zufuhrempfehlung in Deutschland."
     },
     {
       "sourceId": "cochrane-magnesium-cramps-2020",
+      "title": "Magnesium for skeletal muscle cramps (Cochrane Review)",
+      "url": "https://doi.org/10.1002/14651858.CD009402.pub3",
+      "type": "Cochrane-Review",
       "claimNote": "Magnesium und Wadenkrämpfe."
     },
     {
       "sourceId": "zhang-magnesium-bp-2016",
+      "title": "Effects of Magnesium Supplementation on Blood Pressure: A Meta-Analysis of Randomized Double-Blind Placebo-Controlled Trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27402922/",
+      "type": "Meta-Analyse",
       "claimNote": "Magnesium und Blutdruck."
     },
     {
       "sourceId": "magnesium-bp-meta-2025",
+      "title": "Magnesium Supplementation and Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12529988/",
+      "type": "Meta-Analyse",
       "claimNote": "Aktuelle Effektgröße beim Blutdruck."
     },
     {
       "sourceId": "mah-magnesium-insomnia-2021",
+      "title": "Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis",
+      "url": "https://doi.org/10.1186/s12906-021-03297-z",
+      "type": "Meta-Analyse",
       "claimNote": "Magnesium und Schlaf."
+    },
+    {
+      "sourceId": "dge-magnesium-reference",
+      "title": "Magnesium – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/magnesium/",
+      "type": "Referenzwert",
+      "claimNote": "Belegt die Schätzwerte der DGE für Männer und Frauen sowie Schwangerschaft und Stillzeit."
     }
   ],
   "gehen-als-training": [

@@ -859,6 +859,17 @@
     "summary": "Belegt die fehlende sichere Richtmenge für melatoninhaltige Nahrungsergänzungsmittel und ordnet gesundheitliche Risiken ein."
   },
   {
+    "id": "dge-magnesium-reference",
+    "title": "Magnesium – DGE-Referenzwerte",
+    "url": "https://www.dge.de/wissenschaft/referenzwerte/magnesium/",
+    "type": "Referenzwert",
+    "topics": [
+      "Magnesium",
+      "Nährstoffzufuhr"
+    ],
+    "summary": "Belegt die Schätzwerte der DGE für Männer und Frauen sowie Schwangerschaft und Stillzeit."
+  },
+  {
     "id": "nih-zinc",
     "title": "Zinc - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",
