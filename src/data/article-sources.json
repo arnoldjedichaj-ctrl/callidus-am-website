@@ -846,39 +846,87 @@
   "vitamin-d-das-sonnenhormon": [
     {
       "sourceId": "nih-vitamin-d",
+      "title": "Vitamin D - Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+      "type": "Referenzwert",
       "claimNote": "Referenzdaten zu Funktion, Status, Lebensmitteln und Sicherheit von Vitamin D."
     },
     {
       "sourceId": "bfr-max-supplements",
+      "title": "Aktualisierte Höchstmengenvorschläge für Vitamine und Mineralstoffe",
+      "url": "https://www.bfr.bund.de/stellungnahme/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln/",
+      "type": "Verbraucher-/Risikohinweis",
       "claimNote": "Höchstmenge von 20 µg Vitamin D in Nahrungsergänzungsmitteln."
     },
     {
       "sourceId": "bfr-vitamin-d-faq",
+      "title": "BfR: Ausgewählte Fragen und Antworten zu Vitamin D",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/ausgewaehlte-fragen-und-antworten-zu-vitamin-d/",
+      "type": "Behörde",
       "claimNote": "Empfehlungen zu Sonne, Zufuhr und Höchstmengen in Deutschland."
     },
     {
       "sourceId": "rabenberg-degs-vitamin-d-2015",
+      "title": "Vitamin D status among adults in Germany – results from the German Health Interview and Examination Survey for Adults (DEGS1)",
+      "url": "https://doi.org/10.1186/s12889-015-2016-7",
+      "type": "Bevölkerungsstudie",
       "claimNote": "Versorgungslage in Deutschland."
     },
     {
       "sourceId": "vital-vitamin-d-2019",
+      "title": "Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease (VITAL)",
+      "url": "https://doi.org/10.1056/NEJMoa1809944",
+      "type": "Randomisierte Studie",
       "claimNote": "Kein Schutz vor Krebs und Herz-Kreislauf-Erkrankungen bei Gesunden."
     },
     {
       "sourceId": "vital-vitamin-d-fractures-2022",
+      "title": "Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults",
+      "url": "https://doi.org/10.1056/NEJMoa2202106",
+      "type": "Randomisierte Studie",
       "claimNote": "Kein Bruchschutz bei gut versorgten Menschen."
     },
     {
       "sourceId": "keum-vitamin-d-cancer-2019",
+      "title": "Vitamin D supplementation and total cancer incidence and mortality: a meta-analysis of randomized controlled trials",
+      "url": "https://doi.org/10.1093/annonc/mdz059",
+      "type": "Meta-Analyse",
       "claimNote": "Vitamin D und Krebssterblichkeit."
     },
     {
-      "sourceId": "jolliffe-vitamin-d-ari-2021",
-      "claimNote": "Vitamin D und Atemwegsinfekte."
+      "sourceId": "avenell-cochrane-vitamin-d-fractures-2014",
+      "title": "Vitamin D and vitamin D analogues for preventing fractures in post-menopausal women and older men (Cochrane)",
+      "url": "https://doi.org/10.1002/14651858.CD000227.pub4",
+      "type": "Cochrane-Review",
+      "claimNote": "Bruchschutz bei älteren Menschen mit Risiko."
     },
     {
-      "sourceId": "avenell-cochrane-vitamin-d-fractures-2014",
-      "claimNote": "Bruchschutz bei älteren Menschen mit Risiko."
+      "sourceId": "dge-vitamin-d-reference",
+      "title": "Vitamin D – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/vitamin-d/",
+      "type": "Referenzwert",
+      "claimNote": "Gibt 20 µg pro Tag als Schätzwert bei fehlender Eigenbildung, die Umrechnung in IE und Risikogruppen an."
+    },
+    {
+      "sourceId": "endocrine-vitamin-d-prevention-2024",
+      "title": "Vitamin D for the Prevention of Disease",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease",
+      "type": "Leitlinie",
+      "claimNote": "Ordnet die Evidenz zu Supplementierung und routinemäßiger Messung nach Alters- und Risikogruppe ein."
+    },
+    {
+      "sourceId": "efsa-vitamin-d-ul-2023",
+      "title": "Scientific opinion on the tolerable upper intake level for vitamin D",
+      "url": "https://doi.org/10.2903/j.efsa.2023.8145",
+      "type": "Behörde",
+      "claimNote": "Leitet für Erwachsene 100 µg pro Tag als tolerierbare langfristige Obergrenze der Gesamtaufnahme ab."
+    },
+    {
+      "sourceId": "jolliffe-vitamin-d-ari-2025",
+      "title": "Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39993397/",
+      "type": "Review",
+      "claimNote": "Die aktualisierte Auswertung zeigt in der Gesamtanalyse keinen statistisch eindeutigen Infektionsschutz."
     }
   ],
   "vitamin-c-mythen": [
@@ -949,31 +997,80 @@
   "omega-3-fettsaeuren": [
     {
       "sourceId": "nih-omega3",
+      "title": "Omega-3 Fatty Acids - Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/",
+      "type": "Referenzwert",
       "claimNote": "Grundlage für Formen (ALA/EPA/DHA), Umwandlungsrate, Quellen und Gehalt in Lebensmitteln."
     },
     {
       "sourceId": "efsa-dha-epa-claims",
+      "title": "EFSA: Scientific Opinion on health claims related to EPA and DHA",
+      "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1796",
+      "type": "Behörde",
       "claimNote": "Zugelassene Health Claims zu EPA/DHA (Herzfunktion, Triglyceride)."
     },
     {
-      "sourceId": "efsa-omega3-safety-2012",
-      "claimNote": "Sicherheitsgrenze für Omega-3-Präparate."
-    },
-    {
       "sourceId": "vital-omega3-2019",
+      "title": "Marine n-3 Fatty Acids and Prevention of Cardiovascular Disease and Cancer (VITAL)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6392053/",
+      "type": "Randomisierte Studie",
       "claimNote": "Einordnung von Kapseln zur Herzinfarkt-Vorbeugung."
     },
     {
       "sourceId": "gencer-omega3-af-2021",
+      "title": "Effect of Long-Term Marine Omega-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials of Cardiovascular Outcomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9109217/",
+      "type": "Meta-Analyse",
       "claimNote": "Risiko hochdosierter Omega-3-Präparate."
     },
     {
       "sourceId": "liao-omega3-depression-2019",
+      "title": "Efficacy of omega-3 PUFAs in depression: A meta-analysis",
+      "url": "https://doi.org/10.1038/s41398-019-0515-5",
+      "type": "Meta-Analyse",
       "claimNote": "Omega-3 und Stimmung."
     },
     {
       "sourceId": "harris-omega3-index-2004",
+      "title": "The Omega-3 Index: a new risk factor for death from coronary heart disease?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15208005/",
+      "type": "Übersichtsarbeit",
       "claimNote": "Zielwerte des Omega-3-Index."
+    },
+    {
+      "sourceId": "bfr-omega-3-faq-2026",
+      "title": "Omega-3-Fettsäuren: Wichtig – aber in Maßen",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/omega-3-fettsaeuren-wichtig-aber-in-massen/",
+      "type": "Behörde",
+      "claimNote": "Ordnet Quellen, Nutzen und Risiken hoch dosierter EPA- und DHA-Präparate ein und empfiehlt bei Herzrisiken ärztliche Rücksprache."
+    },
+    {
+      "sourceId": "dge-fisch-jede-woche",
+      "title": "Fisch jede Woche",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/fisch",
+      "type": "Empfehlung",
+      "claimNote": "Empfiehlt ein- bis zweimal wöchentlich Fisch und nennt fettreiche Arten als Quellen für Omega-3-Fettsäuren."
+    },
+    {
+      "sourceId": "efsa-dietary-fats-reference-2010",
+      "title": "Scientific Opinion on Dietary Reference Values for fats",
+      "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1461",
+      "type": "Referenzwert",
+      "claimNote": "Gibt 250 mg EPA und DHA zusammen für Erwachsene, den separaten ALA-Schätzwert und die zusätzliche DHA-Zufuhr bei Schwangerschaft und Stillzeit an."
+    },
+    {
+      "sourceId": "reduce-it-bhatt-2019",
+      "title": "Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/",
+      "type": "Studie",
+      "claimNote": "In dieser randomisierten Studie hatten mit einem Statin behandelte Personen mit erhöhten Triglyceriden unter Icosapent-Ethyl weniger schwere Herz-Kreislauf-Ereignisse."
+    },
+    {
+      "sourceId": "strength-nicholls-2020",
+      "title": "Effect of High-Dose Omega-3 Fatty Acids vs Corn Oil on Major Adverse Cardiovascular Events in Patients at High Cardiovascular Risk: The STRENGTH Randomized Clinical Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33190147/",
+      "type": "Studie",
+      "claimNote": "Fand unter dem untersuchten kombinierten EPA- und DHA-Präparat keinen Vorteil bei schweren Herz-Kreislauf-Ereignissen."
     }
   ],
   "intervallfasten-16-8-anleitung": [
@@ -1074,53 +1171,131 @@
   "eisbaden-wirkung-risiken-anleitung": [
     {
       "sourceId": "cwi-health-meta-2025",
+      "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0317615",
+      "type": "Review",
       "claimNote": "Grundlage für die Einordnung von Stress-, Schlaf- und Immunwirkungen der Kaltwasser-Immersion."
     },
     {
       "sourceId": "cold-shower-rct-2016",
+      "title": "The Effect of Cold Showering on Health and Work: A Randomized Controlled Trial",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0161749",
+      "type": "Primärstudie",
       "claimNote": "Zahlen zu kalten Duschen und Krankmeldungen inklusive Einschränkung zu Krankheitstagen."
     },
     {
       "sourceId": "cold-shock-habituation-review-2024",
+      "title": "Habituation of the cold shock response: A systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38211547/",
+      "type": "Review",
       "claimNote": "Belegt die Abschwächung der Kälteschockreaktion durch wiederholte kurze Kältereize."
     },
     {
       "sourceId": "cwi-hypertrophy-meta-2024",
+      "title": "Throwing cold water on muscle growth: A systematic review with meta-analysis of postexercise cold water immersion on resistance training-induced hypertrophy",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ejsc.12074",
+      "type": "Review",
       "claimNote": "Basis für die Aussage, dass Kälte direkt nach Krafttraining den Muskelaufbau dämpft."
     },
     {
       "sourceId": "winter-swimming-bat-2021",
+      "title": "Altered brown fat thermoregulation and enhanced cold-induced thermogenesis in young, healthy, winter-swimming men",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666379121002664",
+      "type": "Primärstudie",
       "claimNote": "Einordnung von braunem Fettgewebe und Thermogenese bei regelmäßigen Winterschwimmern."
     },
     {
       "sourceId": "cryotherapy-risks-review",
+      "title": "Cryotherapy chambers and cold-water immersion: therapeutic use and risks",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32833356/",
+      "type": "Review",
       "claimNote": "Risiken und Anwendungsgrenzen von Kältekammern und Kaltwasser-Immersion."
+    },
+    {
+      "sourceId": "rlss-extended-breath-holding",
+      "title": "Swimming Pool Activities involving Extended Breath-Holding (GS012)",
+      "url": "https://www.rlss.org.uk/swimming-pool-activities-involving-extended-breath-holding-gs012",
+      "type": "Fachgesellschaft",
+      "claimNote": "Warnt vor Bewusstlosigkeit bei Hyperventilation oder langem Atemanhalten im oder am Wasser."
+    },
+    {
+      "sourceId": "gesund-bund-notfallnummern",
+      "title": "Nummern für den Notfall",
+      "url": "https://gesund.bund.de/notfallnummern",
+      "type": "Behörde",
+      "claimNote": "Erklärt den deutschen Notruf 112 und wann er bei akuten Notfällen gewählt werden sollte."
+    },
+    {
+      "sourceId": "rnli-cold-water-dipping",
+      "title": "Cold water dipping safety advice",
+      "url": "https://rnli.org/water-safety/choose-your-activity/cold-water-dipping",
+      "type": "Fachorganisation",
+      "claimNote": "Beschreibt Risiken in offenen Gewässern, kontrollierten Einstieg, Begleitung, Aufwärmen und Abbruch."
+    },
+    {
+      "sourceId": "rnli-cold-water-shock",
+      "title": "Cold water shock",
+      "url": "https://rnli.org/water-safety/know-the-risks/cold-water-shock",
+      "type": "Fachorganisation",
+      "claimNote": "Erklärt die reflexartige Atem- und Kreislaufreaktion und das Verhalten bei einem Sturz in kaltes Wasser."
+    },
+    {
+      "sourceId": "cochrane-cwi-muscle-soreness",
+      "title": "Cold-water immersion for preventing and treating muscle soreness after exercise",
+      "url": "https://www.cochrane.org/evidence/CD008262_cold-water-immersion-preventing-and-treating-muscle-soreness-after-exercise",
+      "type": "Review",
+      "claimNote": "Findet Hinweise auf vorübergehend weniger Muskelkater nach Kaltwasserbädern und beschreibt Grenzen der Daten zur Sicherheit und zum Vergleich mit anderen Maßnahmen."
     }
   ],
   "sauna-wirkung-arten-anleitung": [
     {
       "sourceId": "sauna-mortality-kihd-2015",
+      "title": "Association Between Sauna Bathing and Fatal Cardiovascular and All-Cause Mortality Events",
+      "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2130724",
+      "type": "Primärstudie",
       "claimNote": "Grundlage der Zahlen zu Saunahäufigkeit, Herztod und Gesamtsterblichkeit inklusive Hinweis auf das Beobachtungsdesign."
     },
     {
       "sourceId": "sauna-dementia-2017",
+      "title": "Sauna bathing is inversely associated with dementia and Alzheimer's disease in middle-aged Finnish men",
+      "url": "https://academic.oup.com/ageing/article/46/2/245/2654230",
+      "type": "Primärstudie",
       "claimNote": "Basis für die Aussagen zu Demenz- und Alzheimerrisiko bei häufigem Saunieren."
     },
     {
       "sourceId": "sauna-mayo-review-2018",
+      "title": "Cardiovascular and Other Health Benefits of Sauna Bathing: A Review of the Evidence",
+      "url": "https://www.mayoclinicproceedings.org/article/S0025-6196(18)30275-1/fulltext",
+      "type": "Review",
       "claimNote": "Einordnung von Mechanismen, Kreislaufreaktion und Sicherheitsprofil."
     },
     {
       "sourceId": "passive-heating-meta-2025",
-      "claimNote": "Belegt Blutdruck- und Gefäßeffekte passiver Erwärmung aus kontrollierten Studien."
+      "title": "Non-acute effects of passive heating interventions on cardiometabolic risk and vascular health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12490526/",
+      "type": "Review",
+      "claimNote": "Vergleicht 20 randomisierte Studien mit verschiedenen Wärmeformen. Zeigt für den systolischen Blutdruck insgesamt keine statistisch eindeutige Senkung, aber Hinweise in Teilgruppen."
     },
     {
       "sourceId": "sauna-exercise-rct-2022",
+      "title": "Effects of regular sauna bathing in conjunction with exercise on cardiovascular function",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9394774/",
+      "type": "Primärstudie",
       "claimNote": "Vergleich von Sauna plus Training gegenüber Training allein."
     },
     {
       "sourceId": "sauna-benefits-risks-2001",
+      "title": "Benefits and risks of sauna bathing",
+      "url": "https://www.amjmed.com/article/S0002-9343(00)00671-9/abstract",
+      "type": "Review",
       "claimNote": "Grundlage für Kontraindikationen, Alkoholrisiko und Kreislaufzwischenfälle."
+    },
+    {
+      "sourceId": "ravanelli-heat-pregnancy-2019",
+      "title": "Heat stress and fetal risk. Environmental limits for exercise and passive heat stress during pregnancy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29496695/",
+      "type": "Review",
+      "claimNote": "Untersucht Körperkerntemperatur bei begrenzter Bewegung und passiver Hitze in der Schwangerschaft, einschließlich trockener Sauna."
     }
   ],
   "organoide-intelligenz-biocomputing": [
@@ -1224,27 +1399,73 @@
   "die-biologische-uhr-verlangsamen": [
     {
       "sourceId": "mandsager-fitness-mortality-2018",
+      "title": "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2018.3605",
+      "type": "Kohortenstudie",
       "claimNote": "Fitness als stärkster Longevity-Hebel."
     },
     {
       "sourceId": "momma-muscle-strengthening-2022",
+      "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35228201/",
+      "type": "Meta-Analyse",
       "claimNote": "Krafttraining und geringeres Sterberisiko."
     },
     {
       "sourceId": "smartage-spermidine-2022",
+      "title": "Effects of Spermidine Supplementation on Cognition and Biomarkers in Older Adults With Subjective Cognitive Decline (SmartAge)",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2022.13875",
+      "type": "Randomisierte Studie",
       "claimNote": "Spermidin beim Menschen."
     },
     {
       "sourceId": "walton-masters-metformin-2019",
+      "title": "Metformin blunts muscle hypertrophy in response to progressive resistance exercise training in older adults (MASTERS)",
+      "url": "https://doi.org/10.1111/acel.13039",
+      "type": "Randomisierte Studie",
       "claimNote": "Nachteil von Metformin bei Gesunden."
     },
     {
       "sourceId": "afar-tame-trial",
+      "title": "AFAR: The TAME Trial (Targeting Aging with Metformin)",
+      "url": "https://www.afar.org/research/TAME/",
+      "type": "Studienbeschreibung",
       "claimNote": "Status der Metformin-Forschung."
     },
     {
       "sourceId": "nmn-nr-muscle-meta-2025",
+      "title": "The Effect of Nicotinamide Mononucleotide and Riboside on Skeletal Muscle Mass and Function: A Systematic Review and Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12022230/",
+      "type": "Meta-Analyse",
       "claimNote": "NAD+-Booster im Faktencheck."
+    },
+    {
+      "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
+      "claimNote": "Gibt Empfehlungen zu Ausdauerbewegung und Muskelkräftigung bei Erwachsenen."
+    },
+    {
+      "sourceId": "dge-gut-essen-trinken-2024",
+      "title": "Gut essen und trinken – die DGE-Empfehlungen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Empfiehlt eine pflanzenbetonte, abwechslungsreiche Ernährung mit Vollkorn, Hülsenfrüchten und Nüssen."
+    },
+    {
+      "sourceId": "apsley-epigenetic-clocks-2025",
+      "title": "From Population Science to the Clinic? Limits of Epigenetic Clocks as Personal Biomarkers",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714307/",
+      "type": "Review",
+      "claimNote": "Beschreibt Unterschiede zwischen epigenetischen Uhren und Grenzen bei individuellen Entscheidungen."
+    },
+    {
+      "sourceId": "collagen-skin-meta-2025",
+      "title": "Effects of Collagen Supplements on Skin Aging: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40324552/",
+      "type": "Review",
+      "claimNote": "Untersucht Hautalterung und Unterschiede in den Ergebnissen nach Studienqualität und Finanzierung."
     }
   ],
   "die-personalisierte-revolution": [
