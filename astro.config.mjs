@@ -47,6 +47,7 @@ const sitemapRedirectPaths = new Set([
   '/heute-mal-nicht-alles/',
   '/heute-mal-nicht-weiterdenken/',
   '/heute-mal-nicht-ja-sagen/',
+  '/blog/atmung/',
   '/not-everything-today/',
   '/unsere-empfehlungen/geist-and-seele-1/',
   '/biologische-verjungung/',
