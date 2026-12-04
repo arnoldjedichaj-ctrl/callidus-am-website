@@ -933,35 +933,66 @@
   "organoide-intelligenz-biocomputing": [
     {
       "sourceId": "dishbrain-neuron-2022",
-      "claimNote": "Grundlage der Darstellung des Pong-Experiments und der Zahl von rund 800.000 Nervenzellen."
+      "title": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+      "url": "https://www.cell.com/neuron/fulltext/S0896-6273(22)00806-6",
+      "type": "Primärstudie",
+      "claimNote": "Beschreibt die Anpassung der Aktivität flacher Nervenzellkulturen in einem vereinfachten Pong-Versuch mit Rückmeldung."
     },
     {
       "sourceId": "organoid-intelligence-2023",
+      "title": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
+      "url": "https://www.frontiersin.org/journals/science/articles/10.3389/fsci.2023.1017235/full",
+      "type": "Review",
       "claimNote": "Einordnung des Forschungsfelds, seiner Ziele und der technischen Voraussetzungen."
     },
     {
       "sourceId": "finalspark-neuroplatform-2024",
+      "title": "Open and remotely accessible Neuroplatform for research in wetware computing",
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2024.1376042/full",
+      "type": "Primärstudie",
       "claimNote": "Angaben zur Neuroplatform und zum behaupteten Energievorteil gegenüber digitalen Prozessoren."
     },
     {
       "sourceId": "iea-energy-and-ai-2025",
+      "title": "Energy and AI: Energy demand from AI",
+      "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+      "type": "Behörde",
       "claimNote": "Zahlen zum Stromverbrauch von Rechenzentren 2024 und zur Projektion für 2030."
     },
     {
       "sourceId": "fda-animal-testing-roadmap-2025",
+      "title": "FDA Announces Plan to Phase Out Animal Testing Requirement for Monoclonal Antibodies and Other Drugs",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-announces-plan-phase-out-animal-testing-requirement-monoclonal-antibodies-and-other-drugs",
+      "type": "Behörde",
       "claimNote": "Basis für die Aussage zum schrittweisen Ersatz von Tierversuchen durch menschenbasierte Methoden."
     },
     {
       "sourceId": "brain-organoid-limits-2024",
+      "title": "Limitations of human brain organoids to study neurodegenerative diseases",
+      "url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2024.1419526/full",
+      "type": "Review",
       "claimNote": "Belegt die methodischen Grenzen von Hirnorganoiden wie fehlende Gefäße und Variabilität."
     },
     {
       "sourceId": "organoid-ethics-framework-2024",
+      "title": "The ethical landscape of human brain organoids and a mindful innovation framework",
+      "url": "https://www.nature.com/articles/s44222-024-00211-3",
+      "type": "Review",
       "claimNote": "Grundlage für Bewusstseinsdebatte, Spenderfragen und Governance-Bedarf."
     },
     {
-      "sourceId": "everlast-ai-oi-video-2026",
-      "claimNote": "Medienbeitrag, der den Anstoß für diesen Artikel gab."
+      "sourceId": "isscr-stem-cell-guidelines",
+      "title": "Guidelines for Stem Cell Research and Clinical Translation",
+      "url": "https://www.isscr.org/resources/guidelines-for-stem-cell-research",
+      "type": "Leitlinie",
+      "claimNote": "Ordnet Stammzell- und Organoidforschung unter dem Gesichtspunkt ethischer Aufsicht und transparenter Kommunikation ein."
+    },
+    {
+      "sourceId": "fda-nam-regulatory-update-2026",
+      "title": "FDA Updates Regulations to Advance Innovative Alternatives to Animal Testing",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-updates-regulations-advance-innovative-alternatives-animal-testing",
+      "type": "Behörde",
+      "claimNote": "Konkretisiert den Einsatz validierter Alternativen bei passenden präklinischen Sicherheitsfragen ohne Änderung der Evidenzstandards."
     }
   ],
   "nervensystem-regulieren": [

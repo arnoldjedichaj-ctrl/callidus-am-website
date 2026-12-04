@@ -1322,6 +1322,28 @@
     "summary": "Kaltes Wasser im Gesicht löst eine vagale Reaktion mit verlangsamtem Herzschlag aus; Hinweise auf weniger Angst."
   },
   {
+    "id": "isscr-stem-cell-guidelines",
+    "title": "Guidelines for Stem Cell Research and Clinical Translation",
+    "url": "https://www.isscr.org/resources/guidelines-for-stem-cell-research",
+    "type": "Leitlinie",
+    "topics": [
+      "Stammzellforschung",
+      "Forschungsethik"
+    ],
+    "summary": "Ordnet Stammzell- und Organoidforschung unter dem Gesichtspunkt ethischer Aufsicht und transparenter Kommunikation ein."
+  },
+  {
+    "id": "fda-nam-regulatory-update-2026",
+    "title": "FDA Updates Regulations to Advance Innovative Alternatives to Animal Testing",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-updates-regulations-advance-innovative-alternatives-animal-testing",
+    "type": "Behörde",
+    "topics": [
+      "Organoide",
+      "Arzneimittelprüfung"
+    ],
+    "summary": "Konkretisiert den Einsatz validierter Alternativen bei passenden präklinischen Sicherheitsfragen ohne Änderung der Evidenzstandards."
+  },
+  {
     "id": "mcewen-allostatic-load-1998",
     "title": "Protective and damaging effects of stress mediators (McEwen, NEJM 1998)",
     "url": "https://doi.org/10.1056/NEJM199801153380307",
