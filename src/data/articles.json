@@ -1196,9 +1196,9 @@
             "note": "Was du bei Einschlafproblemen und nächtlichem Aufwachen ausprobieren kannst."
           },
           {
-            "title": "Krafttraining und Protein",
+            "title": "Muskelaufbau mit Krafttraining und Protein",
             "href": "/protein-wissen-fur-kraftaufbau/",
-            "note": "Wie du Trainingsreize und Mahlzeiten aufeinander abstimmst."
+            "note": "Ein Trainingsplan und Orientierung zu pflanzlichen und tierischen Proteinquellen."
           }
         ]
       }
@@ -1229,129 +1229,6 @@
       }
     ],
     "updatedAt": "2026-12-04"
-  },
-  {
-    "slug": "der-ganzheitliche-bodybuilding-plan",
-    "path": "/der-ganzheitliche-bodybuilding-plan/",
-    "publishedAt": "2025-10",
-    "title": "Der ganzheitliche Trainingsplan für Muskelaufbau | callidus A&M",
-    "description": "Mehr als nur Gewichte heben: unser wissenschaftlich fundierter Plan für maximalen Muskelaufbau durch intelligentes Training, gezielte Ernährung und mentale Stärke.",
-    "h1": [],
-    "h2": [
-      "Der ganzheitliche Ansatz für maximalen Muskelaufbau: Ein Leitfaden für ambitionierte Athleten"
-    ],
-    "image": "/assets/original/018-wp-content-uploads-go-x-u-e86f1034-ab13-4d60-8d7f-05a924f85e91-l0-t88-w2000-h1701-image-1366x1162.png",
-    "originalUrl": "https://www.callidus-am.de/der-ganzheitliche-bodybuilding-plan/",
-    "media": [
-      {
-        "type": "audio",
-        "title": "Diesen Artikel jetzt als Podcast anhören 06:07 Minuten):",
-        "src": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2025-8-19/407782980-44100-2-e76cbc21281e3.m4a"
-      },
-      {
-        "type": "audio",
-        "title": "Diesen Artikel jetzt vorlesen lassen (4:24 Minuten):",
-        "src": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2025-8-19/407783274-44100-2-1ff98d4c9926e.m4a"
-      }
-    ],
-    "readingTime": 3,
-    "blocks": [
-      {
-        "type": "heading",
-        "level": 2,
-        "text": "Der ganzheitliche Ansatz für maximalen Muskelaufbau: Ein Leitfaden für ambitionierte Athleten"
-      },
-      {
-        "type": "paragraph",
-        "text": "Bodybuilding und ambitionierter Kraftsport sind weit mehr als nur das Bewegen von schweren Gewichten. Es ist eine Disziplin, die ein tiefes Verständnis für den eigenen Körper, eine präzise Ernährungsstrategie und eine eiserne mentale Konstitution erfordert. Während viele sich auf die reine Wiederholungszahl im Training konzentrieren, wissen Profis: Wahrer und nachhaltiger Erfolg basiert auf einem ganzheitlichen Ansatz, der Training, Ernährung und Regeneration als untrennbare Einheit begreift."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dieser Leitfaden ist dein Kompass, um dein Training auf das nächste Level zu heben – mit wissenschaftlich fundierten Prinzipien und praktischen Essensvorschlägen."
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Säule 1: Intelligentes Training – Mehr als nur schwere Gewichte"
-      },
-      {
-        "type": "paragraph",
-        "text": "Maximaler Muskelaufbau entsteht nicht durch zufälliges Training, sondern durch strategische Planung."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Progressive Überladung (Progressive Overload): Das fundamentale Prinzip des Muskelwachstums. Um stärker zu werden, musst du deine Muskeln kontinuierlich einem Reiz aussetzen, der leicht über ihrem aktuellen Leistungsniveau liegt. Das bedeutet, du musst im Laufe der Zeit entweder das Gewicht, die Wiederholungen oder die Satzzahl systematisch steigern.",
-          "Mind-Muscle-Connection: Konzentriere dich bei jeder einzelnen Wiederholung darauf, den Zielmuskel bewusst zu spüren und anzusteuern. Es geht nicht darum, das Gewicht von A nach B zu bewegen, sondern darum, den Muskel maximal zu kontrahieren.",
-          "Regeneration ist entscheidend: Der Muskel wächst nicht während des Trainings, sondern in den Ruhephasen danach. Ein häufiger Fehler von Profis ist das Übertraining. Plane bewusst Ruhetage ein und achte auf ausreichend Schlaf."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Beispiel für einen effektiven Trainingsplan (Push-Pull-Legs-Split):"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Tag 1: Push (Brust, Schultern, Trizeps)",
-          "Tag 2: Pull (Rücken, Bizeps, hintere Schulter)",
-          "Tag 3: Legs (Beine, Waden, Bauch)"
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Säule 2: Die Ernährungs-Architektur – Bausteine für den Erfolg"
-      },
-      {
-        "type": "paragraph",
-        "text": "Dein Körper kann nur das bauen, wofür du ihm die Bausteine lieferst. Die Ernährung ist für den Muskelaufbau genauso wichtig wie das Training selbst."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Protein (ca. 1.6-2.2g pro kg Körpergewicht): Der wichtigste Baustein. Setz auf eine Mischung aus hochwertigen Quellen. Essenzielle Aminosäuren (EAAs) sind besonders wertvoll direkt um das Training herum, da sie ohne Verdauungsaufwand sofort verfügbar sind.",
-          "Kohlenhydrate: Der primäre Treibstoff für intensive Trainingseinheiten. Komplexe Kohlenhydrate (Haferflocken, Vollkornreis, Kartoffeln) füllen die Energiespeicher nachhaltig auf.",
-          "Gesunde Fette: Wichtig für den Hormonhaushalt, insbesondere für die Testosteronproduktion. Ungesättigte Fette aus Avocados, Nüssen und hochwertigen Ölen sind essenziell.",
-          "Beispielhafter Essensplan für einen Trainingstag (ca. 3.000 kcal):",
-          "Frühstück: Große Schüssel Haferflocken mit Beeren, Nüssen und einem Löffel Hanfprotein-Pulver.",
-          "Mittagessen: Große Portion Hähnchenbrust oder Tofu mit Quinoa und viel Brokkoli.",
-          "Vor dem Training: Eine Banane und eine Handvoll Mandeln.",
-          "Nach dem Training (wichtigstes Fenster): Ein schnell verdaulicher Whey-Protein-Isolat-Shake oder ein veganer Mehrkomponenten-Shake.",
-          "Abendessen: Großer Lachsfilet mit Süßkartoffeln und grünem Spargel.",
-          "Vor dem Schlafen: Magerquark oder eine Casein-Alternative zur langsamen Proteinversorgung über Nacht."
-        ]
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Säule 3: Die unsichtbaren Wachstumsfaktoren – Geist & Regeneration"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Schlaf: Im Tiefschlaf schüttet der Körper die meisten Wachstumshormone aus. 7-9 Stunden hochwertiger Schlaf sind für ambitionierte Athleten nicht verhandelbar.",
-          "Stressmanagement: Chronischer Stress führt zur Ausschüttung von Cortisol, einem katabolen (muskelabbauenden) Hormon. Techniken wie Meditation oder Atemübungen können helfen, den Cortisolspiegel zu senken und die Regeneration zu verbessern.",
-          "Gezielte Nährstoff-Unterstützung: Mineralstoffe wie Magnesium sind entscheidend für die Muskelentspannung und den Schlaf. Kreatin ist eines der am besten erforschten Supplements zur Steigerung der Schnellkraftleistung."
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "Fazit: Maximaler Muskelaufbau ist das Ergebnis einer 360-Grad-Strategie. Indem du intelligentes Training mit einer präzisen Ernährungsarchitektur und einem unerschütterlichen Fokus auf Regeneration und mentale Stärke kombinierst, schaffst du die optimalen Voraussetzungen, um dein volles Potenzial zu entfalten."
-      },
-      {
-        "type": "cta",
-        "label": "Gesundheits-Kompass starten",
-        "href": "/gesundheits-kompass/#kompass-tool",
-        "note": "Training, Ernährung, Regeneration: Ordne deine Basis in 2 Minuten ein."
-      }
-    ],
-    "extraction": {
-      "segmentCount": 29,
-      "blockCount": 14,
-      "source": "source/content-html/der-ganzheitliche-bodybuilding-plan.html"
-    }
   },
   {
     "slug": "der-schlaf-reset",
@@ -3147,98 +3024,205 @@
     "slug": "protein-wissen-fur-kraftaufbau",
     "path": "/protein-wissen-fur-kraftaufbau/",
     "publishedAt": "2025-10",
-    "title": "Pflanzliches Protein: Wie du effektiv Kraft aufbaust | callidus A&M",
-    "description": "Die Kraft von pflanzlichem Protein: warum Proteine für Muskelaufbau und Energie entscheidend sind und welche veganen Quellen am besten sind.",
+    "title": "Muskelaufbau mit Krafttraining und Protein",
+    "description": "Ein einfacher Ganzkörperplan, Orientierung zur Eiweißmenge und Ideen für pflanzliche und tierische Proteinquellen im Alltag.",
     "h1": [],
     "h2": [
-      "Protein-Wissen: Wie pflanzliches Protein dir effektiv beim Kraftaufbau hilft"
+      "Was deine Muskeln zum Wachsen anregt",
+      "Wie eine Trainingswoche aussehen kann",
+      "Wie viel Protein ergibt für dich Sinn?",
+      "Pflanzliche und tierische Eiweißquellen",
+      "Essen rund ums Training und Zeit zum Erholen"
     ],
     "image": "/assets/original/040-wp-content-uploads-go-x-u-6a038b9d-998f-41c0-a8d4-cfe08e823eda-l119-t0-w1855-h1855-image-1366x1366.png",
     "originalUrl": "https://www.callidus-am.de/protein-wissen-fur-kraftaufbau/",
-    "media": [
-      {
-        "type": "audio",
-        "title": "Diesen Artikel jetzt als Podcast anhören (5:44 Minuten):",
-        "src": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2025-7-29/406525255-44100-2-aae65c910086c.m4a"
-      },
-      {
-        "type": "audio",
-        "title": "Diesen Artikel jetzt vorlesen lassen (3:07 Minuten):",
-        "src": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2025-8-14/407467910-44100-2-092cdabbbba0b.m4a"
-      }
-    ],
-    "readingTime": 2,
+    "media": [],
+    "readingTime": 6,
     "blocks": [
+      {
+        "type": "answer",
+        "text": "Für Muskelaufbau brauchst du regelmäßiges Krafttraining, das mit der Zeit anspruchsvoller wird, und genug Eiweiß über den Tag. Wenn du anfängst, sind zwei Ganzkörpereinheiten pro Woche und eine Eiweißquelle zu deinen Hauptmahlzeiten ein guter Einstieg. Proteinpulver kann praktisch sein, wenn dir im Alltag eine passende Mahlzeit fehlt."
+      },
       {
         "type": "heading",
         "level": 2,
-        "text": "Protein-Wissen: Wie pflanzliches Protein dir effektiv beim Kraftaufbau hilft"
+        "text": "Was deine Muskeln zum Wachsen anregt"
       },
       {
         "type": "paragraph",
-        "text": "Wenn es um Sport, Fitness und Kraftaufbau geht, fällt ein Begriff unweigerlich: Protein. Eiweiß ist der grundlegende Baustoff unseres Körpers – nicht nur für pralle Bizepse, sondern für unzählige Prozesse von der Zellreparatur bis zur Hormonproduktion. Doch in einer Welt, die sich zunehmend auf Nachhaltigkeit und bewusste Ernährung besinnt, stellt sich eine wichtige Frage: Wie effektiv ist pflanzliches Protein wirklich?"
+        "text": "Wenn du gegen einen Widerstand arbeitest, etwa mit einer Hantel, einem Band oder deinem Körpergewicht, hat der Muskel einen Anlass, sich anzupassen. Über Wochen kann er stärker und größer werden. Das American College of Sports Medicine (ACSM) hat 2026 Übersichtsarbeiten zu Krafttraining bei gesunden Erwachsenen ausgewertet. Das Ergebnis lässt dir mehr Spielraum, als viele Trainingspläne vermuten lassen. Du kannst mit freien Gewichten, Maschinen oder elastischen Bändern trainieren. Entscheidend ist, dass die Übungen die Muskeln fordern und du sie regelmäßig ausführst."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mehr anspruchsvolle Sätze pro Woche können den Muskelaufbau unterstützen. Ein Satz ist eine Reihe von Wiederholungen am Stück. In der ACSM-Auswertung wurden im Mittel mit höherem Umfang, etwa ab zehn Sätzen pro Muskelgruppe und Woche, größere Zuwächse gesehen. Das ist eine Orientierung aus Studien mit verschiedenen Trainingsplänen. Wenn du gerade einsteigst, beginne mit weniger und steigere den Umfang erst, wenn du dich zwischen den Einheiten gut erholst. Bis zum Muskelversagen zu trainieren, also bis wirklich keine saubere Wiederholung mehr möglich ist, zeigte in der Übersicht keinen konsistenten zusätzlichen Vorteil."
       },
       {
         "type": "heading",
-        "level": 3,
-        "text": "Warum Protein nach dem Training so entscheidend ist"
+        "level": 2,
+        "text": "Wie eine Trainingswoche aussehen kann"
       },
       {
         "type": "paragraph",
-        "text": "Stell dir dein Training wie eine Baustelle vor. Durch die Anstrengung setzt du winzige Mikrorisse in deinen Muskelfasern. Das ist ein gewollter Prozess. Nach dem Training beginnt die Reparaturphase. Der Körper will diese Risse nicht nur flicken, sondern die Muskelfaser stärker und dicker wieder aufbauen, um für die nächste Belastung gewappnet zu sein."
+        "text": "Plane zwei Termine, beispielsweise Dienstag und Freitag. Du kannst an beiden Tagen mit denselben Grundübungen arbeiten. So fallen dir Veränderungen in Gewicht, Wiederholungen und Ausführung leichter auf. Der Plan hier ist ein Beispiel für gesunde Erwachsene, die mit wenigen Geräten trainieren wollen. Starte jede Übung mit einem leichten Probesatz, damit du die Bewegung üben und das Gewicht einschätzen kannst."
       },
       {
-        "type": "paragraph",
-        "text": "Für diese Reparatur und das Wachstum benötigt er zwingend die richtigen Bausteine: Aminosäuren. Und die beste Quelle für Aminosäuren ist hochwertiges Protein. Nimmst du nach dem Sport zu wenig Protein zu dir, fehlen dem Körper die \"Ziegelsteine\" und der Trainingseffekt verpufft."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pflanzliches Protein: Eine vollwertige Alternative?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Lange hielt sich der Mythos, dass nur tierisches Protein aus Fleisch, Eiern oder Milchprodukten \"komplett\" sei. Die Wissenschaft und die Praxis unzähliger veganer Spitzensportler beweisen heute das Gegenteil."
-      },
-      {
-        "type": "paragraph",
-        "text": "Der Schlüssel liegt in der Kombination. Während tierisches Protein oft alle neun essenziellen Aminosäuren (EAA) enthält, haben viele pflanzliche Quellen unterschiedliche Stärken. Indem man verschiedene pflanzliche Proteinquellen kombiniert, erhält man ein vollständiges Aminosäurenprofil, das tierischen Quellen in nichts nachsteht."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Die Kraft der Kombination: Kombinierst du zum Beispiel Hülsenfrüchte (wie Linsen oder Kichererbsen) mit Vollkorngetreide (wie Reis oder Haferflocken), ergänzen sich deren Aminosäurenprofile perfekt.",
-          "Moderne vegane Proteinpulver: Hochwertige vegane Proteinpulver, wie sie auch von Prozis angeboten werden, lösen dieses \"Problem\" elegant. Sie mischen verschiedene pflanzliche Quellen (oft Erbse, Reis, Hanf oder Soja), um ein optimales und vollständiges Aminosäureprofil zu gewährleisten. Sie sind leicht verdaulich und liefern schnell die nötigen Bausteine für die Regeneration."
+        "type": "table",
+        "caption": "Beispiel für zwei Ganzkörpereinheiten pro Woche",
+        "head": [
+          "Bewegung",
+          "Übung für zu Hause",
+          "Einstieg pro Einheit"
+        ],
+        "rows": [
+          [
+            "Knie beugen",
+            "Aufstehen vom stabilen Stuhl, später mit einer Hantel vor der Brust",
+            "1–2 Sätze mit 8–12 Wiederholungen"
+          ],
+          [
+            "Hüfte strecken",
+            "Hüftheben am Boden oder Hüftbeuge mit leichten Hanteln",
+            "1–2 Sätze mit 8–12 Wiederholungen"
+          ],
+          [
+            "Drücken",
+            "Liegestütz an der Wand oder an einer stabilen Arbeitsplatte",
+            "1–2 Sätze mit 8–12 Wiederholungen"
+          ],
+          [
+            "Ziehen",
+            "Mit einer Hantel rudern, mit der freien Hand abstützen",
+            "1–2 Sätze mit 8–12 Wiederholungen je Seite"
+          ]
         ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Wähle die Variante so, dass sich die letzten Wiederholungen anstrengend anfühlen und du noch ein paar saubere Wiederholungen schaffen könntest. Schaffst du in beiden Sätzen wiederholt zwölf gleichmäßige Wiederholungen, probier beim nächsten Mal etwas mehr Widerstand oder eine schwierigere Variante. Schreib dir auf, was du verändert hast. Wenn du etwa vom Wandliegestütz zur Arbeitsplatte wechselst, sind acht saubere Wiederholungen ein sinnvoller Ausgangspunkt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn du schon länger trainierst, kannst du zusätzliche Sätze oder einen weiteren Termin einplanen, sofern du auch Erholungszeit hast. Ob du an einem Tag den ganzen Körper trainierst oder Übungen für Ober- und Unterkörper auf verschiedene Tage verteilst, ist vor allem eine Frage deiner Woche. Für den Fortschritt zählt, wie viel anspruchsvolle Arbeit deine Muskeln über die Woche leisten und ob du die Belastung nach und nach steigern kannst."
       },
       {
         "type": "heading",
-        "level": 3,
-        "text": "Die Vorteile von pflanzlichem Protein:"
+        "level": 2,
+        "text": "Wie viel Protein ergibt für dich Sinn?"
       },
       {
-        "type": "list",
-        "items": [
-          "Nachhaltigkeit: Die Produktion von pflanzlichem Protein hat einen deutlich geringeren ökologischen Fußabdruck.",
-          "Zusätzliche Nährstoffe: Pflanzliche Proteinquellen liefern zusätzlich wertvolle Ballaststoffe, Vitamine und sekundäre Pflanzenstoffe.",
-          "Gute Verträglichkeit: Viele Menschen vertragen pflanzliches Protein besser und fühlen sich nach dem Verzehr leichter und energiegeladener."
+        "type": "paragraph",
+        "text": "Eiweiß besteht aus Aminosäuren. Einige davon kann dein Körper nicht selbst herstellen, deshalb brauchst du sie über das Essen. Die DGE nennt für gesunde Erwachsene von 19 bis unter 65 Jahren 0,8 Gramm pro Kilogramm Körpergewicht als empfohlene Tageszufuhr. Ab 65 Jahren liegt der Schätzwert bei 1,0 Gramm. Die Referenzwerte beziehen sich auf Normalgewicht. Für moderaten Breitensport gibt die DGE keine höhere Zufuhr vor. Bei mehr als fünf Stunden Training pro Woche nennt ihr Positionspapier je nach Belastung und Ziel 1,2 bis 2,0 Gramm pro Kilogramm und Tag."
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Meta-Analyse von Morton und Kollegen bündelte 49 Studien zum Krafttraining mit oder ohne zusätzliches Protein. Im Schnitt brachte das zusätzliche Protein einen kleinen Vorteil bei der fettfreien Masse. Dazu gehören Muskeln, aber auch andere Körperbestandteile wie Wasser. In der Modellrechnung war oberhalb von etwa 1,6 Gramm Gesamtprotein pro Kilogramm täglich kein weiterer durchschnittlicher Zuwachs klar erkennbar. Die Schätzung war unsicher. Sie gibt dir eine ungefähre Größenordnung fürs gezielte Krafttraining. Für eine gesunde Person mit 70 Kilogramm entsprechen 1,6 Gramm pro Kilogramm rechnerisch 112 Gramm am Tag. Gemeint ist das Eiweiß aus allen Mahlzeiten und Getränken zusammen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn du eine chronische Nierenerkrankung hast, besprich deine Zufuhr vor einer größeren Ernährungsumstellung. Je nach Stadium und Behandlung gelten andere Empfehlungen. Die Sportwerte lassen sich darauf nicht einfach übertragen."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Pflanzliche und tierische Eiweißquellen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tofu, Bohnen, Linsen, Vollkorngetreide und Nüsse liefern pflanzliches Eiweiß. Wenn du pflanzlich isst, kombiniere unterschiedliche Quellen. Getreide und Hülsenfrüchte ergänzen sich bei den Aminosäuren. Ein einfaches Beispiel sind Vollkornnudeln mit Linsenbolognese. Mit den DGE-Beispielportionen von 200 Gramm gekochten Vollkornnudeln und 120 Gramm gekochten Linsen kommst du in dieser Mahlzeit auf rund 23 Gramm Eiweiß. Wer Milchprodukte, Eier oder Fisch isst, kann sie ebenfalls als Eiweißquellen nutzen."
+      },
+      {
+        "type": "table",
+        "caption": "Lebensmittelbeispiele aus der DGE-Übersicht",
+        "head": [
+          "Lebensmittel",
+          "Beispielportion",
+          "Eiweiß ungefähr"
+        ],
+        "rows": [
+          [
+            "Tofu, gegart",
+            "100 g",
+            "16 g"
+          ],
+          [
+            "Linsen, gegart",
+            "120 g",
+            "11 g"
+          ],
+          [
+            "Vollkornnudeln, gegart",
+            "200 g",
+            "12 g"
+          ],
+          [
+            "Forelle, gegart",
+            "150 g",
+            "35 g"
+          ]
         ]
       },
       {
         "type": "paragraph",
-        "text": "Fazit: Egal ob du dich komplett vegan ernährst oder einfach nur deinen Konsum tierischer Produkte reduzieren möchtest – pflanzliches Protein ist eine exzellente und vollwertige Option, um deine sportlichen Ziele zu erreichen. Achte auf eine abwechslungsreiche Ernährung oder nutze ein hochwertiges, kombiniertes veganes Proteinpulver, um deinem Körper nach dem Training genau die Bausteine zu geben, die er für Regeneration und Kraftaufbau braucht."
+        "text": "Schau bei abgepackten Lebensmitteln auf die Nährwerttabelle, wenn du genauer rechnen möchtest. Gerade bei Tofu können sich Produkte unterscheiden. Für die meisten Mahlzeiten reicht es, eine Eiweißquelle bewusst mit einzuplanen. Wenn du morgens wenig Appetit hast, kann ein späteres Frühstück besser zu dir passen. Wenn du in der Arbeit selten eine Pause schaffst, ist es vielleicht leichter, dir am Vorabend einen Rest der Linsenpfanne einzupacken. Verteile das Eiweiß so, dass die Portionen zu deinem Alltag passen."
       },
       {
-        "type": "cta",
-        "label": "Gesundheits-Kompass starten",
-        "href": "/gesundheits-kompass/#kompass-tool",
-        "note": "Training, Ernährung, Regeneration: Ordne deine Basis in 2 Minuten ein."
+        "type": "paragraph",
+        "text": "Auch bei Vollkornbrot, Reis oder Kartoffeln kommt etwas Protein aus der Beilage zusammen. Du kannst deshalb erst einen typischen Tag überschlagen und dann gezielt schauen, bei welcher Mahlzeit dir eine passende Quelle fehlen könnte. Wenn du mit einem Brot und etwas Gemüse gut satt wirst, probiere dazu einen Linsenaufstrich oder einen Quarkdip. Wenn du dein Essen ohnehin magst und die Mengen etwa passen, brauchst du dafür keine separate Sportmahlzeit."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Essen rund ums Training und Zeit zum Erholen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn du nach dem Training ohnehin zu Abend isst, kannst du dein Eiweiß mit dieser Mahlzeit aufnehmen. Die DGE ordnet die Studien zum engen Zeitfenster direkt nach dem Training als uneinheitlich ein. Die Gesamtmenge und eine Verteilung über mehrere Mahlzeiten lassen sich meist leichter umsetzen als ein fester Countdown nach dem letzten Satz. Ein Shake ist eine Option, wenn du appetitbedingt oder unterwegs sonst kaum Eiweiß unterbringst. Vergleich beim Einkauf, wie viel Eiweiß eine Portion tatsächlich enthält."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nimm dir ein paar Wochen, bevor du den Plan beurteilst. Ein Trainingsheft mit Wiederholungszahlen und Widerstand zeigt dir, ob du bei vertrauten Übungen nach und nach mehr schaffst. Wenn du in einer anstrengenden Woche ständig schlecht schläfst oder wenig Zeit zum Essen hast, halte das geplante Training kürzer. An Tagen mit mehr Spielraum kannst du wieder steigern. Für Übungen im Stehen und einen Einstieg mit Kurzhanteln findest du weitere Varianten unter Krafttraining ab 40."
+      },
+      {
+        "type": "links",
+        "label": "Passend weiterlesen",
+        "items": [
+          {
+            "title": "Krafttraining ab 40",
+            "href": "/krafttraining-ab-40/",
+            "note": "Ein Übungsplan mit Varianten, die du an deine Erfahrung anpassen kannst."
+          },
+          {
+            "title": "Gehen als Training",
+            "href": "/gehen-als-training/",
+            "note": "Wie du Ausdauertraining und Krafttraining in derselben Woche unterbringst."
+          }
+        ]
       }
     ],
     "extraction": {
       "segmentCount": 15,
       "blockCount": 12,
       "source": "source/content-html/protein-wissen-fur-kraftaufbau.html"
-    }
+    },
+    "faq": [
+      {
+        "question": "Kann ich mit pflanzlichem Protein Muskeln aufbauen?",
+        "answer": "Ja. Achte auf eine ausreichende Gesamtmenge und iss verschiedene Proteinquellen wie Soja, Linsen und Vollkorngetreide. Das hilft dir, die notwendigen Aminosäuren aufzunehmen."
+      },
+      {
+        "question": "Muss ich gleich nach dem Training einen Shake trinken?",
+        "answer": "Nein. Wenn du später eine Mahlzeit mit Eiweiß isst und deine Tageszufuhr passt, ist ein Shake direkt nach der letzten Übung verzichtbar."
+      },
+      {
+        "question": "Reichen zwei Trainingstage pro Woche?",
+        "answer": "Für den Einstieg können zwei gut verteilte Ganzkörpereinheiten reichen. Beginne mit einem Umfang, den du regelmäßig schaffst, und erhöhe Gewicht oder Satzanzahl schrittweise."
+      },
+      {
+        "question": "Sind 1,6 Gramm Protein pro Kilogramm Pflicht?",
+        "answer": "Die Zahl stammt aus einer Modellrechnung über mehrere Studien. Sie ist eine ungefähre Orientierung für gesunde Erwachsene, die gezielt Muskeln aufbauen, und kein individueller Bedarf."
+      }
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "sport-als-stress-killer",
@@ -4811,9 +4795,9 @@
             "note": "Ruhige Atmung an Land üben – nie im oder am Wasser."
           },
           {
-            "title": "Der ganzheitliche Bodybuilding-Plan",
-            "href": "/der-ganzheitliche-bodybuilding-plan/",
-            "note": "Wann Kälte den Muskelaufbau ausbremst und wie du sie einplanst."
+            "title": "Muskelaufbau mit Krafttraining und Protein",
+            "href": "/protein-wissen-fur-kraftaufbau/",
+            "note": "Ein Trainingsplan und Orientierung zu pflanzlichen und tierischen Proteinquellen."
           }
         ]
       },
@@ -5059,9 +5043,9 @@
             "note": "Bewegung bleibt der Hebel, den Sauna ergänzt, aber nicht ersetzt."
           },
           {
-            "title": "Der ganzheitliche Bodybuilding-Plan",
-            "href": "/der-ganzheitliche-bodybuilding-plan/",
-            "note": "Wärme statt Kälte nach dem Krafttraining – warum das für den Muskel günstiger ist."
+            "title": "Muskelaufbau mit Krafttraining und Protein",
+            "href": "/protein-wissen-fur-kraftaufbau/",
+            "note": "Ein Trainingsplan und Orientierung zu pflanzlichen und tierischen Proteinquellen."
           }
         ]
       },
@@ -5901,9 +5885,9 @@
             "note": "Der 12-Wochen-Hantelplan für zu Hause mit 12 illustrierten Übungen in drei Stufen."
           },
           {
-            "title": "Protein-Wissen für Kraftaufbau",
+            "title": "Muskelaufbau mit Krafttraining und Protein",
             "href": "/protein-wissen-fur-kraftaufbau/",
-            "note": "Pflanzliche und tierische Proteinquellen im Vergleich."
+            "note": "Ein Trainingsplan und Orientierung zu pflanzlichen und tierischen Proteinquellen."
           },
           {
             "title": "Gehen als Training",

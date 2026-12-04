@@ -1302,5 +1302,62 @@
       "Flüssigkeitszufuhr"
     ],
     "summary": "Ordnet Trinken bei kurzen Einheiten und den Einfluss von Belastungsdauer, Umgebung und Flüssigkeitsverlust ein."
+  },
+  {
+    "id": "acsm-resistance-training-2026",
+    "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+    "url": "https://doi.org/10.1249/MSS.0000000000003897",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Krafttraining",
+      "Muskelaufbau"
+    ],
+    "summary": "Belegt Effekte regelmäßiger Kräftigung, die Bedeutung des Wochenumfangs und den uneinheitlichen Zusatznutzen von Training bis zum Muskelversagen."
+  },
+  {
+    "id": "dge-protein-reference",
+    "title": "Protein – DGE-Referenzwerte",
+    "url": "https://www.dge.de/wissenschaft/referenzwerte/protein/",
+    "type": "Referenzwert",
+    "topics": [
+      "Protein",
+      "Aminosäuren"
+    ],
+    "summary": "Belegt 0,8 g pro kg Normalgewicht für Erwachsene bis 64 Jahre, den Schätzwert von 1,0 g ab 65 Jahren und die Einordnung von moderatem Breitensport."
+  },
+  {
+    "id": "dge-sport-protein-2020",
+    "title": "Proteinzufuhr im Sport – Positionspapier der DGE",
+    "url": "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/proteinzufuhr-im-sport/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Protein",
+      "Sporternährung",
+      "Training"
+    ],
+    "summary": "Belegt den Bereich von 1,2 bis 2,0 g pro kg bei mehr als fünf Trainingsstunden pro Woche und ordnet Nahrungsquellen, Mahlzeitenverteilung und das Zeitfenster nach dem Training ein."
+  },
+  {
+    "id": "dge-protein-faq",
+    "title": "Ausgewählte Fragen und Antworten zu Protein und unentbehrlichen Aminosäuren",
+    "url": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-protein-und-unentbehrlichen-aminosaeuren/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Protein",
+      "Lebensmittel",
+      "Aminosäuren"
+    ],
+    "summary": "Belegt die Proteinwerte der Beispielportionen und erklärt, wie sich pflanzliche Lebensmittel bei den Aminosäuren ergänzen."
+  },
+  {
+    "id": "iqwig-ernaehrung-niere",
+    "title": "Ernährung und Bewegung bei einer chronischen Nierenkrankheit",
+    "url": "https://www.gesundheitsinformation.de/ernaehrung-und-bewegung-bei-einer-chronischen-nierenkrankheit.html",
+    "type": "Fachinformation",
+    "topics": [
+      "Protein",
+      "Nierenerkrankung"
+    ],
+    "summary": "Erklärt, warum die passende Eiweißzufuhr bei chronischer Nierenkrankheit von Stadium und Behandlung abhängt."
   }
 ]

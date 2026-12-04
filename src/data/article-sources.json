@@ -123,16 +123,6 @@
       "claimNote": "Ordnet Trinken bei kurzen Einheiten und den Einfluss von Belastungsdauer, Umgebung und Flüssigkeitsverlust ein."
     }
   ],
-  "der-ganzheitliche-bodybuilding-plan": [
-    {
-      "sourceId": "issn-protein-exercise",
-      "claimNote": "Protein und Training werden als gemeinsame Faktoren für Anpassungsprozesse eingeordnet."
-    },
-    {
-      "sourceId": "nih-magnesium",
-      "claimNote": "Magnesiumbezug für Muskeln und Nerven."
-    }
-  ],
   "der-schlaf-reset": [
     {
       "sourceId": "watson-sleep-duration-2015",
@@ -223,12 +213,46 @@
   ],
   "protein-wissen-fur-kraftaufbau": [
     {
-      "sourceId": "issn-protein-exercise",
-      "claimNote": "Proteinbedarf und Training im Kontext Muskelaufbau."
+      "sourceId": "acsm-resistance-training-2026",
+      "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+      "url": "https://doi.org/10.1249/MSS.0000000000003897",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt Effekte regelmäßiger Kräftigung, die Bedeutung des Wochenumfangs und den uneinheitlichen Zusatznutzen von Training bis zum Muskelversagen."
     },
     {
-      "sourceId": "dge-vitamin-b12",
-      "claimNote": "B12 als kritischer Nährstoff bei veganer Ernährung."
+      "sourceId": "dge-protein-reference",
+      "title": "Protein – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/protein/",
+      "type": "Referenzwert",
+      "claimNote": "Belegt 0,8 g pro kg Normalgewicht für Erwachsene bis 64 Jahre, den Schätzwert von 1,0 g ab 65 Jahren und die Einordnung von moderatem Breitensport."
+    },
+    {
+      "sourceId": "dge-sport-protein-2020",
+      "title": "Proteinzufuhr im Sport – Positionspapier der DGE",
+      "url": "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/proteinzufuhr-im-sport/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt den Bereich von 1,2 bis 2,0 g pro kg bei mehr als fünf Trainingsstunden pro Woche und ordnet Nahrungsquellen, Mahlzeitenverteilung und das Zeitfenster nach dem Training ein."
+    },
+    {
+      "sourceId": "morton-protein-rt-2018",
+      "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt den kleinen mittleren Zusatznutzen von Protein beim Krafttraining und die unsichere Modellschätzung um 1,6 g pro kg Gesamtzufuhr."
+    },
+    {
+      "sourceId": "dge-protein-faq",
+      "title": "Ausgewählte Fragen und Antworten zu Protein und unentbehrlichen Aminosäuren",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-protein-und-unentbehrlichen-aminosaeuren/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt die Proteinwerte der Beispielportionen und erklärt, wie sich pflanzliche Lebensmittel bei den Aminosäuren ergänzen."
+    },
+    {
+      "sourceId": "iqwig-ernaehrung-niere",
+      "title": "Ernährung und Bewegung bei einer chronischen Nierenkrankheit",
+      "url": "https://www.gesundheitsinformation.de/ernaehrung-und-bewegung-bei-einer-chronischen-nierenkrankheit.html",
+      "type": "Fachinformation",
+      "claimNote": "Erklärt, warum die passende Eiweißzufuhr bei chronischer Nierenkrankheit von Stadium und Behandlung abhängt."
     }
   ],
   "sport-als-stress-killer": [

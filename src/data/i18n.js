@@ -328,10 +328,6 @@ export const articleTranslations = {
       title: 'Tired During the Day? Movement, Sleep and Meals',
       description: 'How short movement breaks, sleep habits and regular meals can help, and when to seek medical advice.',
     },
-    'der-ganzheitliche-bodybuilding-plan': {
-      title: 'The Holistic Training Plan for Muscle Growth | callidus A&M',
-      description: 'More than lifting weights: discover a science-informed approach to building muscle through smart training, targeted nutrition, and mental strength.',
-    },
     'der-schlaf-reset': {
       title: 'Sleep Reset: 5 Evening Rituals for Restorative Sleep | callidus A&M',
       description: 'Trouble falling asleep or staying asleep? Discover five simple evening rituals that help you wind down and improve sleep quality.',
@@ -385,8 +381,8 @@ export const articleTranslations = {
       description: 'A medicine and a natural compound in anti-aging research: how metformin and spermidine may influence cellular longevity.',
     },
     'protein-wissen-fur-kraftaufbau': {
-      title: 'Plant-Based Protein: How to Build Strength Effectively | callidus A&M',
-      description: 'Discover the power of plant protein and learn why protein matters for muscle growth, energy, and effective vegan nutrition.',
+      title: 'Building Muscle With Resistance Training and Protein',
+      description: 'A simple full-body routine and practical guidance on how much protein to eat and where to get it.',
     },
     'sport-als-stress-killer': {
       title: 'How Movement Clears Your Brain and Releases New Energy',

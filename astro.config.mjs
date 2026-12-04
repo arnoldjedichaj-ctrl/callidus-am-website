@@ -42,6 +42,7 @@ const sitemapExcludedPaths = new Set([
 // als eigene (noindex-)Seite in der Sitemap landen und Duplikate erzeugen.
 // Neue Weiterleitungsseite in src/pages → Pfad hier ergänzen.
 const sitemapRedirectPaths = new Set([
+  '/der-ganzheitliche-bodybuilding-plan/',
   '/der-innere-akku/',
   '/vitamin-a-wachter-der-sehkraft/',
   '/vitamin-e-der-zellschutzer/',

@@ -221,23 +221,6 @@
     "status": "ok"
   },
   {
-    "url": "https://www.callidus-am.de/der-ganzheitliche-bodybuilding-plan/",
-    "slug": "der-ganzheitliche-bodybuilding-plan",
-    "title": "Der ganzheitliche Trainingsplan für Muskelaufbau | callidus A&M",
-    "description": "Mehr als nur Gewichte heben: unser wissenschaftlich fundierter Plan für maximalen Muskelaufbau durch intelligentes Training, gezielte Ernährung und mentale Stärke.",
-    "h1": [],
-    "h2": [
-      "Der ganzheitliche Ansatz für maximalen Muskelaufbau: Ein Leitfaden für ambitionierte Athleten"
-    ],
-    "imageCount": 2,
-    "images": [
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/bdfcc883-6576-4ab2-951d-c90c6ccf47d3/image-911x911.png",
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/e86f1034-ab13-4d60-8d7f-05a924f85e91/l0,t88,w2000,h1701/image-1366x1162.png"
-    ],
-    "localHtml": "source/content-html/der-ganzheitliche-bodybuilding-plan.html",
-    "status": "ok"
-  },
-  {
     "url": "https://www.callidus-am.de/der-schlaf-reset/",
     "slug": "der-schlaf-reset",
     "title": "Besser schlafen: Was laut Studien wirklich hilft",
@@ -602,11 +585,15 @@
   {
     "url": "https://www.callidus-am.de/protein-wissen-fur-kraftaufbau/",
     "slug": "protein-wissen-fur-kraftaufbau",
-    "title": "Pflanzliches Protein: Wie du effektiv Kraft aufbaust | callidus A&M",
-    "description": "Die Kraft von pflanzlichem Protein: warum Proteine für Muskelaufbau und Energie entscheidend sind und welche veganen Quellen am besten sind.",
+    "title": "Muskelaufbau mit Krafttraining und Protein",
+    "description": "Ein einfacher Ganzkörperplan, Orientierung zur Eiweißmenge und Ideen für pflanzliche und tierische Proteinquellen im Alltag.",
     "h1": [],
     "h2": [
-      "Protein-Wissen: Wie pflanzliches Protein dir effektiv beim Kraftaufbau hilft"
+      "Was deine Muskeln zum Wachsen anregt",
+      "Wie eine Trainingswoche aussehen kann",
+      "Wie viel Protein ergibt für dich Sinn?",
+      "Pflanzliche und tierische Eiweißquellen",
+      "Essen rund ums Training und Zeit zum Erholen"
     ],
     "imageCount": 2,
     "images": [
