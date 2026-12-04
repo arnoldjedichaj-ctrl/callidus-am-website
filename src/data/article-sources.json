@@ -1696,5 +1696,392 @@
       "type": "Review",
       "claimNote": "Vergleicht verschiedene Achtsamkeitsinterventionen und untersucht unter anderem die kurzfristige Nahrungsaufnahme und das berichtete Hungergefühl."
     }
+  ],
+  "soziale-isolation-2-0-warum-menschen-nur-pixel-im-weg-deines-gluecks-sind": [
+    {
+      "sourceId": "holt-lunstad-social-relationships-2010",
+      "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+      "url": "https://doi.org/10.1371/journal.pmed.1000316",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt die rund 50 Prozent höhere Überlebenswahrscheinlichkeit bei stärkeren sozialen Beziehungen über 148 Beobachtungsstudien."
+    },
+    {
+      "sourceId": "who-social-connection-2025",
+      "title": "Social connection linked to improved health and reduced risk of early death – WHO",
+      "url": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass etwa jeder sechste Mensch einsam ist, die Schätzung von über 871.000 Todesfällen pro Jahr und die genannten Gesundheitsfolgen."
+    },
+    {
+      "sourceId": "who-social-connection-qa-2025",
+      "title": "Social connection – WHO Questions and answers",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+      "type": "Behörde",
+      "claimNote": "Belegt die von der WHO genannten Folgen von Isolation und Einsamkeit für Herz, Stoffwechsel und Psyche."
+    }
+  ],
+  "die-ergonomie-des-niedergangs-dein-schreibtisch-als-orthopaedisches-schlachtfeld": [
+    {
+      "sourceId": "osullivan-back-pain-facts-2020",
+      "title": "Back to basics: 10 facts every person should know about back pain",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31892534/",
+      "type": "Fachinformation",
+      "claimNote": "Belegt, dass es keine einzig richtige Haltung gibt und verbreitete Haltungsmythen bei Rückenschmerzen nicht durch Studien gestützt sind."
+    },
+    {
+      "sourceId": "shrestha-sitting-work-cochrane-2018",
+      "title": "Workplace interventions for reducing sitting at work – Cochrane",
+      "url": "https://www.cochrane.org/CD010912",
+      "type": "Cochrane-Review",
+      "claimNote": "Belegt die kurzfristige Verringerung der Sitzzeit durch Steh-Sitz-Tische um etwa 84 bis 116 Minuten und den unsicheren Gesundheitsnutzen."
+    },
+    {
+      "sourceId": "bergouignan-walking-breaks-2016",
+      "title": "Effect of frequent interruptions of prolonged sitting on self-perceived levels of energy, mood, food cravings and cognitive function",
+      "url": "https://link.springer.com/article/10.1186/s12966-016-0437-z",
+      "type": "Primärstudie",
+      "claimNote": "Belegt, dass regelmäßige Bewegungspausen beim Sitzen die selbst berichtete Müdigkeit senken können."
+    }
+  ],
+  "der-salz-rausch-warum-du-deine-arterien-wie-eine-poekelkammer-behandeln-solltest": [
+    {
+      "sourceId": "who-sodium-factsheet",
+      "title": "Sodium reduction – WHO Fact Sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/salt-reduction",
+      "type": "Behörde",
+      "claimNote": "Belegt die WHO-Empfehlung von unter 5 g Salz pro Tag, den weltweiten Durchschnitt von rund 11 g und die Hauptquellen in verarbeiteten Lebensmitteln."
+    },
+    {
+      "sourceId": "who-elena-sodium",
+      "title": "Reducing sodium intake to reduce blood pressure and risk of cardiovascular diseases in adults – WHO eLENA",
+      "url": "https://www.who.int/tools/elena/interventions/sodium-cvd-adults",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass eine geringere Natriumzufuhr den Blutdruck bei Erwachsenen deutlich senkt."
+    },
+    {
+      "sourceId": "dge-speisesalz-faq",
+      "title": "Speisesalz – FAQs der DGE",
+      "url": "https://www.dge.de/fileadmin/dok/presse/meldungen/2011-2018/Speisesalz_FAQs.pdf",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt den DGE-Orientierungswert von bis zu 6 g Salz und den Anteil der Erwachsenen in Deutschland, die darüber liegen."
+    }
+  ],
+  "der-unbewegliche-herrscher-warum-aufstehen-ein-designfehler-der-evolution-ist": [
+    {
+      "sourceId": "ekelund-sitting-activity-2016",
+      "title": "Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality?",
+      "url": "https://doi.org/10.1016/S0140-6736(16)30370-1",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt, dass 60 bis 75 Minuten moderate Bewegung pro Tag das höhere Sterberisiko durch viel Sitzen weitgehend ausgleichen, außer bei sehr viel Fernsehen."
+    },
+    {
+      "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
+      "claimNote": "Belegt die WHO-Empfehlung von 150 bis 300 Minuten moderater Bewegung pro Woche plus Kräftigung an zwei Tagen."
+    },
+    {
+      "sourceId": "who-global-physical-activity-factsheet",
+      "title": "Physical activity – WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass Alltagswege und Gehen als Bewegung zählen und langes Sitzen reduziert werden sollte."
+    }
+  ],
+  "die-vampir-strategie-warum-schlaf-die-zeitverschwendung-deines-lebens-ist": [
+    {
+      "sourceId": "watson-sleep-duration-2015",
+      "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the AASM and Sleep Research Society",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "type": "Konsens-Statement",
+      "claimNote": "Belegt die Empfehlung von mindestens sieben Stunden Schlaf für Erwachsene und die mit chronischem Schlafmangel verbundenen Risiken."
+    },
+    {
+      "sourceId": "nhlbi-healthy-sleep-habits",
+      "title": "Sleep Deprivation and Deficiency – Healthy Sleep Habits",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "type": "Behörde",
+      "claimNote": "Belegt regelmäßige Schlafzeiten und weniger helles Licht am Abend als hilfreiche Schlafgewohnheiten."
+    },
+    {
+      "sourceId": "cdc-sleep",
+      "title": "About Sleep",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "type": "Behörde",
+      "claimNote": "Belegt die gesundheitliche Bedeutung ausreichender Schlafdauer und Schlafqualität."
+    },
+    {
+      "sourceId": "evening-light-chang-2015",
+      "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt, dass abendliches Bildschirmlicht die Melatonin-Ausschüttung verzögert und das Einschlafen erschwert."
+    },
+    {
+      "sourceId": "gardiner-caffeine-sleep-2023",
+      "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt, dass Koffein am späteren Tag die Schlafdauer verkürzt und den Schlaf verschlechtert."
+    },
+    {
+      "sourceId": "gardiner-alcohol-sleep-2025",
+      "title": "The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39631226/",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt, dass Alkohol die Schlafqualität dosisabhängig verschlechtert, vor allem den REM-Schlaf."
+    }
+  ],
+  "das-versiegelte-archiv-warum-der-einlauf-ein-angriff-auf-deine-innere-festung-is": [
+    {
+      "sourceId": "acosta-colon-cleansing-2009",
+      "title": "Clinical effects of colonic cleansing for general health promotion: a systematic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19724266/",
+      "type": "Review",
+      "claimNote": "Belegt, dass es keine methodisch soliden kontrollierten Studien gibt, die Darmreinigungen zur allgemeinen Gesundheitsförderung stützen."
+    },
+    {
+      "sourceId": "mishori-colon-cleansing-2011",
+      "title": "The dangers of colon cleansing – Journal of Family Practice",
+      "url": "https://www.mdedge.com/familymedicine/article/64413/gastroenterology/dangers-colon-cleansing",
+      "type": "Übersichtsarbeit",
+      "claimNote": "Belegt die dokumentierten Nebenwirkungen von Darmreinigungen und die besonders gefährdeten Gruppen."
+    },
+    {
+      "sourceId": "dge-gut-essen-trinken-2024",
+      "title": "Gut essen und trinken – die DGE-Empfehlungen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt die Empfehlungen zu Vollkorn, Gemüse, Obst, Hülsenfrüchten und Wasser als Grundlage einer darmfreundlichen Ernährung."
+    }
+  ],
+  "das-hunger-drama-warum-dein-magen-denkt-die-welt-ginge-unter": [
+    {
+      "sourceId": "semnani-azad-fasting-2025",
+      "title": "Intermittent fasting strategies and their effects on body weight and other cardiometabolic risk factors",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12175170/",
+      "type": "Review",
+      "claimNote": "Belegt den Vergleich von Fastenformen mit kontinuierlicher Kalorienreduktion, mit kleinem Vorteil nur für Fasten an wechselnden Tagen."
+    },
+    {
+      "sourceId": "dge-intervallfasten",
+      "title": "Intervallfasten – DGE",
+      "url": "https://www.dge.de/gesunde-ernaehrung/diaeten-und-fasten/intervallfasten/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt, dass das Zeitfenster beim Intervallfasten die Lebensmittelauswahl nicht vorgibt."
+    },
+    {
+      "sourceId": "niddk-diabetes-fasting",
+      "title": "Fasting Safely with Diabetes – NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/fasting-safely-with-diabetes",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass Menschen mit Diabetes beim Fasten besondere Vorsicht und ärztliche Begleitung brauchen."
+    }
+  ],
+  "die-mitternachts-metamorphose-warum-dein-kuehlschrank-nachts-heller-strahlt-als-": [
+    {
+      "sourceId": "vujovic-late-eating-2022",
+      "title": "Late isocaloric eating increases hunger, decreases energy expenditure, and modifies metabolic pathways",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10184753/",
+      "type": "Randomisierte Studie",
+      "claimNote": "Belegt, dass dieselben Mahlzeiten vier Stunden später den Hunger erhöhten, die Hungerhormone verschoben und den Energieverbrauch im Wachzustand senkten."
+    },
+    {
+      "sourceId": "electronic-media-sleep-meta-2024",
+      "title": "Electronic Media Use and Sleep Quality: Updated Systematic Review and Meta-Analysis",
+      "url": "https://www.jmir.org/2024/1/e48356/",
+      "type": "Review",
+      "claimNote": "Ordnet ein, wie späte Abendgewohnheiten mit schlechterem Schlaf zusammenhängen können, ohne einen Ursachenbeweis zu liefern."
+    },
+    {
+      "sourceId": "eating-window-timing-2026",
+      "title": "Effects of timing and eating duration of time restricted eating on metabolic outcomes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829361/",
+      "type": "Review",
+      "claimNote": "Belegt, dass frühere Essensfenster in einer Netzwerk-Metaanalyse mit etwas geringerem Gewicht und niedrigerem Nüchtern-Insulin verbunden waren als späte."
+    }
+  ],
+  "das-goldene-archiv-der-konservierungsstoffe-werde-unsterblich-oder-zumindest-unz": [
+    {
+      "sourceId": "efsa-food-additives",
+      "title": "Food additives – EFSA",
+      "url": "https://www.efsa.europa.eu/en/topics/topic/food-additives",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass E-Nummern in der EU zugelassene, auf Sicherheit bewertete Zusatzstoffe kennzeichnen und laufend neu bewertet werden."
+    },
+    {
+      "sourceId": "lane-upf-umbrella-2024",
+      "title": "Ultra-processed food exposure and adverse health outcomes: umbrella review of epidemiological meta-analyses",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10899807/",
+      "type": "Umbrella-Review",
+      "claimNote": "Belegt die Zusammenhänge zwischen hohem Verzehr hochverarbeiteter Lebensmittel und 32 ungünstigen Gesundheitsfolgen, überwiegend aus Beobachtungsdaten."
+    },
+    {
+      "sourceId": "hall-upf-rct-2019",
+      "title": "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31105044/",
+      "type": "Randomisierte Studie",
+      "claimNote": "Belegt die rund 500 kcal höhere tägliche Energieaufnahme und die Gewichtszunahme bei hochverarbeiteter Kost im randomisierten Klinikversuch."
+    }
+  ],
+  "das-schnappatmungs-syndrom-warum-ausser-puste-das-neue-game-over-ist": [
+    {
+      "sourceId": "mandsager-fitness-mortality-2018",
+      "title": "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2018.3605",
+      "type": "Kohortenstudie",
+      "claimNote": "Belegt den Zusammenhang zwischen geringer Ausdauerfitness und höherem Sterberisiko ohne erkennbare Obergrenze des Nutzens."
+    },
+    {
+      "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
+      "claimNote": "Belegt die WHO-Empfehlung für moderate und intensive Ausdauerbewegung pro Woche."
+    },
+    {
+      "sourceId": "cdc-physical-activity-intensity",
+      "title": "How to Measure Physical Activity Intensity",
+      "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+      "type": "Behörde",
+      "claimNote": "Belegt die Einschätzung von moderater und intensiver Belastung über Atmung und Sprechfähigkeit."
+    },
+    {
+      "sourceId": "gesund-bund-notfallnummern",
+      "title": "Nummern für den Notfall",
+      "url": "https://gesund.bund.de/notfallnummern",
+      "type": "Behörde",
+      "claimNote": "Belegt den Notruf 112 bei akuten schweren Symptomen wie starkem Brustschmerz oder Atemnot."
+    }
+  ],
+  "die-wueste-in-dir-warum-durst-das-ultimative-accessoire-fuer-effizienz-gurus-ist": [
+    {
+      "sourceId": "vz-trinkmenge",
+      "title": "Wie viel sollte man am Tag trinken? – Verbraucherzentrale",
+      "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/wie-viel-sollte-man-am-tag-trinken-24202",
+      "type": "Verbraucher-/Risikohinweis",
+      "claimNote": "Belegt den DGE-Richtwert von etwa 1,5 Litern pro Tag und den höheren Bedarf bei Hitze, Sport und körperlicher Arbeit."
+    },
+    {
+      "sourceId": "adan-dehydration-cognition-2012",
+      "title": "Cognitive performance and dehydration",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22855911/",
+      "type": "Review",
+      "claimNote": "Belegt, dass etwa 2 Prozent Wasserverlust Aufmerksamkeit und Kurzzeitgedächtnis beeinträchtigen können."
+    },
+    {
+      "sourceId": "wittbrodt-dehydration-2018",
+      "title": "As We Get Parched, Cognition Can Sputter – Georgia Tech (zur Metaanalyse von Wittbrodt & Millard-Stafford 2018)",
+      "url": "https://news.gatech.edu/news/2018/07/16/we-get-parched-cognition-can-sputter-dehydration-study-says",
+      "type": "Studienbeschreibung",
+      "claimNote": "Belegt, dass vor allem Aufmerksamkeit und komplexe Aufgaben leiden, einfache Reaktionszeit dagegen kaum."
+    },
+    {
+      "sourceId": "goodman-hypohydration-meta-2019",
+      "title": "The effect of active hypohydration on cognitive function: A systematic review and meta-analysis",
+      "url": "https://hdl.handle.net/1959.11/26652",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt, dass eine weitere Metaanalyse bei leichtem Flüssigkeitsmangel nach Belastung keinen eindeutigen Leistungseinbruch fand."
+    }
+  ],
+  "die-treppen-phobie-warum-der-aufzug-dein-wahrer-thron-ist": [
+    {
+      "sourceId": "esc-stair-climbing-2024",
+      "title": "Climb stairs to live longer – European Society of Cardiology",
+      "url": "https://www.escardio.org/The-ESC/Press-Office/Press-releases/climb-stairs-to-live-longer",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt die Kongress-Metaanalyse mit rund 480.000 Teilnehmenden und das um 24 bzw. 39 Prozent geringere Sterberisiko."
+    },
+    {
+      "sourceId": "stamatakis-vilpa-2022",
+      "title": "Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274/",
+      "type": "Kohortenstudie",
+      "claimNote": "Belegt, dass drei kurze intensive Alltagsbewegungen pro Tag bei Nicht-Sportlern mit 38 bis 40 Prozent geringerer Sterblichkeit verbunden waren."
+    },
+    {
+      "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
+      "claimNote": "Belegt die WHO-Empfehlungen für Ausdauer und Kräftigung."
+    }
+  ],
+  "das-multitasking-massaker-wie-man-10-dinge-gleichzeitig-zu-0-erledigt": [
+    {
+      "sourceId": "apa-multitasking-switching-costs",
+      "title": "Multitasking: Switching costs – American Psychological Association",
+      "url": "https://www.apa.org/topics/research/multitasking",
+      "type": "Fachorganisation",
+      "claimNote": "Belegt die Wechselkosten beim Aufgabenwechsel und die Schätzung von bis zu 40 Prozent verlorener produktiver Zeit."
+    },
+    {
+      "sourceId": "ophir-media-multitasking-2009",
+      "title": "Cognitive control in media multitaskers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19706386/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt, dass starke Medien-Multitasker sich leichter ablenken ließen und beim Aufgabenwechsel schlechter abschnitten."
+    },
+    {
+      "sourceId": "castelo-mobile-internet-block-2025",
+      "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt, dass das Blockieren des mobilen Internets in einer randomisierten Studie die anhaltende Aufmerksamkeit verbesserte."
+    }
+  ],
+  "doomscrolling-als-meditation-die-erleuchtung-im-digitalen-muellschlund": [
+    {
+      "sourceId": "holman-media-stress-2014",
+      "title": "Media's role in broadcasting acute stress following the Boston Marathon bombings",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3890785/",
+      "type": "Bevölkerungsstudie",
+      "claimNote": "Belegt, dass sechs oder mehr Stunden täglicher Medienkonsum nach dem Boston-Anschlag mit stärkerem akutem Stress verbunden waren als direkte Anwesenheit."
+    },
+    {
+      "sourceId": "electronic-media-sleep-meta-2024",
+      "title": "Electronic Media Use and Sleep Quality: Updated Systematic Review and Meta-Analysis",
+      "url": "https://www.jmir.org/2024/1/e48356/",
+      "type": "Review",
+      "claimNote": "Belegt den Zusammenhang zwischen Mediennutzung und schlechterer Schlafqualität und die Grenzen für Ursache-Wirkungs-Aussagen."
+    },
+    {
+      "sourceId": "evening-light-chang-2015",
+      "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt, dass abendliches Bildschirmlicht die Melatonin-Ausschüttung verzögert."
+    },
+    {
+      "sourceId": "social-media-abstinence-meta-2025",
+      "title": "The effects of social media abstinence on affective well-being and life satisfaction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40038410/",
+      "type": "Review",
+      "claimNote": "Belegt, dass Social-Media-Pausen im Mittel keinen eindeutigen Effekt auf Stimmung und Lebenszufriedenheit zeigten."
+    }
+  ],
+  "die-suesse-ekstase-des-absturzes-eine-hommage-an-das-zucker-koma": [
+    {
+      "sourceId": "mantantzis-sugar-mood-2019",
+      "title": "Sugar rush or sugar crash? A meta-analysis of carbohydrate effects on mood",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30951762/",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt, dass Zucker in 31 Studien die Stimmung nicht verbesserte und nach etwa einer Stunde mit mehr Müdigkeit und weniger Wachheit verbunden war."
+    },
+    {
+      "sourceId": "who-sugars-guideline-2015",
+      "title": "Guideline: Sugars intake for adults and children – WHO",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK285538/",
+      "type": "Leitlinie",
+      "claimNote": "Belegt die WHO-Empfehlung, freie Zucker unter 10 Prozent der Energie zu halten, mit zusätzlichem Nutzen unter 5 Prozent, sowie die Definition freier Zucker."
+    },
+    {
+      "sourceId": "dge-gut-essen-trinken-2024",
+      "title": "Gut essen und trinken – die DGE-Empfehlungen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt die DGE-Empfehlung, Wasser und ungesüßte Getränke zu bevorzugen und zuckergesüßte Getränke zu meiden."
+    }
   ]
 }

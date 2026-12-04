@@ -4,6 +4,8 @@
 
 import nexusArticles from './articles.json';
 import momusArticles from './momus-articles.json';
+// Faktenchecks liegen getrennt vom MOMUS-Import (fetch:momus überschreibt momus-articles.json).
+import momusFactchecks from './momus-factchecks.json';
 import structure from './site-structure.json';
 
 const categorize = (item, fallback) => {
@@ -23,10 +25,19 @@ export const nexusAll = nexusArticles.map((article) => ({
 }));
 
 // MOMUS-Artikel bereits mit app="momus" und category aus dem Fetch-Skript
-export const momusAll = momusArticles.map((article) => ({
-  ...article,
-  app: 'momus',
-}));
+// Hat ein Satiretext einen Faktencheck, wird er unter die Satire gehängt.
+export const momusAll = momusArticles.map((article) => {
+  const factcheck = momusFactchecks[article.slug];
+  if (!factcheck) return { ...article, app: 'momus' };
+  return {
+    ...article,
+    app: 'momus',
+    hasFactcheck: true,
+    updatedAt: factcheck.updatedAt,
+    blocks: [...(article.blocks || []), ...factcheck.blocks],
+    faq: factcheck.faq,
+  };
+});
 
 // Kombinierter Feed, NEXUS zuerst, dann MOMUS (chronologisch absteigend)
 export const allArticles = [

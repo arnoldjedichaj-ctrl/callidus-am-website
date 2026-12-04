@@ -429,6 +429,9 @@ const articleJsonLd = article ? {
           <div class="notice momus-satire-notice" role="note">
             <strong>Satire:</strong>
             <p>Dieser Beitrag stammt aus der MOMUS-App und ist bewusst überspitzte Satire. Er ist keine Gesundheitsempfehlung — oft ist das Gegenteil des Gesagten gemeint.</p>
+            {article.hasFactcheck && (
+              <p><a href="#faktencheck-was-wirklich-stimmt">Was wirklich stimmt, steht im Faktencheck mit Quellen am Ende ↓</a></p>
+            )}
           </div>
         )}
         {page.slug === 'nexus-app' ? (
