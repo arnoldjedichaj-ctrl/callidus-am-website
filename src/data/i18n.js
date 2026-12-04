@@ -396,21 +396,13 @@ export const articleTranslations = {
       title: 'How Movement Clears Your Brain and Releases New Energy',
       description: 'Exercise as stress relief: how movement supports mental health, frees energy, improves wellbeing, and helps the brain reset.',
     },
-    'vitamin-a-wachter-der-sehkraft': {
-      title: 'Vitamin A: Guardian of Vision & Immune Health | callidus A&M',
-      description: 'Learn why vitamin A is important for your eyes and immune system, including the best sources and signs of deficiency.',
-    },
     'vitamin-c-mythen': {
-      title: 'Vitamin C Myths: What the Immune Booster Really Can Do | callidus A&M',
-      description: 'Does vitamin C really prevent colds? Clear up common myths and learn what it actually does for immunity and skin.',
+      title: 'Vitamins A, C and E: Food Sources, Intake and Supplement Risks',
+      description: 'What vitamins A, C and E do, how to get them from food, and when high-dose supplements can be risky.',
     },
     'vitamin-d-das-sonnenhormon': {
       title: 'Vitamin D: The Sunshine Hormone for Bones & Immune Health | callidus A&M',
       description: 'Learn why vitamin D matters, why many people are undersupplied in winter, and what function, sources, and deficiency signs to know.',
-    },
-    'vitamin-e-der-zellschutzer': {
-      title: 'Vitamin E: The Master Antioxidant for Cell Protection | callidus A&M',
-      description: 'Learn how vitamin E protects cells from oxidative stress and discover the best sources, including nuts, seeds, and oils.',
     },
     'soziale-isolation-2-0-warum-menschen-nur-pixel-im-weg-deines-gluecks-sind': {
       title: 'Social Isolation 2.0: Why People Are Just Pixels in the Way of Your Happiness',

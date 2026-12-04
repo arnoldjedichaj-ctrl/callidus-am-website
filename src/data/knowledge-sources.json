@@ -1132,5 +1132,95 @@
       "Nutrigenomik"
     ],
     "summary": "Personalisierte Beratung verbesserte die Ernährung, Gen-Daten brachten keinen Zusatznutzen."
+  },
+  {
+    "id": "dge-vitamin-a-reference",
+    "title": "Vitamin A – DGE-Referenzwerte",
+    "url": "https://www.dge.de/wissenschaft/referenzwerte/vitamin-a",
+    "type": "Referenzwert",
+    "topics": [
+      "Vitamin A",
+      "Mikronährstoffe"
+    ],
+    "summary": "Deckt die Vitamin-A-Zufuhr nach Alter und Geschlecht, die Umrechnung in RAE und tierische sowie pflanzliche Quellen ab."
+  },
+  {
+    "id": "dge-vitamin-a-faq",
+    "title": "Ausgewählte Fragen und Antworten zu Vitamin A",
+    "url": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-vitamin-a/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Vitamin A",
+      "Mikronährstoffe",
+      "Schwangerschaft"
+    ],
+    "summary": "Erklärt Dämmerungssehen, die Aufnahme von Beta-Carotin mit Fett, pflanzliche Versorgung und die Vorsicht mit Leber in der Schwangerschaft."
+  },
+  {
+    "id": "dge-vitamin-c-reference",
+    "title": "Vitamin C – DGE-Referenzwerte",
+    "url": "https://www.dge.de/wissenschaft/referenzwerte/vitamin-c/",
+    "type": "Referenzwert",
+    "topics": [
+      "Vitamin C",
+      "Mikronährstoffe"
+    ],
+    "summary": "Belegt die Zufuhrwerte einschließlich der höheren Werte bei Rauchenden sowie Lebensmittelquellen und Vitaminverluste bei der Zubereitung."
+  },
+  {
+    "id": "dge-vitamin-e-faq-2025",
+    "title": "Ausgewählte Fragen und Antworten zu Vitamin E",
+    "url": "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-e/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Vitamin E",
+      "Mikronährstoffe"
+    ],
+    "summary": "Belegt den 2025 neu abgeleiteten Schätzwert für Alpha-Tocopherol, den Schutz von Zellmembranen und das Mandelbeispiel."
+  },
+  {
+    "id": "nih-vitamin-a-carotenoids",
+    "title": "Vitamin A and Carotenoids – Health Professional Fact Sheet",
+    "url": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/",
+    "type": "Behörde",
+    "topics": [
+      "Vitamin A",
+      "Beta-Carotin",
+      "Arzneimittel"
+    ],
+    "summary": "Belegt Risiken bei hoher Retinolzufuhr und unter Retinoiden sowie das erhöhte Lungenkrebsrisiko in Studien mit hoch dosiertem Beta-Carotin."
+  },
+  {
+    "id": "nih-vitamin-e",
+    "title": "Vitamin E – Health Professional Fact Sheet",
+    "url": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/",
+    "type": "Behörde",
+    "topics": [
+      "Vitamin E",
+      "Arzneimittel"
+    ],
+    "summary": "Ordnet Studien zur Herz-Kreislauf-Prävention ein, erklärt die Umrechnung von Internationalen Einheiten und belegt das mögliche Blutungsrisiko mit Gerinnungshemmern."
+  },
+  {
+    "id": "bfr-vitamin-c-faq",
+    "title": "Vitamin C steckt nicht nur in Obst und Gemüse",
+    "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-c-steckt-nicht-nur-in-obst-und-gemuese/",
+    "type": "Behörde",
+    "topics": [
+      "Vitamin C",
+      "Nahrungsergänzung"
+    ],
+    "summary": "Belegt Magen-Darm-Beschwerden bei hohen Dosen, ordnet Risiken bei Nierensteinneigung und Hämochromatose ein und nennt die BfR-Höchstmenge pro Tagesportion eines Präparats."
+  },
+  {
+    "id": "cochrane-vitamin-c-common-cold-2013",
+    "title": "Vitamin C for preventing and treating the common cold",
+    "url": "https://www.cochrane.org/evidence/CD000980_vitamin-c-preventing-and-treating-common-cold",
+    "type": "Review",
+    "topics": [
+      "Vitamin C",
+      "Erkältung"
+    ],
+    "summary": "Unterscheidet Erkältungshäufigkeit, Dauer bei regelmäßiger Einnahme und die unsicheren Ergebnisse bei Einnahme ab Symptombeginn."
   }
 ]

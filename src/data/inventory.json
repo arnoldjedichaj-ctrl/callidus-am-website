@@ -914,30 +914,17 @@
     "status": "ok"
   },
   {
-    "url": "https://www.callidus-am.de/vitamin-a-wachter-der-sehkraft/",
-    "slug": "vitamin-a-wachter-der-sehkraft",
-    "title": "Vitamin A: Wächter der Sehkraft & des Immunsystems | callidus A&M",
-    "description": "Warum Vitamin A für deine Augen und dein Immunsystem so wichtig ist: alles über die besten Quellen und die Anzeichen eines Mangels.",
-    "h1": [],
-    "h2": [
-      "Vitamin A: Der Wächter der Sehkraft und des Immunsystems"
-    ],
-    "imageCount": 2,
-    "images": [
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/bdfcc883-6576-4ab2-951d-c90c6ccf47d3/image-911x911.png",
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/395dd840-07b3-4298-900d-3e85171d8546/l0,t0,w2000,h2000/image-1366x1366.png"
-    ],
-    "localHtml": "source/content-html/vitamin-a-wachter-der-sehkraft.html",
-    "status": "ok"
-  },
-  {
     "url": "https://www.callidus-am.de/vitamin-c-mythen/",
     "slug": "vitamin-c-mythen",
-    "title": "Vitamin C Mythen: Was der Immun-Booster wirklich kann | callidus A&M",
-    "description": "Schützt Vitamin C wirklich vor Erkältungen? Wir klären die größten Mythen auf und zeigen, was Vitamin C für dein Immunsystem & deine Haut tatsächlich leistet.",
+    "title": "Vitamin A, C und E: Bedarf, Lebensmittel und Risiken von Präparaten",
+    "description": "Was Vitamin A, C und E im Körper tun, wie du sie über Lebensmittel bekommst und wann hoch dosierte Präparate riskant werden.",
     "h1": [],
     "h2": [
-      "Kollagen: Der Baustein für straffe Haut, gesunde Gelenke und starke Knochen"
+      "Wie viel Vitamin A, C und E brauchst du?",
+      "Vitamin A und die Augen",
+      "Vitamin C, Kollagen und Erkältungen",
+      "Vitamin E und der Schutz von Zellmembranen",
+      "Wie du erkennst, was in einem Präparat steckt"
     ],
     "imageCount": 2,
     "images": [
@@ -962,23 +949,6 @@
       "https://www.callidus-am.de/wp-content/uploads/go-x/u/f4690add-ad09-464d-aee7-0886977216e2/l0,t0,w2000,h2000/image-1366x1366.png"
     ],
     "localHtml": "source/content-html/vitamin-d-das-sonnenhormon.html",
-    "status": "ok"
-  },
-  {
-    "url": "https://www.callidus-am.de/vitamin-e-der-zellschutzer/",
-    "slug": "vitamin-e-der-zellschutzer",
-    "title": "Vitamin E: Der Meister-Antioxidans für den Zellschutz | callidus A&M",
-    "description": "Wie Vitamin E als starkes Antioxidans deine Zellen vor oxidativem Stress schützt, und welche Quellen wie Nüsse, Samen und Öle am besten sind.",
-    "h1": [],
-    "h2": [
-      "Vitamin E (Tocopherol): Der Meister-Antioxidans zum Schutz deiner Zellen"
-    ],
-    "imageCount": 2,
-    "images": [
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/bdfcc883-6576-4ab2-951d-c90c6ccf47d3/image-911x911.png",
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/56aa8add-e7b8-449b-8cb0-0226436aac50/l0,t0,w2000,h2000/image-1366x1366.png"
-    ],
-    "localHtml": "source/content-html/vitamin-e-der-zellschutzer.html",
     "status": "ok"
   },
   {

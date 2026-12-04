@@ -763,7 +763,6 @@
         "summary": "Hier geht es um Dosierung, Laborwerte, Interaktionen und die Grenze zwischen Basiswissen und medizinischer Abklärung.",
         "articlePaths": [
           "/vitamin-c-mythen/",
-          "/vitamin-a-wachter-der-sehkraft/",
           "/gesundheit-im-familien-alltag/"
         ]
       },
@@ -1062,8 +1061,7 @@
         "correctIndex": 0,
         "explanation": "Fettlösliche Vitamine werden anders gespeichert als wasserlösliche Vitamine. Deshalb sind Hochdosis-Experimente ohne Anlass und Kontrolle besonders kritisch zu sehen.",
         "articlePaths": [
-          "/vitamin-a-wachter-der-sehkraft/",
-          "/vitamin-e-der-zellschutzer/",
+          "/vitamin-c-mythen/",
           "/vitamin-d-das-sonnenhormon/"
         ],
         "sourceIds": [
