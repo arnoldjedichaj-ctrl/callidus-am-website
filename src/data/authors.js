@@ -6,9 +6,9 @@
 const site = 'https://www.callidus-am.de';
 
 export const authors = {
-  'arnold-jedich': {
-    id: 'arnold-jedich',
-    name: 'Arnold Jedich',
+  'arnold': {
+    id: 'arnold',
+    name: 'Arnold',
     role: 'Mitgründer, Redaktion & Entwicklung',
     image: '/assets/media/about/arnold-margarita-callidus-v3.png',
     short:
@@ -19,9 +19,9 @@ export const authors = {
     ],
     knowsAbout: ['Ernährung', 'Mikronährstoffe', 'Stressregulation', 'Schlaf', 'Krafttraining', 'Digitale Gesundheit', 'Blockchain'],
   },
-  'margarita-jedich': {
-    id: 'margarita-jedich',
-    name: 'Margarita Jedich',
+  'margarita': {
+    id: 'margarita',
+    name: 'Margarita',
     role: 'Mitgründerin, Naturheilkunde & ganzheitliche Ernährung',
     image: '/assets/media/about/arnold-margarita-callidus-v3.png',
     short:
@@ -34,7 +34,7 @@ export const authors = {
   },
 };
 
-export const defaultArticleAuthor = authors['arnold-jedich'];
+export const defaultArticleAuthor = authors['arnold'];
 
 export const authorUrl = (author) => `${site}/redaktion/#${author.id}`;
 
