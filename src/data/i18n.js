@@ -293,8 +293,8 @@ export const articleTranslations = {
       description: 'Follow a short beginner routine with a wall, a chair and no exercise equipment.',
     },
     '3-atemtechniken-fur-mehr-energie': {
-      title: '3 Simple Breathing Techniques for Energy & Stress Relief | callidus A&M',
-      description: 'Discover how simple breathing exercises can reduce stress and restore energy quickly. Learn three techniques for more calm and clarity in everyday life.',
+      title: 'Three Gentle Breathing Exercises for a Pause',
+      description: 'Try even breathing, a longer exhale or a short box-breathing exercise without forcing your breathing.',
     },
     ashwagandha: {
       title: 'Ashwagandha: Benefits & Uses for Stress and Sleep | callidus A&M',
@@ -313,8 +313,8 @@ export const articleTranslations = {
       description: 'What acacia fiber is, how it differs from probiotics, and what studies found about bowel habits and tolerability.',
     },
     'das-diktat-ihrer-gedanken': {
-      title: 'Your Mindset Shapes Success and Failure',
-      description: 'Learn how to challenge limiting beliefs, steer negative thoughts, and regain more control over your inner dialogue.',
+      title: 'Reframing Unhelpful Thoughts: A Practical Guide',
+      description: 'Use a thought record to distinguish what happened from what you fear and decide what to do next.',
     },
     'das-protokoll-zur-neuro-resilienz': {
       title: 'Brain Health in Daily Life: Dementia Risk and Mood',
@@ -341,8 +341,8 @@ export const articleTranslations = {
       description: 'Is aging a disease? Explore longevity science and learn how approaches such as senolytics and NAD+ may influence the aging process.',
     },
     'die-kraft-der-dankbarkeit': {
-      title: 'How a Simple Thank You Strengthens Emotional Wellbeing',
-      description: 'Gratitude, resilience, positive psychology, and inner satisfaction: why a small daily practice can have a measurable emotional effect.',
+      title: 'Gratitude in Daily Life: What the Evidence Shows',
+      description: 'Explore what studies found and choose a gratitude exercise that fits your day.',
     },
     'die-kraft-des-magnesiums': {
       title: 'The Power of Magnesium: Essential for Muscles & Nerves | callidus A&M',
@@ -365,8 +365,8 @@ export const articleTranslations = {
       description: 'Use the talk test to find your pace and build up your walking time with a flexible plan.',
     },
     'gesundheit-im-familien-alltag': {
-      title: 'Healthy Living With Family & Work: Mastering the Full-Time Job of Health | callidus A&M',
-      description: 'Exercise, cooking, children, and work can clash quickly. Learn how to set priorities and make healthy routines realistic.',
+      title: 'Healthy Routines for Family Life',
+      description: 'Practical ways to make time for meals, movement and sleep around work and care.',
     },
     'ihr-digitaler-gesundheits-butler': {
       title: 'The Digital Health Butler: How AI & Robots Can Support Us | callidus A&M',

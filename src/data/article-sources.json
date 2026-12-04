@@ -1,16 +1,74 @@
 {
   "3-atemtechniken-fur-mehr-energie": [
     {
+      "sourceId": "nhs-breathing-stress",
+      "title": "Breathing exercises for stress – NHS",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+      "type": "Behörde",
+      "claimNote": "Belegt den Einstieg mit mehreren Minuten sanfter, gleichmäßiger Atmung ohne erzwungenen Atemzug."
+    },
+    {
       "sourceId": "breathwork-meta-2023",
-      "claimNote": "Einordnung zu Atemübungen, Stress und mentaler Gesundheit."
+      "title": "Effect of breathwork on stress and mental health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36624160/",
+      "type": "Review",
+      "claimNote": "Belegt im Mittel etwas weniger selbst berichteten Stress in zwölf randomisierten Studien und ordnet die unterschiedlichen Atemübungen und Kontrollbedingungen ein."
     },
     {
-      "sourceId": "slow-breathing-hrv-2022",
-      "claimNote": "Grundlage für Aussagen zu langsamer Atmung und parasympathischer Regulation."
+      "sourceId": "balban-structured-respiration-2023",
+      "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
+      "url": "https://doi.org/10.1016/j.xcrm.2022.100895",
+      "type": "Primärstudie",
+      "claimNote": "Untersucht fünfminütige Atemübungen einschließlich Box-Atmung und seufzerbasierter Übungen mit langem Ausatmen im Vergleich zur Meditation."
     },
     {
-      "sourceId": "who-stress-guide",
-      "claimNote": "Alltagsnahe Stressbewältigung ohne Diagnoseversprechen."
+      "sourceId": "slow-breathing-extending-exhale-2023",
+      "title": "Slow breathing for reducing stress: The effect of extending exhale",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36871835/",
+      "type": "Primärstudie",
+      "claimNote": "Vergleicht längeres mit gleich langem Ausatmen und findet keinen eindeutigen Unterschied zwischen den Gruppen."
+    },
+    {
+      "sourceId": "fincham-coherent-breathing-placebo-2023",
+      "title": "Effect of coherent breathing on mental health and wellbeing: a randomised placebo-controlled trial",
+      "url": "https://www.nature.com/articles/s41598-023-49279-8",
+      "type": "Primärstudie",
+      "claimNote": "Vergleicht langsames und schnelleres angeleitetes Atmen bei 400 Personen. Für empfundenen Stress zeigte sich kein eindeutiger Unterschied."
+    },
+    {
+      "sourceId": "vierra-478-breathing-2022",
+      "title": "Effects of sleep deprivation and 4-7-8 breathing control on heart rate variability, blood pressure, blood glucose, and endothelial function in healthy young adults",
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.14814/phy2.15389",
+      "type": "Primärstudie",
+      "claimNote": "Belegt kurzfristige Messungen bei 43 jungen Erwachsenen. Die Studie prüfte nicht, ob die Übung das Einschlafen verbessert."
+    },
+    {
+      "sourceId": "asph-nhs-gentle-breathing",
+      "title": "Relaxation, Breathing, and Mindful Movement",
+      "url": "https://www.asph.nhs.uk/nervous-system-regulation",
+      "type": "Fachinformation",
+      "claimNote": "Empfiehlt, bei Schwindel oder Unwohlsein die Atemübung zu beenden und zum natürlichen Atemrhythmus zurückzukehren."
+    },
+    {
+      "sourceId": "nhs-shortness-of-breath",
+      "title": "Shortness of breath – NHS",
+      "url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+      "type": "Behörde",
+      "claimNote": "Ordnet ungewöhnliche oder wiederkehrende Atemnot ein und nennt Anzeichen, die eine sofortige Abklärung benötigen."
+    },
+    {
+      "sourceId": "gesund-bund-notaufnahme",
+      "title": "Notaufnahme",
+      "url": "https://gesund.bund.de/notaufnahme",
+      "type": "Behörde",
+      "claimNote": "Belegt die Notrufnummer 112 in Deutschland bei akuten schweren Beschwerden wie starker Atemnot oder starkem Brustschmerz."
+    },
+    {
+      "sourceId": "rlss-extended-breath-holding",
+      "title": "Swimming Pool Activities involving Extended Breath-Holding (GS012)",
+      "url": "https://www.rlss.org.uk/swimming-pool-activities-involving-extended-breath-holding-gs012",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt das Risiko von Bewusstlosigkeit und Ertrinken bei längerem Atemanhalten oder Hyperventilation im Zusammenhang mit dem Aufenthalt im Wasser."
     }
   ],
   "ashwagandha": [
@@ -33,6 +91,145 @@
     {
       "sourceId": "bfr-ashwagandha",
       "claimNote": "Behördliche Risikoeinschätzung in Deutschland."
+    }
+  ],
+  "das-diktat-ihrer-gedanken": [
+    {
+      "sourceId": "nhs-thought-record-cbt",
+      "title": "Thought record CBT exercise – Every Mind Matters",
+      "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/",
+      "type": "Behörde",
+      "claimNote": "Belegt die Schritte vom Aufschreiben der Situation über Hinweise für und gegen einen Gedanken bis zu einer ausgewogenen Formulierung."
+    },
+    {
+      "sourceId": "who-stress-guide",
+      "title": "Doing what matters in times of stress",
+      "url": "https://www.who.int/publications/i/item/9789240003927",
+      "type": "Behörde",
+      "claimNote": "Beschreibt das Wahrnehmen und Benennen belastender Gedanken sowie das bewusste Zurückkehren zur aktuellen Tätigkeit."
+    },
+    {
+      "sourceId": "cuijpers-cbt-depression-2023",
+      "title": "Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9840507/",
+      "type": "Review",
+      "claimNote": "Belegt den durchschnittlichen Nutzen kognitiver Verhaltenstherapie gegenüber Kontrollbedingungen in einer Meta-Analyse mit 409 Studien und zeigt Grenzen durch Studienqualität und Vergleichsgruppe."
+    },
+    {
+      "sourceId": "iqwig-depression-behandlung",
+      "title": "Wie wird eine Depression behandelt?",
+      "url": "https://www.gesundheitsinformation.de/wie-wird-eine-depression-behandelt.html",
+      "type": "Fachinformation",
+      "claimNote": "Erläutert, wie kognitive Verhaltenstherapie belastende Gedanken und Verhaltensweisen bei depressiven Beschwerden bearbeitet."
+    },
+    {
+      "sourceId": "iqwig-generalisierte-angststoerung",
+      "title": "Generalisierte Angststörung",
+      "url": "https://www.gesundheitsinformation.de/generalisierte-angststoerung.html",
+      "type": "Fachinformation",
+      "claimNote": "Ordnet anhaltende belastende Sorgen und Einschränkungen im Alltag ein und beschreibt ärztliche Abklärung und psychotherapeutische Behandlung."
+    },
+    {
+      "sourceId": "gesund-bund-depression",
+      "title": "Depression: Symptome, Ursachen, Therapie",
+      "url": "https://gesund.bund.de/depression",
+      "type": "Behörde",
+      "claimNote": "Ordnet anhaltende Niedergeschlagenheit, Interessenverlust und fehlenden Antrieb als Beschwerden ein, die eine fachliche Abklärung verdienen."
+    }
+  ],
+  "blockchain-zukunft-gesundheit": [
+    {
+      "sourceId": "nist-blockchain-technology-overview-8202",
+      "title": "NIST IR 8202: Blockchain Technology Overview",
+      "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+      "type": "Behörde",
+      "claimNote": "Erklärt gemeinsam geführte Register, kryptografisch verknüpfte Blöcke und die Grenzen der Aussagekraft eines Eintrags."
+    },
+    {
+      "sourceId": "edpb-blockchain-guidelines-022025",
+      "title": "Guidelines 02/2025 on processing of personal data through blockchain technologies",
+      "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en",
+      "type": "Leitlinie",
+      "claimNote": "Erläutert Schwierigkeiten bei Berichtigung und Löschung, den Personenbezug von Prüfsummen und die Speicherung personenbezogener Informationen außerhalb der Blockchain."
+    },
+    {
+      "sourceId": "bmg-epa-fuer-alle",
+      "title": "Die ePA für alle – Bundesministerium für Gesundheit",
+      "url": "https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle",
+      "type": "Behörde",
+      "claimNote": "Belegt Funktionen der ePA, darunter Dokumente einsehen, verbergen oder löschen, Vertretung benennen und Rechte verwalten."
+    },
+    {
+      "sourceId": "gematik-gemspec-epa-aktensystem",
+      "title": "Spezifikation Aktensystem ePA für alle",
+      "url": "https://gemspec.gematik.de/docs/gemSpec/gemSpec_Aktensystem_ePAfueralle/latest/",
+      "type": "Spezifikation",
+      "claimNote": "Beschreibt die ePA-Aktensysteme, die Anforderungen an verschlüsselte Speicherung und die technische Verarbeitung von Zugriffsrechten."
+    },
+    {
+      "sourceId": "gematik-epa-widerspruch",
+      "title": "ePA Widerspruchsmöglichkeiten: Funktionen und Zugriffe",
+      "url": "https://www.gematik.de/anwendungen/epa-fuer-alle/widerspruch",
+      "type": "Fachinformation",
+      "claimNote": "Belegt die Wege für Widerspruch gegen Zugriff durch eine Einrichtung und gegen die Sekundärnutzung über App oder Ombudsstelle."
+    },
+    {
+      "sourceId": "ema-falsified-medicines",
+      "title": "Falsified medicines: overview – European Medicines Agency",
+      "url": "https://www.ema.europa.eu/en/human-regulatory-overview/public-health-threats/falsified-medicines-overview",
+      "type": "Behörde",
+      "claimNote": "Erklärt die seit 2019 geltenden Sicherheitsmerkmale, das europäische Datenspeichersystem und die Verifikation und Ausbuchung bei der Abgabe."
+    },
+    {
+      "sourceId": "blockchain-electronic-health-records-review-2026",
+      "title": "Blockchain applications in electronic health records: a systematic review of qualitative and quantitative evidence",
+      "url": "https://link.springer.com/article/10.1186/s12911-026-03476-3",
+      "type": "Review",
+      "claimNote": "Beschreibt den hohen Anteil von Simulationen und Prototypen und die begrenzte Vergleichbarkeit der Ergebnisse aus dem Praxisbetrieb."
+    },
+    {
+      "sourceId": "eu-ehds-implementation",
+      "title": "European Health Data Space Regulation (EHDS) – European Commission",
+      "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en",
+      "type": "Behörde",
+      "claimNote": "Belegt den schrittweisen Rechtsrahmen und den vorgesehenen Austausch der ersten Datenkategorien ab März 2029."
+    }
+  ],
+  "die-kraft-der-dankbarkeit": [
+    {
+      "sourceId": "gratitude-wellbeing-across-cultures-2025",
+      "title": "A meta-analysis of the effectiveness of gratitude interventions on well-being across cultures",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40627390/",
+      "type": "Review",
+      "claimNote": "Belegt kleine durchschnittliche Unterschiede im Wohlbefinden in 145 Arbeiten und uneinheitliche Befunde zwischen Kontexten und Übungsformen."
+    },
+    {
+      "sourceId": "cregg-cheavens-gratitude-2021",
+      "title": "Gratitude Interventions: Effective Self-help? A Meta-analysis of the Impact on Symptoms of Depression and Anxiety",
+      "url": "https://doi.org/10.1007/s10902-020-00236-6",
+      "type": "Review",
+      "claimNote": "Belegt kleine durchschnittliche Unterschiede bei Angst- und Depressionssymptomen und erklärt den geringeren Effekt gegenüber aktiven Vergleichsgruppen."
+    },
+    {
+      "sourceId": "diniz-gratitude-review-2023",
+      "title": "The effects of gratitude interventions: a systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393216/",
+      "type": "Review",
+      "claimNote": "Berichtet Hinweise auf weniger Angst- und Depressionssymptome und bewertet die Sicherheit dieser Befunde als niedrig."
+    },
+    {
+      "sourceId": "wong-gratitude-writing-psychotherapy",
+      "title": "Does gratitude writing improve the mental health of psychotherapy clients? Evidence from a randomized controlled trial",
+      "url": "https://digitalcommons.du.edu/counselingpsychology_faculty/6/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt die beobachteten Unterschiede bei Dankesbriefen als Ergänzung zur Psychotherapie in späteren Befragungen."
+    },
+    {
+      "sourceId": "gesund-bund-depression",
+      "title": "Depression: Symptome, Ursachen, Therapie",
+      "url": "https://gesund.bund.de/depression",
+      "type": "Behörde",
+      "claimNote": "Ordnet anhaltende Niedergeschlagenheit und Interessenverlust als mögliche Beschwerden ein und beschreibt den Zugang zu Behandlung."
     }
   ],
   "darmgesundheit-mit-akazienfaser": [
@@ -343,12 +540,60 @@
   ],
   "gesundheit-im-familien-alltag": [
     {
-      "sourceId": "cdc-sleep",
-      "claimNote": "Schlaf und Regeneration als Basis alltagstauglicher Gesundheit."
+      "sourceId": "dge-gut-essen-trinken-2024",
+      "title": "Gut essen und trinken – die DGE-Empfehlungen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt Empfehlungen zu Wasser, Gemüse und Obst, Vollkorn und Hülsenfrüchten für gesunde Erwachsene."
     },
     {
-      "sourceId": "bfr-max-supplements",
-      "claimNote": "Supplemente ersetzen keine ausgewogene Ernährung und sollten sicher dosiert werden."
+      "sourceId": "bioeg-familienmahlzeiten",
+      "title": "Familienmahlzeiten – kindergesundheit-info.de",
+      "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/gesundes-ernaehrungsverhalten/familienmahlzeiten/",
+      "type": "Behörde",
+      "claimNote": "Ordnet gemeinsame Mahlzeiten als Lern- und Gesprächssituation ein und gibt Hinweise für eine entspannte Atmosphäre."
+    },
+    {
+      "sourceId": "bioeg-gesundes-essverhalten",
+      "title": "Kindgerechte Förderung eines gesunden Essverhaltens",
+      "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/gesundes-ernaehrungsverhalten/gesundes-ernaehrungsverhalten/",
+      "type": "Behörde",
+      "claimNote": "Stützt altersgerechte Beteiligung, einen entspannten Umgang mit Appetit und das Anbieten von Lebensmitteln ohne Druck."
+    },
+    {
+      "sourceId": "bfr-kuehlen-privathaushalt",
+      "title": "Korrektes Kühlen von Lebensmitteln im Privathaushalt",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
+      "type": "Behörde",
+      "claimNote": "Belegt zügiges Abkühlen in flachen Behältern und den Verzehr gekühlter Essensreste innerhalb von zwei bis drei Tagen."
+    },
+    {
+      "sourceId": "who-global-physical-activity-factsheet",
+      "title": "Physical activity – WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "type": "Behörde",
+      "claimNote": "Ordnet Alltagswege, Gehen und Spielen als Bewegung ein und verweist auf altersspezifische Bewegungsempfehlungen der WHO."
+    },
+    {
+      "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
+      "claimNote": "Belegt 150 bis 300 Minuten Ausdauerbewegung und mindestens zwei Tage Kräftigung für Erwachsene sowie im Schnitt 60 Minuten Bewegung mittlerer bis hoher Intensität pro Tag für Kinder und Jugendliche von 5 bis 17 Jahren."
+    },
+    {
+      "sourceId": "cdc-sleep",
+      "title": "About Sleep",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "type": "Behörde",
+      "claimNote": "Belegt die Schlafdauer-Empfehlungen für 6- bis 12-Jährige, 13- bis 17-Jährige und Erwachsene von 18 bis 60 Jahren."
+    },
+    {
+      "sourceId": "us-surgeon-general-parents-under-pressure",
+      "title": "Parents Under Pressure – Surgeon General’s Advisory on the Mental Health & Well-Being of Parents",
+      "url": "https://www.hhs.gov/surgeongeneral/reports-and-publications/parents/index.html",
+      "type": "Behörde",
+      "claimNote": "Ordnet Zeitdruck, finanzielle Belastung und soziale Isolation bei Eltern ein und beschreibt die Rolle praktischer und sozialer Unterstützung."
     }
   ],
   "protein-wissen-fur-kraftaufbau": [
