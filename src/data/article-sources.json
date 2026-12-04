@@ -978,27 +978,80 @@
   "eisbaden-wirkung-risiken-anleitung": [
     {
       "sourceId": "cwi-health-meta-2025",
+      "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0317615",
+      "type": "Review",
       "claimNote": "Grundlage für die Einordnung von Stress-, Schlaf- und Immunwirkungen der Kaltwasser-Immersion."
     },
     {
       "sourceId": "cold-shower-rct-2016",
+      "title": "The Effect of Cold Showering on Health and Work: A Randomized Controlled Trial",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0161749",
+      "type": "Primärstudie",
       "claimNote": "Zahlen zu kalten Duschen und Krankmeldungen inklusive Einschränkung zu Krankheitstagen."
     },
     {
       "sourceId": "cold-shock-habituation-review-2024",
+      "title": "Habituation of the cold shock response: A systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38211547/",
+      "type": "Review",
       "claimNote": "Belegt die Abschwächung der Kälteschockreaktion durch wiederholte kurze Kältereize."
     },
     {
       "sourceId": "cwi-hypertrophy-meta-2024",
+      "title": "Throwing cold water on muscle growth: A systematic review with meta-analysis of postexercise cold water immersion on resistance training-induced hypertrophy",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ejsc.12074",
+      "type": "Review",
       "claimNote": "Basis für die Aussage, dass Kälte direkt nach Krafttraining den Muskelaufbau dämpft."
     },
     {
       "sourceId": "winter-swimming-bat-2021",
+      "title": "Altered brown fat thermoregulation and enhanced cold-induced thermogenesis in young, healthy, winter-swimming men",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2666379121002664",
+      "type": "Primärstudie",
       "claimNote": "Einordnung von braunem Fettgewebe und Thermogenese bei regelmäßigen Winterschwimmern."
     },
     {
       "sourceId": "cryotherapy-risks-review",
+      "title": "Cryotherapy chambers and cold-water immersion: therapeutic use and risks",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32833356/",
+      "type": "Review",
       "claimNote": "Risiken und Anwendungsgrenzen von Kältekammern und Kaltwasser-Immersion."
+    },
+    {
+      "sourceId": "rlss-extended-breath-holding",
+      "title": "Swimming Pool Activities involving Extended Breath-Holding (GS012)",
+      "url": "https://www.rlss.org.uk/swimming-pool-activities-involving-extended-breath-holding-gs012",
+      "type": "Fachgesellschaft",
+      "claimNote": "Warnt vor Bewusstlosigkeit bei Hyperventilation oder langem Atemanhalten im oder am Wasser."
+    },
+    {
+      "sourceId": "gesund-bund-notfallnummern",
+      "title": "Nummern für den Notfall",
+      "url": "https://gesund.bund.de/notfallnummern",
+      "type": "Behörde",
+      "claimNote": "Erklärt den deutschen Notruf 112 und wann er bei akuten Notfällen gewählt werden sollte."
+    },
+    {
+      "sourceId": "rnli-cold-water-dipping",
+      "title": "Cold water dipping safety advice",
+      "url": "https://rnli.org/water-safety/choose-your-activity/cold-water-dipping",
+      "type": "Fachorganisation",
+      "claimNote": "Beschreibt Risiken in offenen Gewässern, kontrollierten Einstieg, Begleitung, Aufwärmen und Abbruch."
+    },
+    {
+      "sourceId": "rnli-cold-water-shock",
+      "title": "Cold water shock",
+      "url": "https://rnli.org/water-safety/know-the-risks/cold-water-shock",
+      "type": "Fachorganisation",
+      "claimNote": "Erklärt die reflexartige Atem- und Kreislaufreaktion und das Verhalten bei einem Sturz in kaltes Wasser."
+    },
+    {
+      "sourceId": "cochrane-cwi-muscle-soreness",
+      "title": "Cold-water immersion for preventing and treating muscle soreness after exercise",
+      "url": "https://www.cochrane.org/evidence/CD008262_cold-water-immersion-preventing-and-treating-muscle-soreness-after-exercise",
+      "type": "Review",
+      "claimNote": "Findet Hinweise auf vorübergehend weniger Muskelkater nach Kaltwasserbädern und beschreibt Grenzen der Daten zur Sicherheit und zum Vergleich mit anderen Maßnahmen."
     }
   ],
   "sauna-wirkung-arten-anleitung": [

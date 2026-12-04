@@ -1000,6 +1000,39 @@
     "summary": "Empfiehlt ein- bis zweimal wöchentlich Fisch und nennt fettreiche Arten als Quellen für Omega-3-Fettsäuren."
   },
   {
+    "id": "cochrane-cwi-muscle-soreness",
+    "title": "Cold-water immersion for preventing and treating muscle soreness after exercise",
+    "url": "https://www.cochrane.org/evidence/CD008262_cold-water-immersion-preventing-and-treating-muscle-soreness-after-exercise",
+    "type": "Review",
+    "topics": [
+      "Kaltwasser",
+      "Regeneration"
+    ],
+    "summary": "Findet Hinweise auf vorübergehend weniger Muskelkater nach Kaltwasserbädern und beschreibt Grenzen der Daten zur Sicherheit und zum Vergleich mit anderen Maßnahmen."
+  },
+  {
+    "id": "rnli-cold-water-dipping",
+    "title": "Cold water dipping safety advice",
+    "url": "https://rnli.org/water-safety/choose-your-activity/cold-water-dipping",
+    "type": "Fachorganisation",
+    "topics": [
+      "Kaltwasser",
+      "Badesicherheit"
+    ],
+    "summary": "Beschreibt Risiken in offenen Gewässern, kontrollierten Einstieg, Begleitung, Aufwärmen und Abbruch."
+  },
+  {
+    "id": "rnli-cold-water-shock",
+    "title": "Cold water shock",
+    "url": "https://rnli.org/water-safety/know-the-risks/cold-water-shock",
+    "type": "Fachorganisation",
+    "topics": [
+      "Kälteschock",
+      "Badesicherheit"
+    ],
+    "summary": "Erklärt die reflexartige Atem- und Kreislaufreaktion und das Verhalten bei einem Sturz in kaltes Wasser."
+  },
+  {
     "id": "nih-probiotics",
     "title": "Probiotics - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
