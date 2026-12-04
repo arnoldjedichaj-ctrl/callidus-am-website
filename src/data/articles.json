@@ -2835,27 +2835,26 @@
     "description": "Personalisierte Medizin, KI-Gesundheitsbegleiter, Wearables, Gesundheits-Apps auf Rezept und smarte Pillen: was davon heute schon funktioniert, was Studien zeigen und was noch Zukunftsmusik ist.",
     "h1": [],
     "h2": [
-      "Von der Einheitsmedizin zur persönlichen Gesundheit"
+      "Von der Einheitsmedizin zur persönlichen Gesundheit",
+      "Was heute schon funktioniert",
+      "Gesundheits-Apps auf Rezept (DiGA)",
+      "Wearables als Frühwarnsystem",
+      "Was überschätzt wird",
+      "Ernährung nach dem Gen-Test",
+      "KI-Gesundheitsbegleiter und Chatbots",
+      "Neurotech für Stimmung und Fokus",
+      "Was noch Zukunft ist: smarte Pillen und Implantate",
+      "So nutzt du digitale Gesundheit sinnvoll",
+      "Fazit"
     ],
     "image": "/assets/original/026-wp-content-uploads-go-x-u-181fae69-b926-4ae9-8306-50c4b429368d-l52-t0-w953-h953-image.png",
     "originalUrl": "https://www.callidus-am.de/die-personalisierte-revolution/",
-    "media": [
-      {
-        "type": "audio",
-        "title": "Diesen Artikel jetzt als Podcast anhören (6:48 Minuten):",
-        "src": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2025-7-29/406523046-44100-2-238a8b1561fb2.m4a"
-      },
-      {
-        "type": "audio",
-        "title": "Diesen Artikel jetzt vorlesen lassen (3:19 Minuten):",
-        "src": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2025-8-14/407465685-44100-2-7cf88298c781f.m4a"
-      }
-    ],
-    "readingTime": 11,
+    "media": [],
+    "readingTime": 6,
     "blocks": [
       {
         "type": "answer",
-        "text": "Einiges ist schon Alltag: Gesundheits-Apps auf Rezept (DiGA), Smartwatches, die Hinweise auf Vorhofflimmern geben, und Glukosesensoren für Menschen mit Diabetes. Anderes ist noch Zukunft oder überschätzt: Ernährung „nach den Genen“ bringt laut Studien kaum mehr als gute allgemeine Beratung, KI-Chatbots ersetzen keine Therapie, und smarte Pillen sind bisher Einzelfälle. Der größte Nutzen digitaler Gesundheit liegt heute darin, Gewohnheiten sichtbar zu machen und früher zum Arzt zu gehen."
+        "text": "Digitale Gesundheitsanwendungen auf Rezept und einige medizinische Sensoren sind bereits im Einsatz. Alltagstechnik wie eine Smartwatch kann Hinweise liefern, die in der Praxis überprüft werden. Ob dir ein neues Verfahren hilft, hängt davon ab, wofür es entwickelt wurde und welche Vorteile für diese Anwendung nachgewiesen sind."
       },
       {
         "type": "heading",
@@ -2877,13 +2876,13 @@
         "rows": [
           [
             "Gesundheits-Apps auf Rezept (DiGA)",
-            "Seit 2020 in Deutschland von Ärzten verordnungsfähig, Kosten trägt die Krankenkasse; geprüft vom BfArM",
-            "Real und nutzbar"
+            "Im BfArM-Verzeichnis vorläufig oder dauerhaft gelistet",
+            "Aufnahmestatus, Indikation und Nutzen prüfen"
           ],
           [
-            "Smartwatch erkennt Vorhofflimmern",
-            "Apple Heart Study (über 400.000 Teilnehmende): Benachrichtigungen selten, bei Nachkontrolle häufig bestätigt",
-            "Real, als Hinweis – keine Diagnose"
+            "Smartwatch mit Rhythmuswarnung",
+            "Kann auf einen unregelmäßigen Puls aufmerksam machen",
+            "Auffällige Werte bei Bedarf fachlich prüfen lassen"
           ],
           [
             "Glukosesensoren (CGM)",
@@ -2924,7 +2923,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Deutschland war 2020 das erste Land, in dem Ärztinnen, Ärzte und Psychotherapeuten digitale Gesundheitsanwendungen wie Medikamente verordnen können. Die Krankenkasse übernimmt die Kosten. Jede DiGA wird vom Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) auf Sicherheit, Datenschutz und Funktion geprüft und muss einen positiven Versorgungseffekt nachweisen. Es gibt sie unter anderem für Schlafstörungen, Depression, Angst, Rückenschmerzen, Tinnitus und Übergewicht. Das öffentliche DiGA-Verzeichnis des BfArM zeigt, welche Apps zugelassen sind und ob sie dauerhaft oder zunächst zur Erprobung aufgenommen wurden."
+        "text": "Eine digitale Gesundheitsanwendung, kurz DiGA, kann dir in Deutschland bei passender Indikation verordnet werden. Im Verzeichnis des BfArM siehst du, ob eine Anwendung vorläufig oder dauerhaft aufgenommen wurde. Für eine vorläufig aufgenommene DiGA kann der abschließende Nachweis eines positiven Versorgungseffekts noch ausstehen. Ein positiver Versorgungseffekt kann ein medizinischer Nutzen sein oder nachweislich deine Möglichkeiten verbessern, mit einer Erkrankung im Alltag umzugehen. Besprich in der Praxis, für welche Beschwerden die Anwendung gedacht ist und wie sie in deine Versorgung passt."
       },
       {
         "type": "heading",
@@ -2933,7 +2932,11 @@
       },
       {
         "type": "paragraph",
-        "text": "In der Apple Heart Study (Perez und Kollegen, 2019) trugen über 400.000 Menschen eine Smartwatch, die nach unregelmäßigem Herzrhythmus suchte. Nur etwa 0,5 Prozent erhielten eine Benachrichtigung. Bei den Nachkontrollen mit einem EKG-Pflaster wurde bei etwa einem Drittel tatsächlich Vorhofflimmern festgestellt – eine Herzrhythmusstörung, die das Schlaganfallrisiko erhöht und oft unbemerkt bleibt. Das zeigt den realistischen Nutzen: Wearables können ein Hinweis sein, dem man ärztlich nachgeht. Eine Diagnose stellen sie nicht, und unauffällige Werte sind keine Entwarnung bei Beschwerden."
+        "text": "Beim Blutdruck ist ein von der Uhr berechneter Hinweis etwas anderes als eine Blutdruckmessung, auf deren Basis du eine Behandlung ändern kannst. Die American Heart Association rät, messmanschettenlose Geräte erst dann für Diagnose und Therapie einzusetzen, wenn ihre Genauigkeit und Zuverlässigkeit dafür ausreichend nachgewiesen sind. Wenn du deinen Blutdruck zu Hause kontrollieren sollst, lass dir in der Praxis zeigen, welches geprüfte Gerät und welches Messverfahren zu deiner Situation passen."
+      },
+      {
+        "type": "paragraph",
+        "text": "In der Apple Heart Study erhielten rund 0,5 Prozent von mehr als 400.000 Teilnehmenden einen Hinweis auf einen unregelmäßigen Puls. Bei etwa einem Drittel der Personen, die nach so einem Hinweis verwertbare Daten eines später getragenen EKG-Pflasters zurückgaben, wurde Vorhofflimmern gefunden. Das ist nicht der Anteil aller Personen mit einer Meldung. Die Uhr und die spätere Messung erfassten den Rhythmus nicht durchgehend zur selben Zeit. Lass auffällige Werte oder Beschwerden prüfen und verlasse dich bei Beschwerden auch bei unauffälligen Uhrenwerten nicht allein auf das Gerät."
       },
       {
         "type": "paragraph",
@@ -2955,7 +2958,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Etwas vielversprechender ist die Forschung zum Darmmikrobiom: Studien zeigen, dass Menschen sehr unterschiedlich mit dem Blutzucker auf dieselben Lebensmittel reagieren. Kommerzielle Mikrobiom-Tests können daraus aber bisher keine verlässlichen individuellen Empfehlungen ableiten."
+        "text": "Wenn du für einen kommerziellen Test bezahlen möchtest, frag vorher, welche Entscheidung sich durch das Ergebnis verändern würde. Ein Laborbericht oder eine Rangliste von Lebensmitteln allein beantwortet noch nicht, ob die vorgeschlagene Ernährung mehr bringt als eine gute Beratung zu deinen bisherigen Mahlzeiten. Wenn eine Krankheit die Ernährung beeinflusst, kann eine spezialisierte Beratung mit dir klären, welche Untersuchungen dafür sinnvoll sind."
       },
       {
         "type": "heading",
@@ -2964,7 +2967,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Große Sprachmodelle beantworten Gesundheitsfragen inzwischen erstaunlich gut und können helfen, Befunde zu verstehen oder Fragen für den Arzttermin vorzubereiten. Sie machen aber auch Fehler, klingen dabei überzeugend und kennen deine Vorgeschichte nicht. Erste Studien zu speziell entwickelten therapeutischen Chatbots zeigen Hinweise auf Wirksamkeit bei leichten depressiven und Angstsymptomen; eine Psychotherapie ersetzen sie nicht. Eine gute Faustregel: KI zum Verstehen und Vorbereiten nutzen, Entscheidungen mit Fachleuten treffen – und keine sensiblen Gesundheitsdaten in Dienste eingeben, deren Datenschutz du nicht kennst."
+        "text": "Ein allgemeiner Chatbot kann dir dabei helfen, Fragen an eine Arztpraxis zu sammeln oder einen Fachbegriff in einfachere Sprache zu übertragen. Die WHO weist darauf hin, dass solche Systeme fehlerhafte Informationen überzeugend formulieren können und sensible Gesundheitsdaten einen besonderen Schutz brauchen. Prüfe Erklärungen anhand verlässlicher Quellen und bespreche Änderungen an Medikamenten oder Behandlung mit dem Behandlungsteam. Wenn du den Umgang eines Dienstes mit Daten nicht kennst, verzichte auf personenbezogene Befunde in der Eingabe."
       },
       {
         "type": "heading",
@@ -3049,11 +3052,11 @@
     "faq": [
       {
         "question": "Was ist eine DiGA?",
-        "answer": "Eine digitale Gesundheitsanwendung, also eine App oder Webanwendung, die Ärztinnen, Ärzte und Psychotherapeuten in Deutschland seit 2020 verordnen können. Die Krankenkasse übernimmt die Kosten, das BfArM prüft Sicherheit, Datenschutz und Nutzen."
+        "answer": "Eine digitale Gesundheitsanwendung auf Rezept für eine bestimmte Indikation. Im BfArM-Verzeichnis siehst du, ob sie dauerhaft aufgenommen oder noch vorläufig zur Erprobung gelistet ist."
       },
       {
         "question": "Kann eine Smartwatch Herzrhythmusstörungen erkennen?",
-        "answer": "Sie kann Hinweise auf Vorhofflimmern geben. In der Apple Heart Study erhielten nur etwa 0,5 Prozent der Teilnehmenden eine Benachrichtigung, bei Nachkontrollen wurde bei etwa einem Drittel Vorhofflimmern bestätigt. Eine ärztliche Diagnose ersetzt das nicht."
+        "answer": "Eine geeignete Uhr kann auf einen unregelmäßigen Puls hinweisen. In der Apple Heart Study wurde Vorhofflimmern bei ungefähr einem Drittel der Personen mit Warnmeldung und verwertbarer späterer Pflastermessung gefunden. Die medizinische Einordnung braucht weitere Informationen."
       },
       {
         "question": "Lohnt sich ein Gen-Test für die Ernährung?",
@@ -3068,7 +3071,7 @@
         "answer": "Vereinzelt: 2017 wurde in den USA erstmals ein Medikament mit eingebautem Sensor zugelassen, der die Einnahme meldet. Im Alltag verbreiteter sind automatische Insulinsysteme bei Typ-1-Diabetes. Viele andere Konzepte sind noch in der Forschung."
       }
     ],
-    "updatedAt": "2026-10-17",
+    "updatedAt": "2026-12-04",
     "category": "zukunft-gesundheit"
   },
   {

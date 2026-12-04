@@ -870,6 +870,40 @@
     "summary": "Belegt die Schätzwerte der DGE für Männer und Frauen sowie Schwangerschaft und Stillzeit."
   },
   {
+    "id": "bfarm-diga-fast-track",
+    "title": "Das Fast-Track-Verfahren für digitale Gesundheitsanwendungen (DiGA) nach § 139e SGB V",
+    "url": "https://www.bfarm.de/SharedDocs/Downloads/DE/Medizinprodukte/diga_leitfaden.pdf?__blob=publicationFile",
+    "type": "Behörde",
+    "topics": [
+      "DiGA",
+      "Versorgungsnachweis"
+    ],
+    "summary": "Erklärt vorläufige und dauerhafte Aufnahme, Versorgungseffekte und den Zeitpunkt, zu dem vergleichende Nachweise benötigt werden."
+  },
+  {
+    "id": "aha-cuffless-blood-pressure-2025",
+    "title": "Cuffless Devices for the Measurement of Blood Pressure",
+    "url": "https://professional.heart.org/en/science-news/cuffless-devices-for-the-measurement-of-blood-pressure/top-things-to-know",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Wearables",
+      "Blutdruck"
+    ],
+    "summary": "Ordnet die Grenzen von Blutdruckmessungen ohne Manschette und Anforderungen an klinische Genauigkeit ein."
+  },
+  {
+    "id": "who-health-models-guidance",
+    "title": "Ethics and governance of artificial intelligence for health: guidance on large multi-modal models",
+    "url": "https://www.who.int/publications/i/item/9789240084759",
+    "type": "Leitlinie",
+    "topics": [
+      "KI",
+      "Gesundheitsinformationen",
+      "Datenschutz"
+    ],
+    "summary": "Belegt Risiken plausibel klingender Falschaussagen und den Schutzbedarf sensibler Gesundheitsdaten."
+  },
+  {
     "id": "nih-zinc",
     "title": "Zinc - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",

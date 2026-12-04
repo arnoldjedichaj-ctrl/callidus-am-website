@@ -1172,15 +1172,45 @@
   "die-personalisierte-revolution": [
     {
       "sourceId": "bfarm-diga-verzeichnis",
+      "title": "BfArM: DiGA-Verzeichnis (Digitale Gesundheitsanwendungen)",
+      "url": "https://diga.bfarm.de/de/verzeichnis",
+      "type": "Behörde",
       "claimNote": "Grundlage für die Aussagen zu Apps auf Rezept."
     },
     {
       "sourceId": "apple-heart-study-2019",
+      "title": "Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation (Apple Heart Study)",
+      "url": "https://doi.org/10.1056/NEJMoa1901183",
+      "type": "Studie",
       "claimNote": "Nutzen und Grenzen von Wearables."
     },
     {
       "sourceId": "food4me-celis-morales-2017",
+      "title": "Effect of personalized nutrition on health-related behaviour change: evidence from the Food4Me European randomized controlled trial",
+      "url": "https://doi.org/10.1093/ije/dyw186",
+      "type": "Randomisierte Studie",
       "claimNote": "Einordnung von Gen-Diäten."
+    },
+    {
+      "sourceId": "bfarm-diga-fast-track",
+      "title": "Das Fast-Track-Verfahren für digitale Gesundheitsanwendungen (DiGA) nach § 139e SGB V",
+      "url": "https://www.bfarm.de/SharedDocs/Downloads/DE/Medizinprodukte/diga_leitfaden.pdf?__blob=publicationFile",
+      "type": "Behörde",
+      "claimNote": "Erklärt vorläufige und dauerhafte Aufnahme, Versorgungseffekte und den Zeitpunkt, zu dem vergleichende Nachweise benötigt werden."
+    },
+    {
+      "sourceId": "aha-cuffless-blood-pressure-2025",
+      "title": "Cuffless Devices for the Measurement of Blood Pressure",
+      "url": "https://professional.heart.org/en/science-news/cuffless-devices-for-the-measurement-of-blood-pressure/top-things-to-know",
+      "type": "Fachgesellschaft",
+      "claimNote": "Ordnet die Grenzen von Blutdruckmessungen ohne Manschette und Anforderungen an klinische Genauigkeit ein."
+    },
+    {
+      "sourceId": "who-health-models-guidance",
+      "title": "Ethics and governance of artificial intelligence for health: guidance on large multi-modal models",
+      "url": "https://www.who.int/publications/i/item/9789240084759",
+      "type": "Leitlinie",
+      "claimNote": "Belegt Risiken plausibel klingender Falschaussagen und den Schutzbedarf sensibler Gesundheitsdaten."
     }
   ],
   "10-minuten-morgen-workout": [
