@@ -30,8 +30,8 @@ export const ui = {
     footerExtras: {
       audio: 'Audio-Raum',
       kinderbuch: 'Kinderbuch',
-      krypto: 'Krypto verstehen',
-      kryptoHinweis: 'Krypto-Hinweis',
+      krypto: 'Blockchain verstehen',
+      kryptoHinweis: 'Blockchain-Risikohinweis',
       litepaper: 'Litepaper',
     },
     assistant: {
@@ -45,7 +45,7 @@ export const ui = {
       submit: 'Fragen',
       privacy: 'Keine Diagnose. Fragen werden zur Antwort an Firebase/Gemini übertragen.',
       greeting:
-        'Frag mich zu Stress, Schlaf, Mikronährstoffen, Gesundheits-Wissen, Produkten, Videos, NEXUS, Valus (VAL), Krypto verstehen, Sport & Energie, dem Kinderbuch, dem Audio-Raum, dem Wissens-Quiz, dem Stress-Reset-Kurs (SRK) oder den Callidus-Artikeln. Ich antworte mit Quellen, wenn die Wissensbasis dazu etwas hergibt.',
+        'Frag mich zu Stress, Schlaf, Mikronährstoffen, Gesundheits-Wissen, Produkten, Videos, NEXUS, Valus (VAL), Blockchain verstehen, Sport & Energie, dem Kinderbuch, dem Audio-Raum, dem Wissens-Quiz, dem Stress-Reset-Kurs (SRK) oder den Callidus-Artikeln. Ich antworte mit Quellen, wenn die Wissensbasis dazu etwas hergibt.',
       searching: 'Ich suche in der Callidus-Wissensbasis...',
       busy: 'Antwortet...',
       noAnswer: 'Ich konnte gerade keine Antwort erzeugen.',
@@ -110,8 +110,8 @@ export const ui = {
     footerExtras: {
       audio: 'Audio room',
       kinderbuch: "Children's books",
-      krypto: 'Understanding crypto',
-      kryptoHinweis: 'Crypto notice',
+      krypto: 'Understanding blockchain',
+      kryptoHinweis: 'Blockchain risk notice',
       litepaper: 'Litepaper',
     },
     assistant: {

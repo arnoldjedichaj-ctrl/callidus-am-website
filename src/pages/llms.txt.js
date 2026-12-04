@@ -35,6 +35,7 @@ export function GET() {
     link('Ratgeber', '/ratgeber/', 'alle Artikel nach Themen'),
     link('Empfehlungen', '/unsere-empfehlungen/', 'kuratierte Produkte mit Bewertungskriterien'),
     link('Über uns', '/uber-uns/'),
+    link('Redaktion', '/redaktion/', 'wer die Ratgeber schreibt und verantwortet'),
     link('FAQ', '/faq/'),
     '',
     '## Bücher',

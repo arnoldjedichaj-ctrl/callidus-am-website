@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { authors, authorJsonLd } from '../../data/authors.js';
+
+const title = 'Redaktion: Wer hinter den Ratgebern steht | callidus A&M';
+const description = 'Arnold und Margarita Jedich schreiben die Ratgeber von callidus A&M. Wer wir sind, was wir können, was nicht und wie wir mit Quellen arbeiten.';
+const people = Object.values(authors);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  '@id': 'https://www.callidus-am.de/redaktion/',
+  name: 'Redaktion von callidus A&M',
+  url: 'https://www.callidus-am.de/redaktion/',
+  inLanguage: 'de-DE',
+  mainEntity: people.map(authorJsonLd),
+};
+---
+
+<BaseLayout lang="de" title={title} description={description} jsonLd={jsonLd}>
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Redaktion</p>
+      <h1>Wer hinter den Ratgebern steht.</h1>
+      <p class="lede">
+        Keine anonyme Großredaktion, sondern zwei Menschen mit Namen. Hier steht, wer wir sind,
+        was wir können und wo unsere Grenzen liegen.
+      </p>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container author-profile-grid">
+      {people.map((person) => (
+        <article class="author-profile" id={person.id}>
+          <span class="badge mint">{person.role}</span>
+          <h2>{person.name}</h2>
+          {person.bio.map((text) => <p>{text}</p>)}
+          <p class="author-topics"><strong>Schwerpunkte:</strong> {person.knowsAbout.join(' · ')}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>So arbeiten wir</h2>
+      <ul>
+        <li>Jeder Ratgeber nennt seine Quellen, bevorzugt Fachgesellschaften, Behörden und wissenschaftliche Übersichtsarbeiten.</li>
+        <li>Wir nutzen KI als Werkzeug für Recherche und Entwurf. Verantwortlich für jeden Beitrag ist ein Mensch mit Namen.</li>
+        <li>Einen ärztlichen Fachreview behaupten wir nur, wenn es ihn wirklich gibt.</li>
+        <li>Callidus ersetzt keine Diagnose, Therapie oder individuelle medizinische Beratung.</li>
+      </ul>
+      <p>
+        <a class="button" href="/quellen-methodik/">Quellen &amp; Methodik</a>
+        <a class="button" href="/uber-uns/">Über callidus A&amp;M</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .author-profile-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  }
+  .author-profile {
+    scroll-margin-top: 6rem;
+  }
+  .author-profile h2 {
+    margin-top: .6rem;
+  }
+  .author-topics {
+    font-size: .95rem;
+  }
+</style>

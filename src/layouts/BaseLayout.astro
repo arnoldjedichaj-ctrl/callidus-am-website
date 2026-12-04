@@ -192,6 +192,7 @@ const footerGroups = [
     items: [
       { href: t.paths.about, label: t.nav.about },
       { href: t.paths.methodology ?? '/quellen-methodik/', label: t.nav.methodology ?? 'Quellen' },
+      { href: '/redaktion/', label: lang === 'en' ? 'Editorial team' : 'Redaktion' },
       { href: t.paths.faq ?? '/faq/', label: t.nav.faq ?? 'FAQ' },
       { href: t.paths.portal, label: lang === 'en' ? 'Portal & login' : 'Portal & Login' },
       { href: '/portal/coach/', label: lang === 'en' ? 'Sport & Energy Coach' : 'Sport & Energie Coach' },
@@ -202,8 +203,9 @@ const footerGroups = [
     items: [
       { href: t.paths.wallet ?? '/wallet/', label: t.nav.wallet ?? 'Wallet' },
       { href: t.paths.valus ?? '/valus/', label: t.nav.valus ?? 'Valus' },
-      { href: '/krypto-verstehen/', label: t.footerExtras?.krypto ?? 'Krypto verstehen' },
-      { href: '/krypto-hinweis/', label: t.footerExtras?.kryptoHinweis ?? 'Krypto-Hinweis' },
+      { href: '/blockchain-zukunft-gesundheit/', label: lang === 'en' ? 'Blockchain & health' : 'Blockchain & Gesundheit' },
+      { href: '/blockchain-verstehen/', label: t.footerExtras?.krypto ?? 'Blockchain verstehen' },
+      { href: '/krypto-hinweis/', label: t.footerExtras?.kryptoHinweis ?? 'Blockchain-Risikohinweis' },
       { href: '/valus-litepaper.html', label: t.footerExtras?.litepaper ?? 'Litepaper' },
     ],
   },
@@ -710,7 +712,7 @@ const socialIcons = {
 
           appendMessage({
             role: 'assistant',
-            text: A_TEXT.greeting || 'Frag mich zu Stress, Schlaf, Mikronährstoffen, Gesundheits-Wissen, Produkten, Videos, NEXUS, Valus (VAL), Krypto verstehen, Sport & Energie, dem Kinderbuch, dem Audio-Raum, dem Wissens-Quiz, dem Stress-Reset-Kurs (SRK) oder den Callidus-Artikeln. Ich antworte mit Quellen, wenn die Wissensbasis dazu etwas hergibt.',
+            text: A_TEXT.greeting || 'Frag mich zu Stress, Schlaf, Mikronährstoffen, Gesundheits-Wissen, Produkten, Videos, NEXUS, Valus (VAL), Blockchain verstehen, Sport & Energie, dem Kinderbuch, dem Audio-Raum, dem Wissens-Quiz, dem Stress-Reset-Kurs (SRK) oder den Callidus-Artikeln. Ich antworte mit Quellen, wenn die Wissensbasis dazu etwas hergibt.',
           });
 
           toggle?.addEventListener('click', (event) => {
