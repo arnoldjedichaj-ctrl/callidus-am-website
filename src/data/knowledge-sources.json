@@ -12,6 +12,53 @@
     "summary": "Originalarbeit zur Perceived Stress Scale als Fragebogen für subjektiv erlebten Stress."
   },
   {
+    "id": "dgsm-insomnie-s3-2025",
+    "title": "S3-Leitlinie Insomnie bei Erwachsenen – Update 2025",
+    "url": "https://register.awmf.org/assets/guidelines/063-003l_S3_Insomnie-bei-Erwachsenen_2025-04.pdf",
+    "type": "Leitlinie",
+    "topics": [
+      "Schlaf",
+      "Insomnie",
+      "Verhaltenstherapie"
+    ],
+    "summary": "Belegt die Abklärung mit Schlaftagebuch und kognitive Verhaltenstherapie für Insomnie als erste Behandlungsoption bei anhaltender Insomnie."
+  },
+  {
+    "id": "iqwig-schlafgewohnheiten",
+    "title": "Was tun bei Schlafproblemen?",
+    "url": "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html",
+    "type": "Fachinformation",
+    "topics": [
+      "Schlaf",
+      "Schlafgewohnheiten",
+      "Stimuluskontrolle"
+    ],
+    "summary": "Ordnet veränderbare Gewohnheiten ein und erklärt das Aufstehen bei längerem Wachliegen und die Rückkehr ins Bett bei Schläfrigkeit."
+  },
+  {
+    "id": "nhlbi-healthy-sleep-habits",
+    "title": "Sleep Deprivation and Deficiency – Healthy Sleep Habits",
+    "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+    "type": "Behörde",
+    "topics": [
+      "Schlaf",
+      "Schlafgewohnheiten",
+      "Licht"
+    ],
+    "summary": "Stützt regelmäßige Zeiten, weniger helles Kunstlicht vor dem Schlafen und eine möglichst dunkle, ruhige und kühle Umgebung."
+  },
+  {
+    "id": "gesund-bund-schlafapnoe",
+    "title": "Obstruktive Schlafapnoe (OSA)",
+    "url": "https://gesund.bund.de/obstruktive-schlafapnoe-osa",
+    "type": "Behörde",
+    "topics": [
+      "Schlaf",
+      "Atemaussetzer"
+    ],
+    "summary": "Belegt, dass beobachtete Atemaussetzer und ausgeprägte Tagesschläfrigkeit Anlass zur ärztlichen Abklärung sein können."
+  },
+  {
     "id": "nhs-home-strength-exercises",
     "title": "Strength exercises – NHS",
     "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",

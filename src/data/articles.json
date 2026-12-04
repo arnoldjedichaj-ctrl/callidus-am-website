@@ -1774,9 +1774,9 @@
             "note": "Wenn Daueranspannung dich nachts wachhält."
           },
           {
-            "title": "Abendroutine für besseren Schlaf",
+            "title": "Abendroutine für besseren Schlaf: Ein Ablauf, der zu dir passt",
             "href": "/abendroutine-besser-schlafen/",
-            "note": "Sieben Schritte für den Abend."
+            "note": "Ein kurzer Ablauf für den Übergang zur Nachtruhe."
           },
           {
             "title": "Die Kraft des Magnesiums",
@@ -4802,101 +4802,166 @@
     "slug": "abendroutine-besser-schlafen",
     "path": "/abendroutine-besser-schlafen/",
     "category": "geist-seele",
-    "title": "Abendroutine: In 7 Schritten besser schlafen | callidus A&M",
-    "description": "Besser einschlafen mit der richtigen Abendroutine: 7 wissenschaftlich fundierte Schritte — von Lichtmanagement über Koffein-Timing bis zur mentalen Entlastung vor dem Zubettgehen.",
+    "title": "Abendroutine für besseren Schlaf: Ein Ablauf, der zu dir passt",
+    "description": "Probiere eine kurze Abendroutine mit passender Aufstehzeit, weniger Koffein und gedämpftem Licht. Mit einem Plan für volle Abende und Tipps bei längerem Wachliegen.",
     "h1": [],
     "h2": [
-      "Abendroutine: In 7 Schritten zu besserem Schlaf"
+      "Such dir einen ruhigen Übergang",
+      "Beginne bei der Aufstehzeit und beim Kaffee",
+      "Mach Licht und Bildschirm alltagstauglich",
+      "Wenn du im Bett länger wach liegst",
+      "Wann Gewohnheiten allein zu wenig sind"
     ],
     "image": "/assets/original/020-wp-content-uploads-go-x-u-6ef7efa2-d0e7-4bc1-8244-1ba092bdbdaf-l149-t15-w1848-h1848-image-1366x1366.png",
     "originalUrl": "https://www.callidus-am.de/abendroutine-besser-schlafen/",
     "media": [],
-    "readingTime": 5,
+    "readingTime": 6,
     "publishedAt": "2026-07-19",
     "blocks": [
       {
+        "type": "answer",
+        "text": "Eine Abendroutine kann dir das Einschlafen erleichtern, wenn du abends lange beschäftigt bist, spät Koffein trinkst oder zu sehr wechselnden Zeiten ins Bett gehst. Fange mit einer kleinen Änderung an, die in deinen Abend passt, etwa früherem Kaffee oder weniger hellem Licht. Wenn du häufig schlecht schläfst und tagsüber darunter leidest, kann eine ärztliche Abklärung der nächste Schritt sein."
+      },
+      {
         "type": "heading",
         "level": 2,
-        "text": "Abendroutine: In 7 Schritten zu besserem Schlaf"
+        "text": "Such dir einen ruhigen Übergang"
       },
       {
         "type": "paragraph",
-        "text": "Guter Schlaf beginnt nicht im Bett — er beginnt Stunden vorher. Während viele Menschen abends versuchen, per Willenskraft einzuschlafen, arbeitet ihr Nervensystem noch im Tagesmodus: helles Licht, offene To-dos, das letzte Scrollen am Handy. Eine feste Abendroutine dreht diesen Schalter bewusst um. Sie ist kein Wellness-Luxus, sondern angewandte Schlafforschung."
+        "text": "Vielleicht putzt du schon die Zähne und fängst dann noch an, eine Nachricht zu beantworten. Eine halbe Stunde später ist der Abend wieder voll. Mach es dir leicht, einen Schlusspunkt zu finden. Lass zum Beispiel nach dem Zähneputzen nur eine kleine Lampe an und lies ein paar Seiten, bis du schläfrig wirst. Wenn du an dem Abend keine halbe Stunde hast, können zwei oder drei vertraute Handgriffe genügen, um das Ende des Tages zu markieren."
+      },
+      {
+        "type": "paragraph",
+        "text": "Der Nutzen einer Routine hängt auch davon ab, was dich bisher wach hält. Wenn du um Mitternacht noch hellwach bist, weil du lange gearbeitet hast, kann ein früherer Arbeitsschluss mehr bringen als zusätzliche Schritte vor dem Zubettgehen. Wenn du abends bereits müde bist, geh ruhig ins Bett und lass das Lesen aus. Du kannst die passende Reihenfolge finden, indem du den Ablauf mehrere Abende ausprobierst und darauf achtest, wie er sich für dich anfühlt."
       },
       {
         "type": "heading",
-        "level": 3,
-        "text": "Schritt 1: Feste Zeiten — auch am Wochenende"
+        "level": 2,
+        "text": "Beginne bei der Aufstehzeit und beim Kaffee"
       },
       {
         "type": "paragraph",
-        "text": "Die innere Uhr liebt Regelmäßigkeit. Wer jeden Tag zu ähnlichen Zeiten ins Bett geht und aufsteht, stabilisiert seinen zirkadianen Rhythmus — die Grundlage für schnelles Einschlafen und erholsames Durchschlafen. Große Schwankungen am Wochenende wirken auf den Körper wie ein kleiner Jetlag."
+        "text": "Lege für Werktage eine Aufstehzeit fest, zu der du nach Möglichkeit auch am Wochenende ungefähr aufstehen könntest. Wenn deine Verpflichtungen unterschiedlich sind, wähle für ähnliche Tage ähnliche Zeiten. Bei wechselnden Schichten kann die geplante Aufstehzeit innerhalb derselben Schichtphase ein Ausgangspunkt sein. Beobachte, wann abends die Müdigkeit einsetzt. Die Aufstehzeit ist eine Unterstützung für den Rhythmus, kein Grund, dir absichtlich Schlafzeit zu nehmen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn du nachmittags oder abends Kaffee, Cola, Energydrinks oder koffeinhaltige Tees trinkst, teste einen früheren Zeitpunkt für die letzte Portion. Eine Auswertung von 24 Studien fand, dass Koffein die Nachtruhe im Durchschnitt verkürzen und das Einschlafen verzögern kann. Die Forschenden schätzten für einen Kaffee mit etwa 107 Milligramm Koffein einen Abstand von knapp neun Stunden, um eine kürzere Schlafdauer zu vermeiden. Das ist eine Modellschätzung aus unterschiedlichen Studien. Die Höhe der Dosis und dein persönliches Empfinden spielen eine Rolle. Wenn deine übliche Schlafenszeit gegen 23 Uhr liegt, kannst du für einige Tage ausprobieren, den Kaffee am frühen Nachmittag abzuschließen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Du musst Koffein nicht in Milligramm zählen, um damit anzufangen. Notiere zuerst, wann du zuletzt ein koffeinhaltiges Getränk trinkst und wann du ungefähr einschläfst. Willst du weiterhin etwas Warmes trinken, wechsle nach deiner gewählten Uhrzeit auf ein koffeinfreies Getränk. Halte andere Schritte möglichst ähnlich, damit du vergleichen kannst, ob sich etwas ändert."
       },
       {
         "type": "heading",
-        "level": 3,
-        "text": "Schritt 2: Koffein-Deadline am Mittag"
+        "level": 2,
+        "text": "Mach Licht und Bildschirm alltagstauglich"
       },
       {
         "type": "paragraph",
-        "text": "Koffein hat eine Halbwertszeit von etwa fünf bis sechs Stunden. Der Espresso um 16 Uhr wirkt also um 22 Uhr noch zur Hälfte — oft nicht als spürbare Wachheit, sondern als flacherer, unruhigerer Schlaf. Eine einfache Regel: nach 14 Uhr kein Koffein mehr. Auch Cola, Energydrinks und schwarzer Tee zählen mit."
+        "text": "Helles Licht am Abend kann die Ausschüttung von Melatonin bremsen. Dieser körpereigene Botenstoff ist an der Steuerung des Schlafrhythmus beteiligt. Wie stark dir Licht am Abend etwas ausmacht, hängt unter anderem von Helligkeit, Farbe, Dauer und Zeitpunkt ab. Wenn du abends Licht brauchst, leuchte gezielt dort, wo du liest oder etwas vorbereitest. Als Versuch kannst du die helle Deckenbeleuchtung ausschalten und eine kleinere Lampe nutzen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Beim Handy spielt auch mit hinein, was du damit machst. Eine Diskussion und ein ruhiger Hörbeitrag haben unterschiedliche Folgen für deinen Abend, auch wenn sie gleich lange dauern. Wenn du erreichbar bleiben musst, kannst du Anrufe für wichtige Personen weiter zulassen und andere Hinweise bis morgens stumm stellen. Lege das Gerät so hin, dass du es nicht bei jedem kurzen Wachwerden in die Hand nimmst. Wenn du es als Wecker nutzt, kannst du es am anderen Ende des Zimmers laden und den Alarm wie gewohnt stellen."
+      },
+      {
+        "type": "table",
+        "caption": "Ein Beispiel für einen Abend mit etwas Luft",
+        "head": [
+          "Wann",
+          "Was du ausprobieren kannst",
+          "Wenn es heute knapp ist"
+        ],
+        "rows": [
+          [
+            "Ungefähr eine halbe Stunde vor dem Schlafen",
+            "Helles Licht aus, letzte organisatorische Aufgaben abschließen",
+            "Nur die helle Beleuchtung wechseln"
+          ],
+          [
+            "Danach",
+            "Wenn noch etwas offen ist, eine Aufgabe kurz auf einen Zettel schreiben",
+            "Den ersten Schritt für morgen mit einem Stichwort notieren"
+          ],
+          [
+            "Kurz vor dem Bett",
+            "Zimmer möglichst dunkel, ruhig und angenehm temperiert machen",
+            "Einen störenden Punkt ändern, etwa den Vorhang schließen"
+          ],
+          [
+            "Wenn du schläfrig bist",
+            "Zähne putzen, hinlegen, das Handy weglegen",
+            "Einen Ablauf wählen, der ohnehin jeden Abend vorkommt"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn mehrere Menschen denselben Raum nutzen, fang bei dem an, was du selbst einstellen kannst. Vielleicht kannst du zum Lesen in eine ruhigere Ecke wechseln oder dir mit der Person, die später ins Bett geht, eine Regel für Licht und Geräusche ausmachen. Wenn du ein Kind betreust oder nachts erreichbar bleiben musst, kann der Ablauf unterbrochen werden. Ein vertrauter Schritt wie das Weglegen des Arbeitslaptops oder das Dimmen der Lampe ist dann einfacher wieder aufzunehmen als ein zeitlich genau abgestimmtes Programm."
       },
       {
         "type": "heading",
-        "level": 3,
-        "text": "Schritt 3: Licht dimmen — die Melatonin-Brücke"
+        "level": 2,
+        "text": "Wenn du im Bett länger wach liegst"
       },
       {
         "type": "paragraph",
-        "text": "Melatonin, unser Schlafhormon, wird nur bei Dunkelheit ausgeschüttet. Helles Deckenlicht und Bildschirmlicht am späten Abend verzögern diesen Prozess messbar — Studien zeigen eine spätere Melatonin-Ausschüttung und schlechtere morgendliche Wachheit nach abendlicher Bildschirmnutzung. Praktisch heißt das: in der letzten Stunde vor dem Schlafen warmes, gedimmtes Licht, Nachtmodus auf allen Geräten — oder noch besser: das Handy bleibt außerhalb des Schlafzimmers."
+        "text": "Kurzes Aufwachen ist gewöhnlich. Wenn du länger wach im Bett liegst und dich das Liegen zunehmend stresst, kannst du vorübergehend aufstehen. Mach bei gedämpftem Licht etwas Ruhiges und geh zurück, wenn du wieder schläfrig wirst. Das ist ein Element der sogenannten Stimuluskontrolle. Damit sollst du das Bett wieder stärker mit Schlaf verbinden. Für das Aufstehen brauchst du keine auf die Minute festgelegte Wartezeit. Wenn dir Aufstehen nachts körperlich schwerfällt, kannst du die Situation in einer Beratung besprechen und eine passende Variante suchen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Schlaf lässt sich schwer erzwingen. Wenn du anfängst auszurechnen, wie viele Stunden noch übrig sind, dreh den Wecker weg. Falls dir ein Gespräch für morgen im Kopf herumgeht, schreib vorher auf einen Zettel, wann du es führen willst. Das ist eine Möglichkeit, um den Abend ruhiger zu gestalten. Wie gut sie dir bekommt, merkst du eher über mehrere Abende als nach einer einzelnen Nacht."
       },
       {
         "type": "heading",
-        "level": 3,
-        "text": "Schritt 4: Der Gedanken-Download"
+        "level": 2,
+        "text": "Wann Gewohnheiten allein zu wenig sind"
       },
       {
         "type": "paragraph",
-        "text": "Viele liegen nicht wegen ihres Körpers wach, sondern wegen ihres Kopfes. Ein bewährtes Gegenmittel ist der abendliche \"Gedanken-Download\": Schreib fünf Minuten lang alles auf, was morgen ansteht oder dich heute beschäftigt hat. Was auf dem Papier steht, muss das Gehirn nachts nicht mehr festhalten. Ergänze eine Sache, für die du heute dankbar bist — das lenkt den Fokus vor dem Einschlafen bewusst auf Positives."
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Schritt 5: Kühl, dunkel, ruhig"
+        "text": "Wenn Ein- oder Durchschlafprobleme häufig vorkommen, anhalten oder dir tagsüber deutlich zu schaffen machen, sprich sie in der Hausarztpraxis an. Sag auch, ob du tagsüber ungewollt einschläfst, laut schnarchst oder jemand Atemaussetzer beobachtet hat. Ein einfaches Schlaftagebuch kann die Abklärung erleichtern. Notiere ungefähr, wann du schlafen gehst und aufstehst und wie erholt du am nächsten Tag bist. Wenn du morgens nur grob weißt, wie lange du wach warst, genügt eine Schätzung."
       },
       {
         "type": "paragraph",
-        "text": "Die ideale Schlafzimmertemperatur liegt für die meisten Menschen zwischen 16 und 19 Grad. Der Körper muss seine Kerntemperatur zum Einschlafen leicht absenken — ein zu warmes Zimmer arbeitet dagegen. Verdunkle so gut wie möglich und verbanne Lichtquellen wie Standby-LEDs. Eine warme Dusche vor dem Zubettgehen kann paradoxerweise helfen: Die anschließende Abkühlung signalisiert dem Körper Schlafenszeit."
+        "text": "Bei anhaltender Insomnie, also einer Schlafstörung mit wiederkehrenden Schlafproblemen und Beeinträchtigungen am Tag, empfiehlt die deutsche Leitlinie die kognitive Verhaltenstherapie für Insomnie als erste Behandlung. Sie kombiniert unter anderem Verhaltensänderungen mit dem Umgang mit belastenden Gedanken rund um den Schlaf. Einzelne allgemeine Schlaftipps ersetzen diese Behandlung nicht. Wenn du dich mit einer Abendroutine zusätzlich unter Druck setzt, verkleinere sie auf einen oder zwei einfache Schritte."
       },
       {
-        "type": "heading",
-        "level": 3,
-        "text": "Schritt 6: Ein festes Abschalt-Ritual"
-      },
-      {
-        "type": "paragraph",
-        "text": "Das Gehirn liebt Signale. Eine immer gleiche Abfolge — Tee kochen, Zähne putzen, zehn Seiten lesen, Atemübung — wird nach wenigen Wochen selbst zum Einschlaf-Auslöser. Besonders wirksam ist eine langsame Atemtechnik wie der verlängerte Ausatem: vier Sekunden einatmen, sechs bis acht Sekunden ausatmen, fünf Minuten lang. Das aktiviert den Parasympathikus, den Erholungsnerv des Körpers."
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Schritt 7: Das Bett bleibt dem Schlaf vorbehalten"
-      },
-      {
-        "type": "paragraph",
-        "text": "Arbeiten, Streamen und Grübeln im Bett verwässern die wichtigste Assoziation, die dein Gehirn kennt: Bett bedeutet Schlaf. Wenn du länger als etwa 20 Minuten wach liegst, steh kurz auf, lies bei gedimmtem Licht und kehre erst müde zurück. So bleibt das Bett ein Ort des Schlafens — nicht des Wachliegens."
-      },
-      {
-        "type": "paragraph",
-        "text": "Unser Fazit: Du musst nicht alle sieben Schritte perfekt umsetzen. Wähle die zwei aus, die dir am leichtesten fallen, und halte sie zwei Wochen durch. Konsistenz schlägt Perfektion — gerade beim Schlaf."
-      },
-      {
-        "type": "cta",
-        "label": "Stress-Check machen",
-        "href": "/gesundheits-checks/#check-tool",
-        "note": "Oft steckt hinter schlechtem Schlaf ein hohes Stresslevel. Ordne deins in 2 Minuten ein."
+        "type": "links",
+        "label": "Passend weiterlesen",
+        "items": [
+          {
+            "title": "Schlaf-Reset",
+            "href": "/der-schlaf-reset/",
+            "note": "Mehr zu Schlafdauer, Alkohol, Bewegung und Schlaftherapie."
+          },
+          {
+            "title": "Digital Detox im Alltag",
+            "href": "/der-digitale-detox/",
+            "note": "Wie du weniger abgelenkt bist und erreichbar bleiben kannst."
+          }
+        ]
       }
-    ]
+    ],
+    "faq": [
+      {
+        "question": "Muss ich jeden Tag exakt zur selben Zeit ins Bett gehen?",
+        "answer": "Regelmäßige Zeiten können helfen. Geh möglichst ins Bett, wenn du schläfrig bist, und orientiere dich vor allem an einer Aufstehzeit, die zu deinen Tagen passt."
+      },
+      {
+        "question": "Bringt ein Blaulichtfilter genug?",
+        "answer": "Ein Filter verändert die Lichtfarbe. Auch Helligkeit, Dauer und der Inhalt bleiben relevant. Wenn du Abende vergleichen willst, dimme das Gerät oder lass es früher liegen und beobachte, was für dich besser funktioniert."
+      },
+      {
+        "question": "Was tun, wenn ich nachts auf die Uhr starre?",
+        "answer": "Dreh den Wecker so, dass du ihn nicht ständig siehst. Wenn du lange wach im Bett liegst, probier bei gedämpftem Licht vorübergehend etwas Ruhiges und leg dich wieder hin, sobald du schläfrig wirst."
+      },
+      {
+        "question": "Woran erkenne ich, ob meine neue Routine hilft?",
+        "answer": "Vergleiche über mehrere Tage, ob du gefühlt leichter einschläfst, nachts weniger mit dem Wachliegen kämpfst oder dich morgens erholter fühlst. Die genaue Minutenangabe ist für diesen Versuch zweitrangig."
+      }
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "eisbaden-wirkung-risiken-anleitung",

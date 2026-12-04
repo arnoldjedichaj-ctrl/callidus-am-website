@@ -342,16 +342,46 @@
   ],
   "abendroutine-besser-schlafen": [
     {
-      "sourceId": "sleep-hygiene-irish-2015",
-      "claimNote": "Evidenz zu Schlafhygiene-Bausteinen: Koffein, Regelmäßigkeit, Umgebung."
+      "sourceId": "dgsm-insomnie-s3-2025",
+      "title": "S3-Leitlinie Insomnie bei Erwachsenen – Update 2025",
+      "url": "https://register.awmf.org/assets/guidelines/063-003l_S3_Insomnie-bei-Erwachsenen_2025-04.pdf",
+      "type": "Leitlinie",
+      "claimNote": "Belegt die Abklärung mit Schlaftagebuch und kognitive Verhaltenstherapie für Insomnie als erste Behandlungsoption bei anhaltender Insomnie."
+    },
+    {
+      "sourceId": "iqwig-schlafgewohnheiten",
+      "title": "Was tun bei Schlafproblemen?",
+      "url": "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html",
+      "type": "Fachinformation",
+      "claimNote": "Ordnet veränderbare Gewohnheiten ein und erklärt das Aufstehen bei längerem Wachliegen und die Rückkehr ins Bett bei Schläfrigkeit."
+    },
+    {
+      "sourceId": "gardiner-caffeine-sleep-2023",
+      "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt den Zusammenhang von Koffein mit kürzerem Schlaf und späterem Einschlafen. Die Modellrechnung für etwa 107 mg Koffein ergab knapp neun Stunden Abstand zur Schlafenszeit."
     },
     {
       "sourceId": "evening-light-chang-2015",
-      "claimNote": "Grundlage für Aussagen zu Bildschirmlicht, Melatonin-Verzögerung und morgendlicher Wachheit."
+      "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+      "type": "Primärstudie",
+      "claimNote": "Die Laborstudie beobachtete unter Licht eines abends genutzten E-Readers weniger Melatonin und späteres Einschlafen als beim gedruckten Buch."
     },
     {
-      "sourceId": "cdc-sleep",
-      "claimNote": "Allgemeine Empfehlungen zu Schlafdauer und Schlafumgebung."
+      "sourceId": "nhlbi-healthy-sleep-habits",
+      "title": "Sleep Deprivation and Deficiency – Healthy Sleep Habits",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "type": "Behörde",
+      "claimNote": "Stützt regelmäßige Zeiten, weniger helles Kunstlicht vor dem Schlafen und eine möglichst dunkle, ruhige und kühle Umgebung."
+    },
+    {
+      "sourceId": "gesund-bund-schlafapnoe",
+      "title": "Obstruktive Schlafapnoe (OSA)",
+      "url": "https://gesund.bund.de/obstruktive-schlafapnoe-osa",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass beobachtete Atemaussetzer und ausgeprägte Tagesschläfrigkeit Anlass zur ärztlichen Abklärung sein können."
     }
   ],
   "eisbaden-wirkung-risiken-anleitung": [
