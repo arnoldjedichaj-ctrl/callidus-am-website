@@ -12,6 +12,78 @@
     "summary": "Originalarbeit zur Perceived Stress Scale als Fragebogen für subjektiv erlebten Stress."
   },
   {
+    "id": "who-dementia-risk-guidelines-2",
+    "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition",
+    "url": "https://www.who.int/publications/i/item/9789240123557",
+    "type": "Leitlinie",
+    "topics": [
+      "Gehirngesundheit",
+      "Demenz",
+      "Prävention"
+    ],
+    "summary": "Ordnet Kombinationen aus gesunden Gewohnheiten, der Behandlung relevanter Gesundheitsprobleme und der Verringerung von Umweltrisiken über das Erwachsenenleben ein."
+  },
+  {
+    "id": "lancet-dementia-commission-2024",
+    "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission",
+    "url": "https://doi.org/10.1016/S0140-6736(24)01296-0",
+    "type": "Review",
+    "topics": [
+      "Demenz",
+      "Risikofaktoren",
+      "Bevölkerungsgesundheit"
+    ],
+    "summary": "Beschreibt 14 potenziell veränderbare Risikofaktoren und die modellierte Größenordnung auf Bevölkerungsebene. Die Schätzung ist keine individuelle Prognose."
+  },
+  {
+    "id": "who-dementia-factsheet",
+    "title": "Dementia – WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/dementia",
+    "type": "Behörde",
+    "topics": [
+      "Demenz",
+      "Kognition",
+      "Gesundheitsversorgung"
+    ],
+    "summary": "Belegt Beispiele für alltagsrelevante Veränderungen und ordnet soziale und körperliche Aktivität, Stoffwechselgesundheit und Luftverschmutzung ein."
+  },
+  {
+    "id": "baker-us-pointer-2025",
+    "title": "Structured vs Self-Guided Multidomain Lifestyle Interventions for Global Cognitive Function: The US POINTER Randomized Clinical Trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40720610/",
+    "type": "Primärstudie",
+    "topics": [
+      "Demenzrisiko",
+      "Kognition",
+      "Lebensstil"
+    ],
+    "summary": "Belegt den kleinen mittleren Vorteil des stärker begleiteten Programms in kognitiven Tests nach einer zweijährigen Studienphase. Demenzerkrankungen waren nicht der primäre Endpunkt."
+  },
+  {
+    "id": "noetel-exercise-depression-2024",
+    "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/",
+    "type": "Review",
+    "topics": [
+      "Depression",
+      "Bewegung",
+      "Therapie"
+    ],
+    "summary": "Belegt die beobachtete Linderung depressiver Beschwerden durch mehrere Bewegungsformen und die geringe bis sehr geringe Sicherheit vieler Vergleiche."
+  },
+  {
+    "id": "iqwig-depression",
+    "title": "Depression",
+    "url": "https://www.gesundheitsinformation.de/depression.html",
+    "type": "Fachinformation",
+    "topics": [
+      "Depression",
+      "Beschwerden",
+      "Gesundheitsversorgung"
+    ],
+    "summary": "Ordnet anhaltende Niedergeschlagenheit, Interessenverlust und fehlenden Antrieb als Beschwerden ein, die eine fachliche Abklärung verdienen."
+  },
+  {
     "id": "dgsm-insomnie-s3-2025",
     "title": "S3-Leitlinie Insomnie bei Erwachsenen – Update 2025",
     "url": "https://register.awmf.org/assets/guidelines/063-003l_S3_Insomnie-bei-Erwachsenen_2025-04.pdf",

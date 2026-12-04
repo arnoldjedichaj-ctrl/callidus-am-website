@@ -317,8 +317,8 @@ export const articleTranslations = {
       description: 'Learn how to challenge limiting beliefs, steer negative thoughts, and regain more control over your inner dialogue.',
     },
     'das-protokoll-zur-neuro-resilienz': {
-      title: 'Preventing Dementia & Depression: The Neuro-Resilience Protocol | callidus A&M',
-      description: 'Losing control of the mind is one of today\'s greatest fears. Science increasingly shows how lifestyle can help protect cognitive and emotional resilience.',
+      title: 'Brain Health in Daily Life: Dementia Risk and Mood',
+      description: 'Learn what influences dementia risk, how movement can support treatment for depression, and when to seek help.',
     },
     'der-digitale-detox': {
       title: 'How a Conscious Digital Break Gives Your Brain New Strength',
