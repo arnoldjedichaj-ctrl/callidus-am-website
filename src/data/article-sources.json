@@ -37,12 +37,46 @@
   ],
   "darmgesundheit-mit-akazienfaser": [
     {
-      "sourceId": "fiber-gut-review",
-      "claimNote": "Ballaststoffe können Zusammensetzung und Stoffwechselaktivität der Darmmikrobiota beeinflussen."
+      "sourceId": "dge-ballaststoffe-faq",
+      "title": "Ausgewählte Fragen und Antworten zu Ballaststoffen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-ballaststoffen/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt den Richtwert von mindestens 30 g, die Beispielportionen und die Vorteile einer schrittweisen Steigerung bei ausreichender Flüssigkeitszufuhr."
+    },
+    {
+      "sourceId": "efsa-acacia-gum-e414-2017",
+      "title": "Re-evaluation of acacia gum (E 414) as a food additive",
+      "url": "https://doi.org/10.2903/j.efsa.2017.4741",
+      "type": "Behörde",
+      "claimNote": "Erklärt Herkunft, Verwendung und Fermentation von Gummi arabicum und dokumentiert Blähungen bei großen Mengen in Kurzzeitstudien."
+    },
+    {
+      "sourceId": "janssen-duijghuijsen-acacia-ibs-c-2024",
+      "title": "Acacia fiber or probiotic supplements to relieve gastrointestinal complaints in patients with constipation-predominant IBS",
+      "url": "https://link.springer.com/article/10.1007/s00394-024-03398-8",
+      "type": "Primärstudie",
+      "claimNote": "Beschreibt Tagesmengen, Finanzierung und den Vergleich mit Placebo. Die Stuhlfrequenz stieg, für Konsistenz und Lebensqualität zeigte sich kein klarer Vorteil."
+    },
+    {
+      "sourceId": "isapp-prebiotic-consensus-2017",
+      "title": "ISAPP consensus statement on the definition and scope of prebiotics",
+      "url": "https://digitalcommons.unl.edu/foodsciefacpub/234/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt die Definition eines Präbiotikums anhand gezielter Verwertung durch Mikroorganismen und eines nachgewiesenen gesundheitlichen Nutzens."
     },
     {
       "sourceId": "nih-probiotics",
-      "claimNote": "Probiotika wirken stamm- und anwendungsabhängig; pauschale Versprechen werden vermieden."
+      "title": "Probiotics - Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
+      "type": "Referenzwert",
+      "claimNote": "Belegt die Abgrenzung lebender probiotischer Mikroorganismen von Präbiotika und die Abhängigkeit ihrer Wirkung vom Stamm und Anwendungsgebiet."
+    },
+    {
+      "sourceId": "iqwig-reizdarm",
+      "title": "Reizdarmsyndrom",
+      "url": "https://www.gesundheitsinformation.de/reizdarmsyndrom.html",
+      "type": "Fachinformation",
+      "claimNote": "Belegt, wann Verdauungsbeschwerden mit Blut im Stuhl, Fieber oder Gewichtsverlust ärztlich abgeklärt werden sollten."
     }
   ],
   "das-protokoll-zur-neuro-resilienz": [

@@ -1359,5 +1359,63 @@
       "Nierenerkrankung"
     ],
     "summary": "Erklärt, warum die passende Eiweißzufuhr bei chronischer Nierenkrankheit von Stadium und Behandlung abhängt."
+  },
+  {
+    "id": "dge-ballaststoffe-faq",
+    "title": "Ausgewählte Fragen und Antworten zu Ballaststoffen",
+    "url": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-ballaststoffen/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Ballaststoffe",
+      "Verdauung",
+      "Lebensmittel"
+    ],
+    "summary": "Belegt den Richtwert von mindestens 30 g, die Beispielportionen und die Vorteile einer schrittweisen Steigerung bei ausreichender Flüssigkeitszufuhr."
+  },
+  {
+    "id": "efsa-acacia-gum-e414-2017",
+    "title": "Re-evaluation of acacia gum (E 414) as a food additive",
+    "url": "https://doi.org/10.2903/j.efsa.2017.4741",
+    "type": "Behörde",
+    "topics": [
+      "Akazienfaser",
+      "Lebensmittelzusatzstoff",
+      "Verträglichkeit"
+    ],
+    "summary": "Erklärt Herkunft, Verwendung und Fermentation von Gummi arabicum und dokumentiert Blähungen bei großen Mengen in Kurzzeitstudien."
+  },
+  {
+    "id": "janssen-duijghuijsen-acacia-ibs-c-2024",
+    "title": "Acacia fiber or probiotic supplements to relieve gastrointestinal complaints in patients with constipation-predominant IBS",
+    "url": "https://link.springer.com/article/10.1007/s00394-024-03398-8",
+    "type": "Primärstudie",
+    "topics": [
+      "Akazienfaser",
+      "Reizdarm",
+      "Verstopfung"
+    ],
+    "summary": "Beschreibt Tagesmengen, Finanzierung und den Vergleich mit Placebo. Die Stuhlfrequenz stieg, für Konsistenz und Lebensqualität zeigte sich kein klarer Vorteil."
+  },
+  {
+    "id": "isapp-prebiotic-consensus-2017",
+    "title": "ISAPP consensus statement on the definition and scope of prebiotics",
+    "url": "https://digitalcommons.unl.edu/foodsciefacpub/234/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Präbiotika",
+      "Mikrobiom"
+    ],
+    "summary": "Belegt die Definition eines Präbiotikums anhand gezielter Verwertung durch Mikroorganismen und eines nachgewiesenen gesundheitlichen Nutzens."
+  },
+  {
+    "id": "iqwig-reizdarm",
+    "title": "Reizdarmsyndrom",
+    "url": "https://www.gesundheitsinformation.de/reizdarmsyndrom.html",
+    "type": "Fachinformation",
+    "topics": [
+      "Reizdarm",
+      "Verdauung"
+    ],
+    "summary": "Belegt, wann Verdauungsbeschwerden mit Blut im Stuhl, Fieber oder Gewichtsverlust ärztlich abgeklärt werden sollten."
   }
 ]

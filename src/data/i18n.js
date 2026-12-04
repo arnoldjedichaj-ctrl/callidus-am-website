@@ -309,8 +309,8 @@ export const articleTranslations = {
       description: 'A clear look at blockchain in healthcare, patient data security, digital health records, smart contracts, and safer ways to share medical information.',
     },
     'darmgesundheit-mit-akazienfaser': {
-      title: 'Gut Health: Acacia Fiber & Probiotics for Balance | callidus A&M',
-      description: 'A healthy gut is key to wellbeing. Learn how soluble fibers such as acacia fiber can support your microbiome as targeted prebiotics.',
+      title: 'Acacia Fiber for Gut Health: What the Research Shows',
+      description: 'What acacia fiber is, how it differs from probiotics, and what studies found about bowel habits and tolerability.',
     },
     'das-diktat-ihrer-gedanken': {
       title: 'Your Mindset Shapes Success and Failure',
