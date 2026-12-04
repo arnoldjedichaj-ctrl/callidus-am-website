@@ -289,8 +289,8 @@ export const categoryTranslations = {
 export const articleTranslations = {
   en: {
     '10-minuten-morgen-workout': {
-      title: '10-Minute Morning Workout for More Energy | callidus A&M',
-      description: 'Short on time? Start your day with an effective 10-minute workout for more energy, better focus, and a fitter body, with no equipment required.',
+      title: 'A 10-Minute Morning Workout at Home',
+      description: 'Follow a short beginner routine with a wall, a chair and no exercise equipment.',
     },
     '3-atemtechniken-fur-mehr-energie': {
       title: '3 Simple Breathing Techniques for Energy & Stress Relief | callidus A&M',

@@ -3,137 +3,174 @@
     "slug": "10-minuten-morgen-workout",
     "path": "/10-minuten-morgen-workout/",
     "publishedAt": "2025-10",
-    "title": "10-Minuten Morgen-Workout für mehr Energie | callidus A&M",
-    "description": "Keine Zeit für Sport? Starte deinen Tag mit diesem effektiven 10-Minuten-Workout. Mehr Energie, besserer Fokus und ein fitter Körper – ganz ohne Geräte.",
+    "title": "10-Minuten-Morgen-Workout für zu Hause",
+    "description": "Ein kurzes Training ohne Sportgeräte mit Stuhl, Wand und Übungen im Stehen. Mit Zeitplan, leichteren Varianten und Ideen für die Woche.",
     "h1": [],
     "h2": [
-      "Der 10-Minuten-Start: Das effektivste Morgen-Workout für mehr Energie am Tag"
+      "Stell dir die Runde so hin, dass du einfach anfangen kannst",
+      "Die Übungen im Detail",
+      "Woran du erkennst, wie anstrengend es sein darf",
+      "Mach daraus einen Termin, der in deine Woche passt",
+      "Wann du pausieren solltest"
     ],
     "image": "/assets/original/007-wp-content-uploads-go-x-u-e317139a-f0ba-4421-9b13-212efcb458f4-l0-t0-w2000-h2000-image-1366x1366.png",
     "originalUrl": "https://www.callidus-am.de/10-minuten-morgen-workout/",
-    "media": [
-      {
-        "type": "audio",
-        "title": "Diesen Artikel jetzt als Podcast anhören 05:08 Minuten):",
-        "src": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2025-8-19/407776994-44100-2-8e5dde2d33ae.m4a"
-      },
-      {
-        "type": "audio",
-        "title": "Diesen Artikel jetzt vorlesen lassen (3:35 Minuten):",
-        "src": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2025-8-19/407777235-44100-2-60c5d0ea8ed29.m4a"
-      }
-    ],
-    "readingTime": 3,
+    "media": [],
+    "readingTime": 6,
     "blocks": [
+      {
+        "type": "answer",
+        "text": "In zehn Minuten kannst du zu Hause etwas für deine Bewegung und Kraft tun. Für diese Runde brauchst du nur eine Wand, einen festen Stuhl und ein wenig Platz. Trainiere zu der Zeit, die zu dir passt, denn ein allgemeiner Vorteil des Morgens gegenüber anderen Tageszeiten ist bisher nicht eindeutig belegt."
+      },
       {
         "type": "heading",
         "level": 2,
-        "text": "Der 10-Minuten-Start: Das effektivste Morgen-Workout für mehr Energie am Tag"
+        "text": "Stell dir die Runde so hin, dass du einfach anfangen kannst"
       },
       {
         "type": "paragraph",
-        "text": "Der Wecker klingelt und der erste Gedanke ist oft: \"Nur noch fünf Minuten...\" Der Morgenkampf zwischen dem warmen Bett und den Pflichten des Tages ist vielen von uns bestens bekannt. Die Vorstellung, jetzt auch noch Sport zu machen, wirkt für die meisten Menschen absurd. Doch was, wenn wir dir sagen, dass du mit nur 10 Minuten den Grundstein für einen energiegeladenen und produktiven Tag legen kannst?"
+        "text": "Räume eine kleine Fläche frei, auf der du zwei Schritte zur Seite machen kannst. Für das Aufstehen brauchst du einen stabilen Stuhl ohne Rollen, der auf dem Boden nicht wegrutscht. Stell ihn bei Bedarf mit der Lehne an die Wand. Für den Wandliegestütz solltest du auf einer Fläche stehen, auf der deine Füße Halt finden. Ein Wecker oder der Timer am Handy genügt. Stell die Uhr so ein, dass du dich während der Übung nicht danach umdrehen musst."
+      },
+      {
+        "type": "paragraph",
+        "text": "Die zehn Minuten teilen sich in zwei Minuten Ankommen, zwei Durchgänge zu je drei Minuten und zwei Minuten Ausklang auf. Jeder Durchgang hat vier Abschnitte von je 45 Sekunden. Bewege dich bis zu 25 Sekunden und nimm den Rest zum Umstellen oder Ausruhen. Wenn du dich nach fünf ruhigen Wiederholungen schon ausreichend gefordert fühlst, warte bis zum nächsten Abschnitt. Du kannst im ersten Durchgang beobachten, wie es dir geht, und im zweiten Durchgang das Tempo oder die Wiederholungen anpassen."
+      },
+      {
+        "type": "table",
+        "caption": "So laufen die zehn Minuten ab",
+        "head": [
+          "Zeit",
+          "Was du machst",
+          "Leichtere Variante"
+        ],
+        "rows": [
+          [
+            "0:00–2:00",
+            "Locker durch den Raum gehen oder auf der Stelle gehen",
+            "Im Sitzen abwechselnd die Füße heben"
+          ],
+          [
+            "2:00–5:00",
+            "Aufstehen, Wandliegestütz, Fersenheben und Gehen auf der Stelle",
+            "Weniger Wiederholungen und längere Pausen"
+          ],
+          [
+            "5:00–8:00",
+            "Dieselben vier Bewegungen noch einmal",
+            "Wechsel zwischen einer sehr kurzen Übung und einer Pause"
+          ],
+          [
+            "8:00–10:00",
+            "Wieder langsamer gehen, bis deine Atmung ruhiger wird",
+            "Setz dich hin, sobald du dich damit wohler fühlst"
+          ]
+        ]
       },
       {
         "type": "heading",
-        "level": 3,
-        "text": "Warum ein Morgen-Workout wahre Wunder wirkt"
+        "level": 2,
+        "text": "Die Übungen im Detail"
       },
       {
         "type": "paragraph",
-        "text": "Ein kurzes, intensives Training direkt nach dem Aufstehen hat enorme Vorteile, die weit über das reine Verbrennen von Kalorien hinausgehen:"
+        "text": "Aufstehen und hinsetzen. Setz dich vorne auf den Stuhl, mit beiden Füßen flach etwa hüftbreit auf dem Boden. Neige den Oberkörper leicht nach vorn und steh langsam auf. Setz dich mit Kontrolle wieder hin. Wenn das schwerfällt, darfst du dich an den Armlehnen abstützen. Wähle eine Höhe, bei der du dich sicher hinsetzen kannst. Wenn sich das sichere Aufstehen heute kaum wiederholen lässt, mache einzelne Wiederholungen und nutze die übrige Zeit als Pause."
       },
       {
-        "type": "list",
+        "type": "paragraph",
+        "text": "Wandliegestütz. Stell dich der Wand gegenüber und leg die Hände etwa auf Schulterhöhe an. Beug die Ellenbogen, bis sich der Oberkörper der Wand nähert. Drück dich dann wieder weg, ohne Schwung zu holen. Je näher die Füße zur Wand stehen, desto leichter fällt die Bewegung meist. Kleinere Bewegungen sind für den Einstieg ebenfalls in Ordnung."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fersenheben. Stell dich an eine feste Arbeitsplatte oder eine andere stabile Abstützung. Heb beide Fersen an und senk sie langsam wieder ab. Der Vorfuß bleibt dabei am Boden. Wenn du wackelst, halte dich mit beiden Händen fest und heb die Fersen nur so weit, wie du sicher absetzen kannst."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gehen auf der Stelle. Heb abwechselnd die Füße an, als würdest du locker losgehen. Lass die Arme bequem mitschwingen, wenn dir das beim Gehen hilft. Du kannst auf geringerer Höhe bleiben und einen Stuhl als Halt nutzen. Wenn du wenig Platz hast, brauchst du für diesen Teil weder hochgezogene Knie noch einen Seitwärtsschritt. Hüpfbewegungen sind für den Plan überflüssig."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Woran du erkennst, wie anstrengend es sein darf"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die kurzen Kraftabschnitte dürfen spürbar sein. Wähle eine Variante, bei der du bis zum Schluss ruhig und kontrolliert arbeiten kannst. In seiner 2026 aktualisierten Auswertung kommt das American College of Sports Medicine zu dem Ergebnis, dass Übungen mit dem eigenen Körpergewicht und Training zu Hause Kraft und körperliche Funktion verbessern können. Regelmäßige Anstrengung über mehrere Wochen zählt. Ein einzelner Ablauf aus vier Übungen deckt zunächst nur einen Teil der großen Muskelgruppen ab. Wenn du ihn zur Kräftigung weiterführen möchtest, ergänze im Laufe der Woche auch ziehende Bewegungen, etwa Rudern mit einem Band oder einer Hantel."
+      },
+      {
+        "type": "paragraph",
+        "text": "Beim Gehen kannst du den Sprechtest nutzen. Bei mittlerer Anstrengung kannst du dich unterhalten, würdest beim Singen aber schnell nach Luft holen. Wenn du kaum noch einen Satz herausbekommst, verlangsame für diese Runde das Tempo. Die Bewegungsminuten bei mittlerer Anstrengung kannst du zu den 150 bis 300 Minuten pro Woche dazurechnen, die die WHO Erwachsenen empfiehlt. Die meisten Minuten dieses Programms bestehen aus kurzem Gehen, Kraftübungen und Pausen. Geh beispielsweise an anderen Tagen etwas länger flott spazieren, wenn du mehr Ausdauerbewegung sammeln möchtest."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Mach daraus einen Termin, der in deine Woche passt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wähle für den Anfang zwei Morgen mit etwas Abstand, beispielsweise Dienstag und Freitag. Lass den Platz und den Stuhl schon am Vorabend bereitstehen. So kannst du anfangen, sobald du Zeit hast. Falls es morgens eng wird, kannst du die Runde genauso gut mittags oder vor dem Abendessen machen. Eine systematische Übersicht zu Bewegung zu verschiedenen Tageszeiten fand für gesundheitliche Ergebnisse keinen konsistenten Vorsprung einer Uhrzeit. Die Studien waren unterschiedlich aufgebaut und die Aussagekraft für viele gemessene Ergebnisse war gering."
+      },
+      {
+        "type": "paragraph",
+        "text": "Schreib nach der Runde auf, welche Übungen gut gingen und wo du pausieren wolltest. Wenn du mehrere Runden mit einer Variante gut bewältigt hast, verändere zunächst nur eine Sache. Bei den Wandliegestützen könntest du etwas weiter von der Wand wegstehen. Beim Aufstehen könntest du bei gleicher Stuhlhöhe eine Wiederholung hinzufügen. Wenn du eine Weile wenig aktiv warst, darfst du den gleichen Ablauf auch mehrere Wochen beibehalten. Die Übungen sollen zu deinem Können und deiner Erholung passen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn du an einem Morgen nur halb so viel Zeit hast, lass den zweiten Durchgang weg und geh am Schluss noch kurz locker. Magst du beim nächsten Termin wieder mehr machen, kannst du auf den vollständigen Ablauf zurückkommen. Bleibt die Uhr mittendrin stehen oder ruft jemand an, setz bei der nächsten Übung wieder ein. Dein Protokoll kann schlicht bleiben. Halt etwa fest, dass du den Wandliegestütz von näher an der Wand gemacht hast oder dass du beim Aufstehen ohne Hilfe ausgekommen bist. So findest du später leicht in deine Variante zurück."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn mehrere Menschen morgens denselben Raum benutzen, lässt sich die Reihenfolge auch ohne festen Platz umsetzen. Geh zum Aufwärmen durch den Flur und wechsle dann für den Wandliegestütz an eine freie Wand. Wenn der Stuhl gerade gebraucht wird, kannst du diesen Abschnitt erst im zweiten Durchgang machen. Das Beispiel soll dir dabei helfen, in kurzer Zeit ein paar Bewegungen unterzubringen. Entscheide nach deiner Situation, welche du an diesem Tag sicher ausführen kannst."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Wann du pausieren solltest"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn du bei einer Übung Schmerzen hast, brich sie ab und passe den Ablauf an, bevor du es wieder versuchst. Bei Schwindel oder ungewöhnlicher Atemnot beende die Runde und lass neue oder wiederkehrende Beschwerden abklären. Bei starken Brustschmerzen oder schwerer Atemnot ruf in Deutschland 112. Wenn du nach einer Verletzung oder Operation wieder anfangen willst oder eine Erkrankung deine Belastbarkeit deutlich einschränkt, besprich vorher, welche Bewegungen und Belastungen zu dir passen."
+      },
+      {
+        "type": "links",
+        "label": "Passend weiterlesen",
         "items": [
-          "Es kurbelt den Stoffwechsel an: Du bringst deinen Kreislauf auf Touren und aktivierst deinen Metabolismus für den Rest des Tages.",
-          "Es setzt Glückshormone frei: Bewegung schüttet Endorphine aus. Das Ergebnis ist eine bessere Stimmung und ein positiver Start in den Tag.",
-          "Es fördert die Konzentration: Die erhöhte Blutzufuhr zum Gehirn sorgt für mentale Klarheit und einen besseren Fokus bei der Arbeit.",
-          "Es schafft ein Erfolgserlebnis: Du hast bereits vor dem ersten Kaffee etwas Wichtiges für dich und deine Gesundheit getan. Dieses Gefühl trägt dich durch den ganzen Tag."
+          {
+            "title": "Gehen als Training",
+            "href": "/gehen-als-training/",
+            "note": "So kannst du über die Woche mehr Ausdauerbewegung sammeln."
+          },
+          {
+            "title": "Krafttraining ab 40",
+            "href": "/krafttraining-ab-40/",
+            "note": "Weitere Übungen für die großen Muskelgruppen mit leichteren Varianten."
+          }
         ]
-      },
-      {
-        "type": "paragraph",
-        "text": "Dieses Programm ist so konzipiert, dass du es überall durchführen kannst – du brauchst nur dich selbst und eine Stoppuhr. Führe jede Übung sauber und kontrolliert aus."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Minute 1: Aufwärmen",
-          "Hampelmänner"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "   ° Beginne mit lockeren Hampelmännern, um deinen Puls  zu erhöhen und die Gelenke aufzuwärmen. Springe     eine Minute lang in einem gleichmäßigen Tempo."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Minute 2 & 3: Kniebeugen (Squats)"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "   ° Stell dich hüftbreit hin. Senke dein Gesäß ab, als würdest du dich auf einen Stuhl setzen. Halte den Rücken gerade und die Knie hinter den Zehenspitzen. Führe die Bewegung 2 Minuten lang langsam und kontrolliert aus."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Minute 4 & 5: Liegestütze (Push-ups)"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "   ° Die klassische Übung für den Oberkörper. Anfänger-Tipp: Wenn normale Liegestütze zu schwer sind, mach sie auf den Knien oder sogar stehend gegen eine Wand. Wichtig ist die Körperspannung. 2 Minuten lang, mit kleinen Pausen."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Minute 6 & 7: Unterarmstütz (Plank)"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "   ° Stütz dich auf deine Unterarme und Zehenspitzen. Halte deinen Körper in einer geraden Linie von Kopf bis Fuß. Spann den Bauch fest an. Versuche, die Position zu halten, mach bei Bedarf kurze Pausen."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Minute 8 & 9: Ausfallschritte (Lunges)"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "   ° Mach einen großen Schritt nach vorne und beuge beide Knie zu einem 90-Grad-Winkel. Drück dich wieder hoch und wechsle das Bein. Das trainiert Beine und Po und verbessert die Balance."
-      },
-      {
-        "type": "list",
-        "items": [
-          "Minute 10: Cool-Down",
-          "Dehnen"
-        ]
-      },
-      {
-        "type": "paragraph",
-        "text": "   ° Nutze die letzte Minute, um die beanspruchten Muskeln sanft zu dehnen. Dehne die Oberschenkel, die Brust und den Rücken. Atme dabei tief und ruhig."
-      },
-      {
-        "type": "paragraph",
-        "text": "Fazit: Zehn Minuten sind mehr als null Minuten. Integriere dieses kurze Workout für nur eine Woche in deine Morgenroutine. Du wirst überrascht sein, wie sich dein Energielevel und deine allgemeine Stimmung verändern. Es ist die beste Investition in einen erfolgreichen Tag."
-      },
-      {
-        "type": "cta",
-        "label": "Gesundheits-Kompass starten",
-        "href": "/gesundheits-kompass/#kompass-tool",
-        "note": "Wo stehst du bei Bewegung, Energie und Regeneration? In 2 Minuten einordnen."
       }
     ],
     "extraction": {
       "segmentCount": 23,
       "blockCount": 19,
       "source": "source/content-html/10-minuten-morgen-workout.html"
-    }
+    },
+    "faq": [
+      {
+        "question": "Reichen zehn Minuten am Morgen?",
+        "answer": "Zehn Minuten sind ein Anfang. Je nach Intensität tragen Teile davon zum Wochenziel für Ausdauer bei. Für umfassendes Krafttraining brauchst du über die Woche Übungen für alle großen Muskelgruppen."
+      },
+      {
+        "question": "Geht das Workout ohne Sprünge und ohne Bodenübungen?",
+        "answer": "Ja. Alle Übungen gehen im Stehen oder am Stuhl. Du kannst jederzeit eine Pause einlegen oder langsamer gehen, ohne den Ablauf neu zu planen."
+      },
+      {
+        "question": "Muss ich das Workout täglich machen?",
+        "answer": "Nein. Wähle für die Kräftigung zunächst zwei Tage, die du regelmäßig einhalten kannst. Dazwischen kannst du beispielsweise spazieren gehen, wenn dir danach ist."
+      },
+      {
+        "question": "Muss ich morgens vor dem Frühstück trainieren?",
+        "answer": "Nein. Lege die zehn Minuten so, dass du dich beim Bewegen wohl und sicher fühlst. Wenn du zu Unterzuckerungen neigst, orientiere dich an deinem individuellen Plan für Essen und Bewegung."
+      }
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "3-atemtechniken-fur-mehr-energie",

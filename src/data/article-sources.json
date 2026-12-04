@@ -543,5 +543,56 @@
       "sourceId": "food4me-celis-morales-2017",
       "claimNote": "Einordnung von Gen-Diäten."
     }
+  ],
+  "10-minuten-morgen-workout": [
+    {
+      "sourceId": "nhs-home-strength-exercises",
+      "title": "Strength exercises – NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+      "type": "Behörde",
+      "claimNote": "Belegt die Bewegungsanleitungen zum Aufstehen vom Stuhl, Fersenheben und Wandliegestütz sowie den Hinweis auf einen stabilen Stuhl ohne Rollen."
+    },
+    {
+      "sourceId": "acsm-resistance-training-update-2026",
+      "title": "ACSM Unveils Landmark 2026 Resistance Training Guidelines",
+      "url": "https://acsm.org/resistance-training-guidelines-update-2026/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Fasst den Nutzen von Training mit Körpergewicht und die Empfehlung zur regelmäßigen Kräftigung der großen Muskelgruppen zusammen."
+    },
+    {
+      "sourceId": "janssen-physical-activity-time-health-2022",
+      "title": "Timing of physical activity within the 24-hour day and its influence on health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9116725/",
+      "type": "Review",
+      "claimNote": "Findet bei uneinheitlicher und meist schwacher Evidenz keinen konsistenten gesundheitlichen Vorteil für eine bestimmte Tageszeit."
+    },
+    {
+      "sourceId": "who-activity-guidelines-at-a-glance",
+      "title": "WHO guidelines on physical activity and sedentary behaviour: at a glance",
+      "url": "https://www.who.int/europe/publications/i/item/9789240014886",
+      "type": "Leitlinie",
+      "claimNote": "Belegt den Wochenumfang von 150 bis 300 Minuten moderater Ausdauerbewegung und die Ergänzung durch Muskelkräftigung."
+    },
+    {
+      "sourceId": "nhs-adult-activity-intensity",
+      "title": "Physical activity guidelines for adults aged 19 to 64 – NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+      "type": "Behörde",
+      "claimNote": "Belegt den Sprechtest zur Einschätzung mittlerer Anstrengung und erklärt die Bedeutung von Übungen für die großen Muskelgruppen."
+    },
+    {
+      "sourceId": "nhs-strength-flex-safety",
+      "title": "Strength and Flex exercise plan: How-to videos – NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/",
+      "type": "Behörde",
+      "claimNote": "Ordnet allgemeine Übungen ein und empfiehlt, bei Schmerzen oder Unwohlsein abzubrechen und bei gesundheitlichen Einschränkungen vorher Rat einzuholen."
+    },
+    {
+      "sourceId": "gesund-bund-notruf-notaufnahme",
+      "title": "Notruf und Notaufnahme",
+      "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass starke Brustschmerzen und schwere Atemnot Gründe für den Notruf 112 sind."
+    }
   ]
 }
