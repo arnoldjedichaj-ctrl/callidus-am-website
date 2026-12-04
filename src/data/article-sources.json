@@ -175,12 +175,60 @@
   ],
   "gesundheit-im-familien-alltag": [
     {
-      "sourceId": "cdc-sleep",
-      "claimNote": "Schlaf und Regeneration als Basis alltagstauglicher Gesundheit."
+      "sourceId": "dge-gut-essen-trinken-2024",
+      "title": "Gut essen und trinken – die DGE-Empfehlungen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt Empfehlungen zu Wasser, Gemüse und Obst, Vollkorn und Hülsenfrüchten für gesunde Erwachsene."
     },
     {
-      "sourceId": "bfr-max-supplements",
-      "claimNote": "Supplemente ersetzen keine ausgewogene Ernährung und sollten sicher dosiert werden."
+      "sourceId": "bioeg-familienmahlzeiten",
+      "title": "Familienmahlzeiten – kindergesundheit-info.de",
+      "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/gesundes-ernaehrungsverhalten/familienmahlzeiten/",
+      "type": "Behörde",
+      "claimNote": "Ordnet gemeinsame Mahlzeiten als Lern- und Gesprächssituation ein und gibt Hinweise für eine entspannte Atmosphäre."
+    },
+    {
+      "sourceId": "bioeg-gesundes-essverhalten",
+      "title": "Kindgerechte Förderung eines gesunden Essverhaltens",
+      "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/gesundes-ernaehrungsverhalten/gesundes-ernaehrungsverhalten/",
+      "type": "Behörde",
+      "claimNote": "Stützt altersgerechte Beteiligung, einen entspannten Umgang mit Appetit und das Anbieten von Lebensmitteln ohne Druck."
+    },
+    {
+      "sourceId": "bfr-kuehlen-privathaushalt",
+      "title": "Korrektes Kühlen von Lebensmitteln im Privathaushalt",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
+      "type": "Behörde",
+      "claimNote": "Belegt zügiges Abkühlen in flachen Behältern und den Verzehr gekühlter Essensreste innerhalb von zwei bis drei Tagen."
+    },
+    {
+      "sourceId": "who-global-physical-activity-factsheet",
+      "title": "Physical activity – WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "type": "Behörde",
+      "claimNote": "Ordnet Alltagswege, Gehen und Spielen als Bewegung ein und verweist auf altersspezifische Bewegungsempfehlungen der WHO."
+    },
+    {
+      "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
+      "claimNote": "Belegt 150 bis 300 Minuten Ausdauerbewegung und mindestens zwei Tage Kräftigung für Erwachsene sowie im Schnitt 60 Minuten Bewegung mittlerer bis hoher Intensität pro Tag für Kinder und Jugendliche von 5 bis 17 Jahren."
+    },
+    {
+      "sourceId": "cdc-sleep",
+      "title": "About Sleep",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "type": "Behörde",
+      "claimNote": "Belegt die Schlafdauer-Empfehlungen für 6- bis 12-Jährige, 13- bis 17-Jährige und Erwachsene von 18 bis 60 Jahren."
+    },
+    {
+      "sourceId": "us-surgeon-general-parents-under-pressure",
+      "title": "Parents Under Pressure – Surgeon General’s Advisory on the Mental Health & Well-Being of Parents",
+      "url": "https://www.hhs.gov/surgeongeneral/reports-and-publications/parents/index.html",
+      "type": "Behörde",
+      "claimNote": "Ordnet Zeitdruck, finanzielle Belastung und soziale Isolation bei Eltern ein und beschreibt die Rolle praktischer und sozialer Unterstützung."
     }
   ],
   "protein-wissen-fur-kraftaufbau": [

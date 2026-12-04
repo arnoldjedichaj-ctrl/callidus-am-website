@@ -373,8 +373,8 @@ export const articleTranslations = {
       description: 'Discover the surprising health benefits of walking, from joint-friendly movement and stress relief to sustainable weight management.',
     },
     'gesundheit-im-familien-alltag': {
-      title: 'Healthy Living With Family & Work: Mastering the Full-Time Job of Health | callidus A&M',
-      description: 'Exercise, cooking, children, and work can clash quickly. Learn how to set priorities and make healthy routines realistic.',
+      title: 'Healthy Routines for Family Life',
+      description: 'Practical ways to make time for meals, movement and sleep around work and care.',
     },
     'ihr-digitaler-gesundheits-butler': {
       title: 'The Digital Health Butler: How AI & Robots Can Support Us | callidus A&M',

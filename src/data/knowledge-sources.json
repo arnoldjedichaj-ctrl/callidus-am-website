@@ -85,6 +85,74 @@
     "summary": "NIH-Fachinformation zu Vitamin-D-Quellen, Status, Referenzwerten und Sicherheit."
   },
   {
+    "id": "dge-gut-essen-trinken-2024",
+    "title": "Gut essen und trinken – die DGE-Empfehlungen",
+    "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Ernährung",
+      "Familienalltag"
+    ],
+    "summary": "Belegt Empfehlungen zu Wasser, Gemüse und Obst, Vollkorn und Hülsenfrüchten für gesunde Erwachsene."
+  },
+  {
+    "id": "bioeg-familienmahlzeiten",
+    "title": "Familienmahlzeiten – kindergesundheit-info.de",
+    "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/gesundes-ernaehrungsverhalten/familienmahlzeiten/",
+    "type": "Behörde",
+    "topics": [
+      "Ernährung",
+      "Familienalltag",
+      "Kinder"
+    ],
+    "summary": "Ordnet gemeinsame Mahlzeiten als Lern- und Gesprächssituation ein und gibt Hinweise für eine entspannte Atmosphäre."
+  },
+  {
+    "id": "bioeg-gesundes-essverhalten",
+    "title": "Kindgerechte Förderung eines gesunden Essverhaltens",
+    "url": "https://www.kindergesundheit-info.de/themen/ernaehrung/alltagstipps/gesundes-ernaehrungsverhalten/gesundes-ernaehrungsverhalten/",
+    "type": "Behörde",
+    "topics": [
+      "Ernährung",
+      "Kinder"
+    ],
+    "summary": "Stützt altersgerechte Beteiligung, einen entspannten Umgang mit Appetit und das Anbieten von Lebensmitteln ohne Druck."
+  },
+  {
+    "id": "bfr-kuehlen-privathaushalt",
+    "title": "Korrektes Kühlen von Lebensmitteln im Privathaushalt",
+    "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/korrektes-kuehlen-von-lebensmitteln-im-privathaushalt/",
+    "type": "Behörde",
+    "topics": [
+      "Lebensmittelsicherheit",
+      "Kühlen"
+    ],
+    "summary": "Belegt zügiges Abkühlen in flachen Behältern und den Verzehr gekühlter Essensreste innerhalb von zwei bis drei Tagen."
+  },
+  {
+    "id": "who-global-physical-activity-factsheet",
+    "title": "Physical activity – WHO",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+    "type": "Behörde",
+    "topics": [
+      "Bewegung",
+      "Familienalltag"
+    ],
+    "summary": "Ordnet Alltagswege, Gehen und Spielen als Bewegung ein und verweist auf altersspezifische Bewegungsempfehlungen der WHO."
+  },
+  {
+    "id": "us-surgeon-general-parents-under-pressure",
+    "title": "Parents Under Pressure – Surgeon General’s Advisory on the Mental Health & Well-Being of Parents",
+    "url": "https://www.hhs.gov/surgeongeneral/reports-and-publications/parents/index.html",
+    "type": "Behörde",
+    "topics": [
+      "Familienalltag",
+      "Betreuung",
+      "Stress"
+    ],
+    "summary": "Ordnet Zeitdruck, finanzielle Belastung und soziale Isolation bei Eltern ein und beschreibt die Rolle praktischer und sozialer Unterstützung."
+  },
+  {
     "id": "nih-magnesium",
     "title": "Magnesium - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
