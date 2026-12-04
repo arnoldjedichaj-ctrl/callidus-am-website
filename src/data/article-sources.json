@@ -93,6 +93,50 @@
       "claimNote": "Behördliche Risikoeinschätzung in Deutschland."
     }
   ],
+  "das-diktat-ihrer-gedanken": [
+    {
+      "sourceId": "nhs-thought-record-cbt",
+      "title": "Thought record CBT exercise – Every Mind Matters",
+      "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/",
+      "type": "Behörde",
+      "claimNote": "Belegt die Schritte vom Aufschreiben der Situation über Hinweise für und gegen einen Gedanken bis zu einer ausgewogenen Formulierung."
+    },
+    {
+      "sourceId": "who-stress-guide",
+      "title": "Doing what matters in times of stress",
+      "url": "https://www.who.int/publications/i/item/9789240003927",
+      "type": "Behörde",
+      "claimNote": "Beschreibt das Wahrnehmen und Benennen belastender Gedanken sowie das bewusste Zurückkehren zur aktuellen Tätigkeit."
+    },
+    {
+      "sourceId": "cuijpers-cbt-depression-2023",
+      "title": "Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9840507/",
+      "type": "Review",
+      "claimNote": "Belegt den durchschnittlichen Nutzen kognitiver Verhaltenstherapie gegenüber Kontrollbedingungen in einer Meta-Analyse mit 409 Studien und zeigt Grenzen durch Studienqualität und Vergleichsgruppe."
+    },
+    {
+      "sourceId": "iqwig-depression-behandlung",
+      "title": "Wie wird eine Depression behandelt?",
+      "url": "https://www.gesundheitsinformation.de/wie-wird-eine-depression-behandelt.html",
+      "type": "Fachinformation",
+      "claimNote": "Erläutert, wie kognitive Verhaltenstherapie belastende Gedanken und Verhaltensweisen bei depressiven Beschwerden bearbeitet."
+    },
+    {
+      "sourceId": "iqwig-generalisierte-angststoerung",
+      "title": "Generalisierte Angststörung",
+      "url": "https://www.gesundheitsinformation.de/generalisierte-angststoerung.html",
+      "type": "Fachinformation",
+      "claimNote": "Ordnet anhaltende belastende Sorgen und Einschränkungen im Alltag ein und beschreibt ärztliche Abklärung und psychotherapeutische Behandlung."
+    },
+    {
+      "sourceId": "gesund-bund-depression",
+      "title": "Depression: Symptome, Ursachen, Therapie",
+      "url": "https://gesund.bund.de/depression",
+      "type": "Behörde",
+      "claimNote": "Ordnet anhaltende Niedergeschlagenheit, Interessenverlust und fehlenden Antrieb als Beschwerden ein, die eine fachliche Abklärung verdienen."
+    }
+  ],
   "blockchain-zukunft-gesundheit": [
     {
       "sourceId": "nist-blockchain-technology-overview-8202",

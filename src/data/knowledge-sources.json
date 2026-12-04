@@ -409,6 +409,51 @@
     "summary": "Belegt den schrittweisen Rechtsrahmen und den vorgesehenen Austausch der ersten Datenkategorien ab März 2029."
   },
   {
+    "id": "nhs-thought-record-cbt",
+    "title": "Thought record CBT exercise – Every Mind Matters",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/",
+    "type": "Behörde",
+    "topics": [
+      "Gedankenprotokoll",
+      "Verhaltenstherapie"
+    ],
+    "summary": "Belegt die Schritte vom Aufschreiben der Situation über Hinweise für und gegen einen Gedanken bis zu einer ausgewogenen Formulierung."
+  },
+  {
+    "id": "cuijpers-cbt-depression-2023",
+    "title": "Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9840507/",
+    "type": "Review",
+    "topics": [
+      "Depression",
+      "Verhaltenstherapie"
+    ],
+    "summary": "Belegt den durchschnittlichen Nutzen kognitiver Verhaltenstherapie gegenüber Kontrollbedingungen in einer Meta-Analyse mit 409 Studien und zeigt Grenzen durch Studienqualität und Vergleichsgruppe."
+  },
+  {
+    "id": "iqwig-depression-behandlung",
+    "title": "Wie wird eine Depression behandelt?",
+    "url": "https://www.gesundheitsinformation.de/wie-wird-eine-depression-behandelt.html",
+    "type": "Fachinformation",
+    "topics": [
+      "Depression",
+      "Verhaltenstherapie"
+    ],
+    "summary": "Erläutert, wie kognitive Verhaltenstherapie belastende Gedanken und Verhaltensweisen bei depressiven Beschwerden bearbeitet."
+  },
+  {
+    "id": "iqwig-generalisierte-angststoerung",
+    "title": "Generalisierte Angststörung",
+    "url": "https://www.gesundheitsinformation.de/generalisierte-angststoerung.html",
+    "type": "Fachinformation",
+    "topics": [
+      "Angst",
+      "Alltag",
+      "Gesundheitsversorgung"
+    ],
+    "summary": "Ordnet anhaltende belastende Sorgen und Einschränkungen im Alltag ein und beschreibt ärztliche Abklärung und psychotherapeutische Behandlung."
+  },
+  {
     "id": "nih-magnesium",
     "title": "Magnesium - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",

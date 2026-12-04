@@ -313,8 +313,8 @@ export const articleTranslations = {
       description: 'A healthy gut is key to wellbeing. Learn how soluble fibers such as acacia fiber can support your microbiome as targeted prebiotics.',
     },
     'das-diktat-ihrer-gedanken': {
-      title: 'Your Mindset Shapes Success and Failure',
-      description: 'Learn how to challenge limiting beliefs, steer negative thoughts, and regain more control over your inner dialogue.',
+      title: 'Reframing Unhelpful Thoughts: A Practical Guide',
+      description: 'Use a thought record to distinguish what happened from what you fear and decide what to do next.',
     },
     'das-protokoll-zur-neuro-resilienz': {
       title: 'Preventing Dementia & Depression: The Neuro-Resilience Protocol | callidus A&M',
