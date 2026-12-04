@@ -1070,31 +1070,59 @@
   "krafttraining-ab-40": [
     {
       "sourceId": "momma-muscle-strengthening-2022",
+      "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35228201/",
+      "type": "Meta-Analyse",
       "claimNote": "Zahlen zu Krafttraining, Lebenserwartung und Erkrankungsrisiken."
     },
     {
       "sourceId": "liftmor-watson-2018",
+      "title": "High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial",
+      "url": "https://doi.org/10.1002/jbmr.3284",
+      "type": "Randomisierte Studie",
       "claimNote": "Beleg für Krafttraining bei niedriger Knochendichte."
     },
     {
       "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
       "claimNote": "Empfohlene Trainingsmenge."
     },
     {
-      "sourceId": "borde-rt-dose-older-2015",
-      "claimNote": "Grundlage für Sätze, Wiederholungen und Häufigkeit."
-    },
-    {
       "sourceId": "morton-protein-rt-2018",
+      "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+      "type": "Meta-Analyse",
       "claimNote": "Obergrenze sinnvoller Proteinzufuhr beim Muskelaufbau."
     },
     {
-      "sourceId": "dge-protein-2017",
-      "claimNote": "Offizielle Proteinempfehlung in Deutschland."
+      "sourceId": "issn-protein-exercise",
+      "title": "International Society of Sports Nutrition Position Stand: protein and exercise",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28642676/",
+      "type": "Review",
+      "claimNote": "Einordnung von Proteinmenge und -verteilung beim Training."
     },
     {
-      "sourceId": "issn-protein-exercise",
-      "claimNote": "Einordnung von Proteinmenge und -verteilung beim Training."
+      "sourceId": "acsm-resistance-training-2026",
+      "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+      "url": "https://doi.org/10.1249/MSS.0000000000003897",
+      "type": "Fachgesellschaft",
+      "claimNote": "Fasst Evidenz zu Auswirkungen von Krafttraining und der Gestaltung von Krafttraining für gesunde Erwachsene zusammen."
+    },
+    {
+      "sourceId": "dge-protein-reference",
+      "title": "Protein – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/protein/",
+      "type": "Referenzwert",
+      "claimNote": "Gibt Referenzwerte für die tägliche Proteinzufuhr bei Erwachsenen unter und ab 65 Jahren an."
+    },
+    {
+      "sourceId": "iqwig-ernaehrung-niere",
+      "title": "Ernährung und Bewegung bei einer chronischen Nierenkrankheit",
+      "url": "https://www.gesundheitsinformation.de/ernaehrung-und-bewegung-bei-einer-chronischen-nierenkrankheit.html",
+      "type": "Fachinformation",
+      "claimNote": "Erklärt, dass Empfehlungen zur Proteinzufuhr bei einer Nierenerkrankung und bei einer Dialyse unterschiedlich sind."
     }
   ],
   "die-biologische-uhr-verlangsamen": [
