@@ -93,6 +93,43 @@
       "claimNote": "Behördliche Risikoeinschätzung in Deutschland."
     }
   ],
+  "die-kunst-des-mentalen-resets": [
+    {
+      "sourceId": "albulescu-micro-breaks-2022",
+      "title": "“Give me a break!” A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272460",
+      "type": "Review",
+      "claimNote": "Belegt kleine mittlere Verbesserungen bei Müdigkeit und selbst berichteter Energie durch kurze Pausen, aber keinen eindeutigen Gesamteffekt auf die Arbeitsleistung."
+    },
+    {
+      "sourceId": "mindfulness-perceived-stress-meta-2026",
+      "title": "Effects of mindfulness-based interventions on perceived stress among non-clinical adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41634335/",
+      "type": "Review",
+      "claimNote": "Ordnet Unterschiede im subjektiven Stress nach Achtsamkeitsprogrammen ein. Die Ergebnisse sind kein Wirksamkeitsnachweis für eine einzelne fünfminütige Übung."
+    },
+    {
+      "sourceId": "who-stress-guide",
+      "title": "Doing what matters in times of stress",
+      "url": "https://www.who.int/publications/i/item/9789240003927",
+      "type": "Behörde",
+      "claimNote": "Belegt Übungen zur Orientierung im Moment und zum Bemerken und Benennen belastender Gedanken."
+    },
+    {
+      "sourceId": "nhs-breathing-stress",
+      "title": "Breathing exercises for stress – NHS",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+      "type": "Behörde",
+      "claimNote": "Stützt gleichmäßiges, bequemes Atmen als entspannende Übung, bei der du das Atmen nicht erzwingst."
+    },
+    {
+      "sourceId": "asph-nhs-gentle-breathing",
+      "title": "Relaxation, Breathing, and Mindful Movement",
+      "url": "https://www.asph.nhs.uk/nervous-system-regulation",
+      "type": "Fachinformation",
+      "claimNote": "Empfiehlt den Abbruch der Atemübung bei Schwindel oder Unwohlsein."
+    }
+  ],
   "das-diktat-ihrer-gedanken": [
     {
       "sourceId": "nhs-thought-record-cbt",
@@ -642,12 +679,53 @@
   ],
   "sport-als-stress-killer": [
     {
-      "sourceId": "physical-activity-mental-health-review",
-      "claimNote": "Bewegung als Faktor für Stress- und Stimmungslage."
+      "sourceId": "aerobic-exercise-student-stress-2026",
+      "title": "Aerobic exercise for depressive symptoms, anxiety symptoms and perceived stress in university students",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02190-x",
+      "type": "Review",
+      "claimNote": "Findet in Studien mit Studierenden im Mittel weniger empfundenen Stress und beschreibt Grenzen der Übertragbarkeit und der Dosisanalysen."
+    },
+    {
+      "sourceId": "singh-activity-mental-health-2023",
+      "title": "Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews",
+      "url": "https://doi.org/10.1136/bjsports-2022-106195",
+      "type": "Umbrella-Review",
+      "claimNote": "Ordnet durchschnittliche Effekte körperlicher Aktivität auf depressive Beschwerden, Angst und psychische Belastung sowie methodische Grenzen ein."
+    },
+    {
+      "sourceId": "bergouignan-walking-breaks-2016",
+      "title": "Effect of frequent interruptions of prolonged sitting on self-perceived levels of energy, mood, food cravings and cognitive function",
+      "url": "https://link.springer.com/article/10.1186/s12966-016-0437-z",
+      "type": "Primärstudie",
+      "claimNote": "Belegt bei 30 Erwachsenen Unterschiede in selbst berichteter Stimmung und Müdigkeit durch kurze Gehpausen sowie fehlende klare Unterschiede in den Konzentrationstests."
+    },
+    {
+      "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
+      "claimNote": "Belegt wöchentlich 150 bis 300 Minuten Ausdauerbewegung mittlerer Intensität und Kräftigung an mindestens zwei Tagen für Erwachsene."
+    },
+    {
+      "sourceId": "nhs-adult-activity-intensity",
+      "title": "Physical activity guidelines for adults aged 19 to 64 – NHS",
+      "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/",
+      "type": "Behörde",
+      "claimNote": "Erklärt mittlere Anstrengung anhand des Sprechtests."
     },
     {
       "sourceId": "who-stress-guide",
-      "claimNote": "Stressbewältigung ohne medizinische Diagnose."
+      "title": "Doing what matters in times of stress",
+      "url": "https://www.who.int/publications/i/item/9789240003927",
+      "type": "Behörde",
+      "claimNote": "Ordnet alltagsnahe Stressbewältigung ein und beschreibt, wann zusätzliche Unterstützung sinnvoll sein kann."
+    },
+    {
+      "sourceId": "gesund-bund-notruf-notaufnahme",
+      "title": "Notruf und Notaufnahme",
+      "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme",
+      "type": "Behörde",
+      "claimNote": "Belegt den Notruf 112 bei schweren Notfallzeichen wie starken Brustschmerzen und Atemnot."
     }
   ],
   "vitamin-d-das-sonnenhormon": [

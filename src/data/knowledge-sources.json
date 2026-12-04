@@ -766,6 +766,40 @@
     "summary": "Ordnet anhaltende belastende Sorgen und Einschränkungen im Alltag ein und beschreibt ärztliche Abklärung und psychotherapeutische Behandlung."
   },
   {
+    "id": "aerobic-exercise-student-stress-2026",
+    "title": "Aerobic exercise for depressive symptoms, anxiety symptoms and perceived stress in university students",
+    "url": "https://link.springer.com/article/10.1186/s13102-026-02190-x",
+    "type": "Review",
+    "topics": [
+      "Bewegung",
+      "Stress"
+    ],
+    "summary": "Findet in Studien mit Studierenden im Mittel weniger empfundenen Stress und beschreibt Grenzen der Übertragbarkeit und der Dosisanalysen."
+  },
+  {
+    "id": "albulescu-micro-breaks-2022",
+    "title": "“Give me a break!” A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0272460",
+    "type": "Review",
+    "topics": [
+      "Pausen",
+      "Müdigkeit",
+      "Erholung"
+    ],
+    "summary": "Belegt kleine mittlere Verbesserungen bei Müdigkeit und selbst berichteter Energie durch kurze Pausen, aber keinen eindeutigen Gesamteffekt auf die Arbeitsleistung."
+  },
+  {
+    "id": "mindfulness-perceived-stress-meta-2026",
+    "title": "Effects of mindfulness-based interventions on perceived stress among non-clinical adults",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41634335/",
+    "type": "Review",
+    "topics": [
+      "Achtsamkeit",
+      "Stress"
+    ],
+    "summary": "Ordnet Unterschiede im subjektiven Stress nach Achtsamkeitsprogrammen ein. Die Ergebnisse sind kein Wirksamkeitsnachweis für eine einzelne fünfminütige Übung."
+  },
+  {
     "id": "nih-magnesium",
     "title": "Magnesium - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",

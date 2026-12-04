@@ -349,8 +349,8 @@ export const articleTranslations = {
       description: 'Tired, tense, or restless? Learn why magnesium deficiency may play a role and how to replenish your stores with the right foods.',
     },
     'die-kunst-des-mentalen-resets': {
-      title: 'Is Your Head Full? Try 5 Simple Five-Minute Exercises',
-      description: 'Quick mental reset tools for stress relief, clearer thoughts, breathing practice, mindfulness, and more inner calm in everyday life.',
+      title: 'Five Short Breaks for Stressful Days',
+      description: 'Try five brief ways to pause when you feel tense, distracted, or stuck on a thought.',
     },
     'die-personalisierte-revolution': {
       title: 'Personalized Health: How Genetics & AI Are Changing Medicine | callidus A&M',
@@ -385,8 +385,8 @@ export const articleTranslations = {
       description: 'A simple full-body routine and practical guidance on how much protein to eat and where to get it.',
     },
     'sport-als-stress-killer': {
-      title: 'How Movement Clears Your Brain and Releases New Energy',
-      description: 'Exercise as stress relief: how movement supports mental health, frees energy, improves wellbeing, and helps the brain reset.',
+      title: 'Movement for Stress: A Practical Guide',
+      description: 'How walking and other movement can help with tension, and how to find a pace and routine that suit you.',
     },
     'vitamin-c-mythen': {
       title: 'Vitamins A, C and E: Food Sources, Intake and Supplement Risks',
