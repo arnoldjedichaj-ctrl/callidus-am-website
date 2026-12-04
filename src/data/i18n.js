@@ -325,16 +325,12 @@ export const articleTranslations = {
       description: 'Digital detox, mental clarity, better focus, creativity, and healthier screen habits: why a deliberate break can reset your nervous system.',
     },
     'der-energie-reset': {
-      title: 'How 15 Minutes of Daily Movement Can Transform Your Day',
-      description: 'A practical energy reset through short daily movement, stress relief, better concentration, and quick routines that fit into real life.',
+      title: 'Tired During the Day? Movement, Sleep and Meals',
+      description: 'How short movement breaks, sleep habits and regular meals can help, and when to seek medical advice.',
     },
     'der-ganzheitliche-bodybuilding-plan': {
       title: 'The Holistic Training Plan for Muscle Growth | callidus A&M',
       description: 'More than lifting weights: discover a science-informed approach to building muscle through smart training, targeted nutrition, and mental strength.',
-    },
-    'der-innere-akku': {
-      title: 'How Nutrition and Sleep Shape Training Performance',
-      description: 'Sleep, recovery, micronutrients, sports nutrition, and energy levels: the inner battery that determines how well your body performs.',
     },
     'der-schlaf-reset': {
       title: 'Sleep Reset: 5 Evening Rituals for Restorative Sleep | callidus A&M',

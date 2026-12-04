@@ -201,11 +201,16 @@
   {
     "url": "https://www.callidus-am.de/der-energie-reset/",
     "slug": "der-energie-reset",
-    "title": "Wie 15 Minuten tägliche Bewegung deinen Tag revolutionieren",
-    "description": "Schon 15 Minuten tägliche Bewegung steigern Energie, Konzentration und Stimmung. So gelingt der Energie-Reset auch an vollen Tagen.",
+    "title": "Müde im Alltag? Was Bewegung, Schlaf und Essen beitragen",
+    "description": "Wie du mit kurzen Bewegungspausen, einer passenden Schlafroutine und regelmäßigen Mahlzeiten auf Müdigkeit im Alltag reagierst und wann ärztlicher Rat sinnvoll ist.",
     "h1": [],
     "h2": [
-      "Der \"Energie-Reset\": Wie 15 Minuten tägliche Bewegung deinen Tag revolutionieren"
+      "Woran merkst du, was du gerade brauchst?",
+      "Was kurze Bewegungspausen leisten können",
+      "Schlaf schafft die Grundlage für einen wachen Tag",
+      "Was Essen und Trinken fürs Training beitragen",
+      "Zwei Wochen beobachten",
+      "Wann Müdigkeit in die Arztpraxis gehört"
     ],
     "imageCount": 2,
     "images": [
@@ -230,23 +235,6 @@
       "https://www.callidus-am.de/wp-content/uploads/go-x/u/e86f1034-ab13-4d60-8d7f-05a924f85e91/l0,t88,w2000,h1701/image-1366x1162.png"
     ],
     "localHtml": "source/content-html/der-ganzheitliche-bodybuilding-plan.html",
-    "status": "ok"
-  },
-  {
-    "url": "https://www.callidus-am.de/der-innere-akku/",
-    "slug": "der-innere-akku",
-    "title": "Wie Ernährung und Schlaf deine Trainingsleistung steuern",
-    "description": "Müde im Training? Wie Schlafqualität, Ernährung und Mikronährstoffe deine Regeneration und Trainingsleistung bestimmen — und wie du deinen inneren Akku auflädst.",
-    "h1": [],
-    "h2": [
-      "Der innere Akku: Wie Ernährung und Schlaf deine Trainingsleistung steuern (und nicht nur das Training selbst)"
-    ],
-    "imageCount": 2,
-    "images": [
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/bdfcc883-6576-4ab2-951d-c90c6ccf47d3/image-911x911.png",
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/30a679e9-7773-4071-b2ba-15e8b36a1008/l0,t77,w1024,h871/image.png"
-    ],
-    "localHtml": "source/content-html/der-innere-akku.html",
     "status": "ok"
   },
   {

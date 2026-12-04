@@ -67,12 +67,60 @@
   ],
   "der-energie-reset": [
     {
-      "sourceId": "physical-activity-mental-health-review",
-      "claimNote": "Bewegung als niedrigschwelliger Hebel für Stimmung und Belastbarkeit."
+      "sourceId": "degam-muedigkeit-s3-2023",
+      "title": "Müdigkeit – DEGAM-S3-Leitlinie",
+      "url": "https://register.awmf.org/assets/guidelines/053-002l_S3_Muedigkeit_2023-01_01.pdf",
+      "type": "Leitlinie",
+      "claimNote": "Belegt Fragen zur Müdigkeit, zum ungewollten Einschlafen, zu Atempausen und zur verzögerten Verschlechterung nach Belastung."
     },
     {
-      "sourceId": "who-stress-guide",
-      "claimNote": "Stressregulation über kleine, wiederholbare Alltagsschritte."
+      "sourceId": "bergouignan-walking-breaks-2016",
+      "title": "Effect of frequent interruptions of prolonged sitting on self-perceived levels of energy, mood, food cravings and cognitive function",
+      "url": "https://link.springer.com/article/10.1186/s12966-016-0437-z",
+      "type": "Primärstudie",
+      "claimNote": "Vergleicht Bewegungspausen mit langem Sitzen und zeigt Unterschiede bei selbst berichteter Müdigkeit, aber keine in den Konzentrationstests."
+    },
+    {
+      "sourceId": "cdc-sleep",
+      "title": "About Sleep",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "type": "Behörde",
+      "claimNote": "Gibt den Orientierungswert für die Schlafdauer nach Altersgruppe an und erklärt, woran sich unzureichende Schlafqualität zeigen kann."
+    },
+    {
+      "sourceId": "iqwig-schlafrhythmus",
+      "title": "Wie wird der Schlaf gesteuert?",
+      "url": "https://www.gesundheitsinformation.de/wie-wird-der-schlaf-gesteuert.html",
+      "type": "Fachinformation",
+      "claimNote": "Erklärt Tageslicht als Zeitgeber der inneren Uhr und die Wirkung von hellem Licht am Abend."
+    },
+    {
+      "sourceId": "efsa-caffeine-sleep",
+      "title": "Caffeine – EFSA",
+      "url": "https://www.efsa.europa.eu/en/topics/topic/caffeine",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass 100 mg Koffein bei manchen Erwachsenen in zeitlicher Nähe zur Schlafenszeit den Schlaf beeinflussen können."
+    },
+    {
+      "sourceId": "who-europe-physical-activity",
+      "title": "Physical activity – WHO Europe",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "type": "Behörde",
+      "claimNote": "Belegt die Wochenziele von 150 bis 300 Minuten bei mittlerer Intensität und mindestens zwei Tagen mit Muskelkräftigung."
+    },
+    {
+      "sourceId": "dge-sporternaehrung",
+      "title": "Ernährung und Sport – DGE",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gezielte-ernaehrung/ernaehrung-und-sport/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt die Rolle von Kohlenhydraten bei sportlicher Belastung und die begrenzten Glykogenspeicher."
+    },
+    {
+      "sourceId": "dge-fluessigkeitsmanagement-sport",
+      "title": "Flüssigkeitsmanagement im Sport – Positionspapier der DGE",
+      "url": "https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/gezielte-ernaehrung/sportler-innen/EU03_2019_M152-M159.pdf",
+      "type": "Fachgesellschaft",
+      "claimNote": "Ordnet Trinken bei kurzen Einheiten und den Einfluss von Belastungsdauer, Umgebung und Flüssigkeitsverlust ein."
     }
   ],
   "der-ganzheitliche-bodybuilding-plan": [
@@ -83,16 +131,6 @@
     {
       "sourceId": "nih-magnesium",
       "claimNote": "Magnesiumbezug für Muskeln und Nerven."
-    }
-  ],
-  "der-innere-akku": [
-    {
-      "sourceId": "cdc-sleep",
-      "claimNote": "Schlaf als Grundlage für Erholung und Leistungsfähigkeit."
-    },
-    {
-      "sourceId": "issn-protein-exercise",
-      "claimNote": "Ernährung und Proteinversorgung im Trainingskontext."
     }
   ],
   "der-schlaf-reset": [

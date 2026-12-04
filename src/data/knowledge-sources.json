@@ -1222,5 +1222,85 @@
       "Erkältung"
     ],
     "summary": "Unterscheidet Erkältungshäufigkeit, Dauer bei regelmäßiger Einnahme und die unsicheren Ergebnisse bei Einnahme ab Symptombeginn."
+  },
+  {
+    "id": "degam-muedigkeit-s3-2023",
+    "title": "Müdigkeit – DEGAM-S3-Leitlinie",
+    "url": "https://register.awmf.org/assets/guidelines/053-002l_S3_Muedigkeit_2023-01_01.pdf",
+    "type": "Leitlinie",
+    "topics": [
+      "Müdigkeit",
+      "Hausärztliche Versorgung",
+      "Belastungsintoleranz"
+    ],
+    "summary": "Belegt Fragen zur Müdigkeit, zum ungewollten Einschlafen, zu Atempausen und zur verzögerten Verschlechterung nach Belastung."
+  },
+  {
+    "id": "bergouignan-walking-breaks-2016",
+    "title": "Effect of frequent interruptions of prolonged sitting on self-perceived levels of energy, mood, food cravings and cognitive function",
+    "url": "https://link.springer.com/article/10.1186/s12966-016-0437-z",
+    "type": "Primärstudie",
+    "topics": [
+      "Müdigkeit",
+      "Sitzzeit",
+      "Bewegung"
+    ],
+    "summary": "Vergleicht Bewegungspausen mit langem Sitzen und zeigt Unterschiede bei selbst berichteter Müdigkeit, aber keine in den Konzentrationstests."
+  },
+  {
+    "id": "iqwig-schlafrhythmus",
+    "title": "Wie wird der Schlaf gesteuert?",
+    "url": "https://www.gesundheitsinformation.de/wie-wird-der-schlaf-gesteuert.html",
+    "type": "Fachinformation",
+    "topics": [
+      "Schlaf",
+      "Tag-Nacht-Rhythmus"
+    ],
+    "summary": "Erklärt Tageslicht als Zeitgeber der inneren Uhr und die Wirkung von hellem Licht am Abend."
+  },
+  {
+    "id": "efsa-caffeine-sleep",
+    "title": "Caffeine – EFSA",
+    "url": "https://www.efsa.europa.eu/en/topics/topic/caffeine",
+    "type": "Behörde",
+    "topics": [
+      "Koffein",
+      "Schlaf"
+    ],
+    "summary": "Belegt, dass 100 mg Koffein bei manchen Erwachsenen in zeitlicher Nähe zur Schlafenszeit den Schlaf beeinflussen können."
+  },
+  {
+    "id": "who-europe-physical-activity",
+    "title": "Physical activity – WHO Europe",
+    "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+    "type": "Behörde",
+    "topics": [
+      "Bewegung",
+      "Ausdauer",
+      "Krafttraining"
+    ],
+    "summary": "Belegt die Wochenziele von 150 bis 300 Minuten bei mittlerer Intensität und mindestens zwei Tagen mit Muskelkräftigung."
+  },
+  {
+    "id": "dge-sporternaehrung",
+    "title": "Ernährung und Sport – DGE",
+    "url": "https://www.dge.de/gesunde-ernaehrung/gezielte-ernaehrung/ernaehrung-und-sport/",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Sporternährung",
+      "Kohlenhydrate"
+    ],
+    "summary": "Belegt die Rolle von Kohlenhydraten bei sportlicher Belastung und die begrenzten Glykogenspeicher."
+  },
+  {
+    "id": "dge-fluessigkeitsmanagement-sport",
+    "title": "Flüssigkeitsmanagement im Sport – Positionspapier der DGE",
+    "url": "https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/gezielte-ernaehrung/sportler-innen/EU03_2019_M152-M159.pdf",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Sporternährung",
+      "Flüssigkeitszufuhr"
+    ],
+    "summary": "Ordnet Trinken bei kurzen Einheiten und den Einfluss von Belastungsdauer, Umgebung und Flüssigkeitsverlust ein."
   }
 ]
