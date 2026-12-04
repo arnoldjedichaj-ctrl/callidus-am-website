@@ -385,8 +385,8 @@ export const articleTranslations = {
       description: 'A simple full-body routine and practical guidance on how much protein to eat and where to get it.',
     },
     'sport-als-stress-killer': {
-      title: 'How Movement Clears Your Brain and Releases New Energy',
-      description: 'Exercise as stress relief: how movement supports mental health, frees energy, improves wellbeing, and helps the brain reset.',
+      title: 'Movement for Stress: A Practical Guide',
+      description: 'How walking and other movement can help with tension, and how to find a pace and routine that suit you.',
     },
     'vitamin-c-mythen': {
       title: 'Vitamins A, C and E: Food Sources, Intake and Supplement Risks',
