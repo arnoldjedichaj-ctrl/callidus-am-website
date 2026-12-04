@@ -879,6 +879,28 @@
     "summary": "NCCIH-Fachseite zur möglichen Wirkung und Sicherheit von Ashwagandha-Präparaten."
   },
   {
+    "id": "apsley-epigenetic-clocks-2025",
+    "title": "From Population Science to the Clinic? Limits of Epigenetic Clocks as Personal Biomarkers",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714307/",
+    "type": "Review",
+    "topics": [
+      "Altern",
+      "Biomarker"
+    ],
+    "summary": "Beschreibt Unterschiede zwischen epigenetischen Uhren und Grenzen bei individuellen Entscheidungen."
+  },
+  {
+    "id": "collagen-skin-meta-2025",
+    "title": "Effects of Collagen Supplements on Skin Aging: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40324552/",
+    "type": "Review",
+    "topics": [
+      "Haut",
+      "Kollagen"
+    ],
+    "summary": "Untersucht Hautalterung und Unterschiede in den Ergebnissen nach Studienqualität und Finanzierung."
+  },
+  {
     "id": "nih-probiotics",
     "title": "Probiotics - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
