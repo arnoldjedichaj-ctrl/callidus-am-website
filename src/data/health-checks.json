@@ -213,7 +213,7 @@
         "articlePaths": [
           "/abendroutine-besser-schlafen/",
           "/der-schlaf-reset/",
-          "/der-innere-akku/",
+          "/der-energie-reset/",
           "/sauna-wirkung-arten-anleitung/"
         ],
         "sourceIds": [
@@ -350,7 +350,7 @@
         ],
         "articlePaths": [
           "/die-kraft-des-magnesiums/",
-          "/der-innere-akku/"
+          "/der-energie-reset/"
         ],
         "sourceIds": [
           "nih-magnesium",
@@ -763,7 +763,6 @@
         "summary": "Hier geht es um Dosierung, Laborwerte, Interaktionen und die Grenze zwischen Basiswissen und medizinischer Abklärung.",
         "articlePaths": [
           "/vitamin-c-mythen/",
-          "/vitamin-a-wachter-der-sehkraft/",
           "/gesundheit-im-familien-alltag/"
         ]
       },
@@ -782,7 +781,7 @@
         "articlePaths": [
           "/protein-wissen-fur-kraftaufbau/",
           "/darmgesundheit-mit-akazienfaser/",
-          "/der-innere-akku/"
+          "/der-energie-reset/"
         ]
       }
     },
@@ -845,7 +844,7 @@
         ],
         "articlePaths": [
           "/das-protokoll-zur-neuro-resilienz/",
-          "/der-innere-akku/",
+          "/der-energie-reset/",
           "/sport-als-stress-killer/"
         ],
         "sourceIds": [
@@ -1003,7 +1002,7 @@
         "explanation": "ALA kommt in pflanzlichen Quellen wie Leinsamen oder Walnüssen vor. EPA und DHA sind die langkettigen Formen, die direkt vor allem über Fisch oder Algenöl zugeführt werden können.",
         "articlePaths": [
           "/der-unsichtbare-teller/",
-          "/der-innere-akku/"
+          "/der-energie-reset/"
         ],
         "sourceIds": [
           "nih-omega3",
@@ -1062,8 +1061,7 @@
         "correctIndex": 0,
         "explanation": "Fettlösliche Vitamine werden anders gespeichert als wasserlösliche Vitamine. Deshalb sind Hochdosis-Experimente ohne Anlass und Kontrolle besonders kritisch zu sehen.",
         "articlePaths": [
-          "/vitamin-a-wachter-der-sehkraft/",
-          "/vitamin-e-der-zellschutzer/",
+          "/vitamin-c-mythen/",
           "/vitamin-d-das-sonnenhormon/"
         ],
         "sourceIds": [
@@ -1155,8 +1153,7 @@
         "explanation": "Protein liefert Bausteine für Anpassungsprozesse. Entscheidend ist aber die Kombination aus Training, ausreichender Energie, Schlaf und sinnvoll verteilter Proteinzufuhr.",
         "articlePaths": [
           "/protein-wissen-fur-kraftaufbau/",
-          "/der-innere-akku/",
-          "/der-ganzheitliche-bodybuilding-plan/"
+          "/der-energie-reset/"
         ],
         "sourceIds": [
           "issn-protein-exercise"

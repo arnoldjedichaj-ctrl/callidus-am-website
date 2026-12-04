@@ -35,7 +35,7 @@
       "articles": [
         "/der-schlaf-reset/",
         "/der-digitale-detox/",
-        "/der-innere-akku/"
+        "/der-energie-reset/"
       ],
       "tips": [
         "Lege für heute eine feste Abschaltzeit für Bildschirmreize fest.",
@@ -87,7 +87,7 @@
       "categoryPath": "/ratgeber/#sport-energie",
       "appPath": "/portal/momus/",
       "articles": [
-        "/der-innere-akku/",
+        "/der-energie-reset/",
         "/die-kraft-des-magnesiums/",
         "/vitamin-d-das-sonnenhormon/",
         "/eisbaden-wirkung-risiken-anleitung/"
@@ -105,10 +105,22 @@
       "dimension": "stress",
       "text": "Wie stark fühlt sich dein Alltag aktuell mental belastend an?",
       "options": [
-        { "label": "Ruhig und gut steuerbar", "value": 0 },
-        { "label": "Phasenweise angespannt", "value": 1 },
-        { "label": "Oft voll, gereizt oder schwer abschaltbar", "value": 2 },
-        { "label": "Sehr belastend oder kaum noch regulierbar", "value": 3 }
+        {
+          "label": "Ruhig und gut steuerbar",
+          "value": 0
+        },
+        {
+          "label": "Phasenweise angespannt",
+          "value": 1
+        },
+        {
+          "label": "Oft voll, gereizt oder schwer abschaltbar",
+          "value": 2
+        },
+        {
+          "label": "Sehr belastend oder kaum noch regulierbar",
+          "value": 3
+        }
       ]
     },
     {
@@ -116,10 +128,22 @@
       "dimension": "sleep",
       "text": "Wie erholsam war dein Schlaf in den letzten Tagen?",
       "options": [
-        { "label": "Meist erholt", "value": 0 },
-        { "label": "Unregelmäßig, aber noch okay", "value": 1 },
-        { "label": "Häufig zu kurz oder nicht erholsam", "value": 2 },
-        { "label": "Deutlich gestört oder dauerhaft müde", "value": 3 }
+        {
+          "label": "Meist erholt",
+          "value": 0
+        },
+        {
+          "label": "Unregelmäßig, aber noch okay",
+          "value": 1
+        },
+        {
+          "label": "Häufig zu kurz oder nicht erholsam",
+          "value": 2
+        },
+        {
+          "label": "Deutlich gestört oder dauerhaft müde",
+          "value": 3
+        }
       ]
     },
     {
@@ -127,10 +151,22 @@
       "dimension": "movement",
       "text": "Wie viel Bewegung passt gerade realistisch in deinen Alltag?",
       "options": [
-        { "label": "Regelmäßig und stabil", "value": 0 },
-        { "label": "Etwas, aber ohne klare Routine", "value": 1 },
-        { "label": "Zu wenig oder sehr unregelmäßig", "value": 2 },
-        { "label": "Fast gar nicht", "value": 3 }
+        {
+          "label": "Regelmäßig und stabil",
+          "value": 0
+        },
+        {
+          "label": "Etwas, aber ohne klare Routine",
+          "value": 1
+        },
+        {
+          "label": "Zu wenig oder sehr unregelmäßig",
+          "value": 2
+        },
+        {
+          "label": "Fast gar nicht",
+          "value": 3
+        }
       ]
     },
     {
@@ -138,10 +174,22 @@
       "dimension": "nutrition",
       "text": "Wie klar ist deine Ernährungsbasis aktuell?",
       "options": [
-        { "label": "Ausgewogen und bewusst", "value": 0 },
-        { "label": "Im Großen und Ganzen okay", "value": 1 },
-        { "label": "Oft zufällig, einseitig oder gehetzt", "value": 2 },
-        { "label": "Sehr chaotisch oder schwer einzuordnen", "value": 3 }
+        {
+          "label": "Ausgewogen und bewusst",
+          "value": 0
+        },
+        {
+          "label": "Im Großen und Ganzen okay",
+          "value": 1
+        },
+        {
+          "label": "Oft zufällig, einseitig oder gehetzt",
+          "value": 2
+        },
+        {
+          "label": "Sehr chaotisch oder schwer einzuordnen",
+          "value": 3
+        }
       ]
     },
     {
@@ -149,10 +197,22 @@
       "dimension": "energy",
       "text": "Wie fühlt sich dein Energielevel über den Tag an?",
       "options": [
-        { "label": "Stabil", "value": 0 },
-        { "label": "Mit kleinen Tiefs", "value": 1 },
-        { "label": "Häufig müde, leer oder unkonzentriert", "value": 2 },
-        { "label": "Sehr niedrig oder stark schwankend", "value": 3 }
+        {
+          "label": "Stabil",
+          "value": 0
+        },
+        {
+          "label": "Mit kleinen Tiefs",
+          "value": 1
+        },
+        {
+          "label": "Häufig müde, leer oder unkonzentriert",
+          "value": 2
+        },
+        {
+          "label": "Sehr niedrig oder stark schwankend",
+          "value": 3
+        }
       ]
     }
   ],
@@ -191,8 +251,8 @@
     },
     {
       "title": "14 Tage mehr Energie",
-      "summary": "Schlaf, Tageslicht, Bewegung und Mikronährstoff-Basis ordnen.",
-      "href": "/der-innere-akku/",
+      "summary": "Schlaf, Tageslicht, Bewegung und Mahlzeiten im Alltag beobachten.",
+      "href": "/der-energie-reset/",
       "accent": "gold"
     },
     {

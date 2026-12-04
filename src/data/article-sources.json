@@ -37,12 +37,46 @@
   ],
   "darmgesundheit-mit-akazienfaser": [
     {
-      "sourceId": "fiber-gut-review",
-      "claimNote": "Ballaststoffe können Zusammensetzung und Stoffwechselaktivität der Darmmikrobiota beeinflussen."
+      "sourceId": "dge-ballaststoffe-faq",
+      "title": "Ausgewählte Fragen und Antworten zu Ballaststoffen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-ballaststoffen/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt den Richtwert von mindestens 30 g, die Beispielportionen und die Vorteile einer schrittweisen Steigerung bei ausreichender Flüssigkeitszufuhr."
+    },
+    {
+      "sourceId": "efsa-acacia-gum-e414-2017",
+      "title": "Re-evaluation of acacia gum (E 414) as a food additive",
+      "url": "https://doi.org/10.2903/j.efsa.2017.4741",
+      "type": "Behörde",
+      "claimNote": "Erklärt Herkunft, Verwendung und Fermentation von Gummi arabicum und dokumentiert Blähungen bei großen Mengen in Kurzzeitstudien."
+    },
+    {
+      "sourceId": "janssen-duijghuijsen-acacia-ibs-c-2024",
+      "title": "Acacia fiber or probiotic supplements to relieve gastrointestinal complaints in patients with constipation-predominant IBS",
+      "url": "https://link.springer.com/article/10.1007/s00394-024-03398-8",
+      "type": "Primärstudie",
+      "claimNote": "Beschreibt Tagesmengen, Finanzierung und den Vergleich mit Placebo. Die Stuhlfrequenz stieg, für Konsistenz und Lebensqualität zeigte sich kein klarer Vorteil."
+    },
+    {
+      "sourceId": "isapp-prebiotic-consensus-2017",
+      "title": "ISAPP consensus statement on the definition and scope of prebiotics",
+      "url": "https://digitalcommons.unl.edu/foodsciefacpub/234/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt die Definition eines Präbiotikums anhand gezielter Verwertung durch Mikroorganismen und eines nachgewiesenen gesundheitlichen Nutzens."
     },
     {
       "sourceId": "nih-probiotics",
-      "claimNote": "Probiotika wirken stamm- und anwendungsabhängig; pauschale Versprechen werden vermieden."
+      "title": "Probiotics - Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
+      "type": "Referenzwert",
+      "claimNote": "Belegt die Abgrenzung lebender probiotischer Mikroorganismen von Präbiotika und die Abhängigkeit ihrer Wirkung vom Stamm und Anwendungsgebiet."
+    },
+    {
+      "sourceId": "iqwig-reizdarm",
+      "title": "Reizdarmsyndrom",
+      "url": "https://www.gesundheitsinformation.de/reizdarmsyndrom.html",
+      "type": "Fachinformation",
+      "claimNote": "Belegt, wann Verdauungsbeschwerden mit Blut im Stuhl, Fieber oder Gewichtsverlust ärztlich abgeklärt werden sollten."
     }
   ],
   "das-protokoll-zur-neuro-resilienz": [
@@ -67,32 +101,60 @@
   ],
   "der-energie-reset": [
     {
-      "sourceId": "physical-activity-mental-health-review",
-      "claimNote": "Bewegung als niedrigschwelliger Hebel für Stimmung und Belastbarkeit."
+      "sourceId": "degam-muedigkeit-s3-2023",
+      "title": "Müdigkeit – DEGAM-S3-Leitlinie",
+      "url": "https://register.awmf.org/assets/guidelines/053-002l_S3_Muedigkeit_2023-01_01.pdf",
+      "type": "Leitlinie",
+      "claimNote": "Belegt Fragen zur Müdigkeit, zum ungewollten Einschlafen, zu Atempausen und zur verzögerten Verschlechterung nach Belastung."
     },
     {
-      "sourceId": "who-stress-guide",
-      "claimNote": "Stressregulation über kleine, wiederholbare Alltagsschritte."
-    }
-  ],
-  "der-ganzheitliche-bodybuilding-plan": [
-    {
-      "sourceId": "issn-protein-exercise",
-      "claimNote": "Protein und Training werden als gemeinsame Faktoren für Anpassungsprozesse eingeordnet."
+      "sourceId": "bergouignan-walking-breaks-2016",
+      "title": "Effect of frequent interruptions of prolonged sitting on self-perceived levels of energy, mood, food cravings and cognitive function",
+      "url": "https://link.springer.com/article/10.1186/s12966-016-0437-z",
+      "type": "Primärstudie",
+      "claimNote": "Vergleicht Bewegungspausen mit langem Sitzen und zeigt Unterschiede bei selbst berichteter Müdigkeit, aber keine in den Konzentrationstests."
     },
-    {
-      "sourceId": "nih-magnesium",
-      "claimNote": "Magnesiumbezug für Muskeln und Nerven."
-    }
-  ],
-  "der-innere-akku": [
     {
       "sourceId": "cdc-sleep",
-      "claimNote": "Schlaf als Grundlage für Erholung und Leistungsfähigkeit."
+      "title": "About Sleep",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "type": "Behörde",
+      "claimNote": "Gibt den Orientierungswert für die Schlafdauer nach Altersgruppe an und erklärt, woran sich unzureichende Schlafqualität zeigen kann."
     },
     {
-      "sourceId": "issn-protein-exercise",
-      "claimNote": "Ernährung und Proteinversorgung im Trainingskontext."
+      "sourceId": "iqwig-schlafrhythmus",
+      "title": "Wie wird der Schlaf gesteuert?",
+      "url": "https://www.gesundheitsinformation.de/wie-wird-der-schlaf-gesteuert.html",
+      "type": "Fachinformation",
+      "claimNote": "Erklärt Tageslicht als Zeitgeber der inneren Uhr und die Wirkung von hellem Licht am Abend."
+    },
+    {
+      "sourceId": "efsa-caffeine-sleep",
+      "title": "Caffeine – EFSA",
+      "url": "https://www.efsa.europa.eu/en/topics/topic/caffeine",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass 100 mg Koffein bei manchen Erwachsenen in zeitlicher Nähe zur Schlafenszeit den Schlaf beeinflussen können."
+    },
+    {
+      "sourceId": "who-europe-physical-activity",
+      "title": "Physical activity – WHO Europe",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "type": "Behörde",
+      "claimNote": "Belegt die Wochenziele von 150 bis 300 Minuten bei mittlerer Intensität und mindestens zwei Tagen mit Muskelkräftigung."
+    },
+    {
+      "sourceId": "dge-sporternaehrung",
+      "title": "Ernährung und Sport – DGE",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gezielte-ernaehrung/ernaehrung-und-sport/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt die Rolle von Kohlenhydraten bei sportlicher Belastung und die begrenzten Glykogenspeicher."
+    },
+    {
+      "sourceId": "dge-fluessigkeitsmanagement-sport",
+      "title": "Flüssigkeitsmanagement im Sport – Positionspapier der DGE",
+      "url": "https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/gezielte-ernaehrung/sportler-innen/EU03_2019_M152-M159.pdf",
+      "type": "Fachgesellschaft",
+      "claimNote": "Ordnet Trinken bei kurzen Einheiten und den Einfluss von Belastungsdauer, Umgebung und Flüssigkeitsverlust ein."
     }
   ],
   "der-schlaf-reset": [
@@ -169,8 +231,53 @@
   ],
   "gehen-als-training": [
     {
-      "sourceId": "physical-activity-mental-health-review",
-      "claimNote": "Niedrigschwellige Bewegung wird als Belastbarkeits- und Mental-Health-Faktor eingeordnet."
+      "sourceId": "who-europe-physical-activity",
+      "title": "Physical activity – WHO Europe",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "type": "Behörde",
+      "claimNote": "Belegt die Wochenziele für Ausdauerbewegung und Muskelkräftigung sowie Gehen als mögliche Alltagsbewegung."
+    },
+    {
+      "sourceId": "cdc-physical-activity-intensity",
+      "title": "How to Measure Physical Activity Intensity",
+      "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+      "type": "Behörde",
+      "claimNote": "Belegt den Sprechtest und erklärt Intensität im Verhältnis zur jeweiligen Fitness."
+    },
+    {
+      "sourceId": "nhs-walking-for-health",
+      "title": "Walking for health",
+      "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass kurze zügige Wege zum Wochenziel beitragen, und gibt Hinweise zu Schuhen und schrittweisem Einstieg."
+    },
+    {
+      "sourceId": "cochrane-walking-blood-pressure-2021",
+      "title": "The effect of walking on blood pressure control",
+      "url": "https://www.cochrane.org/evidence/CD008823_effect-walking-blood-pressure-control",
+      "type": "Review",
+      "claimNote": "Belegt den mittleren systolischen Unterschied von rund 4 mmHg und die Unterschiede in der Sicherheit der Befunde für oberen und unteren Blutdruck."
+    },
+    {
+      "sourceId": "ding-daily-steps-2025",
+      "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis",
+      "url": "https://www.thelancet.com/pdfs/journals/lanpub/PIIS2468-2667(25)00164-1.pdf",
+      "type": "Review",
+      "claimNote": "Belegt beobachtete Zusammenhänge ab mehreren Tausend Schritten und beschreibt Grenzen wie Unterschiede im Ausgangsgesundheitszustand."
+    },
+    {
+      "sourceId": "nhs-cheshire-getting-active",
+      "title": "Getting active – NHS Cheshire and Merseyside",
+      "url": "https://www.cheshireandmerseyside.nhs.uk/your-health/surgery-school/getting-active/",
+      "type": "Behörde",
+      "claimNote": "Rät zum Abbruch und zu medizinischem Rat bei Beschwerden wie Brustschmerz, Atemnot oder Schwindel unter Belastung."
+    },
+    {
+      "sourceId": "gesund-bund-notfallnummern",
+      "title": "Nummern für den Notfall",
+      "url": "https://gesund.bund.de/notfallnummern",
+      "type": "Behörde",
+      "claimNote": "Belegt den Notruf 112 in Deutschland bei akuten schweren Symptomen wie starkem Brustschmerz oder Atemnot."
     }
   ],
   "gesundheit-im-familien-alltag": [
@@ -185,12 +292,46 @@
   ],
   "protein-wissen-fur-kraftaufbau": [
     {
-      "sourceId": "issn-protein-exercise",
-      "claimNote": "Proteinbedarf und Training im Kontext Muskelaufbau."
+      "sourceId": "acsm-resistance-training-2026",
+      "title": "Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+      "url": "https://doi.org/10.1249/MSS.0000000000003897",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt Effekte regelmäßiger Kräftigung, die Bedeutung des Wochenumfangs und den uneinheitlichen Zusatznutzen von Training bis zum Muskelversagen."
     },
     {
-      "sourceId": "dge-vitamin-b12",
-      "claimNote": "B12 als kritischer Nährstoff bei veganer Ernährung."
+      "sourceId": "dge-protein-reference",
+      "title": "Protein – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/protein/",
+      "type": "Referenzwert",
+      "claimNote": "Belegt 0,8 g pro kg Normalgewicht für Erwachsene bis 64 Jahre, den Schätzwert von 1,0 g ab 65 Jahren und die Einordnung von moderatem Breitensport."
+    },
+    {
+      "sourceId": "dge-sport-protein-2020",
+      "title": "Proteinzufuhr im Sport – Positionspapier der DGE",
+      "url": "https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/proteinzufuhr-im-sport/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt den Bereich von 1,2 bis 2,0 g pro kg bei mehr als fünf Trainingsstunden pro Woche und ordnet Nahrungsquellen, Mahlzeitenverteilung und das Zeitfenster nach dem Training ein."
+    },
+    {
+      "sourceId": "morton-protein-rt-2018",
+      "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt den kleinen mittleren Zusatznutzen von Protein beim Krafttraining und die unsichere Modellschätzung um 1,6 g pro kg Gesamtzufuhr."
+    },
+    {
+      "sourceId": "dge-protein-faq",
+      "title": "Ausgewählte Fragen und Antworten zu Protein und unentbehrlichen Aminosäuren",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-protein-und-unentbehrlichen-aminosaeuren/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt die Proteinwerte der Beispielportionen und erklärt, wie sich pflanzliche Lebensmittel bei den Aminosäuren ergänzen."
+    },
+    {
+      "sourceId": "iqwig-ernaehrung-niere",
+      "title": "Ernährung und Bewegung bei einer chronischen Nierenkrankheit",
+      "url": "https://www.gesundheitsinformation.de/ernaehrung-und-bewegung-bei-einer-chronischen-nierenkrankheit.html",
+      "type": "Fachinformation",
+      "claimNote": "Erklärt, warum die passende Eiweißzufuhr bei chronischer Nierenkrankheit von Stadium und Behandlung abhängt."
     }
   ],
   "sport-als-stress-killer": [
@@ -243,20 +384,67 @@
   ],
   "vitamin-c-mythen": [
     {
-      "sourceId": "bfr-max-supplements",
-      "claimNote": "Einordnung, dass Nahrungsergänzung nicht nach dem Prinzip 'viel hilft viel' bewertet werden sollte."
-    }
-  ],
-  "vitamin-a-wachter-der-sehkraft": [
+      "sourceId": "dge-vitamin-a-reference",
+      "title": "Vitamin A – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/vitamin-a",
+      "type": "Referenzwert",
+      "claimNote": "Deckt die Vitamin-A-Zufuhr nach Alter und Geschlecht, die Umrechnung in RAE und tierische sowie pflanzliche Quellen ab."
+    },
     {
-      "sourceId": "bfr-max-supplements",
-      "claimNote": "Sicherheitsrahmen für fettlösliche Vitamine und Supplemente."
-    }
-  ],
-  "vitamin-e-der-zellschutzer": [
+      "sourceId": "dge-vitamin-a-faq",
+      "title": "Ausgewählte Fragen und Antworten zu Vitamin A",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/ausgewaehlte-fragen-und-antworten-zu-vitamin-a/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Erklärt Dämmerungssehen, die Aufnahme von Beta-Carotin mit Fett, pflanzliche Versorgung und die Vorsicht mit Leber in der Schwangerschaft."
+    },
     {
-      "sourceId": "bfr-max-supplements",
-      "claimNote": "Sicherheitsrahmen für Nahrungsergänzung und Überversorgung."
+      "sourceId": "dge-vitamin-c-reference",
+      "title": "Vitamin C – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/vitamin-c/",
+      "type": "Referenzwert",
+      "claimNote": "Belegt die Zufuhrwerte einschließlich der höheren Werte bei Rauchenden sowie Lebensmittelquellen und Vitaminverluste bei der Zubereitung."
+    },
+    {
+      "sourceId": "dge-vitamin-e-faq-2025",
+      "title": "Ausgewählte Fragen und Antworten zu Vitamin E",
+      "url": "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-e/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Belegt den 2025 neu abgeleiteten Schätzwert für Alpha-Tocopherol, den Schutz von Zellmembranen und das Mandelbeispiel."
+    },
+    {
+      "sourceId": "nih-vitamin-a-carotenoids",
+      "title": "Vitamin A and Carotenoids – Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/",
+      "type": "Behörde",
+      "claimNote": "Belegt Risiken bei hoher Retinolzufuhr und unter Retinoiden sowie das erhöhte Lungenkrebsrisiko in Studien mit hoch dosiertem Beta-Carotin."
+    },
+    {
+      "sourceId": "nih-vitamin-c",
+      "title": "Vitamin C - Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+      "type": "Referenzwert",
+      "claimNote": "Belegt die Rolle von Vitamin C bei Kollagenbildung, Wundheilung und Aufnahme von Eisen aus pflanzlichen Lebensmitteln."
+    },
+    {
+      "sourceId": "nih-vitamin-e",
+      "title": "Vitamin E – Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/",
+      "type": "Behörde",
+      "claimNote": "Ordnet Studien zur Herz-Kreislauf-Prävention ein, erklärt die Umrechnung von Internationalen Einheiten und belegt das mögliche Blutungsrisiko mit Gerinnungshemmern."
+    },
+    {
+      "sourceId": "bfr-vitamin-c-faq",
+      "title": "Vitamin C steckt nicht nur in Obst und Gemüse",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/vitamin-c-steckt-nicht-nur-in-obst-und-gemuese/",
+      "type": "Behörde",
+      "claimNote": "Belegt Magen-Darm-Beschwerden bei hohen Dosen, ordnet Risiken bei Nierensteinneigung und Hämochromatose ein und nennt die BfR-Höchstmenge pro Tagesportion eines Präparats."
+    },
+    {
+      "sourceId": "cochrane-vitamin-c-common-cold-2013",
+      "title": "Vitamin C for preventing and treating the common cold",
+      "url": "https://www.cochrane.org/evidence/CD000980_vitamin-c-preventing-and-treating-common-cold",
+      "type": "Review",
+      "claimNote": "Unterscheidet Erkältungshäufigkeit, Dauer bei regelmäßiger Einnahme und die unsicheren Ergebnisse bei Einnahme ab Symptombeginn."
     }
   ],
   "omega-3-fettsaeuren": [

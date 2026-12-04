@@ -309,8 +309,8 @@ export const articleTranslations = {
       description: 'A clear look at blockchain in healthcare, patient data security, digital health records, smart contracts, and safer ways to share medical information.',
     },
     'darmgesundheit-mit-akazienfaser': {
-      title: 'Gut Health: Acacia Fiber & Probiotics for Balance | callidus A&M',
-      description: 'A healthy gut is key to wellbeing. Learn how soluble fibers such as acacia fiber can support your microbiome as targeted prebiotics.',
+      title: 'Acacia Fiber for Gut Health: What the Research Shows',
+      description: 'What acacia fiber is, how it differs from probiotics, and what studies found about bowel habits and tolerability.',
     },
     'das-diktat-ihrer-gedanken': {
       title: 'Your Mindset Shapes Success and Failure',
@@ -325,16 +325,8 @@ export const articleTranslations = {
       description: 'Digital detox, mental clarity, better focus, creativity, and healthier screen habits: why a deliberate break can reset your nervous system.',
     },
     'der-energie-reset': {
-      title: 'How 15 Minutes of Daily Movement Can Transform Your Day',
-      description: 'A practical energy reset through short daily movement, stress relief, better concentration, and quick routines that fit into real life.',
-    },
-    'der-ganzheitliche-bodybuilding-plan': {
-      title: 'The Holistic Training Plan for Muscle Growth | callidus A&M',
-      description: 'More than lifting weights: discover a science-informed approach to building muscle through smart training, targeted nutrition, and mental strength.',
-    },
-    'der-innere-akku': {
-      title: 'How Nutrition and Sleep Shape Training Performance',
-      description: 'Sleep, recovery, micronutrients, sports nutrition, and energy levels: the inner battery that determines how well your body performs.',
+      title: 'Tired During the Day? Movement, Sleep and Meals',
+      description: 'How short movement breaks, sleep habits and regular meals can help, and when to seek medical advice.',
     },
     'der-schlaf-reset': {
       title: 'Sleep Reset: 5 Evening Rituals for Restorative Sleep | callidus A&M',
@@ -369,8 +361,8 @@ export const articleTranslations = {
       description: 'Wearable neurotechnology and digital therapeutics may soon help us regulate stress, focus, and creativity in real time.',
     },
     'gehen-als-training': {
-      title: 'Walking as Training: Why Going for a Walk Is So Effective | callidus A&M',
-      description: 'Discover the surprising health benefits of walking, from joint-friendly movement and stress relief to sustainable weight management.',
+      title: 'Walking as Exercise: Pace, Step Counts and a Beginner Plan',
+      description: 'Use the talk test to find your pace and build up your walking time with a flexible plan.',
     },
     'gesundheit-im-familien-alltag': {
       title: 'Healthy Living With Family & Work: Mastering the Full-Time Job of Health | callidus A&M',
@@ -389,28 +381,20 @@ export const articleTranslations = {
       description: 'A medicine and a natural compound in anti-aging research: how metformin and spermidine may influence cellular longevity.',
     },
     'protein-wissen-fur-kraftaufbau': {
-      title: 'Plant-Based Protein: How to Build Strength Effectively | callidus A&M',
-      description: 'Discover the power of plant protein and learn why protein matters for muscle growth, energy, and effective vegan nutrition.',
+      title: 'Building Muscle With Resistance Training and Protein',
+      description: 'A simple full-body routine and practical guidance on how much protein to eat and where to get it.',
     },
     'sport-als-stress-killer': {
       title: 'How Movement Clears Your Brain and Releases New Energy',
       description: 'Exercise as stress relief: how movement supports mental health, frees energy, improves wellbeing, and helps the brain reset.',
     },
-    'vitamin-a-wachter-der-sehkraft': {
-      title: 'Vitamin A: Guardian of Vision & Immune Health | callidus A&M',
-      description: 'Learn why vitamin A is important for your eyes and immune system, including the best sources and signs of deficiency.',
-    },
     'vitamin-c-mythen': {
-      title: 'Vitamin C Myths: What the Immune Booster Really Can Do | callidus A&M',
-      description: 'Does vitamin C really prevent colds? Clear up common myths and learn what it actually does for immunity and skin.',
+      title: 'Vitamins A, C and E: Food Sources, Intake and Supplement Risks',
+      description: 'What vitamins A, C and E do, how to get them from food, and when high-dose supplements can be risky.',
     },
     'vitamin-d-das-sonnenhormon': {
       title: 'Vitamin D: The Sunshine Hormone for Bones & Immune Health | callidus A&M',
       description: 'Learn why vitamin D matters, why many people are undersupplied in winter, and what function, sources, and deficiency signs to know.',
-    },
-    'vitamin-e-der-zellschutzer': {
-      title: 'Vitamin E: The Master Antioxidant for Cell Protection | callidus A&M',
-      description: 'Learn how vitamin E protects cells from oxidative stress and discover the best sources, including nuts, seeds, and oils.',
     },
     'soziale-isolation-2-0-warum-menschen-nur-pixel-im-weg-deines-gluecks-sind': {
       title: 'Social Isolation 2.0: Why People Are Just Pixels in the Way of Your Happiness',

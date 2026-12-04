@@ -101,11 +101,16 @@
   {
     "url": "https://www.callidus-am.de/darmgesundheit-mit-akazienfaser/",
     "slug": "darmgesundheit-mit-akazienfaser",
-    "title": "Darmgesundheit: Akazienfaser & Probiotika für deine Balance | callidus A&M",
-    "description": "Ein gesunder Darm ist der Schlüssel zu Wohlbefinden. Wie lösliche Ballaststoffe wie Akazienfaser als Präbiotika deine Darmflora gezielt unterstützen.",
+    "title": "Akazienfaser für den Darm: Was die Studien zeigen",
+    "description": "Was Akazienfaser ist, wie sie sich von Probiotika unterscheidet und was du über Wirkung, Verträglichkeit und Einnahme wissen solltest.",
     "h1": [],
     "h2": [
-      "Darmgesundheit: Wie Akazienfaser und Probiotika deine innere Balance stärken"
+      "Was Akazienfaser ist",
+      "Häufigerer Stuhlgang ist ein konkretes Ergebnis",
+      "Präbiotika und Probiotika im Vergleich",
+      "Wie du beim Essen anfangen kannst",
+      "Wenn du Akazienfaser ausprobieren möchtest",
+      "Wann du Beschwerden abklären lassen solltest"
     ],
     "imageCount": 2,
     "images": [
@@ -201,11 +206,16 @@
   {
     "url": "https://www.callidus-am.de/der-energie-reset/",
     "slug": "der-energie-reset",
-    "title": "Wie 15 Minuten tägliche Bewegung deinen Tag revolutionieren",
-    "description": "Schon 15 Minuten tägliche Bewegung steigern Energie, Konzentration und Stimmung. So gelingt der Energie-Reset auch an vollen Tagen.",
+    "title": "Müde im Alltag? Was Bewegung, Schlaf und Essen beitragen",
+    "description": "Wie du mit kurzen Bewegungspausen, einer passenden Schlafroutine und regelmäßigen Mahlzeiten auf Müdigkeit im Alltag reagierst und wann ärztlicher Rat sinnvoll ist.",
     "h1": [],
     "h2": [
-      "Der \"Energie-Reset\": Wie 15 Minuten tägliche Bewegung deinen Tag revolutionieren"
+      "Woran merkst du, was du gerade brauchst?",
+      "Was kurze Bewegungspausen leisten können",
+      "Schlaf schafft die Grundlage für einen wachen Tag",
+      "Was Essen und Trinken fürs Training beitragen",
+      "Zwei Wochen beobachten",
+      "Wann Müdigkeit in die Arztpraxis gehört"
     ],
     "imageCount": 2,
     "images": [
@@ -213,40 +223,6 @@
       "https://www.callidus-am.de/wp-content/uploads/go-x/u/7c721296-6245-45cb-9460-ddda78139803/l0,t96,w1280,h1089/image.jpg"
     ],
     "localHtml": "source/content-html/der-energie-reset.html",
-    "status": "ok"
-  },
-  {
-    "url": "https://www.callidus-am.de/der-ganzheitliche-bodybuilding-plan/",
-    "slug": "der-ganzheitliche-bodybuilding-plan",
-    "title": "Der ganzheitliche Trainingsplan für Muskelaufbau | callidus A&M",
-    "description": "Mehr als nur Gewichte heben: unser wissenschaftlich fundierter Plan für maximalen Muskelaufbau durch intelligentes Training, gezielte Ernährung und mentale Stärke.",
-    "h1": [],
-    "h2": [
-      "Der ganzheitliche Ansatz für maximalen Muskelaufbau: Ein Leitfaden für ambitionierte Athleten"
-    ],
-    "imageCount": 2,
-    "images": [
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/bdfcc883-6576-4ab2-951d-c90c6ccf47d3/image-911x911.png",
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/e86f1034-ab13-4d60-8d7f-05a924f85e91/l0,t88,w2000,h1701/image-1366x1162.png"
-    ],
-    "localHtml": "source/content-html/der-ganzheitliche-bodybuilding-plan.html",
-    "status": "ok"
-  },
-  {
-    "url": "https://www.callidus-am.de/der-innere-akku/",
-    "slug": "der-innere-akku",
-    "title": "Wie Ernährung und Schlaf deine Trainingsleistung steuern",
-    "description": "Müde im Training? Wie Schlafqualität, Ernährung und Mikronährstoffe deine Regeneration und Trainingsleistung bestimmen — und wie du deinen inneren Akku auflädst.",
-    "h1": [],
-    "h2": [
-      "Der innere Akku: Wie Ernährung und Schlaf deine Trainingsleistung steuern (und nicht nur das Training selbst)"
-    ],
-    "imageCount": 2,
-    "images": [
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/bdfcc883-6576-4ab2-951d-c90c6ccf47d3/image-911x911.png",
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/30a679e9-7773-4071-b2ba-15e8b36a1008/l0,t77,w1024,h871/image.png"
-    ],
-    "localHtml": "source/content-html/der-innere-akku.html",
     "status": "ok"
   },
   {
@@ -388,11 +364,16 @@
   {
     "url": "https://www.callidus-am.de/gehen-als-training/",
     "slug": "gehen-als-training",
-    "title": "Gehen als Training: Warum Spazierengehen so effektiv ist | callidus A&M",
-    "description": "Die überraschenden gesundheitlichen Vorteile des Gehens: warum ein täglicher Spaziergang Gelenke schont, Stress abbaut und dir beim Abnehmen helfen kann.",
+    "title": "Gehen als Training: Tempo, Schritte und ein Plan zum Einstieg",
+    "description": "Wann zügiges Gehen als Ausdauertraining zählt, was Studien zu Blutdruck und Schritten zeigen und wie du deine Gehzeit allmählich steigerst.",
     "h1": [],
     "h2": [
-      "Gehen statt Laufen: Warum Spazierengehen das am meisten unterschätzte Training ist"
+      "So findest du dein Tempo",
+      "Wie viel Gehen über die Woche zusammenkommt",
+      "Gehen oder laufen?",
+      "Was Studien über Blutdruck und Schritte sagen",
+      "Ein Gehplan, den du anpassen kannst",
+      "Wie du dranbleibst, wenn die Woche voll ist"
     ],
     "imageCount": 2,
     "images": [
@@ -614,11 +595,15 @@
   {
     "url": "https://www.callidus-am.de/protein-wissen-fur-kraftaufbau/",
     "slug": "protein-wissen-fur-kraftaufbau",
-    "title": "Pflanzliches Protein: Wie du effektiv Kraft aufbaust | callidus A&M",
-    "description": "Die Kraft von pflanzlichem Protein: warum Proteine für Muskelaufbau und Energie entscheidend sind und welche veganen Quellen am besten sind.",
+    "title": "Muskelaufbau mit Krafttraining und Protein",
+    "description": "Ein einfacher Ganzkörperplan, Orientierung zur Eiweißmenge und Ideen für pflanzliche und tierische Proteinquellen im Alltag.",
     "h1": [],
     "h2": [
-      "Protein-Wissen: Wie pflanzliches Protein dir effektiv beim Kraftaufbau hilft"
+      "Was deine Muskeln zum Wachsen anregt",
+      "Wie eine Trainingswoche aussehen kann",
+      "Wie viel Protein ergibt für dich Sinn?",
+      "Pflanzliche und tierische Eiweißquellen",
+      "Essen rund ums Training und Zeit zum Erholen"
     ],
     "imageCount": 2,
     "images": [
@@ -914,30 +899,17 @@
     "status": "ok"
   },
   {
-    "url": "https://www.callidus-am.de/vitamin-a-wachter-der-sehkraft/",
-    "slug": "vitamin-a-wachter-der-sehkraft",
-    "title": "Vitamin A: Wächter der Sehkraft & des Immunsystems | callidus A&M",
-    "description": "Warum Vitamin A für deine Augen und dein Immunsystem so wichtig ist: alles über die besten Quellen und die Anzeichen eines Mangels.",
-    "h1": [],
-    "h2": [
-      "Vitamin A: Der Wächter der Sehkraft und des Immunsystems"
-    ],
-    "imageCount": 2,
-    "images": [
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/bdfcc883-6576-4ab2-951d-c90c6ccf47d3/image-911x911.png",
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/395dd840-07b3-4298-900d-3e85171d8546/l0,t0,w2000,h2000/image-1366x1366.png"
-    ],
-    "localHtml": "source/content-html/vitamin-a-wachter-der-sehkraft.html",
-    "status": "ok"
-  },
-  {
     "url": "https://www.callidus-am.de/vitamin-c-mythen/",
     "slug": "vitamin-c-mythen",
-    "title": "Vitamin C Mythen: Was der Immun-Booster wirklich kann | callidus A&M",
-    "description": "Schützt Vitamin C wirklich vor Erkältungen? Wir klären die größten Mythen auf und zeigen, was Vitamin C für dein Immunsystem & deine Haut tatsächlich leistet.",
+    "title": "Vitamin A, C und E: Bedarf, Lebensmittel und Risiken von Präparaten",
+    "description": "Was Vitamin A, C und E im Körper tun, wie du sie über Lebensmittel bekommst und wann hoch dosierte Präparate riskant werden.",
     "h1": [],
     "h2": [
-      "Kollagen: Der Baustein für straffe Haut, gesunde Gelenke und starke Knochen"
+      "Wie viel Vitamin A, C und E brauchst du?",
+      "Vitamin A und die Augen",
+      "Vitamin C, Kollagen und Erkältungen",
+      "Vitamin E und der Schutz von Zellmembranen",
+      "Wie du erkennst, was in einem Präparat steckt"
     ],
     "imageCount": 2,
     "images": [
@@ -962,23 +934,6 @@
       "https://www.callidus-am.de/wp-content/uploads/go-x/u/f4690add-ad09-464d-aee7-0886977216e2/l0,t0,w2000,h2000/image-1366x1366.png"
     ],
     "localHtml": "source/content-html/vitamin-d-das-sonnenhormon.html",
-    "status": "ok"
-  },
-  {
-    "url": "https://www.callidus-am.de/vitamin-e-der-zellschutzer/",
-    "slug": "vitamin-e-der-zellschutzer",
-    "title": "Vitamin E: Der Meister-Antioxidans für den Zellschutz | callidus A&M",
-    "description": "Wie Vitamin E als starkes Antioxidans deine Zellen vor oxidativem Stress schützt, und welche Quellen wie Nüsse, Samen und Öle am besten sind.",
-    "h1": [],
-    "h2": [
-      "Vitamin E (Tocopherol): Der Meister-Antioxidans zum Schutz deiner Zellen"
-    ],
-    "imageCount": 2,
-    "images": [
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/bdfcc883-6576-4ab2-951d-c90c6ccf47d3/image-911x911.png",
-      "https://www.callidus-am.de/wp-content/uploads/go-x/u/56aa8add-e7b8-449b-8cb0-0226436aac50/l0,t0,w2000,h2000/image-1366x1366.png"
-    ],
-    "localHtml": "source/content-html/vitamin-e-der-zellschutzer.html",
     "status": "ok"
   },
   {
