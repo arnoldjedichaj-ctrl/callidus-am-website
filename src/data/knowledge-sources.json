@@ -314,6 +314,101 @@
     "summary": "Belegt das Risiko von Bewusstlosigkeit und Ertrinken bei längerem Atemanhalten oder Hyperventilation im Zusammenhang mit dem Aufenthalt im Wasser."
   },
   {
+    "id": "nist-blockchain-technology-overview-8202",
+    "title": "NIST IR 8202: Blockchain Technology Overview",
+    "url": "https://csrc.nist.gov/pubs/ir/8202/final",
+    "type": "Behörde",
+    "topics": [
+      "Blockchain",
+      "Protokollierung",
+      "Prüfsummen"
+    ],
+    "summary": "Erklärt gemeinsam geführte Register, kryptografisch verknüpfte Blöcke und die Grenzen der Aussagekraft eines Eintrags."
+  },
+  {
+    "id": "edpb-blockchain-guidelines-022025",
+    "title": "Guidelines 02/2025 on processing of personal data through blockchain technologies",
+    "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en",
+    "type": "Leitlinie",
+    "topics": [
+      "Blockchain",
+      "Datenschutz",
+      "Gesundheitsdaten"
+    ],
+    "summary": "Erläutert Schwierigkeiten bei Berichtigung und Löschung, den Personenbezug von Prüfsummen und die Speicherung personenbezogener Informationen außerhalb der Blockchain."
+  },
+  {
+    "id": "bmg-epa-fuer-alle",
+    "title": "Die ePA für alle – Bundesministerium für Gesundheit",
+    "url": "https://www.bundesgesundheitsministerium.de/themen/digitalisierung/elektronische-patientenakte/epa-fuer-alle",
+    "type": "Behörde",
+    "topics": [
+      "Patientenakte",
+      "Gesundheitsdaten"
+    ],
+    "summary": "Belegt Funktionen der ePA, darunter Dokumente einsehen, verbergen oder löschen, Vertretung benennen und Rechte verwalten."
+  },
+  {
+    "id": "gematik-gemspec-epa-aktensystem",
+    "title": "Spezifikation Aktensystem ePA für alle",
+    "url": "https://gemspec.gematik.de/docs/gemSpec/gemSpec_Aktensystem_ePAfueralle/latest/",
+    "type": "Spezifikation",
+    "topics": [
+      "Patientenakte",
+      "Gesundheitsdaten",
+      "Speicherung"
+    ],
+    "summary": "Beschreibt die ePA-Aktensysteme, die Anforderungen an verschlüsselte Speicherung und die technische Verarbeitung von Zugriffsrechten."
+  },
+  {
+    "id": "gematik-epa-widerspruch",
+    "title": "ePA Widerspruchsmöglichkeiten: Funktionen und Zugriffe",
+    "url": "https://www.gematik.de/anwendungen/epa-fuer-alle/widerspruch",
+    "type": "Fachinformation",
+    "topics": [
+      "Patientenakte",
+      "Zugriffsrechte",
+      "Forschung"
+    ],
+    "summary": "Belegt die Wege für Widerspruch gegen Zugriff durch eine Einrichtung und gegen die Sekundärnutzung über App oder Ombudsstelle."
+  },
+  {
+    "id": "ema-falsified-medicines",
+    "title": "Falsified medicines: overview – European Medicines Agency",
+    "url": "https://www.ema.europa.eu/en/human-regulatory-overview/public-health-threats/falsified-medicines-overview",
+    "type": "Behörde",
+    "topics": [
+      "Arzneimittel",
+      "Lieferkette",
+      "Packungsprüfung"
+    ],
+    "summary": "Erklärt die seit 2019 geltenden Sicherheitsmerkmale, das europäische Datenspeichersystem und die Verifikation und Ausbuchung bei der Abgabe."
+  },
+  {
+    "id": "blockchain-electronic-health-records-review-2026",
+    "title": "Blockchain applications in electronic health records: a systematic review of qualitative and quantitative evidence",
+    "url": "https://link.springer.com/article/10.1186/s12911-026-03476-3",
+    "type": "Review",
+    "topics": [
+      "Blockchain",
+      "Patientenakten",
+      "Forschung"
+    ],
+    "summary": "Beschreibt den hohen Anteil von Simulationen und Prototypen und die begrenzte Vergleichbarkeit der Ergebnisse aus dem Praxisbetrieb."
+  },
+  {
+    "id": "eu-ehds-implementation",
+    "title": "European Health Data Space Regulation (EHDS) – European Commission",
+    "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en",
+    "type": "Behörde",
+    "topics": [
+      "Gesundheitsdaten",
+      "Datenaustausch",
+      "EHDS"
+    ],
+    "summary": "Belegt den schrittweisen Rechtsrahmen und den vorgesehenen Austausch der ersten Datenkategorien ab März 2029."
+  },
+  {
     "id": "nih-magnesium",
     "title": "Magnesium - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",

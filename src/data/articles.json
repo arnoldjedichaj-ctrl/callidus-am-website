@@ -3064,9 +3064,9 @@
         "label": "Passend weiterlesen",
         "items": [
           {
-            "title": "Blockchain und Gesundheit",
+            "title": "Blockchain im Gesundheitswesen: Was ist heute realistisch?",
             "href": "/blockchain-zukunft-gesundheit/",
-            "note": "Fünf Zukunftsszenarien für Gesundheitsdaten."
+            "note": "Was heute bei Patientenakten und Arzneimitteln eingesetzt wird und wo Blockchain erprobt wird."
           },
           {
             "title": "Organoide Intelligenz",
@@ -4262,115 +4262,168 @@
     "slug": "blockchain-zukunft-gesundheit",
     "path": "/blockchain-zukunft-gesundheit/",
     "category": "zukunft-gesundheit",
-    "title": "Zukunftsvision: Wenn Gesundheit zu digitalem Wert wird",
-    "description": "Ein Gedankenexperiment: fünf rein fiktive Zukunftsbilder, wie Blockchain-Technologie Gesundheitsdaten, Medikamenten-Lieferketten und Belohnungssysteme eines Tages verändern könnte — und was Valus (VAL) heute schon damit zu tun hat.",
+    "title": "Blockchain im Gesundheitswesen: Was ist heute realistisch?",
+    "description": "Wo ein gemeinsames Protokoll im Gesundheitswesen helfen könnte, wie die elektronische Patientenakte und Arzneimittelprüfung heute funktionieren und was beim Datenschutz zu beachten ist.",
     "h1": [],
     "h2": [
-      "Fünf fiktive Zukunftsbilder für Blockchain im Gesundheitswesen"
+      "Was eine Blockchain für Gesundheitsdaten leisten kann",
+      "Was die elektronische Patientenakte in Deutschland schon bietet",
+      "Wie die Arzneimittelprüfung tatsächlich funktioniert",
+      "Was beim Datenschutz an Grenzen stößt",
+      "Welche Fragen bei einem neuen Angebot helfen",
+      "Was Forschungsprojekte bisher zeigen"
     ],
     "image": "/assets/original/012-wp-content-uploads-go-x-u-1f8698ec-35a2-48ca-b4fc-bea569579d0e-l149-t63-w1062-h903-image.png",
     "originalUrl": "https://www.callidus-am.de/blockchain-zukunft-gesundheit/",
     "media": [],
-    "readingTime": 5,
+    "readingTime": 6,
     "publishedAt": "2026-07-12",
     "blocks": [
       {
+        "type": "answer",
+        "text": "Eine Blockchain kann helfen, Vorgänge nachvollziehbar zu protokollieren, wenn mehrere Einrichtungen mit einem gemeinsamen Register arbeiten. In der Forschung wird das etwa für Freigaben, Herkunftsnachweise und Prüfprotokolle erprobt, doch viele Projekte bleiben Prototypen. Die deutsche elektronische Patientenakte und die europäische Prüfung von Arzneimittelpackungen zeigen, dass solche Aufgaben auch mit anderen technischen Lösungen umgesetzt werden."
+      },
+      {
         "type": "heading",
         "level": 2,
-        "text": "Fünf fiktive Zukunftsbilder für Blockchain im Gesundheitswesen"
+        "text": "Was eine Blockchain für Gesundheitsdaten leisten kann"
       },
       {
         "type": "paragraph",
-        "text": "Vorweg, damit kein Missverständnis entsteht: Dieser Artikel ist ein Gedankenexperiment. Nichts davon existiert heute so, nichts davon ist ein Versprechen, und nichts davon ist eine Anlageempfehlung. Wir spielen bewusst mit der Frage: Was wäre, wenn die Technologie hinter Kryptowährungen eines Tages dort ankommt, wo es wirklich zählt — bei unserer Gesundheit?"
+        "text": "Eine Blockchain ist ein Register, das mehrere beteiligte Stellen gemeinsam führen können. Neue Einträge werden in Blöcken zusammengefasst. Jeder Block ist mit einer kryptografischen Prüfsumme seines Vorgängers verknüpft. Wenn jemand im Nachhinein einen Eintrag verändert, passen die Verknüpfungen nicht mehr zusammen. Die beteiligten Stellen arbeiten nach Regeln dafür, wie sie neue Einträge prüfen und übernehmen. Welche Stellen teilnehmen, schreiben oder lesen dürfen, hängt davon ab, wie das Netz eingerichtet ist."
       },
       {
         "type": "paragraph",
-        "text": "Warum überhaupt Blockchain? Weil Gesundheitsdaten zwei Dinge gleichzeitig brauchen, die sich bisher schwer vertragen: Sie müssen absolut vertrauenswürdig sein, und sie müssen zwischen vielen Beteiligten fließen — Praxen, Kliniken, Apotheken, Laboren, Forschenden. Eine Blockchain ist im Kern nichts anderes als ein gemeinsames, fälschungssicheres Protokollbuch, das niemandem allein gehört. Genau diese Eigenschaft macht die folgenden Zukunftsbilder denkbar."
+        "text": "Stell dir vor, ein Labor und mehrere Praxen wollen später nachvollziehen, wann ein bestimmter Befund bereitgestellt wurde. Der Befund könnte in einem geschützten System liegen, während ein gemeinsames Protokoll nur einen Nachweis des Vorgangs enthält. Wenn das Labor später einen korrigierten Befund erstellt, muss erkennbar sein, welche Version gültig ist. Auch ein sauber geführter Protokolleintrag kann nur zeigen, was eingetragen wurde. Ob der Befund zur richtigen Person gehört und ob die Angaben stimmen, müssen die beteiligten Stellen mit eigenen Abläufen sicherstellen."
       },
       {
-        "type": "heading",
-        "level": 3,
-        "text": "Zukunftsbild 1: Die Patientenakte gehört dir"
-      },
-      {
-        "type": "paragraph",
-        "text": "Stell dir vor, deine komplette Krankengeschichte liegt nicht verstreut in zwölf Praxisarchiven, sondern verschlüsselt an einem Ort — und der Schlüssel gehört dir. Die neue Hausärztin braucht deinen Impfstatus? Du gibst ihn per Fingertipp für 48 Stunden frei, und jede Einsichtnahme wird unlöschbar protokolliert. Kein Faxgerät, kein „Können Sie die Unterlagen mitbringen?\", kein blindes Vertrauen, dass schon niemand mitliest. Du siehst jederzeit, wer wann was gesehen hat."
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Zukunftsbild 2: Kein gefälschtes Medikament kommt mehr durch"
-      },
-      {
-        "type": "paragraph",
-        "text": "Gefälschte Medikamente sind weltweit ein Milliardenproblem. In unserem Zukunftsbild bekommt jede Packung bei der Herstellung eine digitale Identität auf einer Blockchain. Jede Station — Hersteller, Großhandel, Apotheke — bestätigt die Übergabe. Die Apothekerin scannt die Packung und sieht in Sekunden die lückenlose Reise vom Werk bis zur Ladentheke. Eine Fälschung ohne diese Historie fällt sofort auf, wie ein Geldschein ohne Wasserzeichen."
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Zukunftsbild 3: Deine Daten forschen mit — aber nur, wenn du willst"
-      },
-      {
-        "type": "paragraph",
-        "text": "Medizinische Forschung lebt von Daten, doch heute landen sie oft in Silos oder werden ohne echtes Mitspracherecht verwertet. Im Zukunftsbild spendest du anonymisierte Werte — etwa Blutdruckverläufe — gezielt an eine Studie deiner Wahl. Ein digitaler Vertrag (Smart Contract) regelt automatisch: Die Forschenden sehen nur das Freigegebene, du kannst die Erlaubnis jederzeit widerrufen, und wenn aus der Studie ein Durchbruch wird, wirst du als Datenspender fair beteiligt."
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Zukunftsbild 4: Vorsorge, die sich sichtbar lohnt"
-      },
-      {
-        "type": "paragraph",
-        "text": "Das vielleicht spannendste Bild: Gesundheitsverhalten wird zu einem sichtbaren, eigenen Wert. Wer regelmäßig zur Vorsorge geht, sich bewegt oder nachweislich Gesundheitswissen aufbaut, sammelt in diesem Szenario überprüfbare Punkte auf einer Blockchain — nicht als Spekulationsobjekt, sondern als eine Art digitales Gesundheitskonto. Krankenkassen könnten darauf Beitragsvorteile gewähren, Arbeitgeber Zusatzleistungen, Apotheken Rabatte. Der Gedanke dahinter: Prävention erzeugt echten Wert für alle — warum sollte dieser Wert unsichtbar bleiben?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Genau an dieser Stelle wird das Gedankenexperiment für uns bei callidus A&M konkret greifbar. Denn eine kleine, bewusst einfache Vorstufe dieser Idee gibt es hier schon heute: Valus (VAL). Wer in der NEXUS App XP sammelt, kann sie in VAL umwandeln und als Rabatt einlösen — zum Beispiel für unsere Kinderbuch-Bände. Wichtig und ehrlich gesagt: VAL ist bewusst kein Krypto-Token, kein Investment und läuft auf keiner Blockchain. Es ist ein internes, nicht übertragbares Guthaben — sozusagen der spielerische Vorgeschmack auf das Zukunftsbild oben, ganz ohne dessen Risiken."
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Zukunftsbild 5: Der Gesundheitspass für die ganze Welt"
-      },
-      {
-        "type": "paragraph",
-        "text": "Zum Schluss das größte Bild: ein weltweit gültiger, digitaler Gesundheitsnachweis. Impfungen, Allergien, Blutgruppe, Notfallkontakte — kryptografisch beglaubigt, in deiner Hosentasche, in jeder Sprache lesbar. Im Urlaub wirst du bewusstlos in eine Klinik gebracht? Das Notfallteam sieht mit deinem Notfallschlüssel genau die lebenswichtigen Informationen, die du vorher dafür freigegeben hast — und nicht mehr."
-      },
-      {
-        "type": "heading",
-        "level": 3,
-        "text": "Was davon ist realistisch — und was bleibt Vision?"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Technisch machbar sind viele dieser Bausteine schon heute; erprobt werden sie in Pilotprojekten weltweit.",
-          "Die größten Hürden sind nicht technisch: Datenschutzrecht, Standards zwischen Systemen und die Frage, wer die Infrastruktur betreibt und bezahlt.",
-          "Blockchain ist kein Selbstzweck. Überall dort, wo eine vertrauenswürdige zentrale Stelle existiert, ist eine klassische Datenbank oft die einfachere Lösung.",
-          "Gesunde Skepsis gehört dazu: Wo „Blockchain\" nur als Verkaufsargument dient, lohnt ein zweiter Blick auf den echten Nutzen."
+        "type": "table",
+        "caption": "Welche Aufgabe soll das System erfüllen?",
+        "head": [
+          "Beispiel",
+          "Möglicher Beitrag eines gemeinsamen Registers",
+          "So sieht es heute aus"
+        ],
+        "rows": [
+          [
+            "Befunde austauschen",
+            "Freigaben oder Versionen über mehrere Einrichtungen hinweg nachvollziehen",
+            "Die deutsche ePA bietet Dokumente und Zugriffsrechte über ihre eigene Infrastruktur"
+          ],
+          [
+            "Arzneimittel prüfen",
+            "Bestimmte Herkunfts- und Übergabeinformationen protokollieren",
+            "In der EU werden für bestimmte Arzneimittel Packungscodes mit einem Datenspeichersystem abgeglichen"
+          ],
+          [
+            "Forschungsdaten verwenden",
+            "Anfragen, Berechtigungen oder Verarbeitungsschritte dokumentieren",
+            "Regeln zur Datennutzung werden durch Recht, zuständige Stellen und sichere Verarbeitungsumgebungen umgesetzt"
+          ],
+          [
+            "Einen Befund im Ausland lesen",
+            "Unter Umständen nachweisen, wer einen Datensatz ausgestellt hat",
+            "Für den Austausch braucht es vereinbarte Datenformate und zuständige Einrichtungen"
+          ]
         ]
       },
       {
+        "type": "heading",
+        "level": 2,
+        "text": "Was die elektronische Patientenakte in Deutschland schon bietet"
+      },
+      {
         "type": "paragraph",
-        "text": "Transparenz-Hinweis: Alle fünf Zukunftsbilder sind fiktiv und beschreiben Möglichkeiten, keine bestehenden Produkte. Dieser Artikel ist Bildung und Unterhaltung — keine Anlage-, Rechts- oder Gesundheitsberatung. Wie wir mit dem Thema Krypto grundsätzlich umgehen, steht in unserem Krypto-Hinweis; die Grundlagen erklären wir in Ruhe unter „Krypto verstehen\"."
+        "text": "Die elektronische Patientenakte, kurz ePA, ist eine Anwendung der gesetzlichen Krankenversicherung. Sie kann etwa Arztbriefe und Befunde enthalten. Die technische Spezifikation der gematik beschreibt dafür Aktensysteme mit verschlüsselter Speicherung und geregelten Zugriffsrechten. Über die ePA-App kannst du Dokumente ansehen, einzelne Dokumente verbergen oder löschen und den Zugriff einer bestimmten medizinischen Einrichtung einschränken. Falls du die App nicht selbst bedienen kannst oder möchtest, kannst du eine Vertretung benennen. Für bestimmte Widersprüche kannst du dich auch an die Ombudsstelle deiner Krankenkasse wenden. Welche Stelle in welchem Fall zuständig ist, hängt davon ab, ob du der Akte insgesamt, dem Zugriff einer Praxis oder einem bestimmten Verwendungszweck widersprechen willst."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn du einen Befund nicht mehr in der ePA sehen willst, ist das Löschen dort möglich. Der Befund kann weiterhin Teil der Behandlungsdokumentation in der Praxis sein. Wenn ein Befund falsch ist, lohnt es sich, die ausstellende Praxis anzusprechen, damit sie ihn prüft und bei Bedarf berichtigt. Diese Abläufe sind für deine Versorgung wichtiger als die Frage, ob eine technische Komponente irgendeine Form von verteiltem Register benutzt."
       },
       {
         "type": "heading",
-        "level": 3,
-        "text": "Neugierig, wie sich Gesundheitswert heute schon anfühlt?"
+        "level": 2,
+        "text": "Wie die Arzneimittelprüfung tatsächlich funktioniert"
       },
       {
         "type": "paragraph",
-        "text": "Wenn dich das vierte Zukunftsbild gereizt hat, schau dir Valus an: Dort erklären wir transparent, wie du VAL sammelst, wofür du es einlöst — und warum es bewusst kein Krypto-Token ist."
+        "text": "Seit Februar 2019 tragen die meisten verschreibungspflichtigen und einige rezeptfreie Arzneimittel in der EU vorgeschriebene Sicherheitsmerkmale. Dazu gehören ein individueller zweidimensionaler Packungscode und ein Merkmal, an dem sich eine Manipulation der Verpackung erkennen lässt. Nach Angaben der Europäischen Arzneimittel-Agentur hinterlegen Hersteller die Kennung im europäischen System. Apotheken und Krankenhäuser prüfen den Code bei der Abgabe gegen die hinterlegten Daten und buchen die Packung aus."
       },
       {
-        "type": "cta",
-        "label": "Valus (VAL) entdecken",
-        "href": "/valus/",
-        "note": "Kein Investment, keine Blockchain — ein internes Bonus-Guthaben von callidus A&M."
+        "type": "paragraph",
+        "text": "Eine Blockchain könnte in anderen Projekten genutzt werden, um Übergaben zwischen Herstellern, Großhandel und Apotheken festzuhalten. Die bestehende europäische Arzneimittelprüfung zeigt, wie ein Code-Abgleich mit einem Datenspeichersystem heute organisiert ist. Selbst ein lückenloses digitales Protokoll würde nur Vorgänge dokumentieren, für die Informationen erfasst wurden. Eine Prüfung der physischen Packung oder ihres Inhalts ist eine eigene Aufgabe."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Was beim Datenschutz an Grenzen stößt"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bei Gesundheitsdaten werden Berichtigung, Löschung und klar geregelte Zugriffsrechte besonders wichtig. Ausgerechnet die nachträgliche Veränderung von Daten ist bei einer Blockchain schwierig. Der Europäische Datenschutzausschuss erklärt in seinen finalen Leitlinien, dass es technisch anspruchsvoll sein kann, personenbezogene Daten auf einer Blockchain zu berichtigen oder zu löschen. Das gilt auch, wenn sie verschlüsselt oder nur als Prüfsummen eingetragen sind. Er rät dazu, solche Daten außerhalb der Blockchain zu speichern und andere Verfahren in Betracht zu ziehen, wenn die besondere Beständigkeit der Einträge nicht gebraucht wird."
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Prüfsumme wird oft als digitaler Fingerabdruck eines Dokuments erklärt. Sie kann helfen zu prüfen, ob eine vorliegende Datei noch mit einer früher registrierten Version übereinstimmt. Sie ist allein aber kein Beleg dafür, dass ein Eintrag anonym ist. Wenn sich der Eintrag einer Person zuordnen lässt, können Datenschutzpflichten weiterhin gelten. Auch bei einer Technik mit zugelassenen Teilnehmern muss geklärt sein, welche Einrichtung für welche Verarbeitung verantwortlich ist, wer Daten einsehen darf und wie eine Person ihre Rechte ausüben kann."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Welche Fragen bei einem neuen Angebot helfen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn dir eine App für Gesundheitsdaten mit dem Hinweis auf Blockchain angeboten wird, schau zuerst nach, ob klar beschrieben ist, wer sie betreibt. Lies nach, welche Daten erfasst werden, wo sie liegen und mit wem sie geteilt werden können. Im Zweifel frag beim Anbieter nach einem konkreten Beispiel. Wenn du etwa einen falschen Laborwert meldest, sollte nachvollziehbar sein, welche Stelle ihn prüft und wie die richtige Fassung zu den Behandelnden kommt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Auch der Zugang zur Versorgung zählt. Eine Person ohne Smartphone braucht womöglich einen anderen Weg, um einen Befund zu erhalten oder einer Weitergabe zu widersprechen. Frage deshalb, welche Möglichkeiten bei Verlust des Zugangs oder ohne Gerät bestehen. Der Europäische Datenschutzausschuss empfiehlt, solche Fragen zu Zugriff, Berichtigung und Löschung bereits beim Entwurf eines Systems zu klären. Ein Produktversprechen allein beantwortet sie für deine Situation nicht."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Was Forschungsprojekte bisher zeigen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine 2026 veröffentlichte systematische Übersicht zu Blockchain-Anwendungen für elektronische Patientenakten fand viele Simulationen und Prototypen, aber wenig vergleichbare Daten aus dem Routinebetrieb. Technische Kennzahlen können zeigen, wie schnell ein Testsystem Einträge verarbeitet. Für eine Arztpraxis ist zusätzlich interessant, ob Befunde zuverlässiger ankommen, ob sich Zugriffe für Patientinnen und Patienten leichter nachvollziehen lassen und ob sich Fehler im Betrieb tatsächlich beheben lassen. Solche Fragen brauchen eigene Untersuchungen unter Alltagsbedingungen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Grenzüberschreitender Datenaustausch hängt außerdem davon ab, ob Einrichtungen dieselben Informationen technisch und inhaltlich verstehen können. Ein Protokoll kann festhalten, dass ein Datensatz verschickt wurde. Damit die empfangende Praxis ihn sinnvoll nutzen kann, braucht sie ein vereinbartes Format und die nötigen Rechte. Der Europäische Gesundheitsdatenraum, kurz EHDS, regelt den Austausch schrittweise. Nach dem Zeitplan der EU-Kommission sollen ab März 2029 unter anderem Patientenkurzakten und elektronische Rezepte in allen EU-Mitgliedstaaten austauschbar werden. Das ist ein geregelter Ausbau des Datenaustauschs und keine Aussage darüber, welche Technik in jedem einzelnen System eingesetzt wird."
+      },
+      {
+        "type": "links",
+        "label": "Passend weiterlesen",
+        "items": [
+          {
+            "title": "Blockchain verstehen",
+            "href": "/blockchain-verstehen/",
+            "note": "Grundbegriffe zu Registern, Prüfsummen und beteiligten Stellen."
+          }
+        ]
       }
     ],
-    "seoTitle": "Blockchain und Gesundheit: 5 Zukunftsszenarien einfach erklärt | callidus A&M"
+    "seoTitle": "Blockchain im Gesundheitswesen: Was ist heute realistisch?",
+    "faq": [
+      {
+        "question": "Werden meine Befunde durch Blockchain automatisch sicherer?",
+        "answer": "Das hängt davon ab, wer Zugriff hat, wo die Befunde gespeichert sind und wie sich Fehler, Berechtigungen und Zwischenfälle behandeln lassen. Ein schwer veränderbares Protokoll deckt nur eine dieser Aufgaben ab."
+      },
+      {
+        "question": "Kann eine Blockchain falsche Befunde verhindern?",
+        "answer": "Sie kann zur Prüfung beitragen, ob sich ein gespeicherter Eintrag seit seiner Aufnahme geändert hat. Ob der ursprüngliche Befund richtig war, hängt von der Erhebung und Prüfung der Angaben ab."
+      },
+      {
+        "question": "Brauche ich für die elektronische Patientenakte eine Krypto-Wallet?",
+        "answer": "Nein. Die ePA nutzt die Angebote deiner Krankenkasse. Wenn du eine medizinische Einrichtung beim Zugriff beschränken möchtest, kannst du dich an die App oder an die Ombudsstelle deiner Kasse wenden."
+      },
+      {
+        "question": "Muss ich einer Nutzung meiner ePA-Daten für Forschung zustimmen?",
+        "answer": "Dafür gelten eigene Regeln. In Deutschland kannst du der Weitergabe bestimmter ePA-Daten für die Sekundärnutzung über die ePA-App oder die Ombudsstelle deiner Krankenkasse widersprechen. Frag die Krankenkasse, wenn du wissen möchtest, wie du die Einstellung vornehmen kannst."
+      }
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "omega-3-fettsaeuren",
