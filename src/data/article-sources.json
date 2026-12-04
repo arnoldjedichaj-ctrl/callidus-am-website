@@ -653,39 +653,87 @@
   "vitamin-d-das-sonnenhormon": [
     {
       "sourceId": "nih-vitamin-d",
+      "title": "Vitamin D - Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+      "type": "Referenzwert",
       "claimNote": "Referenzdaten zu Funktion, Status, Lebensmitteln und Sicherheit von Vitamin D."
     },
     {
       "sourceId": "bfr-max-supplements",
+      "title": "Aktualisierte Höchstmengenvorschläge für Vitamine und Mineralstoffe",
+      "url": "https://www.bfr.bund.de/stellungnahme/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln/",
+      "type": "Verbraucher-/Risikohinweis",
       "claimNote": "Höchstmenge von 20 µg Vitamin D in Nahrungsergänzungsmitteln."
     },
     {
       "sourceId": "bfr-vitamin-d-faq",
+      "title": "BfR: Ausgewählte Fragen und Antworten zu Vitamin D",
+      "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/ausgewaehlte-fragen-und-antworten-zu-vitamin-d/",
+      "type": "Behörde",
       "claimNote": "Empfehlungen zu Sonne, Zufuhr und Höchstmengen in Deutschland."
     },
     {
       "sourceId": "rabenberg-degs-vitamin-d-2015",
+      "title": "Vitamin D status among adults in Germany – results from the German Health Interview and Examination Survey for Adults (DEGS1)",
+      "url": "https://doi.org/10.1186/s12889-015-2016-7",
+      "type": "Bevölkerungsstudie",
       "claimNote": "Versorgungslage in Deutschland."
     },
     {
       "sourceId": "vital-vitamin-d-2019",
+      "title": "Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease (VITAL)",
+      "url": "https://doi.org/10.1056/NEJMoa1809944",
+      "type": "Randomisierte Studie",
       "claimNote": "Kein Schutz vor Krebs und Herz-Kreislauf-Erkrankungen bei Gesunden."
     },
     {
       "sourceId": "vital-vitamin-d-fractures-2022",
+      "title": "Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults",
+      "url": "https://doi.org/10.1056/NEJMoa2202106",
+      "type": "Randomisierte Studie",
       "claimNote": "Kein Bruchschutz bei gut versorgten Menschen."
     },
     {
       "sourceId": "keum-vitamin-d-cancer-2019",
+      "title": "Vitamin D supplementation and total cancer incidence and mortality: a meta-analysis of randomized controlled trials",
+      "url": "https://doi.org/10.1093/annonc/mdz059",
+      "type": "Meta-Analyse",
       "claimNote": "Vitamin D und Krebssterblichkeit."
     },
     {
-      "sourceId": "jolliffe-vitamin-d-ari-2021",
-      "claimNote": "Vitamin D und Atemwegsinfekte."
+      "sourceId": "avenell-cochrane-vitamin-d-fractures-2014",
+      "title": "Vitamin D and vitamin D analogues for preventing fractures in post-menopausal women and older men (Cochrane)",
+      "url": "https://doi.org/10.1002/14651858.CD000227.pub4",
+      "type": "Cochrane-Review",
+      "claimNote": "Bruchschutz bei älteren Menschen mit Risiko."
     },
     {
-      "sourceId": "avenell-cochrane-vitamin-d-fractures-2014",
-      "claimNote": "Bruchschutz bei älteren Menschen mit Risiko."
+      "sourceId": "dge-vitamin-d-reference",
+      "title": "Vitamin D – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/vitamin-d/",
+      "type": "Referenzwert",
+      "claimNote": "Gibt 20 µg pro Tag als Schätzwert bei fehlender Eigenbildung, die Umrechnung in IE und Risikogruppen an."
+    },
+    {
+      "sourceId": "endocrine-vitamin-d-prevention-2024",
+      "title": "Vitamin D for the Prevention of Disease",
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease",
+      "type": "Leitlinie",
+      "claimNote": "Ordnet die Evidenz zu Supplementierung und routinemäßiger Messung nach Alters- und Risikogruppe ein."
+    },
+    {
+      "sourceId": "efsa-vitamin-d-ul-2023",
+      "title": "Scientific opinion on the tolerable upper intake level for vitamin D",
+      "url": "https://doi.org/10.2903/j.efsa.2023.8145",
+      "type": "Behörde",
+      "claimNote": "Leitet für Erwachsene 100 µg pro Tag als tolerierbare langfristige Obergrenze der Gesamtaufnahme ab."
+    },
+    {
+      "sourceId": "jolliffe-vitamin-d-ari-2025",
+      "title": "Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39993397/",
+      "type": "Review",
+      "claimNote": "Die aktualisierte Auswertung zeigt in der Gesamtanalyse keinen statistisch eindeutigen Infektionsschutz."
     }
   ],
   "vitamin-c-mythen": [

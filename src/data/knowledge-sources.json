@@ -901,6 +901,50 @@
     "summary": "Untersucht Hautalterung und Unterschiede in den Ergebnissen nach Studienqualität und Finanzierung."
   },
   {
+    "id": "dge-vitamin-d-reference",
+    "title": "Vitamin D – DGE-Referenzwerte",
+    "url": "https://www.dge.de/wissenschaft/referenzwerte/vitamin-d/",
+    "type": "Referenzwert",
+    "topics": [
+      "Vitamin D",
+      "Zufuhr"
+    ],
+    "summary": "Gibt 20 µg pro Tag als Schätzwert bei fehlender Eigenbildung, die Umrechnung in IE und Risikogruppen an."
+  },
+  {
+    "id": "endocrine-vitamin-d-prevention-2024",
+    "title": "Vitamin D for the Prevention of Disease",
+    "url": "https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease",
+    "type": "Leitlinie",
+    "topics": [
+      "Vitamin D",
+      "Prävention"
+    ],
+    "summary": "Ordnet die Evidenz zu Supplementierung und routinemäßiger Messung nach Alters- und Risikogruppe ein."
+  },
+  {
+    "id": "efsa-vitamin-d-ul-2023",
+    "title": "Scientific opinion on the tolerable upper intake level for vitamin D",
+    "url": "https://doi.org/10.2903/j.efsa.2023.8145",
+    "type": "Behörde",
+    "topics": [
+      "Vitamin D",
+      "Sicherheit"
+    ],
+    "summary": "Leitet für Erwachsene 100 µg pro Tag als tolerierbare langfristige Obergrenze der Gesamtaufnahme ab."
+  },
+  {
+    "id": "jolliffe-vitamin-d-ari-2025",
+    "title": "Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39993397/",
+    "type": "Review",
+    "topics": [
+      "Vitamin D",
+      "Atemwegsinfekte"
+    ],
+    "summary": "Die aktualisierte Auswertung zeigt in der Gesamtanalyse keinen statistisch eindeutigen Infektionsschutz."
+  },
+  {
     "id": "nih-probiotics",
     "title": "Probiotics - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
