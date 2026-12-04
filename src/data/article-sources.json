@@ -998,35 +998,73 @@
   "nervensystem-regulieren": [
     {
       "sourceId": "laborde-slow-breathing-2022",
+      "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis",
+      "url": "https://doi.org/10.1016/j.neubiorev.2022.104711",
+      "type": "Meta-Analyse",
       "claimNote": "Grundlage für die Wirkung langsamen Atmens auf HRV und Puls."
     },
     {
-      "sourceId": "balban-cyclic-sighing-2023",
-      "claimNote": "Beleg für Cyclic Sighing und lange Ausatmung."
-    },
-    {
       "sourceId": "grossman-polyvagal-2023",
+      "title": "Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37230290/",
+      "type": "Übersichtsarbeit",
       "claimNote": "Einordnung der Polyvagal-Theorie."
     },
     {
       "sourceId": "singh-activity-mental-health-2023",
+      "title": "Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews",
+      "url": "https://doi.org/10.1136/bjsports-2022-106195",
+      "type": "Umbrella-Review",
       "claimNote": "Beleg für Bewegung als Stress- und Angstreduktion."
     },
     {
       "sourceId": "manzoni-relaxation-anxiety-2008",
+      "title": "Relaxation training for anxiety: a ten-years systematic review with meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2427027/",
+      "type": "Meta-Analyse",
       "claimNote": "Beleg für Progressive Muskelentspannung und Entspannungsverfahren."
     },
     {
       "sourceId": "dippel-worry-postponement-2023",
+      "title": "Worry postponement: a meta-analysis of randomized trials (Dippel, Brosschot, Verkuil)",
+      "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A4105123/view",
+      "type": "Meta-Analyse",
       "claimNote": "Beleg für die feste Grübelzeit."
     },
     {
-      "sourceId": "ackermann-diving-response-2022",
-      "claimNote": "Grundlage für die Akut-Hilfe mit kaltem Wasser."
+      "sourceId": "mcewen-allostatic-load-1998",
+      "title": "Protective and damaging effects of stress mediators (McEwen, NEJM 1998)",
+      "url": "https://doi.org/10.1056/NEJM199801153380307",
+      "type": "Übersichtsarbeit",
+      "claimNote": "Erklärung von Daueranspannung als allostatische Last."
     },
     {
-      "sourceId": "mcewen-allostatic-load-1998",
-      "claimNote": "Erklärung von Daueranspannung als allostatische Last."
+      "sourceId": "who-stress-guide",
+      "title": "Doing what matters in times of stress",
+      "url": "https://www.who.int/publications/i/item/9789240003927",
+      "type": "Behörde",
+      "claimNote": "Beschreibt Orientierung und Bodenkontakt als Übungen für den Umgang mit belastenden Situationen."
+    },
+    {
+      "sourceId": "slow-breathing-extending-exhale-2023",
+      "title": "Slow breathing for reducing stress: The effect of extending exhale",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36871835/",
+      "type": "Primärstudie",
+      "claimNote": "Vergleicht längere und gleichmäßige Ausatmung ohne eindeutigen Vorteil der verlängerten Ausatmung für empfundenen Stress."
+    },
+    {
+      "sourceId": "fincham-coherent-breathing-placebo-2023",
+      "title": "Effect of coherent breathing on mental health and wellbeing: a randomised placebo-controlled trial",
+      "url": "https://www.nature.com/articles/s41598-023-49279-8",
+      "type": "Primärstudie",
+      "claimNote": "Vergleicht langsamere und schneller getaktete Atmung und findet beim subjektiven Stress keinen eindeutigen Unterschied zwischen den Gruppen."
+    },
+    {
+      "sourceId": "gesund-bund-notaufnahme",
+      "title": "Notaufnahme",
+      "url": "https://gesund.bund.de/notaufnahme",
+      "type": "Behörde",
+      "claimNote": "Ordnet schwere akute Beschwerden ein, bei denen 112 angemessen ist."
     }
   ],
   "krafttraining-ab-40": [
