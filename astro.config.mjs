@@ -17,6 +17,10 @@ const sitemapExcludedPrefixes = [
   '/wallet/',
   '/valus/',
   '/krypto-',
+  // Blockchain-Lab (früher Krypto): bleibt erreichbar, aber außerhalb der Gesundheits-Sitemap.
+  '/blockchain-verstehen/',
+  '/blockchain-werkzeuge/',
+  '/blockchain-training/',
 ];
 
 const sitemapExcludedPaths = new Set([
@@ -29,6 +33,9 @@ const sitemapExcludedPaths = new Set([
   // Partnerseiten sind bewusst noindex.
   '/affiliate-kinderbuch/',
   '/affiliate-stress-reset/',
+  // Danke-Seiten nach dem Opt-in sind noindex.
+  '/buecher/bonusmaterial/danke/',
+  '/en/books/bonus-material/thanks/',
 ]);
 
 // Kurzadressen und Altpfade, die nur per Astro.redirect weiterleiten. Sie würden sonst
@@ -39,6 +46,7 @@ const sitemapRedirectPaths = new Set([
   '/gesundheitsbuch-kinder/',
   '/heute-mal-nicht-alles/',
   '/heute-mal-nicht-weiterdenken/',
+  '/heute-mal-nicht-ja-sagen/',
   '/not-everything-today/',
   '/unsere-empfehlungen/geist-and-seele-1/',
   '/biologische-verjungung/',

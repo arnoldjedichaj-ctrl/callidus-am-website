@@ -1,4 +1,5 @@
 ---
+import { defaultArticleAuthor, authorJsonLd } from '../data/authors.js';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import inventory from '../data/inventory.json';
 import images from '../data/images.json';
@@ -40,7 +41,7 @@ const customSpecialPages = {
       { type: 'heading', level: 2, text: 'Lerne NEXUS kennen - deine persönliche Gesundheits-KI' },
       { type: 'paragraph', text: 'Die meisten Fitness-Apps sind lediglich stumme Datenspeicher. Sie zählen Schritte oder Kalorien, erklären dir aber nicht, was das bedeutet. Callidus ändert das.' },
       { type: 'paragraph', text: 'Im Zentrum unserer App steht NEXUS - eine fortschrittliche KI, die wie ein Expertenteam arbeitet und dir hilft, dich jeden Tag gesünder, fitter und glücklicher zu fühlen.' },
-      { type: 'heading', level: 2, text: 'Das Herzstück: Ihr Expertenrat' },
+      { type: 'heading', level: 2, text: 'Das Herzstück: Dein Expertenrat' },
       { type: 'paragraph', text: 'Auf Basis deiner Daten analysiert Nexus deine Situation täglich aus vier Perspektiven: Psychologie, Sportwissenschaft, Ernährung und Gesundheitsanalyse.' },
       { type: 'listItem', text: 'Der Psychologe behält dein mentales Gleichgewicht und deinen Stresspegel im Blick.' },
       { type: 'listItem', text: 'Der Sportwissenschaftler optimiert dein Training und deine Regeneration.' },
@@ -372,12 +373,8 @@ const specialBlockClass = (block) => {
   return '';
 };
 // Verantwortlicher Redakteur der NEXUS-Ratgeber (Byline und Article-Schema).
-const articleEditor = {
-  '@type': 'Person',
-  name: 'Arnold Jedich',
-  url: 'https://www.callidus-am.de/uber-uns/',
-  worksFor: { '@id': 'https://www.callidus-am.de/#organization' },
-};
+const articleAuthor = defaultArticleAuthor;
+const articleEditor = authorJsonLd(articleAuthor);
 const articleUrl = new URL(page.path || `/${page.slug}/`, 'https://www.callidus-am.de').href;
 const articleJsonLd = article ? {
   '@context': 'https://schema.org',
@@ -487,7 +484,7 @@ const articleJsonLd = article ? {
               <span>Redaktion</span>
               <strong>{article.app === 'momus'
                 ? <a href="/quellen-methodik/">callidus A&amp;M · KI-unterstützt</a>
-                : <><a href="/uber-uns/">{articleEditor.name}</a> · <a href="/quellen-methodik/">KI-unterstützt</a></>}</strong>
+                : <><a href={`/redaktion/#${articleAuthor.id}`}>{articleEditor.name}</a> · <a href="/quellen-methodik/">KI-unterstützt</a></>}</strong>
             </div>
             <div>
               <span>Stand</span>
@@ -768,6 +765,14 @@ const articleJsonLd = article ? {
                     ))}
                   </div>
                   <a class="button" href="/quellen-methodik/">Methodik ansehen</a>
+                </aside>
+              )}
+              {article && article.app !== 'momus' && (
+                <aside class="article-author-box" aria-labelledby="article-author-heading">
+                  <span class="badge mint">Redaktion</span>
+                  <h2 id="article-author-heading">Geschrieben von <a href={`/redaktion/#${articleAuthor.id}`}>{articleAuthor.name}</a></h2>
+                  <p>{articleAuthor.short} Sein Wissen hat er sich autodidaktisch erarbeitet, er ist kein Arzt. Deshalb legen wir jede Quelle offen und behaupten keinen Fachreview.</p>
+                  <a class="button" href="/redaktion/">Mehr zur Redaktion</a>
                 </aside>
               )}
             </div>
