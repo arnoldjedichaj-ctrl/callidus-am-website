@@ -74,23 +74,45 @@
   "ashwagandha": [
     {
       "sourceId": "nccih-ashwagandha",
+      "title": "Ashwagandha: Usefulness and Safety",
+      "url": "https://www.nccih.nih.gov/health/ashwagandha",
+      "type": "Behörde",
       "claimNote": "Nutzen und Sicherheit von Ashwagandha-Präparaten werden zurückhaltend eingeordnet."
     },
     {
       "sourceId": "ashwagandha-cortisol-meta-2025",
+      "title": "Effects of Ashwagandha Supplements on Cortisol, Stress, and Anxiety Levels in Adults: A Systematic Review and Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12242034/",
+      "type": "Meta-Analyse",
       "claimNote": "Grundlage für die Aussagen zu Stress und Cortisol."
     },
     {
       "sourceId": "cheah-ashwagandha-sleep-2021",
+      "title": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462692/",
+      "type": "Meta-Analyse",
       "claimNote": "Grundlage für die Aussagen zum Schlaf und zur Dosis."
     },
     {
       "sourceId": "bjornsson-ashwagandha-liver-2020",
+      "title": "Ashwagandha-induced liver injury: A case series from Iceland and the US Drug-Induced Liver Injury Network",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31991029/",
+      "type": "Fallserie",
       "claimNote": "Beleg für Leberrisiken."
     },
     {
       "sourceId": "bfr-ashwagandha",
+      "title": "BfR: Ashwagandha (Schlafbeere)-Präparate mit möglichen Gesundheitsrisiken",
+      "url": "https://mobil.bfr.bund.de/cm/343/ashwagandha-schlafbeeren-praeparate-mit-moeglichen-gesundheitsrisiken.pdf",
+      "type": "Behörde",
       "claimNote": "Behördliche Risikoeinschätzung in Deutschland."
+    },
+    {
+      "sourceId": "dgsm-insomnie-s3-2025",
+      "title": "S3-Leitlinie Insomnie bei Erwachsenen – Update 2025",
+      "url": "https://register.awmf.org/assets/guidelines/063-003l_S3_Insomnie-bei-Erwachsenen_2025-04.pdf",
+      "type": "Leitlinie",
+      "claimNote": "Empfiehlt die kognitive Verhaltenstherapie für Insomnie bei anhaltenden Schlafstörungen als erste Behandlungsoption."
     }
   ],
   "das-diktat-ihrer-gedanken": [
