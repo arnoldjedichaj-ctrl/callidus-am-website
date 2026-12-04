@@ -74,11 +74,19 @@
   {
     "url": "https://www.callidus-am.de/ashwagandha/",
     "slug": "ashwagandha",
-    "title": "Ashwagandha: Wirkung, Studien, Dosierung und Risiken",
+    "title": "Ashwagandha: Wirkung, Studien, Dosierung und Risiken | callidus A&M",
     "description": "Ashwagandha (Schlafbeere) ehrlich eingeordnet: was Meta-Analysen zu Stress, Cortisol und Schlaf zeigen, welche Dosis in Studien genutzt wurde, wer es nicht nehmen sollte und was das BfR zu Leberschäden sagt.",
     "h1": [],
     "h2": [
-      "Was ist Ashwagandha?"
+      "Was ist Ashwagandha?",
+      "Was die Studien zeigen",
+      "Stress und Cortisol",
+      "Schlaf",
+      "Risiken und Nebenwirkungen: Was das BfR sagt",
+      "Wer Ashwagandha nicht nehmen sollte",
+      "Dosierung und Qualität",
+      "Ashwagandha richtig einordnen",
+      "Fazit"
     ],
     "imageCount": 2,
     "images": [
@@ -248,11 +256,23 @@
   {
     "url": "https://www.callidus-am.de/der-schlaf-reset/",
     "slug": "der-schlaf-reset",
-    "title": "Besser schlafen: Was laut Studien wirklich hilft",
+    "title": "Besser schlafen: Was laut Studien wirklich hilft | callidus A&M",
     "description": "Besser schlafen mit Studienlage statt Mythen: wie viel Schlaf du brauchst, was Koffein, Alkohol, Licht und Bewegung bewirken, was Melatonin kann – plus 14-Tage-Plan und Methoden aus der Schlaftherapie.",
     "h1": [],
     "h2": [
-      "Warum Schlaf die Basis für alles andere ist"
+      "Warum Schlaf die Basis für alles andere ist",
+      "Wie viel Schlaf brauchst du?",
+      "Die wichtigsten Stellschrauben im Faktencheck",
+      "Koffein: länger wirksam, als du denkst",
+      "Alkohol: der Schlummertrunk, der den Schlaf zerlegt",
+      "Licht: dein stärkster Taktgeber",
+      "Temperatur: kühl schlafen, warm vorbereiten",
+      "Bewegung: wirkt, aber nicht als Akutmittel",
+      "Melatonin, Schlaftees und Co.: Was bringen Hilfsmittel?",
+      "Was die Schlaftherapie macht – und was du davon übernehmen kannst",
+      "Dein 14-Tage-Plan für besseren Schlaf",
+      "Wann du ärztlichen Rat brauchst",
+      "Fazit"
     ],
     "imageCount": 2,
     "images": [
@@ -265,11 +285,15 @@
   {
     "url": "https://www.callidus-am.de/der-unsichtbare-teller/",
     "slug": "der-unsichtbare-teller",
-    "title": "Der unsichtbare Teller: Es zählt nicht nur, was du isst — sondern wie",
-    "description": "Achtsames Essen verändert mehr als den Genuss: Wie das Wie beim Essen Verdauung, Nährstoffaufnahme und Wohlbefinden spürbar verbessert.",
+    "title": "Achtsam essen im Alltag: Tempo, Ablenkung und Genuss",
+    "description": "Wie du beim Essen Hunger, Geschmack und Sättigung wahrnehmen kannst und was Studien zu Tempo, Ablenkung und achtsamem Essen zeigen.",
     "h1": [],
     "h2": [
-      "Der unsichtbare Teller: Warum das, WAS wir essen, nur die halbe Miete ist – und WIE wir essen, alles verändert"
+      "Was der „unsichtbare Teller“ meint",
+      "Was Studien zum Esstempo zeigen",
+      "Macht Ablenkung einen Unterschied?",
+      "Ein Versuch über mehrere Mahlzeiten",
+      "Warum die Übung keine Diät und kein Test ist"
     ],
     "imageCount": 2,
     "images": [
@@ -320,11 +344,19 @@
   {
     "url": "https://www.callidus-am.de/die-kraft-des-magnesiums/",
     "slug": "die-kraft-des-magnesiums",
-    "title": "Magnesium: Wirkung, Bedarf, Mangel und Präparate im Faktencheck",
+    "title": "Magnesium: Wirkung, Bedarf, Mangel und Präparate im Faktencheck | callidus A&M",
     "description": "Magnesium ehrlich erklärt: wofür der Körper es braucht, wie viel du brauchst, wann ein Mangel droht, was Studien zu Krämpfen, Schlaf, Blutdruck und Migräne zeigen und welches Präparat sinnvoll ist.",
     "h1": [],
     "h2": [
-      "Wofür dein Körper Magnesium braucht"
+      "Wofür dein Körper Magnesium braucht",
+      "Wie viel Magnesium brauchst du?",
+      "Die besten Magnesium-Lebensmittel",
+      "Wann ein Mangel droht",
+      "Was Magnesium-Präparate nachweislich können",
+      "Der Mythos von den Wadenkrämpfen",
+      "Blutdruck, Migräne und Schlaf",
+      "Präparate: Dosis, Form und Risiken",
+      "Fazit"
     ],
     "imageCount": 2,
     "images": [
@@ -360,11 +392,21 @@
   {
     "url": "https://www.callidus-am.de/die-personalisierte-revolution/",
     "slug": "die-personalisierte-revolution",
-    "title": "Zukunft der Gesundheit: Was von KI, Gen-Tests und smarten Pillen schon real ist",
+    "title": "Zukunft der Gesundheit: Was von KI, Gen-Tests und smarten Pillen schon real ist | callidus A&M",
     "description": "Personalisierte Medizin, KI-Gesundheitsbegleiter, Wearables, Gesundheits-Apps auf Rezept und smarte Pillen: was davon heute schon funktioniert, was Studien zeigen und was noch Zukunftsmusik ist.",
     "h1": [],
     "h2": [
-      "Von der Einheitsmedizin zur persönlichen Gesundheit"
+      "Von der Einheitsmedizin zur persönlichen Gesundheit",
+      "Was heute schon funktioniert",
+      "Gesundheits-Apps auf Rezept (DiGA)",
+      "Wearables als Frühwarnsystem",
+      "Was überschätzt wird",
+      "Ernährung nach dem Gen-Test",
+      "KI-Gesundheitsbegleiter und Chatbots",
+      "Neurotech für Stimmung und Fokus",
+      "Was noch Zukunft ist: smarte Pillen und Implantate",
+      "So nutzt du digitale Gesundheit sinnvoll",
+      "Fazit"
     ],
     "imageCount": 2,
     "images": [

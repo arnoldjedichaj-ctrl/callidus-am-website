@@ -837,6 +837,107 @@
     "summary": "NIH-Fachinformation zu Eisen, Eisenstatus, Risikogruppen, Zufuhr und Sicherheit."
   },
   {
+    "id": "robinson-eating-rate-2014",
+    "title": "A systematic review and meta-analysis examining the effect of eating rate on energy intake and hunger",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24847856/",
+    "type": "Review",
+    "topics": [
+      "Essverhalten",
+      "Essen"
+    ],
+    "summary": "Vergleicht Esstempo und Energieaufnahme während experimenteller Mahlzeiten. Für danach berichteten Hunger fand sich kein eindeutiger Unterschied."
+  },
+  {
+    "id": "distraction-eating-meta-2026",
+    "title": "Eating while distracted: a systematic review and meta-analysis of the effect of distraction on concurrent and later energy intake in adults",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41999952/",
+    "type": "Review",
+    "topics": [
+      "Essverhalten",
+      "Aufmerksamkeit"
+    ],
+    "summary": "Zeigt uneinheitliche Befunde während einer Mahlzeit und im Durchschnitt höhere Aufnahme bei einer späteren Essgelegenheit."
+  },
+  {
+    "id": "gesund-bund-essstoerungen",
+    "title": "Essstörungen: Wenn Essen zur Belastung wird",
+    "url": "https://gesund.bund.de/essstoerungen",
+    "type": "Behörde",
+    "topics": [
+      "Essverhalten",
+      "Gesundheitsversorgung"
+    ],
+    "summary": "Ordnet stark belastendes Essverhalten und Behandlungsmöglichkeiten ein und verweist auf spezialisierte Beratungsangebote."
+  },
+  {
+    "id": "mindful-food-intake-appetite-2026",
+    "title": "Effects of mindfulness and mindful eating on food intake and appetite: a systematic review and meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42341365/",
+    "type": "Review",
+    "topics": [
+      "Essverhalten",
+      "Achtsamkeit"
+    ],
+    "summary": "Vergleicht verschiedene Achtsamkeitsinterventionen und untersucht unter anderem die kurzfristige Nahrungsaufnahme und das berichtete Hungergefühl."
+  },
+  {
+    "id": "bfr-melatonin-supplements",
+    "title": "Melatoninhaltige Nahrungsergänzungsmittel sollten nicht unkritisch eingenommen werden",
+    "url": "https://www.bfr.bund.de/veroeffentlichung/melatoninhaltige-nahrungsergaenzungsmittel-sollten-nicht-unkritisch-eingenommen-werden/",
+    "type": "Behörde",
+    "topics": [
+      "Melatonin",
+      "Schlaf",
+      "Nahrungsergänzung"
+    ],
+    "summary": "Belegt die fehlende sichere Richtmenge für melatoninhaltige Nahrungsergänzungsmittel und ordnet gesundheitliche Risiken ein."
+  },
+  {
+    "id": "dge-magnesium-reference",
+    "title": "Magnesium – DGE-Referenzwerte",
+    "url": "https://www.dge.de/wissenschaft/referenzwerte/magnesium/",
+    "type": "Referenzwert",
+    "topics": [
+      "Magnesium",
+      "Nährstoffzufuhr"
+    ],
+    "summary": "Belegt die Schätzwerte der DGE für Männer und Frauen sowie Schwangerschaft und Stillzeit."
+  },
+  {
+    "id": "bfarm-diga-fast-track",
+    "title": "Das Fast-Track-Verfahren für digitale Gesundheitsanwendungen (DiGA) nach § 139e SGB V",
+    "url": "https://www.bfarm.de/SharedDocs/Downloads/DE/Medizinprodukte/diga_leitfaden.pdf?__blob=publicationFile",
+    "type": "Behörde",
+    "topics": [
+      "DiGA",
+      "Versorgungsnachweis"
+    ],
+    "summary": "Erklärt vorläufige und dauerhafte Aufnahme, Versorgungseffekte und den Zeitpunkt, zu dem vergleichende Nachweise benötigt werden."
+  },
+  {
+    "id": "aha-cuffless-blood-pressure-2025",
+    "title": "Cuffless Devices for the Measurement of Blood Pressure",
+    "url": "https://professional.heart.org/en/science-news/cuffless-devices-for-the-measurement-of-blood-pressure/top-things-to-know",
+    "type": "Fachgesellschaft",
+    "topics": [
+      "Wearables",
+      "Blutdruck"
+    ],
+    "summary": "Ordnet die Grenzen von Blutdruckmessungen ohne Manschette und Anforderungen an klinische Genauigkeit ein."
+  },
+  {
+    "id": "who-health-models-guidance",
+    "title": "Ethics and governance of artificial intelligence for health: guidance on large multi-modal models",
+    "url": "https://www.who.int/publications/i/item/9789240084759",
+    "type": "Leitlinie",
+    "topics": [
+      "KI",
+      "Gesundheitsinformationen",
+      "Datenschutz"
+    ],
+    "summary": "Belegt Risiken plausibel klingender Falschaussagen und den Schutzbedarf sensibler Gesundheitsdaten."
+  },
+  {
     "id": "nih-zinc",
     "title": "Zinc - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",

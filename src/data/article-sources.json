@@ -74,23 +74,45 @@
   "ashwagandha": [
     {
       "sourceId": "nccih-ashwagandha",
+      "title": "Ashwagandha: Usefulness and Safety",
+      "url": "https://www.nccih.nih.gov/health/ashwagandha",
+      "type": "Behörde",
       "claimNote": "Nutzen und Sicherheit von Ashwagandha-Präparaten werden zurückhaltend eingeordnet."
     },
     {
       "sourceId": "ashwagandha-cortisol-meta-2025",
+      "title": "Effects of Ashwagandha Supplements on Cortisol, Stress, and Anxiety Levels in Adults: A Systematic Review and Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12242034/",
+      "type": "Meta-Analyse",
       "claimNote": "Grundlage für die Aussagen zu Stress und Cortisol."
     },
     {
       "sourceId": "cheah-ashwagandha-sleep-2021",
+      "title": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462692/",
+      "type": "Meta-Analyse",
       "claimNote": "Grundlage für die Aussagen zum Schlaf und zur Dosis."
     },
     {
       "sourceId": "bjornsson-ashwagandha-liver-2020",
+      "title": "Ashwagandha-induced liver injury: A case series from Iceland and the US Drug-Induced Liver Injury Network",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31991029/",
+      "type": "Fallserie",
       "claimNote": "Beleg für Leberrisiken."
     },
     {
       "sourceId": "bfr-ashwagandha",
+      "title": "BfR: Ashwagandha (Schlafbeere)-Präparate mit möglichen Gesundheitsrisiken",
+      "url": "https://mobil.bfr.bund.de/cm/343/ashwagandha-schlafbeeren-praeparate-mit-moeglichen-gesundheitsrisiken.pdf",
+      "type": "Behörde",
       "claimNote": "Behördliche Risikoeinschätzung in Deutschland."
+    },
+    {
+      "sourceId": "dgsm-insomnie-s3-2025",
+      "title": "S3-Leitlinie Insomnie bei Erwachsenen – Update 2025",
+      "url": "https://register.awmf.org/assets/guidelines/063-003l_S3_Insomnie-bei-Erwachsenen_2025-04.pdf",
+      "type": "Leitlinie",
+      "claimNote": "Empfiehlt die kognitive Verhaltenstherapie für Insomnie bei anhaltenden Schlafstörungen als erste Behandlungsoption."
     }
   ],
   "die-kunst-des-mentalen-resets": [
@@ -455,73 +477,166 @@
   "der-schlaf-reset": [
     {
       "sourceId": "watson-sleep-duration-2015",
+      "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the AASM and Sleep Research Society",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "type": "Konsens-Statement",
       "claimNote": "Grundlage für die empfohlene Schlafdauer."
     },
     {
       "sourceId": "gardiner-caffeine-sleep-2023",
+      "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.smrv.2023.101764",
+      "type": "Meta-Analyse",
       "claimNote": "Zahlen zu Koffein und Schlaf sowie zum empfohlenen Abstand."
     },
     {
       "sourceId": "gardiner-alcohol-sleep-2025",
+      "title": "The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39631226/",
+      "type": "Meta-Analyse",
       "claimNote": "Beleg für die Wirkung von Alkohol auf den REM-Schlaf."
     },
     {
       "sourceId": "riemann-european-insomnia-guideline-2023",
+      "title": "The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023",
+      "url": "https://doi.org/10.1111/jsr.14035",
+      "type": "Leitlinie",
       "claimNote": "Empfehlung der KVT-I als erste Behandlung."
     },
     {
       "sourceId": "ferracioli-oda-melatonin-2013",
+      "title": "Meta-Analysis: Melatonin for the Treatment of Primary Sleep Disorders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3656905/",
+      "type": "Meta-Analyse",
       "claimNote": "Effektgröße von Melatonin."
     },
     {
       "sourceId": "melatonin-chronic-insomnia-2022",
+      "title": "Efficacy of melatonin for chronic insomnia: Systematic reviews and meta-analyses",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36179487/",
+      "type": "Meta-Analyse",
       "claimNote": "Einschränkung der Melatonin-Wirkung bei Erwachsenen."
     },
     {
       "sourceId": "haghayegh-warm-bath-2019",
+      "title": "Before-bedtime passive body heating by warm shower or bath to improve sleep: A systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.smrv.2019.04.008",
+      "type": "Meta-Analyse",
       "claimNote": "Beleg für das warme Bad als Einschlafhilfe."
     },
     {
       "sourceId": "kredlow-exercise-sleep-2015",
+      "title": "The effects of physical activity on sleep: a meta-analytic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25596964/",
+      "type": "Meta-Analyse",
       "claimNote": "Beleg für Bewegung als Schlafhilfe."
     },
     {
       "sourceId": "evening-light-chang-2015",
+      "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
+      "type": "Primärstudie",
       "claimNote": "Leuchtende Bildschirme am Abend verzögern Melatonin und Einschlafen."
     },
     {
       "sourceId": "sleep-hygiene-irish-2015",
+      "title": "The role of sleep hygiene in promoting public health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25454674/",
+      "type": "Review",
       "claimNote": "Einordnung der klassischen Schlafhygiene-Regeln."
+    },
+    {
+      "sourceId": "dgsm-insomnie-s3-2025",
+      "title": "S3-Leitlinie Insomnie bei Erwachsenen – Update 2025",
+      "url": "https://register.awmf.org/assets/guidelines/063-003l_S3_Insomnie-bei-Erwachsenen_2025-04.pdf",
+      "type": "Leitlinie",
+      "claimNote": "Belegt KVT-I als erste Behandlung und beschreibt die Risiken vorübergehender Schläfrigkeit bei fachlich begleiteter Bettzeitbegrenzung."
+    },
+    {
+      "sourceId": "nhlbi-healthy-sleep-habits",
+      "title": "Sleep Deprivation and Deficiency – Healthy Sleep Habits",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "type": "Behörde",
+      "claimNote": "Stützt regelmäßige Zeiten, weniger helles Kunstlicht am Abend und eine angenehme Schlafumgebung."
+    },
+    {
+      "sourceId": "iqwig-schlafgewohnheiten",
+      "title": "Was tun bei Schlafproblemen?",
+      "url": "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html",
+      "type": "Fachinformation",
+      "claimNote": "Erklärt Stimuluskontrolle und den Umgang mit längerem Wachliegen."
+    },
+    {
+      "sourceId": "gesund-bund-schlafapnoe",
+      "title": "Obstruktive Schlafapnoe (OSA)",
+      "url": "https://gesund.bund.de/obstruktive-schlafapnoe-osa",
+      "type": "Behörde",
+      "claimNote": "Belegt beobachtete Atemaussetzer und Schläfrigkeit als Gründe für Abklärung."
+    },
+    {
+      "sourceId": "bfr-melatonin-supplements",
+      "title": "Melatoninhaltige Nahrungsergänzungsmittel sollten nicht unkritisch eingenommen werden",
+      "url": "https://www.bfr.bund.de/veroeffentlichung/melatoninhaltige-nahrungsergaenzungsmittel-sollten-nicht-unkritisch-eingenommen-werden/",
+      "type": "Behörde",
+      "claimNote": "Belegt die fehlende sichere Richtmenge für melatoninhaltige Nahrungsergänzungsmittel und ordnet gesundheitliche Risiken ein."
     }
   ],
   "die-kraft-des-magnesiums": [
     {
       "sourceId": "nih-magnesium",
+      "title": "Magnesium - Health Professional Fact Sheet",
+      "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "type": "Referenzwert",
       "claimNote": "Referenzdaten zu Funktionen, Lebensmitteln, Mangelursachen, Wechselwirkungen und Sicherheit."
     },
     {
       "sourceId": "bfr-max-supplements",
+      "title": "Aktualisierte Höchstmengenvorschläge für Vitamine und Mineralstoffe",
+      "url": "https://www.bfr.bund.de/stellungnahme/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln/",
+      "type": "Verbraucher-/Risikohinweis",
       "claimNote": "Höchstmenge von 250 mg Magnesium in Nahrungsergänzungsmitteln."
     },
     {
       "sourceId": "dge-magnesium-2022",
+      "title": "DGE: Ausgewählte Fragen und Antworten zu Magnesium",
+      "url": "https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/faq/DGE-FAQ-Magnesium-2022.pdf",
+      "type": "Fachgesellschaft",
       "claimNote": "Offizielle Zufuhrempfehlung in Deutschland."
     },
     {
       "sourceId": "cochrane-magnesium-cramps-2020",
+      "title": "Magnesium for skeletal muscle cramps (Cochrane Review)",
+      "url": "https://doi.org/10.1002/14651858.CD009402.pub3",
+      "type": "Cochrane-Review",
       "claimNote": "Magnesium und Wadenkrämpfe."
     },
     {
       "sourceId": "zhang-magnesium-bp-2016",
+      "title": "Effects of Magnesium Supplementation on Blood Pressure: A Meta-Analysis of Randomized Double-Blind Placebo-Controlled Trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27402922/",
+      "type": "Meta-Analyse",
       "claimNote": "Magnesium und Blutdruck."
     },
     {
       "sourceId": "magnesium-bp-meta-2025",
+      "title": "Magnesium Supplementation and Blood Pressure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12529988/",
+      "type": "Meta-Analyse",
       "claimNote": "Aktuelle Effektgröße beim Blutdruck."
     },
     {
       "sourceId": "mah-magnesium-insomnia-2021",
+      "title": "Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis",
+      "url": "https://doi.org/10.1186/s12906-021-03297-z",
+      "type": "Meta-Analyse",
       "claimNote": "Magnesium und Schlaf."
+    },
+    {
+      "sourceId": "dge-magnesium-reference",
+      "title": "Magnesium – DGE-Referenzwerte",
+      "url": "https://www.dge.de/wissenschaft/referenzwerte/magnesium/",
+      "type": "Referenzwert",
+      "claimNote": "Belegt die Schätzwerte der DGE für Männer und Frauen sowie Schwangerschaft und Stillzeit."
     }
   ],
   "gehen-als-training": [
@@ -1135,15 +1250,45 @@
   "die-personalisierte-revolution": [
     {
       "sourceId": "bfarm-diga-verzeichnis",
+      "title": "BfArM: DiGA-Verzeichnis (Digitale Gesundheitsanwendungen)",
+      "url": "https://diga.bfarm.de/de/verzeichnis",
+      "type": "Behörde",
       "claimNote": "Grundlage für die Aussagen zu Apps auf Rezept."
     },
     {
       "sourceId": "apple-heart-study-2019",
+      "title": "Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation (Apple Heart Study)",
+      "url": "https://doi.org/10.1056/NEJMoa1901183",
+      "type": "Studie",
       "claimNote": "Nutzen und Grenzen von Wearables."
     },
     {
       "sourceId": "food4me-celis-morales-2017",
+      "title": "Effect of personalized nutrition on health-related behaviour change: evidence from the Food4Me European randomized controlled trial",
+      "url": "https://doi.org/10.1093/ije/dyw186",
+      "type": "Randomisierte Studie",
       "claimNote": "Einordnung von Gen-Diäten."
+    },
+    {
+      "sourceId": "bfarm-diga-fast-track",
+      "title": "Das Fast-Track-Verfahren für digitale Gesundheitsanwendungen (DiGA) nach § 139e SGB V",
+      "url": "https://www.bfarm.de/SharedDocs/Downloads/DE/Medizinprodukte/diga_leitfaden.pdf?__blob=publicationFile",
+      "type": "Behörde",
+      "claimNote": "Erklärt vorläufige und dauerhafte Aufnahme, Versorgungseffekte und den Zeitpunkt, zu dem vergleichende Nachweise benötigt werden."
+    },
+    {
+      "sourceId": "aha-cuffless-blood-pressure-2025",
+      "title": "Cuffless Devices for the Measurement of Blood Pressure",
+      "url": "https://professional.heart.org/en/science-news/cuffless-devices-for-the-measurement-of-blood-pressure/top-things-to-know",
+      "type": "Fachgesellschaft",
+      "claimNote": "Ordnet die Grenzen von Blutdruckmessungen ohne Manschette und Anforderungen an klinische Genauigkeit ein."
+    },
+    {
+      "sourceId": "who-health-models-guidance",
+      "title": "Ethics and governance of artificial intelligence for health: guidance on large multi-modal models",
+      "url": "https://www.who.int/publications/i/item/9789240084759",
+      "type": "Leitlinie",
+      "claimNote": "Belegt Risiken plausibel klingender Falschaussagen und den Schutzbedarf sensibler Gesundheitsdaten."
     }
   ],
   "10-minuten-morgen-workout": [
@@ -1195,6 +1340,43 @@
       "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/notfaelle/notruf-und-notaufnahme",
       "type": "Behörde",
       "claimNote": "Belegt, dass starke Brustschmerzen und schwere Atemnot Gründe für den Notruf 112 sind."
+    }
+  ],
+  "der-unsichtbare-teller": [
+    {
+      "sourceId": "dge-gut-essen-trinken-2024",
+      "title": "Gut essen und trinken – die DGE-Empfehlungen",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/",
+      "type": "Fachgesellschaft",
+      "claimNote": "Empfiehlt, sich für Mahlzeiten Zeit zu nehmen und sie bewusst zu genießen."
+    },
+    {
+      "sourceId": "robinson-eating-rate-2014",
+      "title": "A systematic review and meta-analysis examining the effect of eating rate on energy intake and hunger",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24847856/",
+      "type": "Review",
+      "claimNote": "Vergleicht Esstempo und Energieaufnahme während experimenteller Mahlzeiten. Für danach berichteten Hunger fand sich kein eindeutiger Unterschied."
+    },
+    {
+      "sourceId": "distraction-eating-meta-2026",
+      "title": "Eating while distracted: a systematic review and meta-analysis of the effect of distraction on concurrent and later energy intake in adults",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41999952/",
+      "type": "Review",
+      "claimNote": "Zeigt uneinheitliche Befunde während einer Mahlzeit und im Durchschnitt höhere Aufnahme bei einer späteren Essgelegenheit."
+    },
+    {
+      "sourceId": "gesund-bund-essstoerungen",
+      "title": "Essstörungen: Wenn Essen zur Belastung wird",
+      "url": "https://gesund.bund.de/essstoerungen",
+      "type": "Behörde",
+      "claimNote": "Ordnet stark belastendes Essverhalten und Behandlungsmöglichkeiten ein und verweist auf spezialisierte Beratungsangebote."
+    },
+    {
+      "sourceId": "mindful-food-intake-appetite-2026",
+      "title": "Effects of mindfulness and mindful eating on food intake and appetite: a systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42341365/",
+      "type": "Review",
+      "claimNote": "Vergleicht verschiedene Achtsamkeitsinterventionen und untersucht unter anderem die kurzfristige Nahrungsaufnahme und das berichtete Hungergefühl."
     }
   ]
 }
