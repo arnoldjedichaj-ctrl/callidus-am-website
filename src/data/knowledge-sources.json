@@ -153,6 +153,64 @@
     "summary": "Ordnet Zeitdruck, finanzielle Belastung und soziale Isolation bei Eltern ein und beschreibt die Rolle praktischer und sozialer Unterstützung."
   },
   {
+    "id": "gratitude-wellbeing-across-cultures-2025",
+    "title": "A meta-analysis of the effectiveness of gratitude interventions on well-being across cultures",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40627390/",
+    "type": "Review",
+    "topics": [
+      "Dankbarkeit",
+      "Wohlbefinden"
+    ],
+    "summary": "Belegt kleine durchschnittliche Unterschiede im Wohlbefinden in 145 Arbeiten und uneinheitliche Befunde zwischen Kontexten und Übungsformen."
+  },
+  {
+    "id": "cregg-cheavens-gratitude-2021",
+    "title": "Gratitude Interventions: Effective Self-help? A Meta-analysis of the Impact on Symptoms of Depression and Anxiety",
+    "url": "https://doi.org/10.1007/s10902-020-00236-6",
+    "type": "Review",
+    "topics": [
+      "Dankbarkeit",
+      "Depressive Beschwerden",
+      "Angst"
+    ],
+    "summary": "Belegt kleine durchschnittliche Unterschiede bei Angst- und Depressionssymptomen und erklärt den geringeren Effekt gegenüber aktiven Vergleichsgruppen."
+  },
+  {
+    "id": "diniz-gratitude-review-2023",
+    "title": "The effects of gratitude interventions: a systematic review and meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393216/",
+    "type": "Review",
+    "topics": [
+      "Dankbarkeit",
+      "Depressive Beschwerden",
+      "Angst"
+    ],
+    "summary": "Berichtet Hinweise auf weniger Angst- und Depressionssymptome und bewertet die Sicherheit dieser Befunde als niedrig."
+  },
+  {
+    "id": "wong-gratitude-writing-psychotherapy",
+    "title": "Does gratitude writing improve the mental health of psychotherapy clients? Evidence from a randomized controlled trial",
+    "url": "https://digitalcommons.du.edu/counselingpsychology_faculty/6/",
+    "type": "Primärstudie",
+    "topics": [
+      "Dankbarkeit",
+      "Schreiben",
+      "Psychotherapie"
+    ],
+    "summary": "Belegt die beobachteten Unterschiede bei Dankesbriefen als Ergänzung zur Psychotherapie in späteren Befragungen."
+  },
+  {
+    "id": "gesund-bund-depression",
+    "title": "Depression: Symptome, Ursachen, Therapie",
+    "url": "https://gesund.bund.de/depression",
+    "type": "Behörde",
+    "topics": [
+      "Depression",
+      "Gesundheitsversorgung"
+    ],
+    "summary": "Ordnet anhaltende Niedergeschlagenheit und Interessenverlust als mögliche Beschwerden ein und beschreibt den Zugang zu Behandlung."
+  },
+  {
     "id": "nih-magnesium",
     "title": "Magnesium - Health Professional Fact Sheet",
     "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",

@@ -35,6 +35,43 @@
       "claimNote": "Behördliche Risikoeinschätzung in Deutschland."
     }
   ],
+  "die-kraft-der-dankbarkeit": [
+    {
+      "sourceId": "gratitude-wellbeing-across-cultures-2025",
+      "title": "A meta-analysis of the effectiveness of gratitude interventions on well-being across cultures",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40627390/",
+      "type": "Review",
+      "claimNote": "Belegt kleine durchschnittliche Unterschiede im Wohlbefinden in 145 Arbeiten und uneinheitliche Befunde zwischen Kontexten und Übungsformen."
+    },
+    {
+      "sourceId": "cregg-cheavens-gratitude-2021",
+      "title": "Gratitude Interventions: Effective Self-help? A Meta-analysis of the Impact on Symptoms of Depression and Anxiety",
+      "url": "https://doi.org/10.1007/s10902-020-00236-6",
+      "type": "Review",
+      "claimNote": "Belegt kleine durchschnittliche Unterschiede bei Angst- und Depressionssymptomen und erklärt den geringeren Effekt gegenüber aktiven Vergleichsgruppen."
+    },
+    {
+      "sourceId": "diniz-gratitude-review-2023",
+      "title": "The effects of gratitude interventions: a systematic review and meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393216/",
+      "type": "Review",
+      "claimNote": "Berichtet Hinweise auf weniger Angst- und Depressionssymptome und bewertet die Sicherheit dieser Befunde als niedrig."
+    },
+    {
+      "sourceId": "wong-gratitude-writing-psychotherapy",
+      "title": "Does gratitude writing improve the mental health of psychotherapy clients? Evidence from a randomized controlled trial",
+      "url": "https://digitalcommons.du.edu/counselingpsychology_faculty/6/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt die beobachteten Unterschiede bei Dankesbriefen als Ergänzung zur Psychotherapie in späteren Befragungen."
+    },
+    {
+      "sourceId": "gesund-bund-depression",
+      "title": "Depression: Symptome, Ursachen, Therapie",
+      "url": "https://gesund.bund.de/depression",
+      "type": "Behörde",
+      "claimNote": "Ordnet anhaltende Niedergeschlagenheit und Interessenverlust als mögliche Beschwerden ein und beschreibt den Zugang zu Behandlung."
+    }
+  ],
   "darmgesundheit-mit-akazienfaser": [
     {
       "sourceId": "fiber-gut-review",

@@ -349,8 +349,8 @@ export const articleTranslations = {
       description: 'Is aging a disease? Explore longevity science and learn how approaches such as senolytics and NAD+ may influence the aging process.',
     },
     'die-kraft-der-dankbarkeit': {
-      title: 'How a Simple Thank You Strengthens Emotional Wellbeing',
-      description: 'Gratitude, resilience, positive psychology, and inner satisfaction: why a small daily practice can have a measurable emotional effect.',
+      title: 'Gratitude in Daily Life: What the Evidence Shows',
+      description: 'Explore what studies found and choose a gratitude exercise that fits your day.',
     },
     'die-kraft-des-magnesiums': {
       title: 'The Power of Magnesium: Essential for Muscles & Nerves | callidus A&M',
