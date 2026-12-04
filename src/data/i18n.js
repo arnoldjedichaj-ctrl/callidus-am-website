@@ -321,8 +321,8 @@ export const articleTranslations = {
       description: 'Learn what influences dementia risk, how movement can support treatment for depression, and when to seek help.',
     },
     'der-digitale-detox': {
-      title: 'How a Conscious Digital Break Gives Your Brain New Strength',
-      description: 'Digital detox, mental clarity, better focus, creativity, and healthier screen habits: why a deliberate break can reset your nervous system.',
+      title: 'A Digital Detox That Keeps You Reachable',
+      description: 'Try a seven-day experiment to reduce digital interruptions while staying available for important calls and messages.',
     },
     'der-energie-reset': {
       title: 'How 15 Minutes of Daily Movement Can Transform Your Day',

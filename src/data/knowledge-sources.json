@@ -12,6 +12,40 @@
     "summary": "Originalarbeit zur Perceived Stress Scale als Fragebogen für subjektiv erlebten Stress."
   },
   {
+    "id": "social-media-abstinence-meta-2025",
+    "title": "The effects of social media abstinence on affective well-being and life satisfaction",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40038410/",
+    "type": "Review",
+    "topics": [
+      "Digitale Medien",
+      "Wohlbefinden"
+    ],
+    "summary": "Findet in zehn Studien zur Social-Media-Abstinenz keinen eindeutigen mittleren Effekt auf positive Gefühle, negative Gefühle oder Lebenszufriedenheit."
+  },
+  {
+    "id": "castelo-mobile-internet-block-2025",
+    "title": "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834938/",
+    "type": "Primärstudie",
+    "topics": [
+      "Digitale Medien",
+      "Aufmerksamkeit",
+      "Wohlbefinden"
+    ],
+    "summary": "Belegt gemessene Veränderungen nach einer zweiwöchigen Internetsperre am Smartphone und beschreibt die begrenzte Einhaltung bei 119 von 467 Teilnehmenden."
+  },
+  {
+    "id": "electronic-media-sleep-meta-2024",
+    "title": "Electronic Media Use and Sleep Quality: Updated Systematic Review and Meta-Analysis",
+    "url": "https://www.jmir.org/2024/1/e48356/",
+    "type": "Review",
+    "topics": [
+      "Digitale Medien",
+      "Schlaf"
+    ],
+    "summary": "Belegt den statistischen Zusammenhang zwischen Mediennutzung und Schlafproblemen und erläutert die Grenzen für Aussagen zu Ursache und Wirkung."
+  },
+  {
     "id": "who-dementia-risk-guidelines-2",
     "title": "Risk reduction of cognitive decline and dementia: WHO guidelines, second edition",
     "url": "https://www.who.int/publications/i/item/9789240123557",
