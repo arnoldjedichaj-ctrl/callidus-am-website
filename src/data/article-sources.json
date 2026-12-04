@@ -231,8 +231,53 @@
   ],
   "gehen-als-training": [
     {
-      "sourceId": "physical-activity-mental-health-review",
-      "claimNote": "Niedrigschwellige Bewegung wird als Belastbarkeits- und Mental-Health-Faktor eingeordnet."
+      "sourceId": "who-europe-physical-activity",
+      "title": "Physical activity – WHO Europe",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "type": "Behörde",
+      "claimNote": "Belegt die Wochenziele für Ausdauerbewegung und Muskelkräftigung sowie Gehen als mögliche Alltagsbewegung."
+    },
+    {
+      "sourceId": "cdc-physical-activity-intensity",
+      "title": "How to Measure Physical Activity Intensity",
+      "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+      "type": "Behörde",
+      "claimNote": "Belegt den Sprechtest und erklärt Intensität im Verhältnis zur jeweiligen Fitness."
+    },
+    {
+      "sourceId": "nhs-walking-for-health",
+      "title": "Walking for health",
+      "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass kurze zügige Wege zum Wochenziel beitragen, und gibt Hinweise zu Schuhen und schrittweisem Einstieg."
+    },
+    {
+      "sourceId": "cochrane-walking-blood-pressure-2021",
+      "title": "The effect of walking on blood pressure control",
+      "url": "https://www.cochrane.org/evidence/CD008823_effect-walking-blood-pressure-control",
+      "type": "Review",
+      "claimNote": "Belegt den mittleren systolischen Unterschied von rund 4 mmHg und die Unterschiede in der Sicherheit der Befunde für oberen und unteren Blutdruck."
+    },
+    {
+      "sourceId": "ding-daily-steps-2025",
+      "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis",
+      "url": "https://www.thelancet.com/pdfs/journals/lanpub/PIIS2468-2667(25)00164-1.pdf",
+      "type": "Review",
+      "claimNote": "Belegt beobachtete Zusammenhänge ab mehreren Tausend Schritten und beschreibt Grenzen wie Unterschiede im Ausgangsgesundheitszustand."
+    },
+    {
+      "sourceId": "nhs-cheshire-getting-active",
+      "title": "Getting active – NHS Cheshire and Merseyside",
+      "url": "https://www.cheshireandmerseyside.nhs.uk/your-health/surgery-school/getting-active/",
+      "type": "Behörde",
+      "claimNote": "Rät zum Abbruch und zu medizinischem Rat bei Beschwerden wie Brustschmerz, Atemnot oder Schwindel unter Belastung."
+    },
+    {
+      "sourceId": "gesund-bund-notfallnummern",
+      "title": "Nummern für den Notfall",
+      "url": "https://gesund.bund.de/notfallnummern",
+      "type": "Behörde",
+      "claimNote": "Belegt den Notruf 112 in Deutschland bei akuten schweren Symptomen wie starkem Brustschmerz oder Atemnot."
     }
   ],
   "gesundheit-im-familien-alltag": [

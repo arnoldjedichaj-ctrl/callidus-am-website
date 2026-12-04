@@ -361,8 +361,8 @@ export const articleTranslations = {
       description: 'Wearable neurotechnology and digital therapeutics may soon help us regulate stress, focus, and creativity in real time.',
     },
     'gehen-als-training': {
-      title: 'Walking as Training: Why Going for a Walk Is So Effective | callidus A&M',
-      description: 'Discover the surprising health benefits of walking, from joint-friendly movement and stress relief to sustainable weight management.',
+      title: 'Walking as Exercise: Pace, Step Counts and a Beginner Plan',
+      description: 'Use the talk test to find your pace and build up your walking time with a flexible plan.',
     },
     'gesundheit-im-familien-alltag': {
       title: 'Healthy Living With Family & Work: Mastering the Full-Time Job of Health | callidus A&M',

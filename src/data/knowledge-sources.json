@@ -1417,5 +1417,75 @@
       "Verdauung"
     ],
     "summary": "Belegt, wann Verdauungsbeschwerden mit Blut im Stuhl, Fieber oder Gewichtsverlust ärztlich abgeklärt werden sollten."
+  },
+  {
+    "id": "cdc-physical-activity-intensity",
+    "title": "How to Measure Physical Activity Intensity",
+    "url": "https://www.cdc.gov/physical-activity-basics/measuring/index.html",
+    "type": "Behörde",
+    "topics": [
+      "Gehen",
+      "Ausdauer",
+      "Belastungsintensität"
+    ],
+    "summary": "Belegt den Sprechtest und erklärt Intensität im Verhältnis zur jeweiligen Fitness."
+  },
+  {
+    "id": "nhs-walking-for-health",
+    "title": "Walking for health",
+    "url": "https://www.nhs.uk/live-well/exercise/walking-for-health/",
+    "type": "Behörde",
+    "topics": [
+      "Gehen",
+      "Bewegung",
+      "Ausdauer"
+    ],
+    "summary": "Belegt, dass kurze zügige Wege zum Wochenziel beitragen, und gibt Hinweise zu Schuhen und schrittweisem Einstieg."
+  },
+  {
+    "id": "cochrane-walking-blood-pressure-2021",
+    "title": "The effect of walking on blood pressure control",
+    "url": "https://www.cochrane.org/evidence/CD008823_effect-walking-blood-pressure-control",
+    "type": "Review",
+    "topics": [
+      "Gehen",
+      "Blutdruck"
+    ],
+    "summary": "Belegt den mittleren systolischen Unterschied von rund 4 mmHg und die Unterschiede in der Sicherheit der Befunde für oberen und unteren Blutdruck."
+  },
+  {
+    "id": "ding-daily-steps-2025",
+    "title": "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis",
+    "url": "https://www.thelancet.com/pdfs/journals/lanpub/PIIS2468-2667(25)00164-1.pdf",
+    "type": "Review",
+    "topics": [
+      "Schrittzahl",
+      "Gehen",
+      "Sterblichkeit"
+    ],
+    "summary": "Belegt beobachtete Zusammenhänge ab mehreren Tausend Schritten und beschreibt Grenzen wie Unterschiede im Ausgangsgesundheitszustand."
+  },
+  {
+    "id": "nhs-cheshire-getting-active",
+    "title": "Getting active – NHS Cheshire and Merseyside",
+    "url": "https://www.cheshireandmerseyside.nhs.uk/your-health/surgery-school/getting-active/",
+    "type": "Behörde",
+    "topics": [
+      "Bewegung",
+      "Belastbarkeit"
+    ],
+    "summary": "Rät zum Abbruch und zu medizinischem Rat bei Beschwerden wie Brustschmerz, Atemnot oder Schwindel unter Belastung."
+  },
+  {
+    "id": "gesund-bund-notfallnummern",
+    "title": "Nummern für den Notfall",
+    "url": "https://gesund.bund.de/notfallnummern",
+    "type": "Behörde",
+    "topics": [
+      "Notfall",
+      "Brustschmerzen",
+      "Atemnot"
+    ],
+    "summary": "Belegt den Notruf 112 in Deutschland bei akuten schweren Symptomen wie starkem Brustschmerz oder Atemnot."
   }
 ]
