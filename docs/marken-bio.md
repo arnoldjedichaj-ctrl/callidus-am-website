@@ -85,6 +85,6 @@ Beschreibung: lange Bio (siehe oben)
 |---|---|
 | Google Play (Entwicklerseite NEXUS) | ✔ Name, Website, Adresse stimmen |
 | Trustpilot | ✔ 2026-12-05: Name „callidus A&M“, lange Bio als Präsentation, E-Mail + Adresse (ohne Telefon), Kategorien „Verlag für Multimedia und E-Books“ (primär) + „Buchverlag“. Offen: Logo, Präsentation auf ~200 Wörter ausbauen |
-| ProvenExpert | Registrierung mit info@callidus-am.de gestartet, Bestätigungs-Mail offen |
+| ProvenExpert | ✔ 2026-12-05: https://www.provenexpert.com/callidus-am/ (Name, Adresse ohne Telefon, Tätigkeiten, Bio, Feld „Medienproduktion“ + „Gesundheit“, Website, 5 Social-Profile, Trustpilot als Quelle). Premium-Test läuft 30 Tage, danach automatisch kostenlos. Offen: Profilbild |
 | Crunchbase | ✔ angelegt 2026-12-05: https://www.crunchbase.com/organization/callidus-a-m (englisch, Sitz Augsburg-Region, da Neusäß dort nicht wählbar; Logo fehlt noch) |
 | Google-Unternehmensprofil / Bing Places | **nicht geeignet**: reine Online-Marken ohne Kundenkontakt vor Ort sind laut Google-Richtlinien ausgeschlossen |
