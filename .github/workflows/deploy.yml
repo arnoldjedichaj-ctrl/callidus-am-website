@@ -61,3 +61,21 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    # Meldet geänderte Seiten an Bing/IndexNow, nur nach echten Änderungen (Push).
+    needs: deploy
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Wait for CDN
+        run: sleep 60
+      - name: Ping IndexNow
+        run: node scripts/indexnow.mjs || echo "IndexNow fehlgeschlagen, Deploy bleibt gültig"
+

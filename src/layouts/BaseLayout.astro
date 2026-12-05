@@ -2,6 +2,7 @@
 import { ClientRouter } from 'astro:transitions';
 import { ui, languages } from '../data/i18n.js';
 import { socialLinks } from '../data/social-links.js';
+import { brandAlternateNames } from '../data/brand-profile.js';
 import { organizationDescription, organizationSlogan, founders } from '../data/positioning.js';
 import '../styles/global.css';
 
@@ -93,6 +94,7 @@ const organizationJsonLd = {
   '@type': 'Organization',
   '@id': organizationId,
   name: 'callidus A&M',
+  alternateName: brandAlternateNames,
   url: siteOrigin,
   logo: new URL('/favicon.png', siteOrigin).href,
   email: 'info@callidus-am.de',
