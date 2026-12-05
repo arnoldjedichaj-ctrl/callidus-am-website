@@ -1156,5 +1156,461 @@
         "answer": "Sie liefern keinen Zucker und helfen manchen beim Umstieg. Langfristig ist es aber sinnvoll, sich insgesamt an weniger Süße zu gewöhnen, statt nur den Zucker auszutauschen."
       }
     ]
+  },
+  "die-kunst-der-kinetischen-verweigerung-warum-dein-koerper-die-statik-liebt": {
+    "updatedAt": "2026-12-05",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Faktencheck: Was wirklich stimmt"
+      },
+      {
+        "type": "answer",
+        "label": "Kurz gesagt",
+        "text": "Regelmäßige Bewegung gehört zu den am besten belegten Mitteln für ein längeres, gesünderes Leben. Sie stärkt Herz, Muskeln und Stoffwechsel und hilft nachweislich auch der Psyche. Schon kleine Mengen zählen, mehr bringt bis zu einem gewissen Punkt mehr."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was Bewegung im Körper verändert"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die WHO stützt ihre Empfehlungen auf eine sehr breite Studienlage. Regelmäßige Bewegung senkt das Risiko für Herz-Kreislauf-Erkrankungen, Typ-2-Diabetes, mehrere Krebsarten und Depressionen. Für Erwachsene empfiehlt sie 150 bis 300 Minuten moderate Ausdauerbewegung pro Woche und an zwei Tagen Kräftigung. Wer viel sitzt, profitiert von mehr: In einer Auswertung mit über einer Million Menschen glichen 60 bis 75 Minuten moderate Bewegung am Tag das Risiko durch langes Sitzen weitgehend aus."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bewegung wirkt auch auf die Stimmung. Eine Netzwerk-Metaanalyse im British Medical Journal hat 218 Studien mit über 14.000 Menschen mit Depression ausgewertet. Gehen oder Joggen, Yoga und Krafttraining verringerten die Beschwerden deutlich, und intensivere Bewegung wirkte stärker. Die Autorinnen und Autoren sehen Bewegung als mögliche Kernbehandlung neben Psychotherapie und Medikamenten. Die Qualität vieler Einzelstudien war allerdings niedrig."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was der MOMUS-Text am Ende vereinfacht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Der Schluss beschreibt, wie sich die Mitochondrien vermehren und der Stoffwechsel vom „Lager-Modus“ in den „Verbrennungs-Modus“ schaltet. Training steigert die Zahl und Leistung der Mitochondrien in den Muskeln tatsächlich, aber über Wochen regelmäßiger Belastung, nicht mit einem Schalter. Auch der Botenstoff BDNF steigt bei Bewegung an, sein genauer Beitrag zu den Effekten beim Menschen wird noch erforscht. Die Richtung stimmt, das Tempo ist geschönt."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was du konkret tun kannst"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Fang klein an: zehn Minuten zügiges Gehen nach dem Essen, und steigere dich über Wochen.",
+          "Such dir eine Bewegungsform, die dir Spaß macht. Die beste Bewegung ist die, die du durchhältst.",
+          "Kombiniere Ausdauer mit Kraft, etwa zwei kurze Einheiten mit Kniebeugen, Ausfallschritten und Liegestützen pro Woche.",
+          "Bei Vorerkrankungen oder nach langer Pause: Belastung vorher ärztlich besprechen."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Wie viel Bewegung brauche ich mindestens?",
+        "answer": "Die WHO empfiehlt 150 bis 300 Minuten moderate Ausdauerbewegung pro Woche plus Kräftigung an zwei Tagen. Weniger ist aber deutlich besser als nichts."
+      },
+      {
+        "question": "Hilft Bewegung gegen Depression?",
+        "answer": "Nach einer großen Netzwerk-Metaanalyse ja, vor allem Gehen oder Joggen, Yoga und Krafttraining. Bei einer Depression ersetzt Bewegung aber keine ärztliche oder psychotherapeutische Begleitung."
+      },
+      {
+        "question": "Wie schnell merke ich etwas?",
+        "answer": "Stimmung und Schlaf verbessern sich bei vielen schon nach wenigen Wochen. Ausdauer, Kraft und Stoffwechselwerte brauchen meist einige Monate regelmäßiges Training."
+      },
+      {
+        "question": "Zählt Alltagsbewegung?",
+        "answer": "Ja. Radfahren zur Arbeit, Treppen und zügiges Gehen zählen zur wöchentlichen Bewegungszeit."
+      }
+    ]
+  },
+  "das-gift-abo-warum-dein-seelenfrieden-ein-hindernis-fuer-dein-digitales-ueberleb": {
+    "updatedAt": "2026-12-05",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Faktencheck: Was wirklich stimmt"
+      },
+      {
+        "type": "answer",
+        "label": "Kurz gesagt",
+        "text": "Empörung verbreitet sich im Netz besonders gut, und genau deshalb begegnet sie dir so oft. Starker Ärger ist für das Herz kurzfristig eine Belastung, und stundenlanger Krisenkonsum kann Stress verstärken. Ein bewusster Umgang mit Feeds hilft mehr als der Versuch, alles mitzubekommen."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Warum Empörung so gut läuft"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Studie in den Proceedings of the National Academy of Sciences hat über 563.000 Beiträge zu politisch aufgeladenen Themen ausgewertet. Jedes zusätzliche moralisch-emotionale Wort, also Begriffe wie Schande, Hass oder Verrat, steigerte die Verbreitung eines Beitrags um etwa 20 Prozent. Empörung ist also kein Zufall in deinem Feed, sondern das, was am meisten geteilt wird."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was Ärger mit dem Herzen macht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Metaanalyse im European Heart Journal hat untersucht, was in den Stunden nach einem heftigen Wutausbruch passiert. In den zwei Stunden danach war das Risiko für einen Herzinfarkt etwa fünffach und für einen Schlaganfall etwa dreifach erhöht. Für den Einzelnen bleibt das absolute Risiko pro Ausbruch klein. Wer aber häufig in heftigen Ärger gerät, besonders mit Herzvorerkrankungen, sammelt Risiko an. Dazu passt eine Studie zum Anschlag auf den Boston-Marathon: Wer täglich sechs Stunden oder mehr darüber las und schaute, hatte stärkere Stresssymptome als Menschen vor Ort."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was der MOMUS-Text am Ende überzieht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Der Schluss verspricht, dass schon wenige Stunden „digitale Entgiftung“ den Cortisolspiegel messbar senken. Dafür haben wir keine belastbaren Studien gefunden. Eine Metaanalyse zu Social-Media-Pausen fand im Mittel sogar keinen eindeutigen Effekt auf Stimmung und Lebenszufriedenheit. Die Pause allein ist also kein Wundermittel. Hilfreicher ist, gezielt weniger Empörungsinhalte zu konsumieren."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was du konkret tun kannst"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Entfolge Accounts, die dich regelmäßig wütend machen, ohne dir etwas Neues zu sagen.",
+          "Lies Nachrichten bei wenigen verlässlichen Quellen statt in Kommentarspalten.",
+          "Bevor du antwortest oder teilst: einmal aufstehen, durchatmen, dann entscheiden.",
+          "Wenn Ärger dich oft überrollt oder du Herzbeschwerden hast, sprich ärztlich oder psychotherapeutisch darüber."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ist Ärger grundsätzlich ungesund?",
+        "answer": "Nein. Ärger ist ein normales Gefühl. Problematisch sind häufige, heftige Wutausbrüche. Nach ihnen war das Risiko für Herzinfarkt und Schlaganfall kurzzeitig erhöht."
+      },
+      {
+        "question": "Warum sehe ich so viele Empörungs-Beiträge?",
+        "answer": "Weil sie stärker geteilt werden. In einer großen Studie erhöhte jedes moralisch-emotionale Wort die Verbreitung um etwa 20 Prozent."
+      },
+      {
+        "question": "Hilft eine Social-Media-Pause?",
+        "answer": "Manchen ja. Eine Metaanalyse fand im Mittel aber keinen klaren Effekt. Gezieltes Aussortieren belastender Inhalte ist oft wirksamer."
+      },
+      {
+        "question": "Senkt Handyverzicht den Cortisolspiegel?",
+        "answer": "Dafür gibt es kaum belastbare Daten. Gut belegt ist, dass stundenlanger Krisenkonsum mit mehr Stress zusammenhängt."
+      }
+    ]
+  },
+  "die-tyrannei-des-kissens-warum-schlafen-nur-etwas-fuer-feiglinge-ist": {
+    "updatedAt": "2026-12-05",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Faktencheck: Was wirklich stimmt"
+      },
+      {
+        "type": "answer",
+        "label": "Kurz gesagt",
+        "text": "Zu wenig Schlaf macht hungrig. In einer Metaanalyse aßen Menschen nach verkürzten Nächten am nächsten Tag im Schnitt rund 385 Kilokalorien mehr, ohne mehr zu verbrauchen. Erwachsene brauchen regelmäßig mindestens sieben Stunden Schlaf, damit Appetit, Stimmung und Konzentration im Gleichgewicht bleiben."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Schlafmangel und Appetit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Forschende am King's College London haben elf kontrollierte Studien mit 172 Teilnehmenden ausgewertet. Die Menschen schliefen entweder normal oder deutlich kürzer, meist dreieinhalb bis fünfeinhalb Stunden. Nach den kurzen Nächten nahmen sie am Folgetag im Schnitt 385 Kilokalorien mehr zu sich, etwa so viel wie vier Scheiben Brot. Ihr Energieverbrauch stieg dagegen nicht. Die Studien liefen nur über Tage bis höchstens zwei Wochen. Wenn sich der Effekt aber über Monate hält, kann er zur Gewichtszunahme beitragen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dazu passt der Konsens der amerikanischen Schlafmedizin: Erwachsene sollten regelmäßig mindestens sieben Stunden schlafen. Dauerhaft weniger ist mit Gewichtszunahme, Diabetes, Bluthochdruck und Depression verbunden."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was der MOMUS-Text am Ende überzieht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Der Schluss verspricht, dass schon eine einzige gute Nacht die „Müllabfuhr im Kopf“ startet und Laune und Fettverbrennung „explodieren“ lässt. Eine erholsame Nacht tut gut, und viele fühlen sich danach deutlich wacher. Dass dein Fettstoffwechsel nach einer Nacht explodiert, zeigt aber keine Studie. Die Vorteile guten Schlafs entfalten sich über regelmäßige Nächte, nicht über eine einzelne."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was du konkret tun kannst"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Plane sieben bis neun Stunden im Bett ein und halte die Aufstehzeit auch am Wochenende ähnlich.",
+          "Merkst du nach kurzen Nächten Heißhunger, ist das kein Charakterfehler. Leg dir vorab etwas Eiweißreiches bereit.",
+          "Abends Licht dimmen und Bildschirme früher weglegen.",
+          "Bei anhaltenden Schlafproblemen, Schnarchen mit Atemaussetzern oder starker Tagesmüdigkeit: ärztlich abklären."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Macht wenig Schlaf dick?",
+        "answer": "Er kann dazu beitragen. Nach verkürzten Nächten aßen Menschen in Studien im Schnitt rund 385 kcal mehr am Folgetag, ohne mehr zu verbrauchen."
+      },
+      {
+        "question": "Reicht eine gute Nacht zum Ausgleich?",
+        "answer": "Sie hilft gegen akute Müdigkeit, gleicht dauerhaften Schlafmangel aber nicht vollständig aus. Regelmäßigkeit ist wichtiger."
+      },
+      {
+        "question": "Wie viel Schlaf ist genug?",
+        "answer": "Für Erwachsene empfehlen Fachgesellschaften regelmäßig mindestens sieben Stunden pro Nacht."
+      },
+      {
+        "question": "Warum habe ich nach kurzen Nächten mehr Lust auf Fettiges?",
+        "answer": "In der Auswertung verschob sich die Auswahl nach kurzen Nächten leicht zu mehr Fett und weniger Eiweiß. Diskutiert wird eine stärkere Motivation, nach Essen zu suchen."
+      }
+    ]
+  },
+  "die-evolution-der-horizontalen-fortbewegung-couch-potatoes-united": {
+    "updatedAt": "2026-12-05",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Faktencheck: Was wirklich stimmt"
+      },
+      {
+        "type": "answer",
+        "label": "Kurz gesagt",
+        "text": "Viel Fernsehen ist mit einem höheren Risiko für Typ-2-Diabetes, Herzerkrankungen und frühen Tod verbunden. Je zwei Stunden täglich stieg das Risiko in einer Metaanalyse um 13 bis 20 Prozent. Mehr Schritte im Alltag senken das Risiko, und dafür braucht es keine 10.000."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Fernsehen in Zahlen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Metaanalyse im Fachblatt JAMA hat acht große Langzeitstudien zum Fernsehen ausgewertet. Je zwei Stunden Fernsehen pro Tag stieg das Risiko für Typ-2-Diabetes um etwa 20 Prozent, für Herz-Kreislauf-Erkrankungen um etwa 15 Prozent und für einen vorzeitigen Tod um etwa 13 Prozent. Fernsehen ist dabei mehr als nur Sitzen: Oft kommen Snacks dazu, und es verdrängt Bewegung. Auch in der Ekelund-Auswertung mit über einer Million Menschen blieb bei sehr viel Fernsehen, ab etwa fünf Stunden täglich, ein Restrisiko trotz Bewegung."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Wie viele Schritte es wirklich braucht"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Alter",
+          "Ab hier flachte der Nutzen ab"
+        ],
+        "rows": [
+          [
+            "unter 60 Jahren",
+            "etwa 8.000 bis 10.000 Schritte pro Tag"
+          ],
+          [
+            "ab 60 Jahren",
+            "etwa 6.000 bis 8.000 Schritte pro Tag"
+          ]
+        ],
+        "caption": "Schritte und Sterberisiko (Metaanalyse aus 15 Kohorten)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die 10.000 Schritte stammen ursprünglich aus einer Werbekampagne. Eine Metaanalyse aus 15 Kohorten mit rund 47.000 Erwachsenen hat sich angesehen, was die Daten sagen: Mehr Schritte gingen mit einem geringeren Sterberisiko einher, bis zu den Werten in der Tabelle. Danach brachte jeder weitere Schritt wenig zusätzlichen Nutzen."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was der MOMUS-Text am Ende überzieht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Am Schluss heißt es, schon zehn Minuten zügiges Gehen „wecken“ die Mitochondrien und bringen die Lymphdrainage in Schwung. Zehn Minuten Gehen sind ein guter Start, und Bewegung unterstützt auch den Lymphfluss. Die „geweckten Mitochondrien“ sind aber ein Bild, keine Messung. Messbare Anpassungen kommen durch regelmäßige Bewegung über Wochen."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was du konkret tun kannst"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Steh in jeder Werbepause oder nach jeder Folge auf und geh einmal durch die Wohnung.",
+          "Leg eine feste Fernsehgrenze fest, zum Beispiel höchstens zwei Folgen am Abend.",
+          "Sammle Schritte im Alltag: Telefonate im Gehen, eine Haltestelle früher aussteigen.",
+          "Wenn du sehr wenig gehst, steigere dich in Schritten von etwa 1.000 pro Tag."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Muss ich 10.000 Schritte gehen?",
+        "answer": "Nein. Der Nutzen flachte in einer großen Metaanalyse ab 60 Jahren bei 6.000 bis 8.000 und darunter bei 8.000 bis 10.000 Schritten ab. Schon weniger Schritte sind deutlich besser als sehr wenige."
+      },
+      {
+        "question": "Ist Fernsehen schlimmer als anderes Sitzen?",
+        "answer": "In Studien schnitt Fernsehen oft ungünstiger ab als etwa Sitzen bei der Arbeit, vermutlich weil es mit Snacks und weniger Bewegung einhergeht."
+      },
+      {
+        "question": "Hilft Sport, wenn ich viel fernsehe?",
+        "answer": "Ja, Bewegung gleicht viel aus. Bei sehr viel Fernsehen, ab etwa fünf Stunden täglich, blieb in Studien aber ein Restrisiko."
+      },
+      {
+        "question": "Zählt Spazierengehen?",
+        "answer": "Ja. Gehen ist eine der einfachsten Formen, Schritte und Bewegungszeit zu sammeln."
+      }
+    ]
+  },
+  "die-architektur-der-lethargie-warum-ihr-sofa-sie-liebt": {
+    "updatedAt": "2026-12-05",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Faktencheck: Was wirklich stimmt"
+      },
+      {
+        "type": "answer",
+        "label": "Kurz gesagt",
+        "text": "Das Sofa ist nicht dein Feind, aber Dauerruhe drückt auf Körper und Stimmung. Bewegung wirkt nachweislich gegen depressive Beschwerden, schon zügiges Gehen hilft. Das „verödete Gehirn“ aus der Satire ist dagegen eine Übertreibung."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Bewegung und Stimmung"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die bisher größte Auswertung zu Bewegung bei Depression stammt aus dem Jahr 2024. Ein Team um Michael Noetel hat 218 randomisierte Studien mit über 14.000 Teilnehmenden zusammengefasst. Gehen oder Joggen, Yoga, Krafttraining und gemischtes Ausdauertraining verringerten depressive Symptome deutlich. Selbst sanfte Formen wie Gehen halfen, intensivere Bewegung wirkte stärker. Yoga und Krafttraining wurden besonders gut angenommen. Die Autorinnen und Autoren bewerten die Sicherheit der Ergebnisse wegen methodischer Schwächen vieler Studien allerdings als niedrig."
+      },
+      {
+        "type": "paragraph",
+        "text": "Die WHO nennt eine geringere Gefahr für Depression und Angst ausdrücklich als Vorteil regelmäßiger Bewegung. Das heißt nicht, dass Sofa-Abende krank machen. Es heißt, dass Bewegung ein wirksamer Ausgleich ist."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was der MOMUS-Text am Ende überzieht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Der Schluss behauptet, ohne den Botenstoff BDNF „verödet“ das Gehirn, und das Sofa mache dich zu schwach, um dem Stress der Welt zu begegnen. BDNF ist für Lernen und Nervenverbindungen wichtig, und Bewegung erhöht ihn. Dass ein paar ruhige Abende das Gehirn veröden lassen, ist aber reine Dramatik. Ruhe und Erholung sind gesund. Kritisch wird es, wenn das Sofa dauerhaft die Bewegung ersetzt."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was du konkret tun kannst"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Verabrede dich zu Bewegung, etwa einem festen Spaziergang mit einer Freundin. Gemeinsam fällt der Start leichter.",
+          "Leg Sportsachen sichtbar bereit, bevor du dich hinsetzt.",
+          "Probiere Yoga oder ein kurzes Krafttraining zu Hause. Beides wurde in Studien gut angenommen.",
+          "Wenn dir über Wochen Antrieb und Freude fehlen, kann das eine Depression sein. Sprich dann mit deiner Hausarztpraxis."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Hilft Bewegung bei Depression?",
+        "answer": "Nach einer großen Netzwerk-Metaanalyse ja, mit deutlichen Effekten für Gehen oder Joggen, Yoga und Krafttraining. Die Evidenzqualität ist aber niedrig, und Bewegung ersetzt keine Behandlung."
+      },
+      {
+        "question": "Wie viel Bewegung braucht es für die Stimmung?",
+        "answer": "Schon leichte Bewegung wie Gehen half in Studien, intensivere wirkte stärker. Wichtiger als die perfekte Dosis ist, regelmäßig dranzubleiben."
+      },
+      {
+        "question": "Ist ein Fernsehabend auf dem Sofa schlecht?",
+        "answer": "Nein. Erholung gehört dazu. Ungünstig wird es, wenn das Sofa im Alltag fast alle Bewegung verdrängt."
+      },
+      {
+        "question": "Was ist BDNF?",
+        "answer": "Ein Wachstumsfaktor, der Nervenzellen und ihre Verbindungen unterstützt. Bewegung steigert ihn, sein genauer Anteil an den positiven Effekten wird noch erforscht."
+      }
+    ]
+  },
+  "die-geiselnahme-im-frontallappen-warum-wir-die-kontrolle-verlieren-und-wie-wir-s": {
+    "updatedAt": "2026-12-05",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Faktencheck: Was wirklich stimmt"
+      },
+      {
+        "type": "answer",
+        "label": "Kurz gesagt",
+        "text": "Gute Vorsätze scheitern oft nicht am Willen, sondern an fehlenden Routinen. Neue Gewohnheiten brauchten in einer Studie im Schnitt 66 Tage, bis sie automatisch liefen. Konkrete Wenn-dann-Pläne verbessern die Chance deutlich, ein Ziel zu erreichen."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Warum Willenskraft allein nicht reicht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Auswertungen zeigen, dass Menschen ihre guten Gesundheitsvorsätze nur in etwa der Hälfte der Fälle umsetzen. Die Lücke zwischen Wollen und Tun ist normal. Das Gehirn spart Energie, indem es häufige Handlungen automatisiert. Was du oft genug im selben Zusammenhang tust, läuft irgendwann ohne Nachdenken. Das gilt für das Handy am Abend genauso wie für den Spaziergang nach dem Essen."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Wie lange eine neue Gewohnheit braucht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Die bekannte Zahl von 21 Tagen hält einem Faktencheck nicht stand. In einer Studie am University College London wählten 96 Menschen eine neue tägliche Handlung, etwa ein Stück Obst zum Mittagessen oder 15 Minuten Laufen. Bis diese automatisch lief, dauerte es im Schnitt 66 Tage, je nach Person 18 bis 254 Tage. Ein einzelner ausgelassener Tag warf die Teilnehmenden dabei nicht zurück."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Der wirksamste Trick: Wenn-dann-Pläne"
+      },
+      {
+        "type": "paragraph",
+        "text": "Eine Metaanalyse von Peter Gollwitzer und Paschal Sheeran hat 94 Studien zu sogenannten Umsetzungsabsichten ausgewertet. Statt „Ich will mehr Sport machen“ planst du konkret: „Wenn ich montags von der Arbeit komme, ziehe ich sofort die Laufschuhe an.“ Solche Pläne verbesserten das Erreichen von Zielen mit mittlerer bis großer Wirkung."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was der MOMUS-Text am Ende überzieht"
+      },
+      {
+        "type": "paragraph",
+        "text": "Am Schluss heißt es, sobald du merkst, dass du entscheidest und nicht dein Dopamin, schütte dein Körper Endorphine aus, die nachhaltig glücklich machen. Für diese Belohnung per Knopfdruck gibt es keine Belege. Die praktischen Tipps davor sind dagegen gut: Schlechte Gewohnheiten erschweren, gute erleichtern. Das passt zur Forschung."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Was du konkret tun kannst"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Formuliere einen Wenn-dann-Plan mit fester Situation: wann, wo, was.",
+          "Häng neue Gewohnheiten an bestehende an, etwa zehn Kniebeugen nach dem Zähneputzen.",
+          "Mach Störendes umständlich: Handy abends in einen anderen Raum, Süßes außer Sichtweite.",
+          "Plane realistisch mit zwei Monaten und mehr. Ein ausgelassener Tag ist kein Rückschlag."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Dauert es 21 Tage, eine Gewohnheit aufzubauen?",
+        "answer": "Nach der Studie am University College London dauerte es im Schnitt 66 Tage, mit großer Spannweite von 18 bis 254 Tagen."
+      },
+      {
+        "question": "Was ist ein Wenn-dann-Plan?",
+        "answer": "Ein konkreter Plan, der eine Situation mit einer Handlung verknüpft, etwa: Wenn ich nach Hause komme, trinke ich zuerst ein Glas Wasser. Solche Pläne verbesserten in einer Metaanalyse die Zielerreichung deutlich."
+      },
+      {
+        "question": "Ist es schlimm, einen Tag auszulassen?",
+        "answer": "Nein. In der Studie zur Gewohnheitsbildung warf ein einzelner ausgelassener Tag die Teilnehmenden nicht zurück."
+      },
+      {
+        "question": "Warum klappen gute Vorsätze so oft nicht?",
+        "answer": "Weil Absichten allein oft nicht in Handlungen münden. Auswertungen zeigen, dass gute Gesundheitsvorsätze nur in etwa der Hälfte der Fälle umgesetzt werden."
+      }
+    ]
   }
 }

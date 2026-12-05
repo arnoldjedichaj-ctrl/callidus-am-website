@@ -2083,5 +2083,164 @@
       "type": "Fachgesellschaft",
       "claimNote": "Belegt die DGE-Empfehlung, Wasser und ungesüßte Getränke zu bevorzugen und zuckergesüßte Getränke zu meiden."
     }
+  ],
+  "die-kunst-der-kinetischen-verweigerung-warum-dein-koerper-die-statik-liebt": [
+    {
+      "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
+      "claimNote": "Belegt die WHO-Empfehlungen zu Ausdauer und Kräftigung und die gesundheitlichen Vorteile regelmäßiger Bewegung."
+    },
+    {
+      "sourceId": "ekelund-sitting-activity-2016",
+      "title": "Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality?",
+      "url": "https://doi.org/10.1016/S0140-6736(16)30370-1",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt, dass 60 bis 75 Minuten moderate Bewegung pro Tag das Risiko durch viel Sitzen weitgehend ausgleichen."
+    },
+    {
+      "sourceId": "noetel-exercise-depression-2024",
+      "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/",
+      "type": "Review",
+      "claimNote": "Belegt die Wirksamkeit von Gehen oder Joggen, Yoga und Krafttraining bei Depression, den Intensitätseffekt und die niedrige Evidenzqualität vieler Studien."
+    },
+    {
+      "sourceId": "who-global-physical-activity-factsheet",
+      "title": "Physical activity – WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "type": "Behörde",
+      "claimNote": "Belegt, dass auch Alltagsbewegung wie Gehen und Radfahren zählt."
+    }
+  ],
+  "das-gift-abo-warum-dein-seelenfrieden-ein-hindernis-fuer-dein-digitales-ueberleb": [
+    {
+      "sourceId": "brady-moral-contagion-2017",
+      "title": "Emotion shapes the diffusion of moralized content in social networks",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28652356/",
+      "type": "Primärstudie",
+      "claimNote": "Belegt, dass jedes zusätzliche moralisch-emotionale Wort die Verbreitung von Beiträgen um etwa 20 Prozent erhöhte."
+    },
+    {
+      "sourceId": "mostofsky-anger-cv-2014",
+      "title": "Outbursts of anger as a trigger of acute cardiovascular events: a systematic review and meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24591550/",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt das kurzfristig etwa fünffach erhöhte Herzinfarkt- und dreifach erhöhte Schlaganfallrisiko nach Wutausbrüchen sowie das kleine absolute Risiko."
+    },
+    {
+      "sourceId": "holman-media-stress-2014",
+      "title": "Media's role in broadcasting acute stress following the Boston Marathon bombings",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3890785/",
+      "type": "Bevölkerungsstudie",
+      "claimNote": "Belegt den Zusammenhang zwischen stundenlangem Medienkonsum nach dem Boston-Anschlag und stärkerem akutem Stress."
+    },
+    {
+      "sourceId": "social-media-abstinence-meta-2025",
+      "title": "The effects of social media abstinence on affective well-being and life satisfaction",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40038410/",
+      "type": "Review",
+      "claimNote": "Belegt, dass Social-Media-Pausen im Mittel keinen eindeutigen Effekt auf Stimmung und Lebenszufriedenheit zeigten."
+    }
+  ],
+  "die-tyrannei-des-kissens-warum-schlafen-nur-etwas-fuer-feiglinge-ist": [
+    {
+      "sourceId": "alkhatib-sleep-energy-2017",
+      "title": "The effects of partial sleep deprivation on energy balance: a systematic review and meta-analysis",
+      "url": "https://www.nature.com/articles/ejcn2016201",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt die rund 385 kcal höhere Energieaufnahme nach verkürztem Schlaf ohne höheren Energieverbrauch und die kurze Studiendauer."
+    },
+    {
+      "sourceId": "watson-sleep-duration-2015",
+      "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the AASM and Sleep Research Society",
+      "url": "https://doi.org/10.5665/sleep.4716",
+      "type": "Konsens-Statement",
+      "claimNote": "Belegt die Empfehlung von mindestens sieben Stunden Schlaf und die Risiken dauerhaft zu kurzen Schlafs."
+    },
+    {
+      "sourceId": "nhlbi-healthy-sleep-habits",
+      "title": "Sleep Deprivation and Deficiency – Healthy Sleep Habits",
+      "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits",
+      "type": "Behörde",
+      "claimNote": "Belegt regelmäßige Schlafzeiten und weniger Licht am Abend als hilfreiche Gewohnheiten."
+    }
+  ],
+  "die-evolution-der-horizontalen-fortbewegung-couch-potatoes-united": [
+    {
+      "sourceId": "grontved-tv-meta-2011",
+      "title": "Television viewing and risk of type 2 diabetes, cardiovascular disease, and all-cause mortality: a meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21673296/",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt das um etwa 20, 15 und 13 Prozent erhöhte Risiko für Typ-2-Diabetes, Herz-Kreislauf-Erkrankungen und vorzeitigen Tod je zwei Stunden Fernsehen pro Tag."
+    },
+    {
+      "sourceId": "paluch-steps-mortality-2022",
+      "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt den Zusammenhang zwischen Schritten und Sterberisiko sowie die altersabhängigen Schwellen, ab denen der Nutzen abflacht."
+    },
+    {
+      "sourceId": "ekelund-sitting-activity-2016",
+      "title": "Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality?",
+      "url": "https://doi.org/10.1016/S0140-6736(16)30370-1",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt das verbleibende Risiko bei sehr viel Fernsehen trotz Bewegung."
+    },
+    {
+      "sourceId": "bergouignan-walking-breaks-2016",
+      "title": "Effect of frequent interruptions of prolonged sitting on self-perceived levels of energy, mood, food cravings and cognitive function",
+      "url": "https://link.springer.com/article/10.1186/s12966-016-0437-z",
+      "type": "Primärstudie",
+      "claimNote": "Belegt, dass regelmäßige kurze Gehpausen beim Sitzen Müdigkeit senken können."
+    }
+  ],
+  "die-architektur-der-lethargie-warum-ihr-sofa-sie-liebt": [
+    {
+      "sourceId": "noetel-exercise-depression-2024",
+      "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/",
+      "type": "Review",
+      "claimNote": "Belegt die Wirksamkeit verschiedener Bewegungsformen bei Depression, den Intensitätseffekt, die gute Akzeptanz von Yoga und Krafttraining sowie die niedrige Evidenzsicherheit."
+    },
+    {
+      "sourceId": "who-physical-activity-2020",
+      "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+      "url": "https://doi.org/10.1136/bjsports-2020-102955",
+      "type": "Leitlinie",
+      "claimNote": "Belegt, dass regelmäßige Bewegung das Risiko für Depression und Angst senkt."
+    },
+    {
+      "sourceId": "who-global-physical-activity-factsheet",
+      "title": "Physical activity – WHO",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "type": "Behörde",
+      "claimNote": "Belegt die gesundheitlichen Vorteile regelmäßiger Bewegung und die Bedeutung, Sitzzeit zu reduzieren."
+    }
+  ],
+  "die-geiselnahme-im-frontallappen-warum-wir-die-kontrolle-verlieren-und-wie-wir-s": [
+    {
+      "sourceId": "lally-habit-formation-2010",
+      "title": "How long does it take to form a habit? – UCL (zur Studie von Lally et al. 2010)",
+      "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit",
+      "type": "Studienbeschreibung",
+      "claimNote": "Belegt die durchschnittlich 66 Tage bis zur Automatisierung neuer Gewohnheiten, die Spannweite von 18 bis 254 Tagen und dass einzelne ausgelassene Tage nicht schadeten."
+    },
+    {
+      "sourceId": "gollwitzer-implementation-intentions-2006",
+      "title": "Implementation intentions and goal achievement: a meta-analysis of effects and processes",
+      "url": "https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f",
+      "type": "Meta-Analyse",
+      "claimNote": "Belegt die mittlere bis große Wirkung von Wenn-dann-Plänen auf das Erreichen von Zielen über 94 Studien."
+    },
+    {
+      "sourceId": "nci-implementation-intentions",
+      "title": "Implementation Intentions – National Cancer Institute",
+      "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions",
+      "type": "Fachinformation",
+      "claimNote": "Belegt, dass gute Gesundheitsvorsätze in Auswertungen nur in etwa 53 Prozent der Fälle umgesetzt wurden."
+    }
   ]
 }

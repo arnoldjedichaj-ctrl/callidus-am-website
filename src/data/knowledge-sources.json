@@ -2787,5 +2787,99 @@
       "Soziale Kontakte"
     ],
     "summary": "Erklärt soziale Verbundenheit und nennt Folgen von Isolation und Einsamkeit wie ein höheres Risiko für Herzerkrankungen, Typ-2-Diabetes, Depression und Angst."
+  },
+  {
+    "id": "mostofsky-anger-cv-2014",
+    "title": "Outbursts of anger as a trigger of acute cardiovascular events: a systematic review and meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24591550/",
+    "type": "Meta-Analyse",
+    "topics": [
+      "Ärger",
+      "Herz",
+      "Stress"
+    ],
+    "summary": "In den zwei Stunden nach einem Wutausbruch war das Herzinfarktrisiko etwa fünffach und das Schlaganfallrisiko etwa dreifach erhöht; das absolute Risiko pro Ausbruch bleibt klein."
+  },
+  {
+    "id": "brady-moral-contagion-2017",
+    "title": "Emotion shapes the diffusion of moralized content in social networks",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28652356/",
+    "type": "Primärstudie",
+    "topics": [
+      "Soziale Medien",
+      "Empörung"
+    ],
+    "summary": "Über 563.000 Beiträge: Jedes zusätzliche moralisch-emotionale Wort erhöhte die Verbreitung eines Beitrags um etwa 20 Prozent."
+  },
+  {
+    "id": "alkhatib-sleep-energy-2017",
+    "title": "The effects of partial sleep deprivation on energy balance: a systematic review and meta-analysis",
+    "url": "https://www.nature.com/articles/ejcn2016201",
+    "type": "Meta-Analyse",
+    "topics": [
+      "Schlaf",
+      "Appetit",
+      "Gewicht"
+    ],
+    "summary": "11 Studien mit 172 Teilnehmenden: Nach verkürztem Schlaf aßen Menschen am Folgetag im Schnitt rund 385 kcal mehr, ohne mehr Energie zu verbrauchen."
+  },
+  {
+    "id": "grontved-tv-meta-2011",
+    "title": "Television viewing and risk of type 2 diabetes, cardiovascular disease, and all-cause mortality: a meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21673296/",
+    "type": "Meta-Analyse",
+    "topics": [
+      "Fernsehen",
+      "Sitzen",
+      "Diabetes",
+      "Herz"
+    ],
+    "summary": "Je zwei Stunden Fernsehen pro Tag stieg das Risiko für Typ-2-Diabetes um etwa 20 Prozent, für Herz-Kreislauf-Erkrankungen um 15 Prozent und für vorzeitigen Tod um 13 Prozent."
+  },
+  {
+    "id": "paluch-steps-mortality-2022",
+    "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/",
+    "type": "Meta-Analyse",
+    "topics": [
+      "Schritte",
+      "Gehen",
+      "Sterblichkeit"
+    ],
+    "summary": "15 Kohorten mit rund 47.000 Erwachsenen: Mehr Schritte gingen mit geringerem Sterberisiko einher; der Nutzen flachte ab 60 Jahren bei 6.000 bis 8.000 und darunter bei 8.000 bis 10.000 Schritten ab."
+  },
+  {
+    "id": "lally-habit-formation-2010",
+    "title": "How long does it take to form a habit? – UCL (zur Studie von Lally et al. 2010)",
+    "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit",
+    "type": "Studienbeschreibung",
+    "topics": [
+      "Gewohnheiten",
+      "Verhalten"
+    ],
+    "summary": "Beschreibt die Studie mit 96 Teilnehmenden: Bis eine neue tägliche Handlung automatisch lief, dauerte es im Schnitt 66 Tage, je nach Person 18 bis 254 Tage."
+  },
+  {
+    "id": "gollwitzer-implementation-intentions-2006",
+    "title": "Implementation intentions and goal achievement: a meta-analysis of effects and processes",
+    "url": "https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f",
+    "type": "Meta-Analyse",
+    "topics": [
+      "Gewohnheiten",
+      "Planung",
+      "Ziele"
+    ],
+    "summary": "94 Studien: Konkrete Wenn-dann-Pläne verbesserten das Erreichen von Zielen mit mittlerer bis großer Effektstärke (d = 0,65)."
+  },
+  {
+    "id": "nci-implementation-intentions",
+    "title": "Implementation Intentions – National Cancer Institute",
+    "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions",
+    "type": "Fachinformation",
+    "topics": [
+      "Gewohnheiten",
+      "Planung"
+    ],
+    "summary": "Erklärt Wenn-dann-Pläne und nennt Auswertungen, nach denen Menschen gute Gesundheitsvorsätze nur in etwa 53 Prozent der Fälle umsetzen."
   }
 ]
