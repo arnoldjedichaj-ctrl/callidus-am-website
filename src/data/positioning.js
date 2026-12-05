@@ -3,6 +3,8 @@
 // Startseite, Über-uns-Seite und das Organization-JSON-LD lesen aus dieser Datei,
 // damit die Aussage an allen Stellen identisch bleibt.
 
+import { brandBios } from './brand-profile.js';
+
 export const audience = {
   eyebrow: 'Für wen wir schreiben',
   headline: 'Für Menschen mit vollem Alltag, nicht für Optimierer.',
@@ -117,9 +119,9 @@ export const problemSolution = {
 };
 
 // Für das Organization-JSON-LD im BaseLayout.
-export const organizationDescription =
-  'callidus A&M übersetzt Gesundheitswissen in alltagstaugliche Schritte: '
-  + 'Ratgeber mit offengelegten Quellen, ein Gesundheits-Kompass zur Einordnung und digitale Begleiter für den Alltag.';
+// Identisch mit der langen Social-Media-Bio (src/data/brand-profile.js), damit
+// Website und Profile dieselbe Beschreibung tragen.
+export const organizationDescription = brandBios.long;
 
 export const organizationSlogan = 'Ein klarer Kompass für deine Gesundheit.';
 
