@@ -66,3 +66,25 @@ Website: https://www.callidus-am.de
 | Facebook | callidus A&M | Intro + lange Bio unter „Info“ | callidus-am.de |
 
 Frühere Schreibweisen (Callidus AM, callidus-A&M, callidus-am, callidus) stehen als `alternateName` im Schema.
+
+## Verzeichnisse (Stand: 2026-12-05)
+
+Einheitliche Firmendaten für alle Einträge (wie im Impressum, **ohne Telefonnummer** – Entscheidung Arnold 2026-12-05):
+
+```
+Name:     callidus A&M
+Adresse:  Gerstenstraße 12, 86356 Neusäß, Deutschland
+E-Mail:   info@callidus-am.de
+Website:  https://www.callidus-am.de
+Kategorie: Gesundheitsinformation / Verlag (Ratgeber, Apps, Bücher)
+Gründer:  Arnold, Margarita
+Beschreibung: lange Bio (siehe oben)
+```
+
+| Verzeichnis | Status |
+|---|---|
+| Google Play (Entwicklerseite NEXUS) | ✔ Name, Website, Adresse stimmen |
+| Trustpilot | Profil existiert (beansprucht 05/2026), Name noch „Callidus Am“ → nach Login auf „callidus A&M“ ändern, Beschreibung einsetzen |
+| ProvenExpert | Registrierung mit info@callidus-am.de gestartet, Bestätigungs-Mail offen |
+| Crunchbase | Registrierung gestartet (Google-Anmeldung), Profil danach anlegen |
+| Google-Unternehmensprofil / Bing Places | **nicht geeignet**: reine Online-Marken ohne Kundenkontakt vor Ort sind laut Google-Richtlinien ausgeschlossen |
