@@ -5,33 +5,33 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 // DGE-Sportposition 2020: 1,2–2,0 g/kg bei mehr als 5 Trainingsstunden pro Woche.
 // Bei Übergewicht rechnet die DGE mit Normalgewicht → Gewicht bei BMI 25.
 // Kein pauschaler Vegan-Aufschlag (nicht belegt); stattdessen Hinweis auf Kombinieren und oberen Wert.
-// Portionswerte: gerundete Durchschnittswerte, je nach Produkt schwankend.
+// Eiweißwerte: Bundeslebensmittelschlüssel 4.0 (Max Rubner-Institut, CC BY 4.0), gerundet; Quelle der Zuordnung: output/books/eiweiss/daten/lebensmittel.csv.
 
 const foods = [
   { id: 'ei', name: 'Ei', amount: '1 Stück (Größe M)', protein: 7, diets: ['misch', 'vegetarisch'] },
-  { id: 'skyr', name: 'Skyr oder Magerquark', amount: '1 kleiner Becher (150 g)', protein: 16, diets: ['misch', 'vegetarisch'] },
-  { id: 'kaese', name: 'Käse (Gouda, Emmentaler)', amount: '1 Scheibe (30 g)', protein: 8, diets: ['misch', 'vegetarisch'] },
+  { id: 'skyr', name: 'Skyr', amount: '1 kleiner Becher (150 g)', protein: 16, diets: ['misch', 'vegetarisch'] },
+  { id: 'kaese', name: 'Gouda', amount: '1 Scheibe (30 g)', protein: 7, diets: ['misch', 'vegetarisch'] },
   { id: 'milch', name: 'Milch', amount: '1 Glas (200 ml)', protein: 7, diets: ['misch', 'vegetarisch'] },
-  { id: 'huhn', name: 'Hähnchen oder Pute', amount: 'so groß wie deine Handfläche (ca. 100 g)', protein: 23, diets: ['misch'] },
-  { id: 'fisch', name: 'Fisch (z. B. Lachs, Kabeljau)', amount: 'so groß wie deine Handfläche (ca. 100 g)', protein: 20, diets: ['misch'] },
-  { id: 'tofu', name: 'Tofu (natur)', amount: 'Stück so groß wie ein Kartenspiel (ca. 100 g)', protein: 13, diets: ['misch', 'vegetarisch', 'vegan'] },
-  { id: 'tempeh', name: 'Tempeh', amount: 'Stück so groß wie ein Kartenspiel (ca. 100 g)', protein: 19, diets: ['misch', 'vegetarisch', 'vegan'] },
-  { id: 'linsen', name: 'Linsen (gekocht)', amount: '1 Schöpfkelle (ca. 150 g)', protein: 13, diets: ['misch', 'vegetarisch', 'vegan'] },
-  { id: 'kichererbsen', name: 'Kichererbsen oder Bohnen (gekocht)', amount: '1 Schöpfkelle (ca. 150 g)', protein: 10, diets: ['misch', 'vegetarisch', 'vegan'] },
-  { id: 'edamame', name: 'Edamame', amount: '1 Schälchen (ca. 100 g)', protein: 11, diets: ['misch', 'vegetarisch', 'vegan'] },
-  { id: 'sojadrink', name: 'Sojadrink', amount: '1 Glas (200 ml)', protein: 7, diets: ['misch', 'vegetarisch', 'vegan'] },
+  { id: 'huhn', name: 'Hähnchenbrust (roh gewogen)', amount: 'so groß wie deine Handfläche, gut 1 cm dick (ca. 100 g)', protein: 23, diets: ['misch'] },
+  { id: 'fisch', name: 'Lachs (roh gewogen)', amount: 'so groß wie deine Handfläche, gut 1 cm dick (ca. 100 g)', protein: 20, diets: ['misch'] },
+  { id: 'tofu', name: 'Tofu (natur)', amount: 'Stück so groß wie ein Kartenspiel (ca. 100 g)', protein: 16, diets: ['misch', 'vegetarisch', 'vegan'] },
+  { id: 'seitan', name: 'Seitan', amount: 'Stück so groß wie ein Kartenspiel (ca. 100 g)', protein: 28, diets: ['misch', 'vegetarisch', 'vegan'] },
+  { id: 'linsen', name: 'Linsen (gekocht)', amount: '1 Schöpfkelle (ca. 150 g)', protein: 14, diets: ['misch', 'vegetarisch', 'vegan'] },
+  { id: 'kichererbsen', name: 'Kichererbsen (gekocht)', amount: '1 Schöpfkelle (ca. 150 g)', protein: 13, diets: ['misch', 'vegetarisch', 'vegan'] },
+  { id: 'edamame', name: 'Edamame (gegart)', amount: '1 Schälchen (ca. 100 g)', protein: 11, diets: ['misch', 'vegetarisch', 'vegan'] },
+  { id: 'sojadrink', name: 'Sojadrink', amount: '1 Glas (200 ml)', protein: 6, diets: ['misch', 'vegetarisch', 'vegan'] },
   { id: 'sojajoghurt', name: 'Sojajoghurt', amount: '1 kleiner Becher (150 g)', protein: 6, diets: ['misch', 'vegetarisch', 'vegan'] },
   { id: 'hafer', name: 'Haferflocken', amount: '4 Esslöffel (ca. 40 g)', protein: 5, diets: ['misch', 'vegetarisch', 'vegan'] },
-  { id: 'nuesse', name: 'Nüsse oder Kerne', amount: '1 Handvoll (ca. 30 g)', protein: 6, diets: ['misch', 'vegetarisch', 'vegan'] },
+  { id: 'nuesse', name: 'Mandeln', amount: '1 Handvoll (ca. 30 g)', protein: 7, diets: ['misch', 'vegetarisch', 'vegan'] },
   { id: 'erdnuss', name: 'Erdnussmus', amount: '1 Esslöffel (ca. 15 g)', protein: 4, diets: ['misch', 'vegetarisch', 'vegan'] },
-  { id: 'brot', name: 'Vollkornbrot', amount: '1 Scheibe (ca. 50 g)', protein: 4, diets: ['misch', 'vegetarisch', 'vegan'] },
+  { id: 'brot', name: 'Roggenvollkornbrot', amount: '1 Scheibe (ca. 50 g)', protein: 3, diets: ['misch', 'vegetarisch', 'vegan'] },
 ];
 
 // Reihenfolge für das Tagesbeispiel je Ernährungsform (wird zyklisch aufgefüllt).
 const dayPlans = {
   misch: ['hafer', 'milch', 'skyr', 'huhn', 'brot', 'kaese', 'nuesse', 'ei', 'fisch', 'linsen'],
   vegetarisch: ['hafer', 'milch', 'skyr', 'ei', 'linsen', 'brot', 'kaese', 'nuesse', 'tofu', 'edamame'],
-  vegan: ['hafer', 'sojadrink', 'sojajoghurt', 'tofu', 'linsen', 'brot', 'erdnuss', 'nuesse', 'tempeh', 'edamame', 'kichererbsen'],
+  vegan: ['hafer', 'sojadrink', 'sojajoghurt', 'tofu', 'linsen', 'brot', 'erdnuss', 'nuesse', 'seitan', 'edamame', 'kichererbsen'],
 };
 ---
 <BaseLayout
@@ -114,7 +114,7 @@ const dayPlans = {
           </tbody>
         </table>
       </div>
-      <p class="er-small">Die Tabelle zeigt passend zur gewählten Ernährung nur die Lebensmittel, die dazu passen.</p>
+      <p class="er-small">Die Tabelle zeigt nur Lebensmittel, die zur gewählten Ernährung passen. Eiweißwerte gerundet nach: Max Rubner-Institut (2025), Bundeslebensmittelschlüssel (BLS) 4.0, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="noopener">CC BY 4.0</a>. Einzelne Produkte weichen ab.</p>
     </div>
   </section>
 
@@ -206,9 +206,10 @@ const dayPlans = {
       let sum = 0; let i = 0;
       while (sum < target - 3 && i < 40) {
         const id = plan[i % plan.length];
+        i += 1;
+        if (sum + foodIndex[id].protein > gHigh + 2) continue;
         counts.set(id, (counts.get(id) || 0) + 1);
         sum += foodIndex[id].protein;
-        i += 1;
       }
       const items = [...counts.entries()].map(([id, n]) => {
         const f = foodIndex[id];
