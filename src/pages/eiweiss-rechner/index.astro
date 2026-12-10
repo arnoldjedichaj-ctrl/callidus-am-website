@@ -4,7 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 // Richtwerte: DGE 0,8 g/kg (Erwachsene < 65), 1,0 g/kg ab 65 (Schätzwert); Übersichtsarbeiten für Ältere 1,0–1,2 g/kg;
 // DGE-Sportposition 2020: 1,2–2,0 g/kg bei mehr als 5 Trainingsstunden pro Woche.
 // Bei Übergewicht rechnet die DGE mit Normalgewicht → Gewicht bei BMI 25.
-// Kein pauschaler Vegan-Aufschlag (nicht belegt); stattdessen Hinweis auf Kombinieren und oberen Wert.
+// Kein pauschaler Vegan-Aufschlag (nicht belegt); stattdessen Hinweis auf Kombinieren.
 // Eiweißwerte: Bundeslebensmittelschlüssel 4.0 (Max Rubner-Institut, CC BY 4.0), gerundet; Quelle der Zuordnung: output/books/eiweiss/daten/lebensmittel.csv.
 
 const foods = [
@@ -122,10 +122,10 @@ const dayPlans = {
     <div class="container er-honest" data-reveal>
       <h2>So rechnet der Rechner</h2>
       <ul>
-        <li><strong>Grundwert:</strong> Die Deutsche Gesellschaft für Ernährung (DGE) empfiehlt Erwachsenen unter 65 Jahren 0,8 g Eiweiß pro Kilogramm Körpergewicht, ab 65 Jahren schätzt sie 1,0 g. Ohne Krafttraining zeigt der Rechner diesen Wert als untere Grenze und 0,2 g mehr als obere.</li>
+        <li><strong>Grundwert:</strong> Die Deutsche Gesellschaft für Ernährung (DGE) empfiehlt Erwachsenen unter 65 Jahren 0,8 g Eiweiß pro Kilogramm Körpergewicht, ab 65 Jahren schätzt sie 1,0 g. Ohne Krafttraining zeigt der Rechner unter 65 genau diesen Wert. Ab 65 zeigt er 1,0 bis 1,2 g, weil Fachgruppen für ältere Menschen häufig bis zu 1,2 g empfehlen.</li>
         <li><strong>Mit Krafttraining:</strong> Für ältere Erwachsene nennen Übersichtsarbeiten 1,0 bis 1,2 g pro Kilogramm. Für Sportlerinnen mit viel Training (mehr als fünf Stunden pro Woche) nennt die DGE 1,2 bis 2,0 g. Für Krafttraining zu Hause zweimal pro Woche nimmt der Rechner als eigene Orientierung 1,0 bis 1,2 g, ab 65 Jahren 1,2 bis 1,5 g. Eine feste Grenze für jede Frau gibt es nicht.</li>
         <li><strong>Bei höherem Gewicht:</strong> Fettgewebe braucht kaum Eiweiß. Die DGE rechnet bei Übergewicht deshalb mit dem Normalgewicht. Der Rechner nimmt bei einem BMI über 25 das Gewicht, das du bei deiner Größe mit BMI 25 hättest.</li>
-        <li><strong>Pflanzlich:</strong> Eiweiß aus Pflanzen ist je nach Lebensmittel unterschiedlich gut verwertbar. Soja liegt nah an Milch und Ei; Bohnen, Linsen und Getreide ergänzen sich, wenn du sie über den Tag kombinierst. Einen festen Aufschlag rechnet der Rechner nicht ein. Wenn du vegan isst, peile eher den oberen Wert an.</li>
+        <li><strong>Pflanzlich:</strong> Eiweiß aus Pflanzen ist je nach Lebensmittel unterschiedlich gut verwertbar. Soja liegt nah an Milch und Ei; Bohnen, Linsen und Getreide ergänzen sich, wenn du sie über den Tag kombinierst. Einen festen Aufschlag rechnet der Rechner nicht ein. Wichtig sind Abwechslung und eine ausreichende Gesamtmenge.</li>
       </ul>
       <p>
         Der Rechner gibt eine Orientierung und ist keine Ernährungsberatung. Bei einer Nierenerkrankung, in Schwangerschaft
@@ -154,6 +154,8 @@ const dayPlans = {
     };
     const foodIndex = Object.fromEntries(FOODS.map((f) => [f.id, f]));
     const round5 = (x) => Math.round(x / 5) * 5;
+    // Bausteine auf halbe runden wie im Buch: 65 g -> 6½
+    const fmtB = (g) => { const h = Math.round((g / 10) * 2) / 2; const w = Math.floor(h); return `${w || ''}${h % 1 ? '½' : ''}` || '0'; };
     const fmt = (x) => x.toLocaleString('de-DE', { maximumFractionDigits: 1 });
     const fmtKg = (x) => x.toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
@@ -184,20 +186,20 @@ const dayPlans = {
       const senior = age >= 65;
       let low; let high;
       if (training) { low = senior ? 1.2 : 1.0; high = senior ? 1.5 : 1.2; }
-      else { low = senior ? 1.0 : 0.8; high = senior ? 1.2 : 1.0; }
+      else { low = senior ? 1.0 : 0.8; high = senior ? 1.2 : 0.8; }
       const gLow = round5(calcWeight * low);
       const gHigh = Math.max(gLow, round5(calcWeight * high));
 
       out.grams.textContent = gLow === gHigh ? `${gLow} g` : `${gLow}–${gHigh} g`;
-      out.portions.textContent = gLow === gHigh ? `${Math.round(gLow / 10)}` : `${Math.round(gLow / 10)} bis ${Math.round(gHigh / 10)}`;
+      out.portions.textContent = gLow === gHigh ? fmtB(gLow) : `${fmtB(gLow)} bis ${fmtB(gHigh)}`;
       const mLow = Math.round(gLow / 3 / 5) * 5;
       const mHigh = Math.round(gHigh / 3 / 5) * 5;
       out.meal.textContent = mLow === mHigh ? `${mLow} g` : `${mLow}–${mHigh} g`;
 
       const why = [];
       if (bmi > 25) why.push(`Gerechnet mit ${fmt(Math.round(calcWeight))} kg (Gewicht bei BMI 25) statt ${fmt(weight)} kg, weil Fettgewebe kaum Eiweiß braucht.`);
-      why.push(`${fmtKg(low)}–${fmtKg(high)} g pro Kilogramm${senior ? ' (ab 65 Jahren etwas mehr)' : ''}${training ? ', weil du Krafttraining machst' : ''}.`);
-      if (diet === 'vegan') why.push('Vegan: Kombiniere Soja, Hülsenfrüchte und Getreide über den Tag und peile eher den oberen Wert an.');
+      why.push(`${low === high ? fmtKg(low) : `${fmtKg(low)}–${fmtKg(high)}`} g pro Kilogramm${senior ? ' (ab 65 Jahren etwas mehr)' : ''}${training ? ', weil du Krafttraining machst' : ''}.`);
+      if (diet === 'vegan') why.push('Vegan: Kombiniere Soja, Hülsenfrüchte und Getreide über den Tag. Ein fester Aufschlag ist nicht nötig.');
       out.why.replaceChildren(...why.map((t) => { const li = document.createElement('li'); li.textContent = t; return li; }));
 
       const target = (gLow + gHigh) / 2;
