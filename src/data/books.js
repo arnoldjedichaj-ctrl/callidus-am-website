@@ -5,6 +5,18 @@
 // das Bücherregal fasst sie zu einer Reihen-Karte zusammen (Angaben in `series` unten).
 export const books = [
   {
+    id: 'protein-einfach-ersetzen',
+    lang: 'de',
+    group: 'ratgeber',
+    title: 'Protein einfach ersetzen',
+    subtitle: 'Der Eiweiß-Ratgeber für Frauen ab 40: wie viel du brauchst und was Fleisch, Ei und Milch ersetzt – in Alltagsmaßen statt Gramm, mit Nährstoff-Check',
+    teaser: 'Band 1 von „Einfach besser essen ab 40“: Tagesorientierung in Eiweiß-Bausteinen, 26 Tauschkarten für Fleisch, Fisch, Ei und Milch, sechs Tagesbeispiele und ein Nährstoff-Check.',
+    href: '/buecher/protein-einfach-ersetzen/',
+    cover: '/assets/books/protein-einfach-ersetzen/cover.jpg',
+    status: 'Erscheint in Kürze',
+    isNew: true,
+  },
+  {
     id: 'ballaststoffe-einfach-steigern',
     lang: 'de',
     group: 'ratgeber',
