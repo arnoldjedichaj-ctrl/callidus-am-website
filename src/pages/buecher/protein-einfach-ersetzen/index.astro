@@ -2,11 +2,10 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 // Buchseite „Protein einfach ersetzen“ (Callidus, KDP 2026, Reihe „Einfach besser essen ab 40“, Band 1).
 // Das Buch verweist auf den Eiweiß-Rechner (/eiweiss-rechner/), nicht auf einen Download.
-// Taschenbuch eingereicht 11.12.2026 (ISBN 9798151013994), ASIN folgt.
-// Nach Freigabe durch Amazon: amazonUrl auf https://www.amazon.de/dp/<ASIN> setzen.
+// Taschenbuch live seit 11.12.2026 (ISBN 9798151013994, ASIN B0HVQQLJSD); Kindle folgt, dann Hinweis unten anpassen.
 const asset = '/assets/books/protein-einfach-ersetzen';
 const readingSample = `${asset}/leseprobe.pdf`;
-const amazonUrl = null;
+const amazonUrl = 'https://www.amazon.de/dp/B0HVQQLJSD';
 
 const inside = [
   { title: 'Deine Tagesorientierung', text: 'Wie viel Eiweiß du brauchst, liest du in Gramm und in Eiweiß-Bausteinen aus einer Tabelle ab: nach Gewicht, Alter und Training, angelehnt an die Referenzwerte der DGE.', accent: 'mint' },
@@ -127,7 +126,7 @@ const editions = [
           <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
         </div>
       )}
-      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Taschenbuch und Kindle findest du auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
+      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Das Kindle-E-Book folgt in Kürze und erscheint dann auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
     </div>
   </section>
 

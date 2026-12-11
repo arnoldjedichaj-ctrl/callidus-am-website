@@ -1,11 +1,10 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 // Buchseite „Ballaststoffe einfach steigern“ (Callidus, KDP 2026, Reihe „Einfach besser essen ab 40“, Band 2).
-// Das Buch verweist auf keinen Download. Taschenbuch eingereicht 11.12.2026 (ISBN 9798151242202), ASIN folgt.
-// Nach Freigabe durch Amazon: amazonUrl auf https://www.amazon.de/dp/<ASIN> setzen.
+// Das Buch verweist auf keinen Download. Taschenbuch live seit 11.12.2026 (ISBN 9798151242202, ASIN B0HVQC489S); Kindle folgt, dann Hinweis unten anpassen.
 const asset = '/assets/books/ballaststoffe-einfach-steigern';
 const readingSample = `${asset}/leseprobe.pdf`;
-const amazonUrl = null;
+const amazonUrl = 'https://www.amazon.de/dp/B0HVQC489S';
 
 const inside = [
   { title: 'Selbsttest in zehn Minuten', text: 'Mit einer Schnelltabelle schätzt du, wie viele Ballaststoffe du heute isst. Ganz ohne App und ohne Waage.', accent: 'mint' },
@@ -125,7 +124,7 @@ const editions = [
           <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
         </div>
       )}
-      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Taschenbuch und Kindle findest du auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
+      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Das Kindle-E-Book folgt in Kürze und erscheint dann auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
     </div>
   </section>
 
