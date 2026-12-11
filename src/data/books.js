@@ -16,7 +16,7 @@ export const books = [
     teaser: 'Band 1 von „Einfach besser essen ab 40“: Tagesorientierung in Eiweiß-Bausteinen, 26 Tauschkarten für Fleisch, Fisch, Ei und Milch, sechs Tagesbeispiele und ein Nährstoff-Check.',
     href: '/buecher/protein-einfach-ersetzen/',
     cover: '/assets/books/protein-einfach-ersetzen/cover.jpg',
-    status: 'Erscheint in Kürze',
+    status: 'Neu erschienen',
     isNew: true,
   },
   {
@@ -30,7 +30,7 @@ export const books = [
     teaser: 'Band 2 von „Einfach besser essen ab 40“: Selbsttest, 25 Tauschkarten in Alltagsmaßen, sechs Tagesbeispiele und ein Vier-Wochen-Plan Richtung 30 g Ballaststoffe am Tag.',
     href: '/buecher/ballaststoffe-einfach-steigern/',
     cover: '/assets/books/ballaststoffe-einfach-steigern/cover.jpg',
-    status: 'Erscheint in Kürze',
+    status: 'Neu erschienen',
     isNew: true,
   },
   {
