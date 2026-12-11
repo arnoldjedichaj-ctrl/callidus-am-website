@@ -5,6 +5,18 @@
 // das Bücherregal fasst sie zu einer Reihen-Karte zusammen (Angaben in `series` unten).
 export const books = [
   {
+    id: 'ballaststoffe-einfach-steigern',
+    lang: 'de',
+    group: 'ratgeber',
+    title: 'Ballaststoffe einfach steigern',
+    subtitle: 'Der Ratgeber für Frauen ab 40: Brot, Frühstück, Beilagen und Snacks clever tauschen – ohne Rezepte, ohne Waage, in kleinen Schritten Richtung 30 g am Tag',
+    teaser: 'Band 2 von „Einfach besser essen ab 40“: Selbsttest, 25 Tauschkarten in Alltagsmaßen, sechs Tagesbeispiele und ein Vier-Wochen-Plan Richtung 30 g Ballaststoffe am Tag.',
+    href: '/buecher/ballaststoffe-einfach-steigern/',
+    cover: '/assets/books/ballaststoffe-einfach-steigern/cover.jpg',
+    status: 'Erscheint in Kürze',
+    isNew: true,
+  },
+  {
     id: 'krafttraining-ohne-bodenuebungen',
     lang: 'de',
     group: 'ratgeber',
