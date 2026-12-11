@@ -1,11 +1,14 @@
 // Zentrale Bücherliste für /buecher/, /en/books/, die Startseite und den Footer.
 // Neues Buch: Eintrag oben ergänzen (neuestes zuerst). Kinderbücher bleiben als Serie
 // gebündelt, die Bände selbst pflegt src/pages/kinderbuch/index.astro.
-// Reihe „Heute mal nicht“: jeder Band hat einen eigenen Eintrag mit `series` und `band`;
+// Reihen („Heute mal nicht“, „Einfach besser essen ab 40“, „Stark auf Dauer“): jeder Band hat einen
+// eigenen Eintrag mit `series` und `band` (optional `bandLabel` statt „Band N“, z. B. ohne Bandnummer);
 // das Bücherregal fasst sie zu einer Reihen-Karte zusammen (Angaben in `series` unten).
 export const books = [
   {
     id: 'protein-einfach-ersetzen',
+    series: 'besser-essen-40',
+    band: 1,
     lang: 'de',
     group: 'ratgeber',
     title: 'Protein einfach ersetzen',
@@ -18,6 +21,8 @@ export const books = [
   },
   {
     id: 'ballaststoffe-einfach-steigern',
+    series: 'besser-essen-40',
+    band: 2,
     lang: 'de',
     group: 'ratgeber',
     title: 'Ballaststoffe einfach steigern',
@@ -30,6 +35,9 @@ export const books = [
   },
   {
     id: 'krafttraining-ohne-bodenuebungen',
+    series: 'stark-auf-dauer',
+    band: 3,
+    bandLabel: 'Ohne Bodenübungen',
     lang: 'de',
     group: 'ratgeber',
     title: 'Krafttraining ohne Bodenübungen für Frauen ab 40',
@@ -125,6 +133,8 @@ export const books = [
   },
   {
     id: 'krafttraining-frauen-ab-40-die-naechste-stufe',
+    series: 'stark-auf-dauer',
+    band: 2,
     lang: 'de',
     group: 'ratgeber',
     title: 'Krafttraining für Frauen ab 40 – Die nächste Stufe',
@@ -138,6 +148,8 @@ export const books = [
   },
   {
     id: 'krafttraining-frauen-ab-40',
+    series: 'stark-auf-dauer',
+    band: 1,
     lang: 'de',
     group: 'ratgeber',
     title: 'Krafttraining für Frauen ab 40',
@@ -214,6 +226,16 @@ export const books = [
 ];
 
 export const series = {
+  'besser-essen-40': {
+    title: 'Reihe „Einfach besser essen ab 40“',
+    subtitle: 'Ernährungsratgeber für Frauen ab 40 – ohne Rezepte, ohne Waage',
+    teaser: 'Jeder Band nimmt sich einen Teil der Ernährung vor und zeigt mit Tauschkarten in Alltagsmaßen, was du stattdessen essen kannst. Mit Tagesbeispielen, Vier-Wochen-Plan und Nährwerten aus dem Bundeslebensmittelschlüssel. Jeder Band ist einzeln lesbar.',
+  },
+  'stark-auf-dauer': {
+    title: 'Reihe „Stark auf Dauer“',
+    subtitle: 'Krafttraining für Frauen ab 40 – zu Hause, mit 12-Wochen-Plan',
+    teaser: 'Vom ersten Hantelplan über den Aufbau für Fortgeschrittene bis zum Training ganz ohne Hinlegen und Knien: jeder Band mit illustrierten Übungen in Stufen, einem 12-Wochen-Plan und Vorlagen zum Ausdrucken.',
+  },
   'heute-mal-nicht': {
     title: 'Reihe „Heute mal nicht“',
     subtitle: 'Ehrliche 4-Wochen-Arbeitsbücher von Callidus',
