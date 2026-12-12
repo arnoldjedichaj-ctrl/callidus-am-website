@@ -1,0 +1,180 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+// Buchseite „Salz einfach reduzieren“ (Callidus, KDP 2026, Reihe „Einfach besser essen ab 40“, Band 4).
+// Das Buch verweist auf keinen Download. Noch nicht bei Amazon: amazonUrl leer lassen, nach Freigabe auf /dp/<ASIN> setzen.
+const asset = '/assets/books/salz-einfach-reduzieren';
+const readingSample = `${asset}/leseprobe.pdf`;
+const amazonUrl = '';
+
+const inside = [
+  { title: 'Selbst-Check mit Salz-Hitliste', text: 'Du schätzt deinen eigenen Tag und findest deine größten Salzquellen. Dazu die 15 salzreichsten Alltagsportionen aus der Buch-Tabelle.', accent: 'mint' },
+  { title: '24 Tauschkarten', text: 'Für Brot, Wurst, Käse, Frühstück, Imbiss, Würzen und Snacks. Mit Alternativen und kleinen Einstiegsschritten; wo berechenbar, mit der Salzersparnis in Gramm.', accent: 'coral' },
+  { title: 'Packung lesen', text: 'Salz und Natrium, je 100 g oder je Portion, und was „natriumarm“ oder „ohne Salzzusatz“ wirklich heißt. Mit Vergleichen aus dem Kühlregal.', accent: 'gold' },
+  { title: 'Sechs Tagesbeispiele', text: 'Mischkost, vegetarisch und vegan, jeweils vorher und nachher. Die Nährwerte stammen aus dem Bundeslebensmittelschlüssel (BLS 4.0).', accent: 'mint' },
+  { title: 'Ein Vier-Wochen-Plan', text: 'Hinschauen, zwei Tausche ausprobieren, festigen. Mit Würzideen, Hilfe, wenn es mal nicht klappt, und Seiten zum Eintragen im Taschenbuch.', accent: 'coral' },
+  { title: 'Kalium, Jod und Hype-Checks', text: 'Was du beim Salzsparen wissen solltest, dazu Himalaya-Salz, Salzersatz mit Kalium und die Sorge „zu wenig Salz ist gefährlich“.', accent: 'gold' },
+];
+const examples = [
+  { src: `${asset}/seite-karte-1.jpg`, title: 'Karte 1 · Statt Laugenbrezel', label: 'Tauschkarte' },
+  { src: `${asset}/seite-hitliste.jpg`, title: 'Die Salz-Hitliste', label: 'Selbst-Check' },
+  { src: `${asset}/seite-kuehlregal.jpg`, title: 'Vergleiche aus dem Kühlregal', label: 'Packung lesen' },
+  { src: `${asset}/seite-tagesbeispiel.jpg`, title: 'Ein Tag vorher und nachher', label: 'Tagesbeispiel' },
+];
+const editions = [
+  { name: 'Taschenbuch', detail: '70 Seiten · 17,8 × 25,4 cm · Seiten zum Eintragen für den Vier-Wochen-Plan', price: '14,99 €' },
+  { name: 'Kindle E-Book', detail: 'Tabellen handytauglich, Eintragefelder als Hinweise', price: '5,99 €' },
+];
+---
+<BaseLayout
+  lang="de"
+  title="Salz einfach reduzieren – Blutdruck-Ratgeber für Frauen ab 40 | Callidus"
+  description="Weniger Salz ohne Rezepte und ohne Waage: Selbst-Check mit Salz-Hitliste, 24 Tauschkarten für Brot, Wurst, Käse und Fertiges, sechs Tagesbeispiele und ein Vier-Wochen-Plan Richtung 6 g am Tag."
+  ogImage={`${asset}/og.jpg`}
+>
+  <section class="section">
+    <div class="container st-hero">
+      <figure class="st-cover" data-reveal>
+        <img src={`${asset}/cover.jpg`} alt="Buchcover: Salz einfach reduzieren, Blutdruck-Ratgeber für Frauen ab 40, mit einer Laugenbrezel neben einem Vollkornbrot mit Emmentaler, von Callidus" width="600" height="857" loading="eager" />
+      </figure>
+      <div>
+        <p class="eyebrow" data-reveal>Einfach besser essen ab 40 · Band 4</p>
+        <h1 data-reveal="2">Salz einfach reduzieren</h1>
+        <p class="st-sub" data-reveal="2">Der Blutdruck-Ratgeber für Frauen ab 40: Brot, Wurst, Käse und Fertiges clever tauschen – ohne Rezepte, ohne Waage, in kleinen Schritten Richtung 6 g am Tag</p>
+        <p class="lede" data-reveal="3">
+          Die Deutsche Gesellschaft für Ernährung empfiehlt höchstens 6 g Salz am Tag. Das meiste davon streust du
+          nicht selbst, es steckt in Brot, Wurst, Käse und Fertigem. Dieses Buch zeigt dir, wo dein Salz steckt und was
+          du stattdessen essen kannst. Brot, Käse und Wurst dürfen bleiben. Ein Tausch nach dem anderen, in deinem Tempo.
+        </p>
+        <div class="actions" data-reveal="3">
+          {amazonUrl
+            ? <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
+            : <span class="st-soon">Erscheint in Kürze bei Amazon</span>}
+          <a class={amazonUrl ? 'button' : 'button primary'} href={readingSample} target="_blank" rel="noopener">Kostenlose Leseprobe (PDF)</a>
+        </div>
+        <ul class="st-facts" data-reveal="3">
+          <li><strong>24</strong><span>Tauschkarten</span></li>
+          <li><strong>6</strong><span>Tagesbeispiele</span></li>
+          <li><strong>4</strong><span>Wochen</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container st-honest" data-reveal>
+      <p class="eyebrow">Ohne fades Essen</p>
+      <h2>Du tauschst, was du ohnehin isst</h2>
+      <p>
+        Statt neuer Rezepte findest du Alternativen zu dem, was schon auf deinem Teller liegt: Emmentaler statt Gouda,
+        ein Vollkornbrötchen statt der Laugenbrezel, die halbe Portion Sojasauce. Eine Würzkarte zeigt, wie Kräuter,
+        Zitrone und Gewürze den Geschmack tragen. Und weil Salzsparen kein Ersatz für eine Messung ist, erinnert das
+        Buch daran, den eigenen Blutdruck messen zu lassen.
+      </p>
+      <p>
+        Aus derselben Reihe: <a href="/buecher/protein-einfach-ersetzen/">„Protein einfach ersetzen“</a> (Band 1) und
+        <a href="/buecher/ballaststoffe-einfach-steigern/">„Ballaststoffe einfach steigern“</a> (Band 2).
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Das steckt im Buch</p>
+      <h2 data-reveal="2">Vom Selbsttest bis zum Vier-Wochen-Plan</h2>
+      <div class="st-grid">
+        {inside.map((item, index) => (
+          <article class={`st-card ${item.accent}`} data-reveal={String((index % 3) + 1)}>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Ein Blick ins Buch</p>
+      <h2 data-reveal="2">So sehen die Seiten aus</h2>
+      <div class="st-gallery">
+        {examples.map((ex) => (
+          <figure class="st-ex" data-reveal>
+            <img src={ex.src} alt={`Buchseite: ${ex.title}`} width="807" height="1152" loading="lazy" />
+            <figcaption><span>{ex.label}</span><strong>{ex.title}</strong></figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Ausgaben</p>
+      <h2 data-reveal="2">Taschenbuch oder Kindle</h2>
+      <div class="st-editions">
+        {editions.map((ed) => (
+          <div class="st-edition" data-reveal>
+            <h3>{ed.name}</h3>
+            <p>{ed.detail}</p>
+            <span class="st-price">{ed.price}</span>
+          </div>
+        ))}
+      </div>
+      {amazonUrl && (
+        <div class="actions" style="margin-top:1.2rem">
+          <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
+        </div>
+      )}
+      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Das Kindle-E-Book folgt in Kürze und erscheint dann auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container st-honest" data-reveal>
+      <h2>Ehrlich, was dieses Buch ist</h2>
+      <p>
+        Dieses Buch bietet allgemeine Informationen und ist keine medizinische oder ernährungstherapeutische Beratung.
+        Es ersetzt keine Blutdruckmessung und keine Behandlung. Für das Buch wurde Quellenarbeit geleistet; eine
+        fachliche Prüfung hat nicht stattgefunden. Die Nährwerte sind gerundet, Gerichte nach Standardrezept sind
+        gekennzeichnet. Text und Coverbild entstanden mit Unterstützung von KI-Werkzeugen und wurden redaktionell
+        bearbeitet. Bei einer Nierenerkrankung, bei Herzschwäche, bei Blutdruck- oder Entwässerungsmitteln und in der
+        Schwangerschaft sprich vor einer Umstellung und vor Salzersatz mit Kalium mit deiner Ärztin oder deinem Arzt.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .st-hero { display: grid; grid-template-columns: minmax(200px, 340px) 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+  @media (max-width: 760px) { .st-hero { grid-template-columns: 1fr; } .st-cover { max-width: 260px; } }
+  .st-hero > *, .st-grid > *, .st-editions > * { min-width: 0; }
+  .st-hero .actions { flex-wrap: wrap; align-items: center; }
+  .st-cover img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 24px 60px rgba(36, 75, 87, 0.38); }
+  .st-hero h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.08; }
+  .st-sub { font-size: 1.1rem; font-weight: 700; margin: -0.3rem 0 0.8rem; color: var(--coral); }
+  .st-soon { display: inline-block; padding: 0.7rem 1rem; border-radius: 999px; border: 1px dashed var(--line); color: var(--muted); font-weight: 700; }
+  .st-facts { display: flex; gap: 1.6rem; list-style: none; padding: 0; margin: 1.4rem 0 0; flex-wrap: wrap; }
+  .st-facts li { display: grid; }
+  .st-facts strong { font-size: 1.8rem; line-height: 1; color: var(--mint); }
+  .st-facts span { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.2rem; margin-top: 1.5rem; }
+  .st-card { padding: 1.4rem; border-radius: 10px; background: var(--bg-soft); border-top: 4px solid var(--mint); }
+  .st-card.coral { border-top-color: var(--coral); }
+  .st-card.gold { border-top-color: var(--gold); }
+  .st-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+  .st-card p { margin: 0; }
+  .st-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .st-ex { margin: 0; overflow: hidden; border-radius: 10px; background: #fff; border: 1px solid var(--line); }
+  .st-ex img { display: block; width: 100%; height: auto; aspect-ratio: 7 / 10; object-fit: contain; background: #fff; }
+  .st-ex figcaption { padding: 0.8rem 0.9rem; background: var(--bg-soft); }
+  .st-ex span { display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--gold); }
+  .st-ex strong { color: var(--text); }
+  .st-editions { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; margin-top: 1.5rem; }
+  .st-edition { padding: 1.4rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--line); }
+  .st-edition h3 { margin: 0 0 0.4rem; }
+  .st-edition p { margin: 0 0 0.8rem; color: var(--muted); }
+  .st-price { font-size: 1.5rem; font-weight: 800; color: var(--mint); }
+  .st-note { margin-top: 1rem; font-size: 0.85rem; color: var(--muted); max-width: 720px; }
+  .st-honest { max-width: 820px; }
+  .st-honest p { color: var(--muted); }
+</style>

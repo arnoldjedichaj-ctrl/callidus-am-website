@@ -6,6 +6,20 @@
 // das Bücherregal fasst sie zu einer Reihen-Karte zusammen (Angaben in `series` unten).
 export const books = [
   {
+    id: 'salz-einfach-reduzieren',
+    series: 'besser-essen-40',
+    band: 4,
+    lang: 'de',
+    group: 'ratgeber',
+    title: 'Salz einfach reduzieren',
+    subtitle: 'Der Blutdruck-Ratgeber für Frauen ab 40: Brot, Wurst, Käse und Fertiges clever tauschen – ohne Rezepte, ohne Waage, in kleinen Schritten Richtung 6 g am Tag',
+    teaser: 'Band 4 von „Einfach besser essen ab 40“: Selbst-Check mit Salz-Hitliste, 24 Tauschkarten für Brot, Wurst, Käse und Fertiges, sechs Tagesbeispiele und ein Vier-Wochen-Plan Richtung 6 g Salz am Tag.',
+    href: '/buecher/salz-einfach-reduzieren/',
+    cover: '/assets/books/salz-einfach-reduzieren/cover.jpg',
+    status: 'Erscheint in Kürze',
+    isNew: false,
+  },
+  {
     id: 'protein-einfach-ersetzen',
     series: 'besser-essen-40',
     band: 1,
