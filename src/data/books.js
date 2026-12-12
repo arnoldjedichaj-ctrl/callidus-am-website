@@ -6,6 +6,20 @@
 // das Bücherregal fasst sie zu einer Reihen-Karte zusammen (Angaben in `series` unten).
 export const books = [
   {
+    id: 'zucker-einfach-ersetzen',
+    series: 'besser-essen-40',
+    band: 3,
+    lang: 'de',
+    group: 'ratgeber',
+    title: 'Zucker einfach ersetzen',
+    subtitle: 'Der Ratgeber für Frauen ab 40: Getränke, Frühstück, Süßes und Fertiges clever tauschen – ohne Rezepte, ohne Waage, in kleinen Schritten zu weniger Zucker am Tag',
+    teaser: 'Band 3 von „Einfach besser essen ab 40“: Selbst-Check in Teelöffeln, Etiketten lesen, 24 Tauschkarten für Getränke, Frühstück, Süßes und Fertiges, sechs Tagesbeispiele und ein Vier-Wochen-Plan.',
+    href: '/buecher/zucker-einfach-ersetzen/',
+    cover: '/assets/books/zucker-einfach-ersetzen/cover.jpg',
+    status: 'Erscheint in Kürze',
+    isNew: false,
+  },
+  {
     id: 'salz-einfach-reduzieren',
     series: 'besser-essen-40',
     band: 4,
