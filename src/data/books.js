@@ -16,8 +16,8 @@ export const books = [
     teaser: 'Band 3 von „Einfach besser essen ab 40“: Selbst-Check in Teelöffeln, Etiketten lesen, 24 Tauschkarten für Getränke, Frühstück, Süßes und Fertiges, sechs Tagesbeispiele und ein Vier-Wochen-Plan.',
     href: '/buecher/zucker-einfach-ersetzen/',
     cover: '/assets/books/zucker-einfach-ersetzen/cover.jpg',
-    status: 'Erscheint in Kürze',
-    isNew: false,
+    status: 'Neu erschienen',
+    isNew: true,
   },
   {
     id: 'salz-einfach-reduzieren',
@@ -30,8 +30,8 @@ export const books = [
     teaser: 'Band 4 von „Einfach besser essen ab 40“: Selbst-Check mit Salz-Hitliste, 24 Tauschkarten für Brot, Wurst, Käse und Fertiges, sechs Tagesbeispiele und ein Vier-Wochen-Plan Richtung 6 g Salz am Tag.',
     href: '/buecher/salz-einfach-reduzieren/',
     cover: '/assets/books/salz-einfach-reduzieren/cover.jpg',
-    status: 'Erscheint in Kürze',
-    isNew: false,
+    status: 'Neu erschienen',
+    isNew: true,
   },
   {
     id: 'fette-einfach-tauschen',
@@ -122,6 +122,7 @@ export const books = [
   },
   {
     id: 'der-falsche-anruf',
+    rubrik: 'sonstiges',
     lang: 'de',
     group: 'raetsel',
     title: 'Der falsche Anruf',
@@ -135,6 +136,7 @@ export const books = [
   },
   {
     id: 'digitaler-nachlass',
+    rubrik: 'sonstiges',
     lang: 'de',
     group: 'ratgeber',
     title: 'Digitaler Nachlass für Angehörige',
@@ -148,6 +150,7 @@ export const books = [
   },
   {
     id: 'adhs-bei-maennern',
+    rubrik: 'geist-seele',
     lang: 'de',
     group: 'ratgeber',
     title: 'ADHS bei Männern – spät erkannt',
@@ -204,6 +207,7 @@ export const books = [
   },
   {
     id: 'callis-gesundheits-kompass',
+    rubrik: 'kinder',
     lang: 'de',
     group: 'kinder',
     title: 'Callis Gesundheits-Kompass',
@@ -269,20 +273,38 @@ export const books = [
 
 export const series = {
   'besser-essen-40': {
+    rubrik: 'koerper-ernaehrung',
     title: 'Reihe „Einfach besser essen ab 40“',
     subtitle: 'Ernährungsratgeber für Frauen ab 40 – ohne Rezepte, ohne Waage',
     teaser: 'Jeder Band nimmt sich einen Teil der Ernährung vor und zeigt mit Tauschkarten in Alltagsmaßen, was du stattdessen essen kannst. Mit Tagesbeispielen, Vier-Wochen-Plan und Nährwerten aus dem Bundeslebensmittelschlüssel. Jeder Band ist einzeln lesbar.',
   },
   'stark-auf-dauer': {
+    rubrik: 'sport-energie',
     title: 'Reihe „Stark auf Dauer“',
     subtitle: 'Krafttraining für Frauen ab 40 – zu Hause, mit 12-Wochen-Plan',
     teaser: 'Vom ersten Hantelplan über den Aufbau für Fortgeschrittene bis zum Training ganz ohne Hinlegen und Knien: jeder Band mit illustrierten Übungen in Stufen, einem 12-Wochen-Plan und Vorlagen zum Ausdrucken.',
   },
   'heute-mal-nicht': {
+    rubrik: 'geist-seele',
     title: 'Reihe „Heute mal nicht“',
     subtitle: 'Ehrliche 4-Wochen-Arbeitsbücher von Callidus',
     teaser: 'Jeder Band nimmt sich ein Muster vor, das den Alltag schwer macht: erst verstehen, mit Quellen und ihren Grenzen, dann kleine Werkzeuge ausprobieren. Mit Jana, Birgit und Selin. Jeder Band ist einzeln lesbar.',
   },
 };
+
+// Rubriken des deutschen Bücherregals (/buecher/), in dieser Reihenfolge. Jede Reihe bekommt ihre Rubrik in
+// `series`, jedes Einzelbuch im Feld `rubrik`. Ohne Angabe landet ein Buch unter „Sonstiges“.
+export const rubriken = [
+  { key: 'sport-energie', title: 'Sport & Energie', accent: 'mint',
+    text: 'Krafttraining für Frauen ab 40: zu Hause, mit Plan und Übungen in Stufen.' },
+  { key: 'koerper-ernaehrung', title: 'Körper & Ernährung', accent: 'gold',
+    text: 'Besser essen ohne Rezepte und ohne Waage: tauschen statt verzichten, in Alltagsmaßen.' },
+  { key: 'geist-seele', title: 'Geist & Seele', accent: 'violet',
+    text: 'Psychologie in normalem Ton: verstehen, was dich festhält, und kleine Werkzeuge ausprobieren.' },
+  { key: 'kinder', title: 'Kinderbücher', accent: 'blue',
+    text: 'Bilderbücher zum Vorlesen, die Gesundheit ohne Angst und Verbote erklären.' },
+  { key: 'sonstiges', title: 'Sonstiges', accent: 'coral',
+    text: 'Ratgeber für besondere Lebenslagen und Rätselkrimis zum Mitermitteln.' },
+];
 
 export const booksFor = (lang) => books.filter((b) => b.lang === lang);

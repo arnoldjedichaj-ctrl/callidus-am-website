@@ -1,10 +1,10 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 // Buchseite „Salz einfach reduzieren“ (Callidus, KDP 2026, Reihe „Einfach besser essen ab 40“, Band 4).
-// Das Buch verweist auf keinen Download. Noch nicht bei Amazon: amazonUrl leer lassen, nach Freigabe auf /dp/<ASIN> setzen.
+// Das Buch verweist auf keinen Download. Taschenbuch live seit 13.12.2026 (ASIN B0HVXLW5YK); Kindle folgt, dann Hinweis unten anpassen.
 const asset = '/assets/books/salz-einfach-reduzieren';
 const readingSample = `${asset}/leseprobe.pdf`;
-const amazonUrl = '';
+const amazonUrl = 'https://www.amazon.de/dp/B0HVXLW5YK';
 
 const inside = [
   { title: 'Selbst-Check mit Salz-Hitliste', text: 'Du schätzt deinen eigenen Tag und findest deine größten Salzquellen. Dazu die 15 salzreichsten Alltagsportionen aus der Buch-Tabelle.', accent: 'mint' },
@@ -22,7 +22,7 @@ const examples = [
 ];
 const editions = [
   { name: 'Taschenbuch', detail: '70 Seiten · 17,8 × 25,4 cm · Seiten zum Eintragen für den Vier-Wochen-Plan', price: '14,99 €' },
-  { name: 'Kindle E-Book', detail: 'Tabellen handytauglich, Eintragefelder als Hinweise', price: '5,99 €' },
+  { name: 'Kindle E-Book', detail: 'Tabellen handytauglich, Eintragefelder als Hinweise · folgt nach dem Taschenbuch', price: '5,99 €' },
 ];
 ---
 <BaseLayout
