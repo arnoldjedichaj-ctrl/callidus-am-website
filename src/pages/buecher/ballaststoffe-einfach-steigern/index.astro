@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 // Buchseite „Ballaststoffe einfach steigern“ (Callidus, KDP 2026, Reihe „Einfach besser essen ab 40“, Band 2).
-// Das Buch verweist auf keinen Download. Taschenbuch live seit 11.12.2026 (ISBN 9798151242202, ASIN B0HVQC489S); Kindle folgt, dann Hinweis unten anpassen.
+// Das Buch verweist auf keinen Download. Taschenbuch live seit 11.12.2026 (ISBN 9798151242202, ASIN B0HVQC489S); Kindle live seit 13.12.2026 (ASIN B0HVXC8Y2G), beide Formate auf derselben Amazon-Seite.
 const asset = '/assets/books/ballaststoffe-einfach-steigern';
 const readingSample = `${asset}/leseprobe.pdf`;
 const amazonUrl = 'https://www.amazon.de/dp/B0HVQC489S';
@@ -22,7 +22,7 @@ const examples = [
 ];
 const editions = [
   { name: 'Taschenbuch', detail: '86 Seiten · 17,8 × 25,4 cm · Seiten zum Eintragen für den Vier-Wochen-Plan', price: '14,99 €' },
-  { name: 'Kindle E-Book', detail: 'Tabellen handytauglich, Eintragefelder als Hinweise · folgt nach dem Taschenbuch', price: '5,99 €' },
+  { name: 'Kindle E-Book', detail: 'Tabellen handytauglich, Eintragefelder als Hinweise', price: '5,99 €' },
 ];
 ---
 <BaseLayout
@@ -124,7 +124,7 @@ const editions = [
           <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
         </div>
       )}
-      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Das Kindle-E-Book folgt in Kürze und erscheint dann auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
+      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Taschenbuch und Kindle-E-Book findest du auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
     </div>
   </section>
 

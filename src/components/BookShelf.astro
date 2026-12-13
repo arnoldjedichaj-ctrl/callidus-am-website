@@ -1,6 +1,6 @@
 ---
 // Bücherregal für /buecher/ und /en/books/. Daten aus src/data/books.js.
-import { booksFor, series } from '../data/books.js';
+import { booksFor, series, rubriken } from '../data/books.js';
 const { lang = 'de' } = Astro.props;
 const en = lang === 'en';
 // Bände einer Reihe (Feld `series`) erscheinen als eine Reihen-Karte an der Stelle des neuesten Bands,
@@ -13,20 +13,29 @@ for (const book of booksFor(lang)) {
   list.push({ ...series[book.series], seriesKey: book.series, group: book.group, volumes,
     isNew: volumes.some((v) => v.isNew), status: `${volumes.length} ${volumes.some((v) => v.bandLabel) ? 'Bücher' : 'Bände'}` });
 }
+// Deutsch: Rubriken aus books.js (Reihe → `series[..].rubrik`, Einzelbuch → `rubrik`, sonst „Sonstiges“).
 const groups = en
   ? [{ key: 'ratgeber', title: 'Guides for adults', items: list }]
-  : [
-      { key: 'ratgeber', title: 'Ratgeber für Erwachsene', items: list.filter((b) => b.group === 'ratgeber') },
-      { key: 'raetsel', title: 'Rätselkrimis', items: list.filter((b) => b.group === 'raetsel') },
-      { key: 'kinder', title: 'Kinderbücher', items: list.filter((b) => b.group === 'kinder') },
-    ];
+  : rubriken.map((r) => ({ ...r, items: list.filter((b) => (b.rubrik ?? 'sonstiges') === r.key) }));
+const shown = groups.filter((g) => g.items.length);
+const countOf = (g) => g.items.reduce((n, b) => n + (b.volumes ? b.volumes.length : b.covers ? b.covers.length : 1), 0);
 const t = en
   ? { open: 'View book', series: 'View series', free: 'Free download' }
   : { open: 'Zum Buch', series: 'Zur Reihe', free: 'Kostenloser Download' };
 ---
-{groups.filter((g) => g.items.length).map((group) => (
-  <div class="shelf-group" id={group.key}>
-    <h2>{group.title}</h2>
+{!en && (
+  <nav class="rubrik-nav" aria-label="Rubriken">
+    {shown.map((g) => (
+      <a class={`rubrik-chip accent-${g.accent}`} href={`#${g.key}`}>{g.title}<span>{countOf(g)}</span></a>
+    ))}
+  </nav>
+)}
+{shown.map((group) => (
+  <div class={`shelf-group${group.accent ? ` accent-${group.accent}` : ''}`} id={group.key}>
+    <header class="rubrik-head">
+      <h2>{group.title}</h2>
+      {group.text && <p>{group.text}</p>}
+    </header>
     <div class="shelf">
       {group.items.map((book) => (
         book.volumes ? (
@@ -78,8 +87,24 @@ const t = en
 ))}
 
 <style>
-  .shelf-group { margin-top: 2.2rem; }
-  .shelf-group h2 { margin-bottom: 1rem; }
+  .shelf-group { --accent: var(--mint); margin-top: 2.6rem; scroll-margin-top: 6rem; }
+  .accent-mint { --accent: var(--mint); }
+  .accent-gold { --accent: var(--gold); }
+  .accent-violet { --accent: var(--violet); }
+  .accent-blue { --accent: var(--blue); }
+  .accent-coral { --accent: var(--coral); }
+  .rubrik-nav { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.6rem; }
+  .rubrik-chip { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.95rem; border-radius: 999px;
+    background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--accent); color: var(--text);
+    font-weight: 700; font-size: 0.92rem; text-decoration: none; transition: background 0.15s; }
+  .rubrik-chip:hover { background: var(--bg-soft); }
+  .rubrik-chip span { font-size: 0.75rem; font-weight: 800; color: #fff; background: var(--accent); border-radius: 999px;
+    padding: 0.05rem 0.5rem; }
+  .rubrik-head { border-left: 5px solid var(--accent); padding-left: 0.9rem; margin-bottom: 1.2rem; }
+  .rubrik-head h2 { margin: 0 0 0.2rem; }
+  .rubrik-head p { margin: 0; color: var(--muted); max-width: 760px; }
+  .shelf-group .shelf-reihe { border-top-color: var(--accent); }
+  .shelf-group .shelf-band { color: var(--accent); }
   .shelf { display: grid; gap: 1.4rem; }
   .shelf-book { display: grid; grid-template-columns: 170px 1fr; gap: 1.5rem; padding: 1.4rem; border-radius: 12px;
     background: var(--bg-soft); border: 1px solid var(--line); align-items: start; }
