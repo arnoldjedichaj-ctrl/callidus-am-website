@@ -3,6 +3,7 @@
 // Startseite, Über-uns-Seite und das Organization-JSON-LD lesen aus dieser Datei,
 // damit die Aussage an allen Stellen identisch bleibt.
 
+import { authors } from './authors.js';
 import { brandBios } from './brand-profile.js';
 
 export const audience = {
@@ -125,4 +126,4 @@ export const organizationDescription = brandBios.long;
 
 export const organizationSlogan = 'Ein klarer Kompass für deine Gesundheit.';
 
-export const founders = ['Arnold Jedich', 'Margarita Jedich'];
+export const founders = Object.values(authors).map(({ name }) => name);
