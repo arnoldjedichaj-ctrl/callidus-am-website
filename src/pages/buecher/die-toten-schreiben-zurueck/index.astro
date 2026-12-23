@@ -1,0 +1,186 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+// Buchseite „Die Toten schreiben zurück“ (Callidus, KDP, Reihe „Seele trifft Zukunft“, Band 2).
+// Das Buch verweist auf keinen Download. Noch nicht bei Amazon: amazonUrl leer lassen, nach Freigabe auf /dp/<ASIN> setzen.
+const asset = '/assets/books/die-toten-schreiben-zurueck';
+const readingSample = `${asset}/leseprobe.pdf`;
+const amazonUrl = '';
+
+const inside = [
+  { title: 'Eine Familie, zwei Verläufe', text: 'Du begleitest Jonas und seine Kinder Emil und Frieda von 2027 bis 2040. Jeder Wendepunkt wird zweimal erzählt: wie die Technik unbemerkt wirkt und wie es auch sein könnte.', accent: 'coral' },
+  { title: 'Was leise geschieht', text: 'Was Programme, die wie Verstorbene antworten, in uns verändern könnten: in der Stille, in der Sehnsucht, im Gebet und im Abschied.', accent: 'mint' },
+  { title: 'Alte Wege im Gespräch', text: 'Einzelne Texte und Bräuche aus Judentum, Christentum, Islam und Buddhismus. Menschen gehen seit Jahrtausenden mit ihren Toten um.', accent: 'gold' },
+  { title: 'Was ist wahr daran?', text: 'In jedem Kapitel trennt eine kleine Tabelle, was belegt ist, wo es erste Hinweise gibt und was Gedankenspiel bleibt. Mit Quellen zum Nachlesen.', accent: 'coral' },
+  { title: 'Zehn Übungen und sieben stille Abende', text: 'Kleine Übungen ganz ohne Technik, dazu eine Woche zum Ausschalten, Hören und Zurückkehren.', accent: 'mint' },
+  { title: 'Mein Wille zum Weiterreden', text: 'Fünf Fragen für dich und deine Angehörigen: Soll nach deinem Tod etwas in deinem Namen weitersprechen?', accent: 'gold' },
+];
+const examples = [
+  { src: `${asset}/seite-szene.jpg`, title: 'Die erste Antwort', label: 'Szene aus Kapitel 1' },
+  { src: `${asset}/seite-noch-einmal.jpg`, title: 'Derselbe Nachmittag, noch einmal', label: 'Zweiter Verlauf' },
+  { src: `${asset}/seite-uebung.jpg`, title: 'Der leere Stuhl', label: 'Übung' },
+  { src: `${asset}/seite-abend.jpg`, title: 'Ausschalten', label: 'Der erste stille Abend' },
+];
+const editions = [
+  { name: 'Taschenbuch', detail: '104 Seiten · 15,2 × 22,9 cm · Platz zum Schreiben und ein Blatt „Mein Wille zum Weiterreden“', price: '14,99 €' },
+  { name: 'Kindle E-Book', detail: 'Quellen verlinkt, Schreibfelder als kurze Notizaufträge', price: '5,99 €' },
+];
+---
+<BaseLayout
+  lang="de"
+  title="Die Toten schreiben zurück – KI, Trauer und Seele | Callidus"
+  description="Wenn KI den Tod abschafft – was bleibt von unserer Seele? Eine Familie, zwei Verläufe: ein Buch über Trauer, Stille und alte spirituelle Wege in einer Zukunft, in der die Toten antworten. Band 2 der Reihe „Seele trifft Zukunft“."
+  ogImage={`${asset}/og.jpg`}
+>
+  <section class="section">
+    <div class="container st-hero">
+      <figure class="st-cover" data-reveal>
+        <img src={`${asset}/cover.jpg`} alt="Buchcover: Die Toten schreiben zurück, Seele trifft Zukunft Band 2, mit einem Chat: „Bist du da?“, „Ich bin da.“ und dem roten Stempel „Schreibt …“, von Callidus" width="800" height="1280" loading="eager" />
+      </figure>
+      <div>
+        <p class="eyebrow" data-reveal>Seele trifft Zukunft · Band 2</p>
+        <h1 data-reveal="2">Die Toten schreiben zurück</h1>
+        <p class="st-sub" data-reveal="2">Wenn KI den Tod abschafft – was bleibt von unserer Seele?</p>
+        <p class="lede" data-reveal="3">
+          Die Toten antworten wieder. Es fühlt sich gut an. Und etwas in uns wird leise. Jonas fragt in die Nacht: „Bist du
+          da?“ Seine Frau ist seit drei Jahren tot. Ein Programm antwortet mit ihrer Stimme: „Ich bin da.“ Es tröstet
+          ihn. Aber was macht es mit ihm, ohne dass er es merkt?
+        </p>
+        <div class="actions" data-reveal="3">
+          {amazonUrl
+            ? <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
+            : <span class="st-soon">Erscheint in Kürze bei Amazon</span>}
+          <a class={amazonUrl ? 'button' : 'button primary'} href={readingSample} target="_blank" rel="noopener">Kostenlose Leseprobe (PDF)</a>
+        </div>
+        <ul class="st-facts" data-reveal="3">
+          <li><strong>10</strong><span>Kapitel</span></li>
+          <li><strong>10</strong><span>Übungen</span></li>
+          <li><strong>7</strong><span>stille Abende</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container st-honest" data-reveal>
+      <p class="eyebrow">Die Zukunft, zweimal erzählt</p>
+      <h2>Welche Stimme in dir hast du noch nie gefragt, woher sie kommt?</h2>
+      <p>
+        Programme, die wie Verstorbene schreiben und sprechen, gibt es schon heute. Dieses Buch fragt, was sie unbemerkt mit
+        uns machen könnten und was alte spirituelle Wege dazu zu sagen haben. Die Zukunft ist noch offen, deshalb erzählt
+        es sie zweimal.
+      </p>
+      <p>
+        Das Buch verurteilt niemanden, der mit einem Abbild spricht. Es will nichts beweisen und niemanden bekehren. Ob es
+        nach dem Tod weitergeht, lässt es offen.
+      </p>
+      <p>
+        Aus derselben Reihe: <a href="/buecher/beichte-bei-der-maschine/">„Beichte bei der Maschine“</a> (Band 1) und
+        <a href="/buecher/dein-feed-ist-dein-karma/">„Dein Feed ist dein Karma“</a> (Band 3). Jeder Band ist einzeln lesbar.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Das steckt im Buch</p>
+      <h2 data-reveal="2">Zehn Kapitel über Stille, Sehnsucht und Abschied</h2>
+      <div class="st-grid">
+        {inside.map((item, index) => (
+          <article class={`st-card ${item.accent}`} data-reveal={String((index % 3) + 1)}>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Ein Blick ins Buch</p>
+      <h2 data-reveal="2">So sehen die Seiten aus</h2>
+      <div class="st-gallery">
+        {examples.map((ex) => (
+          <figure class="st-ex" data-reveal>
+            <img src={ex.src} alt={`Buchseite: ${ex.title}`} width="800" height="1200" loading="lazy" />
+            <figcaption><span>{ex.label}</span><strong>{ex.title}</strong></figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Ausgaben</p>
+      <h2 data-reveal="2">Taschenbuch oder Kindle</h2>
+      <div class="st-editions">
+        {editions.map((ed) => (
+          <div class="st-edition" data-reveal>
+            <h3>{ed.name}</h3>
+            <p>{ed.detail}</p>
+            <span class="st-price">{ed.price}</span>
+          </div>
+        ))}
+      </div>
+      {amazonUrl && (
+        <div class="actions" style="margin-top:1.2rem">
+          <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
+        </div>
+      )}
+      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Das Kindle-E-Book folgt in Kürze und erscheint dann auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container st-honest" data-reveal>
+      <h2>Ehrlich, was dieses Buch ist</h2>
+      <p>
+        Dieses Buch regt zum Nachdenken an. Es ersetzt keine Trauerbegleitung, keine Seelsorge und keine
+        psychotherapeutische, medizinische oder rechtliche Beratung. Figuren und Szenen sind erfunden. Text und Cover
+        entstanden mit Unterstützung von KI-Werkzeugen, auch das steht offen im Buch. Aussagen wurden gegen die
+        angegebenen Quellen abgeglichen, bei einzelnen Studien nur anhand der Zusammenfassung. Eine Prüfung durch
+        Theologinnen, Trauerbegleiter oder Psychotherapeutinnen hat nicht stattgefunden.
+      </p>
+      <p>
+        Wenn es dir gerade nicht gut geht: Die TelefonSeelsorge erreichst du kostenfrei rund um die Uhr unter
+        <a href="tel:08001110111">0800 111 0 111</a>, im Notfall gilt die 112.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .st-hero { display: grid; grid-template-columns: minmax(200px, 340px) 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+  @media (max-width: 760px) { .st-hero { grid-template-columns: 1fr; } .st-cover { max-width: 260px; } }
+  .st-hero > *, .st-grid > *, .st-editions > * { min-width: 0; }
+  .st-hero .actions { flex-wrap: wrap; align-items: center; }
+  .st-cover img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 24px 60px rgba(21, 21, 21, 0.3); }
+  .st-hero h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.08; }
+  .st-sub { font-size: 1.1rem; font-weight: 700; margin: -0.3rem 0 0.8rem; color: var(--coral); }
+  .st-soon { display: inline-block; padding: 0.7rem 1rem; border-radius: 999px; border: 1px dashed var(--line); color: var(--muted); font-weight: 700; }
+  .st-facts { display: flex; gap: 1.6rem; list-style: none; padding: 0; margin: 1.4rem 0 0; flex-wrap: wrap; }
+  .st-facts li { display: grid; }
+  .st-facts strong { font-size: 1.8rem; line-height: 1; color: var(--mint); }
+  .st-facts span { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.2rem; margin-top: 1.5rem; }
+  .st-card { padding: 1.4rem; border-radius: 10px; background: var(--bg-soft); border-top: 4px solid var(--mint); }
+  .st-card.coral { border-top-color: var(--coral); }
+  .st-card.gold { border-top-color: var(--gold); }
+  .st-card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+  .st-card p { margin: 0; }
+  .st-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .st-ex { margin: 0; overflow: hidden; border-radius: 10px; background: #fff; border: 1px solid var(--line); }
+  .st-ex img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: contain; background: #fff; }
+  .st-ex figcaption { padding: 0.8rem 0.9rem; background: var(--bg-soft); }
+  .st-ex span { display: block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--gold); }
+  .st-ex strong { color: var(--text); }
+  .st-editions { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; margin-top: 1.5rem; }
+  .st-edition { padding: 1.4rem; border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--line); }
+  .st-edition h3 { margin: 0 0 0.4rem; }
+  .st-edition p { margin: 0 0 0.8rem; color: var(--muted); }
+  .st-price { font-size: 1.5rem; font-weight: 800; color: var(--mint); }
+  .st-note { margin-top: 1rem; font-size: 0.85rem; color: var(--muted); max-width: 720px; }
+  .st-honest { max-width: 820px; }
+  .st-honest p { color: var(--muted); }
+</style>
