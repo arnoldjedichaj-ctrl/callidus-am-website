@@ -11,7 +11,7 @@ for (const book of booksFor(lang)) {
   if (list.some((b) => b.seriesKey === book.series)) continue;
   const volumes = booksFor(lang).filter((b) => b.series === book.series).sort((a, b) => a.band - b.band);
   list.push({ ...series[book.series], seriesKey: book.series, group: book.group, volumes,
-    isNew: volumes.some((v) => v.isNew), status: `${volumes.length} ${volumes.some((v) => v.bandLabel) ? 'Bücher' : 'Bände'}` });
+    isNew: volumes.some((v) => v.isNew), status: volumes.length === 1 ? '1 Band' : `${volumes.length} ${volumes.some((v) => v.bandLabel) ? 'Bücher' : 'Bände'}` });
 }
 // Deutsch: Rubriken aus books.js (Reihe → `series[..].rubrik`, Einzelbuch → `rubrik`, sonst „Sonstiges“).
 const groups = en

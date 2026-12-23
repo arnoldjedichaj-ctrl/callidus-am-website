@@ -1,7 +1,7 @@
 // Zentrale Bücherliste für /buecher/, /en/books/, die Startseite und den Footer.
 // Neues Buch: Eintrag oben ergänzen (neuestes zuerst). Kinderbücher bleiben als Serie
 // gebündelt, die Bände selbst pflegt src/pages/kinderbuch/index.astro.
-// Reihen („Heute mal nicht“, „Einfach besser essen ab 40“, „Stark auf Dauer“): jeder Band hat einen
+// Reihen („Heute mal nicht“, „Seele trifft Zukunft“, „Einfach besser essen ab 40“, „Stark auf Dauer“): jeder Band hat einen
 // eigenen Eintrag mit `series` und `band` (optional `bandLabel` statt „Band N“, z. B. ohne Bandnummer);
 // das Bücherregal fasst sie zu einer Reihen-Karte zusammen (Angaben in `series` unten).
 export const books = [
@@ -44,6 +44,20 @@ export const books = [
     teaser: 'Band 5 von „Einfach besser essen ab 40“: Selbsttest mit Fett-Hitliste, 26 Tauschkarten für Butter, Wurst, Käse und Sahne, Omega-3 ohne Verwirrung, sechs Tagesbeispiele und ein Vier-Wochen-Plan.',
     href: '/buecher/fette-einfach-tauschen/',
     cover: '/assets/books/fette-einfach-tauschen/cover.jpg',
+    status: 'Erscheint in Kürze',
+    isNew: false,
+  },
+  {
+    id: 'dein-feed-ist-dein-karma',
+    series: 'seele-trifft-zukunft',
+    band: 3,
+    lang: 'de',
+    group: 'ratgeber',
+    title: 'Dein Feed ist dein Karma',
+    subtitle: 'Wenn KI unsere Wünsche formt – wer lenkt dann unsere Seele?',
+    teaser: 'Band 3 von „Seele trifft Zukunft“: zwei Zwillingsschwestern, zwei Feeds, vierzehn Jahre. Zehn Kapitel über Wünsche, Zorn und Umkehr, mit Quellen, zehn Übungen und sieben Betrachtungen.',
+    href: '/buecher/dein-feed-ist-dein-karma/',
+    cover: '/assets/books/dein-feed-ist-dein-karma/cover.jpg',
     status: 'Erscheint in Kürze',
     isNew: false,
   },
@@ -283,6 +297,12 @@ export const series = {
     title: 'Reihe „Stark auf Dauer“',
     subtitle: 'Krafttraining für Frauen ab 40 – zu Hause, mit 12-Wochen-Plan',
     teaser: 'Vom ersten Hantelplan über den Aufbau für Fortgeschrittene bis zum Training ganz ohne Hinlegen und Knien: jeder Band mit illustrierten Übungen in Stufen, einem 12-Wochen-Plan und Vorlagen zum Ausdrucken.',
+  },
+  'seele-trifft-zukunft': {
+    rubrik: 'geist-seele',
+    title: 'Reihe „Seele trifft Zukunft“',
+    subtitle: 'Was künstliche Intelligenz mit unserer Seele macht',
+    teaser: 'Jeder Band liest eine Zukunftstechnik als Frage an die Seele: was sie unbemerkt mit uns machen könnte und was alte spirituelle Wege dazu sagen. Mit Szenen aus der Zukunft, Quellen und Übungen. Jeder Band ist einzeln lesbar.',
   },
   'heute-mal-nicht': {
     rubrik: 'geist-seele',
