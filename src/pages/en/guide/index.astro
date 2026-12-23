@@ -35,7 +35,7 @@ const grouped = structure.categories.map((category) => ({
     </div>
   </section>
   {grouped.map((category, sectionIndex) => (
-    <section class={`section ${sectionIndex % 2 === 1 ? 'band' : 'tight'}`}>
+    <section id={category.slug} class={`section category-section ${sectionIndex % 2 === 1 ? 'band' : 'tight'}`}>
       <div class="container split">
         <div class="sticky-note" data-reveal>
           <span class={`badge ${category.accent}`}>{category.articles.length} {category.articles.length === 1 ? copy.articleLabel : copy.articleLabelPlural}</span>
