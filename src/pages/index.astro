@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import CosmosHero from '../components/CosmosHero.astro';
 import inventory from '../data/inventory.json';
 import images from '../data/images.json';
 import specialPages from '../data/special-pages.json';
@@ -26,7 +27,6 @@ const copy = homeCopy[lang];
 const imageMap = new Map(images.filter((item) => item.status === 'ok').map((item) => [item.url, item.localPath.replace('source/assets/original/', '/assets/original/')]));
 const pages = inventory.filter((page) => page.status === 'ok');
 const heroImage = imageMap.get(pages.find((page) => page.slug === 'home')?.images?.[1]) || imageMap.get(pages.find((page) => page.slug === 'home')?.images?.[0]);
-const logoPath = '/assets/original/001-wp-content-uploads-go-x-u-bdfcc883-6576-4ab2-951d-c90c6ccf47d3-image-911x911.png';
 const nexusPreviewPath = '/assets/original/006-wp-content-uploads-go-x-u-f0b406a7-c356-4935-99d5-4fa5a26d9ff4-l86-t0-w1000-h1000-image-768x768.png';
 const imageFor = (page) => page.image || heroImage;
 const categorize = (page) => {
@@ -101,47 +101,15 @@ const todayStarts = [
 ];
 ---
 <BaseLayout lang={lang} alternatePath="/en/" title={copy.title} description={copy.description} jsonLd={faqJsonLd(homeFaqGroups)}>
-  <section class="section">
-    <div class="container hero">
-      <div data-reveal>
-        <p class="eyebrow">{copy.eyebrow}</p>
-        <h1>{copy.headline}</h1>
-        <p class="lede">{copy.lede}</p>
-        <div class="actions">
-          <a class="button primary" href="/gesundheits-kompass/">{copy.primaryCta}</a>
-          <a class="button" href="/ratgeber/">Ratgeber entdecken</a>
-        </div>
-      </div>
-      <figure class="logo-hero-visual" data-reveal="2" aria-label="callidus Gesundheits-Kompass">
-        <div class="hero-compass">
-          <div class="compass-track" aria-hidden="true"></div>
-          <div class="compass-track compass-track-inner" aria-hidden="true"></div>
-          <img class="hero-logo" src={logoPath} alt="callidus A&M Logo" width="320" height="320" />
-          <div class="compass-orbit" aria-label="callidus Universum aus Apps und Themenbereichen">
-            {compassItems.map((category, index) => (
-              <div class={`compass-anchor compass-anchor-${index}`}>
-                <a class={`compass-label ${category.accent}`} href={category.path} aria-label={`${category.title}: ${category.count} ${copy.contentLabel} ansehen`}>
-                  <span class="compass-dot" aria-hidden="true"></span>
-                  <span class="planet-title">{category.shortTitle}</span>
-                  <span class="planet-meta">{category.count} {copy.contentLabel}</span>
-                </a>
-              </div>
-            ))}
-            <div class="compass-app-orbit" aria-label="callidus Apps">
-              {compassApps.map((app, index) => (
-                <div class={`compass-app-anchor compass-app-anchor-${index}`}>
-                  <a class={`compass-app ${app.color}`} href={app.href} aria-label={`${app.name} App ${app.status}`}>
-                    <span>{app.name}</span>
-                    <small>{app.status}</small>
-                  </a>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </figure>
+  <CosmosHero lang={lang} items={compassItems} apps={compassApps} contentLabel={copy.contentLabel}>
+    <p class="eyebrow">{copy.eyebrow}</p>
+    <h1>{copy.headline}</h1>
+    <p class="lede">{copy.lede}</p>
+    <div class="actions">
+      <a class="button primary" href="/gesundheits-kompass/">{copy.primaryCta}</a>
+      <a class="button" href="/ratgeber/">Ratgeber entdecken</a>
     </div>
-  </section>
+  </CosmosHero>
 
   <section class="section band home-problem">
     <div class="container">
@@ -681,7 +649,4 @@ const todayStarts = [
       document.addEventListener('astro:page-load', setupNewsletter);
     })();
   </script>
-
-  <!-- 3D-Weltall im Hero-Kompass; ohne WebGL bleibt die CSS-Darstellung -->
-  <script is:inline src="/callidus-cosmos.js" defer></script>
 </BaseLayout>
