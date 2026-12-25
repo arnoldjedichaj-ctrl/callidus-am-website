@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CosmosHero from '../../components/CosmosHero.astro';
 import inventory from '../../data/inventory.json';
 import images from '../../data/images.json';
 import structure from '../../data/site-structure.json';
@@ -32,7 +33,6 @@ const categoryCounts = structure.categories.map((category) => ({
   path: `/en/guide/#${category.slug}`,
   count: articles.filter((page) => categorize(page).slug === category.slug).length,
 }));
-const logoPath = '/assets/original/001-wp-content-uploads-go-x-u-bdfcc883-6576-4ab2-951d-c90c6ccf47d3-image-911x911.png';
 const compassItems = [
   { slug: 'geist-seele', shortTitle: 'Mind & Soul' },
   { slug: 'zukunft-gesundheit', shortTitle: 'Future' },
@@ -49,53 +49,21 @@ const compassApps = portalAppList.map((app) => ({
 }));
 ---
 <BaseLayout lang={lang} alternatePath="/" title={copy.title} description={copy.description}>
-  <section class="section">
-    <div class="container hero">
-      <div data-reveal>
-        <p class="eyebrow">{copy.eyebrow}</p>
-        <h1>{copy.headline}</h1>
-        <p class="lede">{copy.lede}</p>
-        <div class="actions">
-          <a class="button primary" href="/en/guide/">{copy.primaryCta}</a>
-          <a class="button" href="/en/manual/">{copy.manualCta}</a>
-          <a class="button gold" href="/nexus-app/">{copy.nexusCta}</a>
-        </div>
-        <div class="kpi-row" aria-label="Migration status">
-          <div class="kpi"><strong>{articles.length}</strong><span>{copy.kpiArticles}</span></div>
-          <div class="kpi"><strong>{structure.categories.length}</strong><span>{copy.kpiCategories}</span></div>
-          <div class="kpi"><strong>80</strong><span>{copy.kpiImages}</span></div>
-        </div>
-      </div>
-      <figure class="logo-hero-visual" data-reveal="2" aria-label="callidus health compass">
-        <div class="hero-compass">
-          <div class="compass-track" aria-hidden="true"></div>
-          <div class="compass-track compass-track-inner" aria-hidden="true"></div>
-          <img class="hero-logo" src={logoPath} alt="callidus A&M logo" width="320" height="320" />
-          <div class="compass-orbit" aria-label="callidus universe of apps and topics">
-            {compassItems.map((category, index) => (
-              <div class={`compass-anchor compass-anchor-${index}`}>
-                <a class={`compass-label ${category.accent}`} href={category.path} aria-label={`${category.title}: view ${category.count} ${copy.contentLabel}`}>
-                  <span class="compass-dot" aria-hidden="true"></span>
-                  <span class="planet-title">{category.shortTitle}</span>
-                  <span class="planet-meta">{category.count} {copy.contentLabel}</span>
-                </a>
-              </div>
-            ))}
-            <div class="compass-app-orbit" aria-label="callidus apps">
-              {compassApps.map((app, index) => (
-                <div class={`compass-app-anchor compass-app-anchor-${index}`}>
-                  <a class={`compass-app ${app.color}`} href={app.href} aria-label={`${app.name} app ${app.status}`}>
-                    <span>{app.name}</span>
-                    <small>{app.status}</small>
-                  </a>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </figure>
+  <CosmosHero lang={lang} items={compassItems} apps={compassApps} contentLabel={copy.contentLabel}>
+    <p class="eyebrow">{copy.eyebrow}</p>
+    <h1>{copy.headline}</h1>
+    <p class="lede">{copy.lede}</p>
+    <div class="actions">
+      <a class="button primary" href="/en/guide/">{copy.primaryCta}</a>
+      <a class="button" href="/en/manual/">{copy.manualCta}</a>
+      <a class="button gold" href="/nexus-app/">{copy.nexusCta}</a>
     </div>
-  </section>
+    <div class="kpi-row" aria-label="Migration status">
+      <div class="kpi"><strong>{articles.length}</strong><span>{copy.kpiArticles}</span></div>
+      <div class="kpi"><strong>{structure.categories.length}</strong><span>{copy.kpiCategories}</span></div>
+      <div class="kpi"><strong>80</strong><span>{copy.kpiImages}</span></div>
+    </div>
+  </CosmosHero>
 
   <section class="section band">
     <div class="container">
@@ -155,7 +123,4 @@ const compassApps = portalAppList.map((app) => ({
       </div>
     </div>
   </section>
-
-  <!-- 3D-Weltall im Hero-Kompass; ohne WebGL bleibt die CSS-Darstellung -->
-  <script is:inline src="/callidus-cosmos.js" defer></script>
 </BaseLayout>
