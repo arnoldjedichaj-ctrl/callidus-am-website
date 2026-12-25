@@ -1,0 +1,164 @@
+---
+// Hero über die ganze Breite: links der Text (Slot), rechts das callidus-Universum.
+// Die 3D-Darstellung kommt aus public/callidus-cosmos.js; ohne WebGL bleibt der CSS-Kompass stehen.
+const { lang = 'de', items = [], apps = [], contentLabel = '' } = Astro.props;
+const logoPath = '/assets/original/001-wp-content-uploads-go-x-u-bdfcc883-6576-4ab2-951d-c90c6ccf47d3-image-911x911.png';
+const t = lang === 'en'
+  ? {
+      figure: 'callidus health compass', logo: 'callidus A&M logo', orbit: 'callidus universe of apps and topics', apps: 'callidus apps',
+      item: (c) => `${c.title}: view ${c.count} ${contentLabel}`, app: (a) => `${a.name} app ${a.status}`,
+      hint: 'Drag to rotate, click a planet to open it', pause: 'Pause animation', play: 'Resume animation', next: 'Scroll to content',
+    }
+  : {
+      figure: 'callidus Gesundheits-Kompass', logo: 'callidus A&M Logo', orbit: 'callidus Universum aus Apps und Themenbereichen', apps: 'callidus Apps',
+      item: (c) => `${c.title}: ${c.count} ${contentLabel} ansehen`, app: (a) => `${a.name} App ${a.status}`,
+      hint: 'Ziehen zum Drehen, Planet anklicken zum Öffnen', pause: 'Animation anhalten', play: 'Animation fortsetzen', next: 'Weiter zum Inhalt',
+    };
+---
+<section class="cosmos-hero">
+  <div class="cosmos-hero-inner">
+    <div class="cosmos-hero-copy"><slot /></div>
+    <figure class="cosmos-hero-stage" aria-label={t.figure}>
+      <div class="hero-compass">
+        <div class="compass-track" aria-hidden="true"></div>
+        <div class="compass-track compass-track-inner" aria-hidden="true"></div>
+        <img class="hero-logo" src={logoPath} alt={t.logo} width="320" height="320" />
+        <div class="compass-orbit" aria-label={t.orbit}>
+          {items.map((category, index) => (
+            <div class={`compass-anchor compass-anchor-${index}`}>
+              <a class={`compass-label ${category.accent}`} href={category.path} aria-label={t.item(category)}>
+                <span class="compass-dot" aria-hidden="true"></span>
+                <span class="planet-title">{category.shortTitle}</span>
+                <span class="planet-meta">{category.count} {contentLabel}</span>
+              </a>
+            </div>
+          ))}
+          <div class="compass-app-orbit" aria-label={t.apps}>
+            {apps.map((app, index) => (
+              <div class={`compass-app-anchor compass-app-anchor-${index}`}>
+                <a class={`compass-app ${app.color}`} href={app.href} aria-label={t.app(app)}>
+                  <span>{app.name}</span>
+                  <small>{app.status}</small>
+                </a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </figure>
+  </div>
+  <div class="cosmos-hero-foot">
+    <a class="cosmos-next" href="#inhalt" aria-label={t.next}><span aria-hidden="true"></span></a>
+    <p class="cosmos-hint">{t.hint}</p>
+    <button class="cosmos-pause" type="button" hidden data-cosmos-pause data-pause={t.pause} data-play={t.play} aria-label={t.pause}></button>
+  </div>
+</section>
+<span id="inhalt"></span>
+
+<script is:inline src="/callidus-cosmos.js?v=2" defer></script>
+
+<style is:global>
+  .cosmos-hero {
+    --head: 5rem;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    margin-top: calc(var(--head) * -1);
+    padding: var(--head) clamp(1rem, 5vw, 5.5rem) 0;
+    min-height: min(100vh, 62rem);
+    min-height: min(100svh, 62rem);
+    color: #f5f7e9;
+    background: radial-gradient(circle at 70% 52%, #3a2a16 0, #0d1c20 26%, #050b10 62%);
+  }
+  /* Abdunklung: links für den Text, oben für das Menü */
+  .cosmos-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(180deg, rgba(4, 9, 12, .78), rgba(4, 9, 12, 0) 9rem),
+      linear-gradient(90deg, rgba(4, 9, 12, .8), rgba(4, 9, 12, .5) 30%, rgba(4, 9, 12, 0) 54%);
+  }
+  .cosmos-hero-inner {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: center;
+    width: min(1680px, 100%);
+    margin: 0 auto;
+  }
+  .cosmos-hero-copy { position: relative; z-index: 2; padding: 2rem 0 5rem; pointer-events: none; }
+  .cosmos-hero-copy > * { pointer-events: auto; animation: cosmosRise .9s cubic-bezier(.16, 1, .3, 1) both; }
+  .cosmos-hero-copy > :nth-child(2) { animation-delay: .1s; }
+  .cosmos-hero-copy > :nth-child(3) { animation-delay: .22s; }
+  .cosmos-hero-copy > :nth-child(4) { animation-delay: .34s; }
+  .cosmos-hero-copy > :nth-child(5) { animation-delay: .46s; }
+  @keyframes cosmosRise { from { opacity: 0; transform: translateY(26px); } }
+  .cosmos-hero .eyebrow { margin: 0 0 1.1rem; color: #f0d48c; }
+  .cosmos-hero h1 { max-width: 11em; font-size: clamp(2.6rem, 4.1vw, 4.8rem); line-height: 1.06; color: #fbfcf3; }
+  .cosmos-hero .lede { max-width: 31rem; margin: 1.5rem 0 0; font-size: clamp(1.02rem, 1.25vw, 1.2rem); line-height: 1.65; color: #d5dccb; }
+  .cosmos-hero .button { border-color: rgba(245, 247, 233, .38); background: rgba(8, 16, 18, .42); color: #f5f7e9; }
+  .cosmos-hero .button:hover { border-color: #f0d48c; background: rgba(240, 212, 140, .16); color: #fff; }
+  .cosmos-hero .button.primary { border-color: #f0d48c; background: #f0d48c; color: #1c2014; }
+  .cosmos-hero .button.primary:hover { border-color: #ffe9b0; background: #ffe9b0; color: #1c2014; }
+  .cosmos-hero .kpi-row { max-width: 31rem; }
+  .cosmos-hero .kpi { padding: .75rem .9rem; border-color: rgba(245, 247, 233, .2); background: rgba(8, 16, 18, .42); }
+  .cosmos-hero .kpi strong { color: #fbfcf3; }
+  .cosmos-hero .kpi span { color: #c6cfbd; }
+  .cosmos-hero a:focus-visible, .cosmos-hero button:focus-visible { outline: 2px solid #f3dc9a; outline-offset: 4px; }
+
+  .cosmos-hero-stage { display: grid; place-items: center; min-width: 0; margin: 0; }
+  .cosmos-hero .hero-compass { width: min(100%, 600px); }
+  .cosmos-hero .hero-compass.is-cosmos { width: 106%; max-width: 1000px; aspect-ratio: 1 / .84; }
+
+  .cosmos-hero-foot {
+    position: absolute;
+    user-select: none;
+    -webkit-user-select: none;
+    inset: auto clamp(1rem, 5vw, 5.5rem) 1.5rem;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    pointer-events: none;
+  }
+  .cosmos-hero-foot > * { pointer-events: auto; }
+  .cosmos-next { display: grid; justify-items: center; width: 28px; height: 46px; padding-top: 9px; border: 1.5px solid rgba(245, 247, 233, .55); border-radius: 99px; }
+  .cosmos-next span { width: 4px; height: 9px; border-radius: 4px; background: #f0d48c; animation: cosmosNext 1.9s ease-in-out infinite; }
+  @keyframes cosmosNext { 0% { opacity: 0; transform: none; } 30% { opacity: 1; } 80%, to { opacity: 0; transform: translateY(15px); } }
+  .cosmos-hint { display: none; margin: 0; font-size: .84rem; color: #bcc6b6; pointer-events: none; }
+  .has-cosmos .cosmos-hint { display: block; }
+  .cosmos-pause { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid rgba(245, 247, 233, .35); border-radius: 50%; background: rgba(8, 16, 18, .5); cursor: pointer; }
+  .cosmos-pause[hidden] { display: none; }
+  .cosmos-pause::before { content: ''; width: 11px; height: 13px; border: solid #f5f7e9; border-width: 0 4px; box-sizing: border-box; }
+  .cosmos-pause.is-paused::before { width: 0; height: 0; margin-left: 3px; border-width: 7px 0 7px 12px; border-color: transparent transparent transparent #f5f7e9; }
+
+  /* Menü liegt auf dem Weltall, bis gescrollt oder das Handymenü geöffnet wird */
+  body:has(.cosmos-hero):not(.menu-open) .site-header:not(.is-scrolled) { border-color: transparent; background: none; backdrop-filter: none; box-shadow: none; }
+  #inhalt { display: block; scroll-margin-top: 4.5rem; }
+
+  @media (max-width: 820px) {
+    .cosmos-hero { min-height: 0; padding-bottom: 4.75rem; }
+    .cosmos-hero::after { background: linear-gradient(180deg, rgba(4, 9, 12, .8), rgba(4, 9, 12, .5) 45%, rgba(4, 9, 12, 0) 68%); }
+    .cosmos-hero-inner { grid-template-columns: minmax(0, 1fr); }
+    .cosmos-hero-copy { padding: 1rem 0 0; }
+    .cosmos-hero .lede { margin-top: 1rem; line-height: 1.55; }
+    .cosmos-hero .actions { margin-top: 1.4rem; }
+    .cosmos-hero .kpi-row { margin-top: 1.4rem; }
+    .cosmos-hero h1 { font-size: clamp(2.5rem, 11.5vw, 4rem); }
+    .cosmos-hero .kpi-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
+    .cosmos-hero .kpi { padding: .6rem; }
+    .cosmos-hero .kpi strong { font-size: 1.3rem; }
+    .cosmos-hero .kpi span { font-size: .76rem; }
+    .cosmos-hero .hero-compass { width: min(360px, 92vw); }
+    .cosmos-hero .hero-compass.is-cosmos { width: min(calc(100% + 1rem), 560px); aspect-ratio: 1 / 1.02; }
+    .cosmos-hero-foot { bottom: 1.1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cosmos-hero-copy > *, .cosmos-next span { animation: none; }
+  }
+</style>
