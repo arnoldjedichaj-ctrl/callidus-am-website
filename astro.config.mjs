@@ -15,6 +15,7 @@ const sitemapExcludedPrefixes = [
   '/assets/documents/',
   '/portal/',
   '/wallet/',
+  '/spiel/',
   '/valus/',
   '/krypto-',
   // Blockchain-Lab (früher Krypto): bleibt erreichbar, aber außerhalb der Gesundheits-Sitemap.

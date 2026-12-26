@@ -1,0 +1,299 @@
+{
+  "welten": [
+    {
+      "id": "atemwege",
+      "torfarbe": "#1565b0",
+      "name": "Atemwege",
+      "satz": "Viren kapern Zellen. Sei schneller.",
+      "boss": "influenza",
+      "bossZeit": 115,
+      "elite": [
+        42,
+        84
+      ],
+      "startSicht": 1,
+      "impfung": "influenza",
+      "phagenZiel": "pneumo",
+      "start": "Schalte befallene Zellen aus, bevor sie platzen.",
+      "phasen": [
+        {
+          "ab": 0,
+          "takt": 0.95,
+          "arten": [
+            "rhino"
+          ]
+        },
+        {
+          "ab": 22,
+          "takt": 0.8,
+          "arten": [
+            "rhino",
+            "rhino",
+            "pneumo"
+          ]
+        },
+        {
+          "ab": 52,
+          "takt": 0.66,
+          "arten": [
+            "rhino",
+            "pneumo",
+            "hib"
+          ]
+        },
+        {
+          "ab": 84,
+          "takt": 0.52,
+          "arten": [
+            "rhino",
+            "pneumo",
+            "hib",
+            "influenza",
+            "influenza"
+          ]
+        }
+      ],
+      "farben": {
+        "nacht": "#3a0538",
+        "boden": "#8a1560",
+        "zelle": "#e0408c",
+        "rand": "#ff7ab0",
+        "koerper": "#ffb38a"
+      }
+    },
+    {
+      "id": "darm",
+      "spiel": "rutsche",
+      "name": "Darm",
+      "satz": "Rutsch durch den Darm und sammle gute Bakterien.",
+      "boss": "noro",
+      "bossZeit": 90,
+      "elite": [],
+      "startSicht": 2,
+      "impfung": "",
+      "phagenZiel": "salmonella",
+      "start": "Wische nach links, rechts und hoch.",
+      "phasen": [
+        {
+          "ab": 0,
+          "takt": 0.9,
+          "arten": [
+            "rota"
+          ]
+        },
+        {
+          "ab": 15,
+          "takt": 0.78,
+          "arten": [
+            "rota",
+            "salmonella"
+          ]
+        },
+        {
+          "ab": 38,
+          "takt": 0.64,
+          "arten": [
+            "rota",
+            "salmonella",
+            "campylo"
+          ]
+        },
+        {
+          "ab": 66,
+          "takt": 0.52,
+          "arten": [
+            "rota",
+            "salmonella",
+            "campylo",
+            "noro",
+            "noro"
+          ]
+        }
+      ],
+      "farben": {
+        "nacht": "#421300",
+        "boden": "#a83c00",
+        "zelle": "#ff8a1f",
+        "rand": "#ffc04d",
+        "koerper": "#ffd9a0"
+      }
+    },
+    {
+      "id": "haut",
+      "spiel": "wall",
+      "name": "Haut",
+      "satz": "Zieh Schutzlinien, bis die Wunde zu ist.",
+      "boss": "pilz",
+      "bossZeit": 80,
+      "elite": [],
+      "startSicht": 2,
+      "impfung": "",
+      "phagenZiel": "staph",
+      "start": "Zieh Linien und halte sie auf!",
+      "phasen": [
+        {
+          "ab": 0,
+          "takt": 0.95,
+          "arten": [
+            "staph"
+          ]
+        },
+        {
+          "ab": 12,
+          "takt": 0.85,
+          "arten": [
+            "staph",
+            "pilz"
+          ]
+        },
+        {
+          "ab": 32,
+          "takt": 0.68,
+          "arten": [
+            "staph",
+            "staph",
+            "pilz"
+          ]
+        },
+        {
+          "ab": 58,
+          "takt": 0.58,
+          "arten": [
+            "staph",
+            "pilz"
+          ]
+        }
+      ],
+      "farben": {
+        "nacht": "#04283a",
+        "boden": "#056579",
+        "zelle": "#12b5bd",
+        "rand": "#6ff0e0",
+        "koerper": "#ffc9a3"
+      }
+    },
+    {
+      "id": "blut",
+      "spiel": "flug",
+      "name": "Blutbahn",
+      "satz": "Flieg mit dem Blutstrom bis zum Finale: MRSA.",
+      "boss": "mrsa",
+      "bossZeit": 85,
+      "elite": [],
+      "startSicht": 3,
+      "impfung": "pneumo",
+      "phagenZiel": "mrsa",
+      "start": "Zieh dein Schiff, es schießt von selbst!",
+      "phasen": [
+        {
+          "ab": 0,
+          "takt": 0.95,
+          "arten": [
+            "pneumo",
+            "staph"
+          ]
+        },
+        {
+          "ab": 18,
+          "takt": 0.85,
+          "arten": [
+            "pneumo",
+            "staph",
+            "salmonella"
+          ]
+        },
+        {
+          "ab": 38,
+          "takt": 0.74,
+          "arten": [
+            "staph",
+            "salmonella",
+            "hib",
+            "pneumo"
+          ]
+        },
+        {
+          "ab": 60,
+          "takt": 0.64,
+          "arten": [
+            "staph",
+            "salmonella",
+            "hib",
+            "mrsa"
+          ]
+        }
+      ],
+      "farben": {
+        "nacht": "#38000c",
+        "boden": "#96001e",
+        "zelle": "#f01f3c",
+        "rand": "#ff6a5e",
+        "koerper": "#ff9aa8"
+      }
+    }
+  ],
+  "inseln": [
+    {
+      "id": "ballon",
+      "name": "Atem-Ballon",
+      "insel": "Geist & Seele",
+      "torfarbe": "#2456c8"
+    },
+    {
+      "id": "teller",
+      "name": "Teller-Turm",
+      "insel": "Ernährung",
+      "torfarbe": "#2a7a2e"
+    },
+    {
+      "id": "schlaf",
+      "name": "Schlafgarten",
+      "insel": "Geist & Seele",
+      "torfarbe": "#1f3f9c"
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker-Detektiv",
+      "insel": "Ernährung",
+      "torfarbe": "#0f6f70"
+    },
+    {
+      "id": "puls",
+      "name": "Herzschlag-Lauf",
+      "insel": "Sport & Energie",
+      "kurz": "Sport",
+      "torfarbe": "#b8400e"
+    },
+    {
+      "id": "kraft",
+      "name": "Kraftwerk",
+      "insel": "Sport & Energie",
+      "torfarbe": "#8a3a10"
+    },
+    {
+      "id": "labor",
+      "name": "KI-Labor",
+      "insel": "Zukunft der Gesundheit",
+      "kurz": "Zukunft",
+      "torfarbe": "#8a5a00"
+    },
+    {
+      "id": "murmel",
+      "name": "Murmel-Balance",
+      "insel": "Abenteuer",
+      "torfarbe": "#0a6a80"
+    },
+    {
+      "id": "wolken",
+      "name": "Wolkensprung",
+      "insel": "Abenteuer",
+      "torfarbe": "#0a6a80"
+    },
+    {
+      "id": "helix",
+      "name": "Helix-Sturz",
+      "insel": "Abenteuer",
+      "torfarbe": "#0a6a80"
+    }
+  ]
+}

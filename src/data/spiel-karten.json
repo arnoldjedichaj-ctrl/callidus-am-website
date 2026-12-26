@@ -1,0 +1,597 @@
+{
+  "kraefte": {
+    "koerper": {
+      "name": "Körper & Ernährung",
+      "farbe": "#72f2b4",
+      "bonus": "Ausdauer"
+    },
+    "sport": {
+      "name": "Sport & Energie",
+      "farbe": "#ff8a6b",
+      "bonus": "Tempo"
+    },
+    "geist": {
+      "name": "Geist & Seele",
+      "farbe": "#84d7ff",
+      "bonus": "Bewusstsein"
+    },
+    "zukunft": {
+      "name": "Zukunft der Gesundheit",
+      "farbe": "#f4c56a",
+      "bonus": "Treffer"
+    }
+  },
+  "karten": [
+    {
+      "id": "teller",
+      "kraft": "koerper",
+      "name": "Bunter Teller",
+      "wirkung": "+20 Ausdauer, sofort 20 zurück",
+      "max": 4,
+      "werte": {
+        "ausdauer": 20
+      },
+      "bild": "🥗",
+      "kurz": "+20 Ausdauer"
+    },
+    {
+      "id": "trinken",
+      "kraft": "koerper",
+      "name": "Genug trinken",
+      "wirkung": "Du erholst dich laufend schneller",
+      "max": 3,
+      "werte": {
+        "erholung": 0.55
+      },
+      "bild": "💧",
+      "kurz": "Mehr Erholung"
+    },
+    {
+      "id": "eiweiss",
+      "kraft": "koerper",
+      "name": "Eiweiß auf dem Teller",
+      "wirkung": "Treffer kosten 12 % weniger",
+      "max": 3,
+      "werte": {
+        "schutz": 0.88
+      },
+      "bild": "🥚",
+      "kurz": "Treffer tun weniger weh"
+    },
+    {
+      "id": "fastfood",
+      "kraft": "koerper",
+      "name": "Fast Food",
+      "wirkung": "Sofort 45 Ausdauer",
+      "preis": "40 Sekunden lang langsamer",
+      "max": 2,
+      "werte": {
+        "ausdauer": 45,
+        "dauer": 40,
+        "tempo": 0.85
+      },
+      "bild": "🍔",
+      "kurz": "+45 Ausdauer",
+      "kurzpreis": "danach langsamer"
+    },
+    {
+      "id": "haende",
+      "kraft": "koerper",
+      "name": "Hände waschen",
+      "wirkung": "Es kommen 10 % weniger Erreger nach",
+      "max": 3,
+      "werte": {
+        "menge": 0.9
+      },
+      "bild": "🧼",
+      "kurz": "Weniger Erreger"
+    },
+    {
+      "id": "spaziergang",
+      "kraft": "sport",
+      "name": "Täglicher Spaziergang",
+      "wirkung": "+9 % Tempo",
+      "max": 4,
+      "werte": {
+        "tempo": 1.09
+      },
+      "bild": "🚶",
+      "kurz": "Schneller laufen"
+    },
+    {
+      "id": "krafttraining",
+      "kraft": "sport",
+      "name": "Krafttraining",
+      "wirkung": "+22 % Wirkung pro Treffer",
+      "max": 5,
+      "werte": {
+        "schaden": 1.22
+      },
+      "bild": "🏋️",
+      "kurz": "Stärkere Treffer"
+    },
+    {
+      "id": "ausdauer",
+      "kraft": "sport",
+      "name": "Ausdauertraining",
+      "wirkung": "+16 % Angriffe und Reichweite",
+      "max": 5,
+      "werte": {
+        "rate": 1.16
+      },
+      "bild": "🏃",
+      "kurz": "Schnellere Angriffe"
+    },
+    {
+      "id": "uebertraining",
+      "kraft": "sport",
+      "name": "Zu viel Training",
+      "wirkung": "30 Sekunden lang +50 % Angriffe",
+      "preis": "Danach 30 Sekunden kaum Erholung und langsamere Angriffe",
+      "max": 2,
+      "werte": {
+        "dauer": 30,
+        "rate": 1.5,
+        "danach": 0.8
+      },
+      "bild": "🥵",
+      "kurz": "+50 % Angriffe, 30 s",
+      "kurzpreis": "danach erschöpft"
+    },
+    {
+      "id": "schlaf",
+      "kraft": "geist",
+      "name": "Guter Schlaf",
+      "wirkung": "Mehr Erholung, Bewusstsein wächst",
+      "max": 3,
+      "werte": {
+        "erholung": 0.35,
+        "bewusstsein": 22
+      },
+      "bild": "😴",
+      "kurz": "Erholung, Bewusstsein"
+    },
+    {
+      "id": "atempause",
+      "kraft": "geist",
+      "name": "Atempause",
+      "wirkung": "Der stille Moment dauert länger und kommt öfter",
+      "max": 3,
+      "werte": {
+        "dauer": 1,
+        "pause": 0.8,
+        "bewusstsein": 22
+      },
+      "bild": "🧘",
+      "kurz": "Stiller Moment länger"
+    },
+    {
+      "id": "freunde",
+      "kraft": "geist",
+      "name": "Zeit mit Freunden",
+      "wirkung": "Eine Helferzelle kreist um dich",
+      "max": 4,
+      "werte": {
+        "bewusstsein": 16
+      },
+      "bild": "👭",
+      "kurz": "Helferzelle"
+    },
+    {
+      "id": "nacht",
+      "kraft": "geist",
+      "name": "Nacht durchgemacht",
+      "wirkung": "30 Sekunden lang +25 % Tempo",
+      "preis": "Danach 30 Sekunden müde und ohne Erholung",
+      "max": 2,
+      "werte": {
+        "dauer": 30,
+        "tempo": 1.25,
+        "danach": 0.88
+      },
+      "bild": "🌙",
+      "kurz": "+25 % Tempo, 30 s",
+      "kurzpreis": "danach müde"
+    },
+    {
+      "id": "schnelltest",
+      "kraft": "zukunft",
+      "name": "Schnelltest",
+      "wirkung": "Du erkennst Virus oder Bakterium sofort und triffst 12 % besser",
+      "max": 2,
+      "werte": {
+        "schaden": 1.12
+      },
+      "bild": "🧪",
+      "kurz": "Arten sehen, +12 % Treffer"
+    },
+    {
+      "id": "antibiotikum",
+      "kraft": "zukunft",
+      "name": "Antibiotikum, ärztlich verordnet",
+      "wirkung": "2 Anwendungen. Wirkt nur gegen Bakterien",
+      "preis": "Unnötig eingesetzt entstehen Resistenzen",
+      "max": 3,
+      "werte": {
+        "ladungen": 2
+      },
+      "bild": "💊",
+      "kurz": "+2 gegen Bakterien"
+    },
+    {
+      "id": "phagen",
+      "kraft": "zukunft",
+      "name": "Phagenforschung",
+      "wirkung": "Spezialisten jagen ein bestimmtes Bakterium, auch resistente",
+      "max": 2,
+      "werte": {},
+      "bild": "🧬",
+      "kurz": "Jäger für ein Bakterium"
+    },
+    {
+      "id": "virenhemmer",
+      "kraft": "zukunft",
+      "name": "Virenhemmer, ärztlich verordnet",
+      "wirkung": "Influenzaviren werden langsamer und vermehren sich schlechter",
+      "max": 1,
+      "werte": {
+        "tempo": 0.72
+      },
+      "bild": "🛡️",
+      "kurz": "Bremst Influenza",
+      "welten": [
+        "atemwege"
+      ]
+    },
+    {
+      "id": "pilzmittel",
+      "kraft": "zukunft",
+      "name": "Mittel gegen Pilze",
+      "wirkung": "+60 % Wirkung gegen Pilze",
+      "max": 2,
+      "werte": {
+        "faktor": 1.6
+      },
+      "bild": "🧴",
+      "kurz": "+60 % gegen Pilze",
+      "welten": [
+        "haut"
+      ]
+    }
+  ],
+  "heute": [
+    {
+      "id": "bewegt",
+      "name": "Ich habe mich bewegt",
+      "kraft": "sport",
+      "wirkung": "+5 % Tempo"
+    },
+    {
+      "id": "gegessen",
+      "name": "Ich habe gut gegessen",
+      "kraft": "koerper",
+      "wirkung": "+10 Ausdauer"
+    },
+    {
+      "id": "geschlafen",
+      "name": "Ich habe gut geschlafen",
+      "kraft": "geist",
+      "wirkung": "Etwas mehr Erholung"
+    },
+    {
+      "id": "ruhe",
+      "name": "Ich hatte einen ruhigen Moment",
+      "kraft": "geist",
+      "wirkung": "Bewusstsein startet höher"
+    }
+  ],
+  "rutsche": [
+    {
+      "id": "ballast",
+      "kraft": "koerper",
+      "name": "Ballaststoffe",
+      "bild": "🥦",
+      "kurz": "Futter für gute Bakterien",
+      "max": 99,
+      "werte": {
+        "ladung": 8
+      }
+    },
+    {
+      "id": "trinken",
+      "kraft": "koerper",
+      "name": "Genug trinken",
+      "bild": "💧",
+      "kurz": "+15 Ausdauer",
+      "max": 99,
+      "werte": {
+        "ausdauer": 15
+      }
+    },
+    {
+      "id": "teller",
+      "kraft": "koerper",
+      "name": "Bunter Teller",
+      "bild": "🥗",
+      "kurz": "+20 Ausdauer",
+      "max": 99,
+      "werte": {
+        "ausdauer": 20
+      }
+    },
+    {
+      "id": "haende",
+      "kraft": "zukunft",
+      "name": "Hände waschen",
+      "bild": "🧼",
+      "kurz": "Weg frei gewaschen",
+      "max": 99,
+      "werte": {
+        "waescht": true
+      }
+    },
+    {
+      "id": "spaziergang",
+      "kraft": "sport",
+      "name": "Spaziergang",
+      "bild": "🚶",
+      "kurz": "Einsammeln geht leichter",
+      "max": 99,
+      "werte": {
+        "magnet": 8
+      }
+    },
+    {
+      "id": "atempause",
+      "kraft": "geist",
+      "name": "Atempause",
+      "bild": "🧘",
+      "kurz": "Alles wird langsamer",
+      "max": 99,
+      "werte": {
+        "still": true
+      }
+    },
+    {
+      "id": "antibiotikum",
+      "kraft": "zukunft",
+      "name": "Antibiotikum, ärztlich verordnet",
+      "bild": "💊",
+      "kurz": "+1 gegen Bakterien",
+      "max": 1,
+      "werte": {
+        "antibiotika": 1
+      }
+    },
+    {
+      "id": "fastfood",
+      "kraft": "koerper",
+      "name": "Fast Food",
+      "bild": "🍔",
+      "kurz": "+30 Ausdauer",
+      "kurzpreis": "kaum Futter für gute Bakterien",
+      "max": 99,
+      "werte": {
+        "ausdauer": 30,
+        "leert": true
+      }
+    }
+  ],
+  "wall": [
+    {
+      "id": "pflaster",
+      "kraft": "koerper",
+      "name": "Wunde abdecken",
+      "bild": "🩹",
+      "kurz": "Schützt vor Schmutz und Keimen",
+      "max": 99,
+      "werte": {
+        "riss": -6
+      }
+    },
+    {
+      "id": "teller",
+      "kraft": "koerper",
+      "name": "Bunter Teller",
+      "bild": "🥗",
+      "kurz": "+20 Ausdauer",
+      "max": 99,
+      "werte": {
+        "ausdauer": 20
+      }
+    },
+    {
+      "id": "socken",
+      "kraft": "koerper",
+      "name": "Trockene Füße",
+      "bild": "🧦",
+      "kurz": "Pilze mögen es feucht",
+      "max": 99,
+      "werte": {
+        "trocknet": true
+      }
+    },
+    {
+      "id": "haende",
+      "kraft": "zukunft",
+      "name": "Hände waschen",
+      "bild": "🧼",
+      "kurz": "Weg frei gewaschen",
+      "max": 99,
+      "werte": {
+        "waescht": true
+      }
+    },
+    {
+      "id": "spaziergang",
+      "kraft": "sport",
+      "name": "Spaziergang",
+      "bild": "🚶",
+      "kurz": "Abwehrzelle läuft schneller",
+      "max": 99,
+      "werte": {
+        "flink": 8
+      }
+    },
+    {
+      "id": "schlafen",
+      "kraft": "geist",
+      "name": "Gut schlafen",
+      "bild": "😴",
+      "kurz": "Wall füllt sich schneller",
+      "max": 99,
+      "werte": {
+        "fuelle": 8
+      }
+    },
+    {
+      "id": "atempause",
+      "kraft": "geist",
+      "name": "Atempause",
+      "bild": "🧘",
+      "kurz": "Alles wird langsamer",
+      "max": 99,
+      "werte": {
+        "still": true
+      }
+    },
+    {
+      "id": "antibiotikum",
+      "kraft": "zukunft",
+      "name": "Antibiotikum, ärztlich verordnet",
+      "bild": "💊",
+      "kurz": "+1 gegen Bakterien",
+      "max": 1,
+      "werte": {
+        "antibiotika": 1
+      }
+    },
+    {
+      "id": "sonne",
+      "kraft": "koerper",
+      "name": "Sonnenbad ohne Schutz",
+      "bild": "🌞",
+      "kurz": "+30 Ausdauer",
+      "kurzpreis": "aber UV-Strahlung schadet der Haut",
+      "max": 99,
+      "werte": {
+        "ausdauer": 30,
+        "riss": 8
+      }
+    }
+  ],
+  "flug": [
+    {
+      "id": "teller",
+      "kraft": "koerper",
+      "name": "Bunter Teller",
+      "bild": "🥗",
+      "kurz": "+20 Ausdauer",
+      "max": 99,
+      "werte": {
+        "ausdauer": 20
+      }
+    },
+    {
+      "id": "trinken",
+      "kraft": "koerper",
+      "name": "Genug trinken",
+      "bild": "💧",
+      "kurz": "+15 Ausdauer",
+      "max": 99,
+      "werte": {
+        "ausdauer": 15
+      }
+    },
+    {
+      "id": "krafttraining",
+      "kraft": "sport",
+      "name": "Krafttraining",
+      "bild": "🏋️",
+      "kurz": "Stärkere Schüsse",
+      "max": 99,
+      "werte": {
+        "kraft": 8
+      }
+    },
+    {
+      "id": "ausdauer",
+      "kraft": "sport",
+      "name": "Ausdauertraining",
+      "bild": "🏃",
+      "kurz": "Schnellere Schüsse",
+      "max": 99,
+      "werte": {
+        "schnell": 8
+      }
+    },
+    {
+      "id": "freunde",
+      "kraft": "geist",
+      "name": "Zeit mit Freunden",
+      "bild": "👭",
+      "kurz": "Zwei Helfer an deiner Seite",
+      "max": 99,
+      "werte": {
+        "helfer": 11
+      }
+    },
+    {
+      "id": "schlaf",
+      "kraft": "geist",
+      "name": "Guter Schlaf",
+      "bild": "😴",
+      "kurz": "Schützt vor einem Treffer",
+      "max": 99,
+      "werte": {
+        "schild": 1
+      }
+    },
+    {
+      "id": "atempause",
+      "kraft": "geist",
+      "name": "Atempause",
+      "bild": "🧘",
+      "kurz": "Alles wird langsamer",
+      "max": 99,
+      "werte": {
+        "still": true
+      }
+    },
+    {
+      "id": "phagen",
+      "kraft": "zukunft",
+      "name": "Phagenforschung",
+      "bild": "🧬",
+      "kurz": "Noch Forschung: Jäger gegen MRSA",
+      "max": 99,
+      "werte": {
+        "jaeger": 9
+      }
+    },
+    {
+      "id": "antibiotikum",
+      "kraft": "zukunft",
+      "name": "Antibiotikum, ärztlich verordnet",
+      "bild": "💊",
+      "kurz": "+1 gegen Bakterien",
+      "max": 1,
+      "werte": {
+        "antibiotika": 1
+      }
+    },
+    {
+      "id": "nacht",
+      "kraft": "geist",
+      "name": "Nacht durchgemacht",
+      "bild": "🌙",
+      "kurz": "Schnellere Schüsse",
+      "kurzpreis": "danach müde",
+      "max": 99,
+      "werte": {
+        "schnell": 8,
+        "muede": true
+      }
+    }
+  ]
+}

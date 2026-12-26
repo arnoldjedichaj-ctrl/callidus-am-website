@@ -21,12 +21,14 @@
     "export:kinderbuch-arbeitsfassung-pdf": "node scripts/export-kinderbuch-pdf.mjs --working",
     "export:kinderbuch-kdp-inhalt-pdf": "node scripts/export-kinderbuch-pdf.mjs --final",
     "fix:nexus-images:dry": "node scripts/fix-nexus-images.mjs",
-    "fix:nexus-images": "node scripts/fix-nexus-images.mjs --write"
+    "fix:nexus-images": "node scripts/fix-nexus-images.mjs --write",
+    "test:spiel": "node --test tests/spiel.test.mjs tests/spiel-balance.test.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "latest",
     "astro": "latest",
-    "firebase": "^12.13.0"
+    "firebase": "^12.13.0",
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "firebase-admin": "^12.7.0"
