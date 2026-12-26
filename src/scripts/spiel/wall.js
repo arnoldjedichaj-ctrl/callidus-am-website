@@ -5,10 +5,11 @@ import { laeuft } from './rutsche.js';
 
 export { laeuft, holeEreignisse, artErkennbar, sichtFortschritt, naechsteGefahr, nutzeStille, berechneSterne } from './rutsche.js';
 
+// Endgegner: boss = Treffer bis zum Sieg, ramm = Tempo beim Rammen, holt = Ausholzeit, wucht = Schaden, helfer = Erreger, die er nach jedem Angriff mitbringt, luft = Ausdauer, die man vor dem Endkampf zurückbekommt.
 export const STUFEN = {
-  entspannt: { tempo: 0.85, menge: 0.8, schaden: 0.75, boss: 0.8, xp: 1 },
-  normal: { tempo: 1, menge: 1, schaden: 1.1, boss: 1, xp: 1.25 },
-  schwer: { tempo: 1.08, menge: 1.08, schaden: 1.3, boss: 1.3, xp: 1.75 },
+  entspannt: { tempo: 0.85, menge: 0.7, schaden: 0.75, boss: 0.45, ramm: 0.72, holt: 1.5, wucht: 0.6, helfer: 0, luft: 25, xp: 1 },
+  normal: { tempo: 1, menge: 0.83, schaden: 1.1, boss: 0.6, ramm: 0.78, holt: 1.35, wucht: 0.65, helfer: 1, luft: 25, xp: 1.25 },
+  schwer: { tempo: 1.08, menge: 1.08, schaden: 1.3, boss: 1.3, ramm: 1, holt: 1, wucht: 1, helfer: 2, luft: 0, xp: 1.75 },
 };
 export const HALB = 50; export const OBEN = -128; export const STUECK = 3;
 export const BOSS_R = 14; export const HAELT = 4.6;
@@ -114,23 +115,23 @@ function bewegeZelle(w, dt) {
 
 // ---- Endgegner: rammt den Wall. Genug Wall im Weg wirft ihn zurück. ----
 function starteBoss(w) {
-  const hp = Math.round(BOSS_LEBEN * STUFEN[w.stufe].boss) + w.bosse * 2; w.phase = 'boss'; w.schlange = [];
+  const hp = Math.round(BOSS_LEBEN * STUFEN[w.stufe].boss) + w.bosse * 2; w.phase = 'boss'; w.schlange = []; w.spieler.hp = Math.min(w.spieler.maxHp, w.spieler.hp + STUFEN[w.stufe].luft);
   w.boss = { typ: w.region.boss, x: 0, y: OBEN - 20, hp, maxHp: hp, lage: 'schwebt', rest: 3, wucht: 0, ziel: 0, alter: 0, treffer: 0, gewandelt: false }; melde(w, 'boss');
 }
 function bewegeBoss(w, dt) {
   const b = w.boss; const st = STUFEN[w.stufe]; b.alter += dt; b.treffer = Math.max(0, b.treffer - dt); b.rest -= dt;
   if (b.lage === 'schwebt') {
     const zx = Math.sin(b.alter * 0.9) * 28; b.x += (zx - b.x) * Math.min(1, dt * 2.5); b.y += (ORT - b.y) * Math.min(1, dt * 2.5);
-    if (b.rest <= 0) { b.lage = 'zielt'; b.rest = b.gewandelt ? 0.85 : 1.1; b.ziel = (w.zufall() * 2 - 1) * w.riss * 0.6; melde(w, 'warnung'); }
+    if (b.rest <= 0) { b.lage = 'zielt'; b.rest = (b.gewandelt ? 0.85 : 1.1) * st.holt; b.ziel = (w.zufall() * 2 - 1) * w.riss * 0.6; melde(w, 'warnung'); }
   } else if (b.lage === 'zielt') { if (b.rest <= 0) { b.lage = 'rammt'; b.wucht = b.gewandelt ? 7 : 6; b.start = { x: b.x, y: b.y }; } } else if (b.lage === 'rammt') {
-    const dx = b.ziel - b.x; const dy = -b.y; const l = Math.hypot(dx, dy) || 1; const v = (b.gewandelt ? 82 : 66) * st.tempo * dt; b.x += dx / l * v; b.y += dy / l * v;
+    const dx = b.ziel - b.x; const dy = -b.y; const l = Math.hypot(dx, dy) || 1; const v = (b.gewandelt ? 82 : 66) * st.tempo * st.ramm * dt; b.x += dx / l * v; b.y += dy / l * v;
     for (const s of w.wall) if (s.rest > 0 && b.wucht > 0 && abstand(b.x, b.y, s) < BOSS_R) { s.rest = 0; b.wucht -= 1; melde(w, 'bruch', { x: s.x1, y: s.y1 }); }
-    if (b.wucht <= 0) { triffBoss(w, 1); if (!w.boss || b.tot) return; zurueck(w, b); } else if (b.y >= -BOSS_R * 0.55) { verletze(w, 20, 7, b.x); if (!laeuft(w)) return; zurueck(w, b); }
+    if (b.wucht <= 0) { triffBoss(w, 1); if (!w.boss || b.tot) return; zurueck(w, b); } else if (b.y >= -BOSS_R * 0.55) { verletze(w, 20 * st.wucht, 7 * st.wucht, b.x); if (!laeuft(w)) return; zurueck(w, b); }
   }
 }
 function zurueck(w, b) {
   b.lage = 'schwebt'; b.rest = (b.gewandelt ? 1.7 : 2.4) / STUFEN[w.stufe].tempo;
-  const n = b.gewandelt ? 3 : 2; for (let i = 0; i < n; i += 1) w.schlange.push({ typ: i % 2 ? 'staph' : 'pilz', x: klemme(b.x + (i - 1) * 22, -44, 44), warte: 0.5 + i * 0.3 });
+  const n = STUFEN[w.stufe].helfer + (b.gewandelt ? 1 : 0); for (let i = 0; i < n; i += 1) w.schlange.push({ typ: i % 2 ? 'staph' : 'pilz', x: klemme(b.x + (i - 1) * 22, -44, 44), warte: 0.5 + i * 0.3 });
 }
 export function triffBoss(w, menge) {
   const b = w.boss; if (!b || b.tot) return;

@@ -12,13 +12,13 @@ const leer = (o) => { const w = neu(o); w.naechste = 1e9; w.symbolZeit = 1e9; re
 const laufe = (w, sek, ein) => { for (let i = 0; i < sek * 60; i += 1) W.schritt(w, 1 / 60, ein); };
 const strich = (w, x1, x2, y) => { W.setzeAn(w, x1, y); W.ziehe(w, x2, y); W.setzeAb(w); };
 
-// Testspieler mit begrenztem Tempo: „gut“ zieht alle 0,55 s einen Strich, „mittel“ alle 1,05 s und ungenau, „lager“ stur vor der Wunde.
+// Testspieler mit begrenztem Tempo: „gut“ zieht alle 0,55 s einen Strich, „mittel“ alle 1,05 s und ungenau, „neuling“ langsam, ungenau und oft abgelenkt, „lager“ stur vor der Wunde.
 function spiele(stufe, koennen, saat, modus = 'welt', grenze = 260) {
   const w = neu({ stufe, saat, modus }); let z = saat * 7919 % 9973; const los = () => { z = (z * 16807 + 11) % 2147483647; return z / 2147483647; }; let warte = 0;
   while (W.laeuft(w) && w.zeit < grenze) {
     warte -= 0.05;
-    if (warte <= 0 && koennen === 'lager') { warte = 0.6; if (w.vorrat > w.riss * 2 + 8) strich(w, -w.riss - 4, w.riss + 4, -14); } else if (warte <= 0 && koennen === 'mittel' && los() < 0.18) { warte = 0.9; } else if (warte <= 0 && koennen !== 'still') {
-      const fehler = koennen === 'gut' ? 1.5 : 6; const da = w.gegner.filter((g) => !g.klebt && g.y > -95).sort((a, b) => b.y - a.y); const b = w.boss; warte = koennen === 'gut' ? 0.55 : 1.05;
+    if (warte <= 0 && koennen === 'lager') { warte = 0.6; if (w.vorrat > w.riss * 2 + 8) strich(w, -w.riss - 4, w.riss + 4, -14); } else if (warte <= 0 && (koennen === 'mittel' || koennen === 'neuling') && los() < (koennen === 'mittel' ? 0.18 : 0.26)) { warte = 0.9; } else if (warte <= 0 && koennen !== 'still') {
+      const fehler = koennen === 'gut' ? 1.5 : koennen === 'mittel' ? 6 : 8; const da = w.gegner.filter((g) => !g.klebt && g.y > -95).sort((a, b) => b.y - a.y); const b = w.boss; warte = koennen === 'gut' ? 0.55 : koennen === 'mittel' ? 1.05 : 1.3;
       if (b && (b.lage === 'zielt' || (b.lage === 'rammt' && b.y < -50)) && !b.tot) { const t = 0.55; const x = b.x + (b.ziel - b.x) * t + (los() - 0.5) * fehler * 2; const y = b.y * (1 - t); strich(w, x - 12, x + 12, y); } else if (da.length) {
         const g = da[0]; const nah = da.filter((q) => Math.abs(q.y - g.y) < 11 && Math.abs(q.x - g.x) < 28); const y = Math.min(-4, g.y + 9); const e = (los() - 0.5) * fehler * 2; strich(w, Math.min(...nah.map((q) => q.x)) - 5 + e, Math.max(...nah.map((q) => q.x)) + 5 + e, y);
       } else { const q = w.symbole.find((s) => !s.karte.kurzpreis && Math.abs(s.x) < 45); if (q) { W.setzeAn(w, q.x, q.y); W.setzeAb(w); } }
@@ -60,10 +60,11 @@ test('Symbole wirken, Tasten zeichnen', () => {
 test('Jede Stufe ist zu gewinnen und zu verlieren, Endlos geht weiter', () => {
   const tafel = {}; const n = 12;
   for (const stufe of Object.keys(W.STUFEN)) {
-    const lauf = (k) => Array.from({ length: n }, (_, i) => spiele(stufe, k, i * 31 + 5)); const [g, m, l, s] = ['gut', 'mittel', 'lager', 'still'].map(lauf); const siege = (r) => r.filter((w) => w.phase === 'gewonnen').length; const d = (r, f) => Math.round(r.reduce((a, w) => a + f(w), 0) / n);
-    tafel[stufe] = { gut: siege(g), mittel: siege(m), lager: siege(l), still: siege(s), zeitGut: d(g, (w) => w.zeit), zeitMittel: d(m, (w) => w.zeit), zeitLager: d(l, (w) => w.zeit), zeitStill: d(s, (w) => w.zeit), hpGut: d(g, (w) => w.spieler.hp), hpMittel: d(m, (w) => w.spieler.hp), xp: d(m, W.berechneXp) };
+    const lauf = (k) => Array.from({ length: n }, (_, i) => spiele(stufe, k, i * 31 + 5)); const [g, m, a, l, s] = ['gut', 'mittel', 'neuling', 'lager', 'still'].map(lauf); const siege = (r) => r.filter((w) => w.phase === 'gewonnen').length; const d = (r, f) => Math.round(r.reduce((a, w) => a + f(w), 0) / n);
+    tafel[stufe] = { gut: siege(g), mittel: siege(m), neuling: siege(a), neulingBoss: a.filter((w) => w.boss).length, lager: siege(l), still: siege(s), zeitGut: d(g, (w) => w.zeit), zeitMittel: d(m, (w) => w.zeit), zeitNeuling: d(a, (w) => w.zeit), zeitLager: d(l, (w) => w.zeit), zeitStill: d(s, (w) => w.zeit), hpGut: d(g, (w) => w.spieler.hp), hpMittel: d(m, (w) => w.spieler.hp), xp: d(m, W.berechneXp) };
   }
   console.table(tafel);
   for (const [k, q] of Object.entries(tafel)) { assert.ok(q.gut >= 9, `${k} kaum gewinnbar`); assert.equal(q.still, 0); assert.ok(q.lager <= q.mittel, `${k}: stures Mauern ist zu stark`); }
+  assert.ok(tafel.normal.neuling >= 7, 'Normal ist für Neulinge zu schwer'); assert.ok(tafel.entspannt.neuling >= 9, 'Entspannt ist für Neulinge zu schwer'); assert.ok(tafel.schwer.neuling <= tafel.normal.neuling);
   const e = spiele('entspannt', 'gut', 5, 'endlos', 260); assert.ok(e.bosse >= 1); assert.deepEqual(W.berechneSterne(e), [false, false, false]);
 });
