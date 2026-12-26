@@ -1,4 +1,5 @@
 // Gemeinsame Bühne der Inselspiele: Licht, Himmel, Kamera, Konfetti, viele gleiche Teile.
+import { pixel } from '../schaerfe.js';
 import {
   BufferAttribute, CanvasTexture, CircleGeometry, Color, DirectionalLight, Euler, Group, HemisphereLight, IcosahedronGeometry, InstancedMesh, Matrix4, Mesh, MeshBasicMaterial, MeshStandardMaterial, PerspectiveCamera, PlaneGeometry, Quaternion, Scene, SphereGeometry, SRGBColorSpace, Vector3, WebGLRenderer,
 } from 'three';
@@ -32,7 +33,7 @@ export function baueBuehne(leinwand, { himmel, oben = '#f3fbff', unten = '#9cc07
     zelle(m = 1) { const c = baueZelle(); c.g.scale.setScalar(m); szene.add(c.g); return c; }, calli(x, y, z, opt) { calli.g.position.set(x, y + 0.68, z); bewegeCalli(calli, b.dt, { zeit: b.t, ...opt }); calli.g.rotation.y = opt.dreh ?? 0; }, calliFigur: calli.g,
     schatten(x, y, z, m) { const s = netz(schattenform, schattenbild, x, y, z); s.scale.setScalar(m); return s; },
     // Passt den Ausschnitt so an, dass mindestens minB mal minH Einheiten zu sehen sind.
-    passe(breitePx, hoehePx, dpr, minB, minH) { r.setPixelRatio(Math.min(dpr, 2) * gross); r.setSize(breitePx, hoehePx, false); kamera.aspect = breitePx / hoehePx; b.hochkant = breitePx < hoehePx; b.hoehe = Math.max(minH, minB * hoehePx / breitePx); b.breite = b.hoehe * breitePx / hoehePx; kamera.fov = 2 * Math.atan(b.hoehe / 2 / TIEFE) * 180 / Math.PI; kamera.updateProjectionMatrix(); },
+    passe(breitePx, hoehePx, dpr, minB, minH) { r.setPixelRatio(pixel(dpr, gross)); r.setSize(breitePx, hoehePx, false); kamera.aspect = breitePx / hoehePx; b.hochkant = breitePx < hoehePx; b.hoehe = Math.max(minH, minB * hoehePx / breitePx); b.breite = b.hoehe * breitePx / hoehePx; kamera.fov = 2 * Math.atan(b.hoehe / 2 / TIEFE) * 180 / Math.PI; kamera.updateProjectionMatrix(); },
     blicke(x, y, hoch = 1.2, ruettel = 0) { kamera.position.set(x + ruettel, y + hoch, TIEFE); kamera.lookAt(x + ruettel, y, 0); hinten.position.set(x, y - hoch * 3, -95); hinten.scale.set(b.breite * 4.8, b.hoehe * 4.8, 1); },
     welt(px, py) { pos.set(px * 2 - 1, 1 - py * 2, 0.5).unproject(kamera).sub(kamera.position); const q = -kamera.position.z / pos.z; return { x: kamera.position.x + pos.x * q, y: kamera.position.y + pos.y * q }; }, // Bildpunkt (0 bis 1) auf der Spielfläche z = 0
     beginn(zeit, ruhig) { b.dt = Math.min(0.05, Math.max(0.001, zeit - b.zuletzt || 0.016)); b.zuletzt = zeit; b.t = ruhig ? 0 : zeit; return b.dt; },

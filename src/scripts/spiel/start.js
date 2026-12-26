@@ -252,8 +252,8 @@ function starte(wurzel) {
     welt = spiel.erstelleWelt({ erreger, karten, rutschkarten, wallkarten, flugkarten, region, modus, stufe: stand.stufe, weite: spiel === B ? weiteFuer(window.innerWidth, window.innerHeight, window.innerWidth <= 820 ? 148 : 80) : 1, impfung: stand.impfung && region.impfung ? region.impfung : null, heute: S.heuteWahl(stand, heute()), kraefte: stufen });
     const arten = new Set([region.boss, ...region.phasen.flatMap((p) => p.arten)].map((t) => erreger[t].art)); [...$('legende').children].forEach((x) => { x.hidden = !arten.has(x.dataset.art); });
     effekte = eigen ? { ereignis: (e, w) => ansicht?.ereignis(e, w), schritt() {} } : erstelleEffekte(ruhig); gezeigt.clear(); ansichtName = ''; ansicht = null; uhr = 0; rest = 0; letzte = 0; halt = ''; sprechBis = 0; frei = 0;
-    letzterSatz = ''; ansage(''); for (const f of ['anleitung', 'pause', 'ende', 'begleiter', 'sichtbanner', 'meldung']) $(f).hidden = true; wurzel.querySelectorAll('.lc-gewinn,.lc-plus').forEach((x) => x.remove());
-    held?.schalte(false); $('zurueck').textContent = ausHub ? 'Körperwelt' : 'Übersicht'; buehne.hidden = false; document.documentElement.classList.add('lc-spielt'); if (raum) { raum.neustart(welt); masse(raum); raum.leinwand.hidden = true; } wechsle(); $('feld').focus({ preventScroll: true });
+    setzeText('beenden', ausHub ? 'Zurück zur Spielwelt' : 'Runde beenden'); letzterSatz = ''; ansage(''); for (const f of ['anleitung', 'pause', 'ende', 'begleiter', 'sichtbanner', 'meldung']) $(f).hidden = true; wurzel.querySelectorAll('.lc-gewinn,.lc-plus').forEach((x) => x.remove());
+    held?.schalte(false); $('zurueck').textContent = ausHub ? 'Zurück zur Spielwelt' : 'Übersicht'; buehne.hidden = false; document.documentElement.classList.add('lc-spielt'); if (raum) { raum.neustart(welt); masse(raum); raum.leinwand.hidden = true; } wechsle(); $('feld').focus({ preventScroll: true });
     if (stand.ansicht === 'raum' || welt.sicht > 1) bereiteRaumVor();
     banner(region.name, modus === 'endlos' ? '∞' : '');
     // Beim ersten Besuch zeigt ein kurzes Bild, wie die Welt geht. Danach steht die Hilfe in der Pause.
@@ -353,7 +353,7 @@ function starte(wurzel) {
   const klick = (n, f) => $(n).addEventListener('click', f, { signal });
   // Aus der Körperwelt gestartet? Dann geht es nach der Runde auch dorthin zurück.
   const figur = erstelleFigurwahl({ wurzel, signal, ton, stand, sichere, ruhig });
-  const hub = erstelleHub({ figur, wurzel, signal, ton, stand, sichere, heute, welten, inseln, erreger, offen, naechsteWelt, ruhig, spiele: (w, art) => { if (w.id === 'wattrennen') { window.location.assign('/spiel/wattrennen/index.html'); return; } ausHub = true; if (w.id === 'ballon') { ballon.oeffne(); return; } if (w.id === 'teller') { teller.oeffne(); return; } if (INSELSPIELE.includes(w.id)) { insel.oeffne(w.id); return; } beginne(w, art); }, verlassen: () => { ausHub = false; held?.schalte(true); zeigeStand(); $('start').focus({ preventScroll: true }); }, faelltAus: () => { ausHub = false; $('ersatz').hidden = false; held?.schalte(true); zeigeStand(); $('ersatz').scrollIntoView({ block: 'center' }); } });
+  const hub = erstelleHub({ figur, wurzel, signal, ton, stand, sichere, heute, welten, inseln, erreger, offen, naechsteWelt, ruhig, spiele: (w, art) => { if (w.id === 'wattrennen') { window.location.assign('/spiel/wattrennen/index.html'); return; } ausHub = true; if (w.id === 'ballon') { ballon.oeffne(); return; } if (w.id === 'teller') { teller.oeffne(); return; } if (INSELSPIELE.includes(w.id)) { insel.oeffne(w.id); return; } beginne(w, art); }, verlassen: (inGruppe = false) => { ausHub = false; $('zurgruppe').hidden = !inGruppe; held?.schalte(true); zeigeStand(); $(inGruppe ? 'zurgruppe' : 'start').focus({ preventScroll: true }); }, faelltAus: () => { ausHub = false; $('ersatz').hidden = false; held?.schalte(true); zeigeStand(); $('ersatz').scrollIntoView({ block: 'center' }); } });
   const ballon = erstelleAtemballon({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck: () => hub.oeffne('ballon') });
   const teller = erstelleTellerturm({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck: () => hub.oeffne('teller') });
   const insel = erstelleInselspiel({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck: (id) => hub.oeffne(id) });
@@ -362,7 +362,7 @@ function starte(wurzel) {
   klick('start', () => { if (!$('ersatz').hidden) { $('ersatz').scrollIntoView({ block: 'center' }); return; } const tor = $('start'); tor.classList.add('ist-auf'); setTimeout(() => { tor.classList.remove('ist-auf'); if (signal.aborted) return; held?.schalte(false); hub.oeffne(); }, ruhig ? 0 : 480); }); klick('nochmal', () => { if (performance.now() > frei) beginne(region, modus); }); klick('weiter', weiter); klick('anleitung', weiter);
   klick('naechste', () => { if (performance.now() > frei) beginne(welten[welten.indexOf(region) + 1]); });
   alle('welt').forEach((b) => { const x = welten.find((y) => y.id === b.dataset.lcWelt); b.querySelector('[data-spiel]').addEventListener('click', () => { ausHub = false; beginne(x); }, { signal }); b.querySelector('[data-endlos]').addEventListener('click', () => { ausHub = false; beginne(x, 'endlos'); }, { signal }); }); klick('pauseknopf', pausiere);
-  klick('beenden', heim); klick('zurueck', heim);
+  for (const n of ['beenden', 'zurueck', 'haus']) klick(n, heim); klick('zurgruppe', () => { held?.schalte(false); hub.oeffne(); });
   klick('zumbuch', () => { ausHub = false; schliesse(); $('abwehrbuch').scrollIntoView({ behavior: ruhig ? 'auto' : 'smooth' }); });
   klick('antibiotikum', () => { if (!halt) spiel.nutzeAntibiotikum(welt); }); klick('stille', () => { if (!halt) stille(); });
   const stille = () => { if (spiel.nutzeStille(welt)) return; wackle('stille'); if (welt.sicht < 3) meldung('🧘🔒', 'riskant', 'Der stille Moment öffnet sich mit der Stufe Klarheit.'); else meldung('🧘⏳', 'riskant', 'Der stille Moment braucht noch etwas Zeit.'); };
@@ -395,6 +395,8 @@ function starte(wurzel) {
   zeigeStand(); $('start').disabled = false;
   // Zurück aus dem Wattrennen geht es gleich wieder in die Spielwelt.
   { const adresse = new URL(window.location.href); if (adresse.searchParams.get('von') === 'wattrennen') { adresse.searchParams.delete('von'); window.history.replaceState(window.history.state, '', adresse); if ($('ersatz').hidden) hub.oeffne('wattrennen'); } }
+  // Einladung: /spiel/#gruppe=CODE öffnet die Spielwelt, beigetreten wird erst mit einem Tipp.
+  { const c = /^#gruppe=([A-Za-z2-9]{5})$/.exec(window.location.hash)?.[1]; if (c) { window.history.replaceState(window.history.state, '', window.location.pathname + window.location.search); if ($('ersatz').hidden) { held?.schalte(false); hub.oeffne('', c.toUpperCase()); } } }
   if (import.meta.env.DEV) window.__lucidus = { hub, figur, ballon, teller, insel, get welt() { return welt; }, get ansicht() { return ansichtName; }, get halt() { return halt; }, stand, R, F };
   return () => { abbruch.abort(); schliesse(); held?.zerstoere(); ton.ende(); };
 }

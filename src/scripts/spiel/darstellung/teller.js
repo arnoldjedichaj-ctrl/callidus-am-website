@@ -1,4 +1,5 @@
 // Der Teller-Turm in 3D: Tisch im Garten, Lebensmittel an der Goldschiene, am Ende der Heißhunger.
+import { pixel } from '../schaerfe.js';
 import {
   BoxGeometry, CanvasTexture, CapsuleGeometry, CatmullRomCurve3, CircleGeometry, Color, ConeGeometry, CylinderGeometry, DirectionalLight, Euler, Group, HemisphereLight, IcosahedronGeometry, InstancedMesh, Matrix4, Mesh, MeshBasicMaterial,
   MeshStandardMaterial, PerspectiveCamera, PlaneGeometry, Quaternion, RepeatWrapping, Scene, SphereGeometry, SRGBColorSpace, TorusGeometry, TubeGeometry, Vector3, WebGLRenderer,
@@ -47,7 +48,7 @@ export async function erstelleTellerbild(leinwand, w, ruhig) {
   const stelleKamera = () => { kamera.fov = 2 * Math.atan(hoch * zoom / 2 / TIEFE) * 180 / Math.PI; kamera.updateProjectionMatrix(); };
   await r.compileAsync(szene, kamera);
   return {
-    groesse(b, h, dpr) { r.setPixelRatio(Math.min(dpr, 2) * gross); r.setSize(b, h, false); kamera.aspect = b / h; hochkant = b < h; hoch = hochkant ? Math.max(14, 7.4 * h / b) : 10.4; breit = hoch * b / h; stelleKamera(); },
+    groesse(b, h, dpr) { r.setPixelRatio(pixel(dpr, gross)); r.setSize(b, h, false); kamera.aspect = b / h; hochkant = b < h; hoch = hochkant ? Math.max(14, 7.4 * h / b) : 10.4; breit = hoch * b / h; stelleKamera(); },
     vereinfache() { if (gross <= 0.5) return false; gross -= 0.25; return true; },
     neustart(neu) { w = neu; for (const q of stuecke.values()) szene.remove(q.g); stuecke.clear(); for (const q of truemmer) szene.remove(q.g); truemmer.length = 0; koerner.length = 0; zuletzt = 0; jubel = 0; staunt = 0; bossDa = 0; bossWeg = 0; mitte = 1.6; zoom = 1; kaut = 0; },
     ereignis(e) {

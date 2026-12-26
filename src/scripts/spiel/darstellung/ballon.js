@@ -1,4 +1,5 @@
 // Die Ballonfahrt in 3D: Aus der Dämmerung wird Morgen, je ruhiger man mitatmet.
+import { pixel } from '../schaerfe.js';
 import {
   CanvasTexture, CapsuleGeometry, CircleGeometry, Color, CylinderGeometry, DirectionalLight, Euler, Group, HemisphereLight, IcosahedronGeometry, InstancedMesh, Matrix4, Mesh, MeshBasicMaterial, MeshStandardMaterial,
   PerspectiveCamera, PlaneGeometry, Quaternion, Scene, SphereGeometry, SRGBColorSpace, Vector3, WebGLRenderer,
@@ -44,7 +45,7 @@ export async function erstelleBallonbild(leinwand, w, ruhig) {
   await r.compileAsync(szene, kamera);
   return {
     groesse(b, h, dpr) {
-      r.setPixelRatio(Math.min(dpr, 2) * gross); r.setSize(b, h, false); kamera.aspect = b / h; hochkant = b < h; hoch = hochkant ? 17.5 : 13; breit = hoch * b / h; kamera.fov = 2 * Math.atan(hoch / 2 / TIEFE) * 180 / Math.PI; kamera.position.set(0, 0, TIEFE); kamera.updateProjectionMatrix();
+      r.setPixelRatio(pixel(dpr, gross)); r.setSize(b, h, false); kamera.aspect = b / h; hochkant = b < h; hoch = hochkant ? 17.5 : 13; breit = hoch * b / h; kamera.fov = 2 * Math.atan(hoch / 2 / TIEFE) * 180 / Math.PI; kamera.position.set(0, 0, TIEFE); kamera.updateProjectionMatrix();
       Object.assign(mass, hochkant ? { x: -breit * 0.2, unten: -1.2, hub: 6.4, m: 0.88 } : { x: -breit * 0.2, unten: -1.3, hub: 5.4, m: 1 }); mass.tempo = (breit / 2 - mass.x) / (hochkant ? 3.6 : 5.6);
       const fern = (TIEFE + 90) / TIEFE; for (const m of [abend, morgen]) m.scale.set(breit * fern * 1.1, hoch * fern * 1.1, 1); hof.scale.setScalar(75);
     },
