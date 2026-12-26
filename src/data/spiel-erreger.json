@@ -1,0 +1,335 @@
+{
+  "hinweis": "Allgemeines Wissen, ersetzt keinen ärztlichen Rat. Inhalte zuletzt gegen die Quellen geprüft am 25.12.2026.",
+  "erreger": {
+    "rhino": {
+      "name": "Rhinovirus",
+      "art": "virus",
+      "farbe": "#a06bff",
+      "radius": 12,
+      "leben": 12,
+      "tempo": 74,
+      "schaden": 6,
+      "energie": 1,
+      "calli": "Rhinovirus, ein Erkältungsvirus. Viren brauchen fremde Zellen. Halte sie davon fern!",
+      "buch": {
+        "was": "Rhinoviren gehören zu den typischen Erkältungsviren. Eine Erkältung verläuft meist mild, mit Schnupfen, Husten oder Halsschmerzen.",
+        "uebertragung": "Vor allem über Tröpfchen und Aerosole beim Husten, Niesen, Sprechen und Atmen, außerdem über Hände und gemeinsam benutzte Gegenstände.",
+        "schutz": "Hände waschen, regelmäßig lüften, in die Armbeuge husten und niesen, bei Krankheit zu Hause bleiben. Antibiotika wirken nicht gegen Viren.",
+        "arzt": "Wenn die Beschwerden stark sind, nach einigen Tagen nicht besser oder sogar schlimmer werden, bei hohem Fieber oder Atemnot. Menschen mit erhöhtem Risiko fragen besser früh nach."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), Atemwegsinfektionen",
+        "url": "https://www.infektionsschutz.de/infektionen/krankheitsbilder/atemwegsinfektionen/"
+      },
+      "quelle2": {
+        "name": "infektionsschutz.de (BIÖG), Viren",
+        "url": "https://www.infektionsschutz.de/infektionen/erregerarten/viren/"
+      }
+    },
+    "influenza": {
+      "name": "Influenzavirus",
+      "art": "virus",
+      "farbe": "#ff2f5f",
+      "radius": 15,
+      "leben": 24,
+      "tempo": 66,
+      "schaden": 9,
+      "energie": 2,
+      "impfbar": "Grippe",
+      "calli": "Influenza! Die echte Grippe ist etwas anderes als eine Erkältung.",
+      "boss": {
+        "name": "Grippewelle",
+        "radius": 64,
+        "leben": 2300,
+        "tempo": 58,
+        "schaden": 16,
+        "calli": "Die Grippewelle! Antibiotika helfen hier nicht. Bleib in Bewegung.",
+        "wandel": "Das Virus hat seine Oberfläche verändert. Darum wird der Impfstoff jedes Jahr angepasst.",
+        "farbe": "#ff2450",
+        "farbe2": "#9a4dff",
+        "brut": "influenza",
+        "muster": [
+          "brut",
+          "ansturm"
+        ]
+      },
+      "buch": {
+        "was": "Influenzaviren verursachen die echte Grippe. Sie beginnt oft plötzlich mit Fieber, Halsschmerzen, trockenem Husten sowie Muskel- und Kopfschmerzen.",
+        "uebertragung": "Über Tröpfchen beim Husten, Niesen oder Sprechen und über Hände oder Gegenstände wie Türklinken. Die Grippe ist sehr ansteckend.",
+        "schutz": "Die jährliche Impfung gilt als wichtigster Schutz. Empfohlen ist sie unter anderem ab 60 Jahren, in der Schwangerschaft, bei bestimmten Grunderkrankungen und für medizinisches Personal.",
+        "arzt": "Bei schweren oder zunehmenden Beschwerden. Gefürchtet ist vor allem eine Lungenentzündung. Antibiotika helfen nur, wenn zusätzlich Bakterien im Spiel sind."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), Grippe",
+        "url": "https://www.infektionsschutz.de/erregersteckbriefe/grippe-influenza/"
+      }
+    },
+    "pneumo": {
+      "name": "Pneumokokken",
+      "art": "bakterium",
+      "farbe": "#ffc21a",
+      "radius": 15,
+      "leben": 34,
+      "tempo": 46,
+      "schaden": 9,
+      "energie": 2,
+      "teilung": 10,
+      "impfbar": "Pneumokokken",
+      "calli": "Pneumokokken sind Bakterien. Sie teilen sich selbst. Triff sie früh!",
+      "buch": {
+        "was": "Pneumokokken sind Bakterien. Viele Menschen tragen sie im Nasen-Rachen-Raum, ohne krank zu werden. Sie können Ohren- und Nebenhöhlenentzündungen, Lungenentzündung, Hirnhautentzündung und Blutvergiftung auslösen.",
+        "uebertragung": "Über Tröpfchen, etwa beim Husten oder Niesen. Auch Menschen ohne Beschwerden können sie weitergeben.",
+        "schutz": "Die STIKO empfiehlt eine einmalige Impfung ab 60 Jahren und bei bestimmten Risikofaktoren schon ab 18. Für Kinder gibt es eigene Empfehlungen.",
+        "arzt": "Bei hohem Fieber, Atemnot, schmerzhaftem Husten oder starkem Krankheitsgefühl rasch ärztlich abklären. Schwere Erkrankungen werden mit Antibiotika behandelt."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), Pneumokokken-Impfung",
+        "url": "https://www.infektionsschutz.de/impfen/fuer-erwachsene/pneumokokken-impfung-bei-erwachsenen/"
+      },
+      "quelle2": {
+        "name": "infektionsschutz.de (BIÖG), Bakterien",
+        "url": "https://www.infektionsschutz.de/infektionen/erregerarten/bakterien/"
+      }
+    },
+    "hib": {
+      "name": "Haemophilus influenzae",
+      "art": "bakterium",
+      "farbe": "#4fe04a",
+      "radius": 13,
+      "leben": 25,
+      "tempo": 60,
+      "schaden": 8,
+      "energie": 2,
+      "teilung": 9,
+      "impfbar": "Hib",
+      "calli": "Namensfalle! Haemophilus influenzae klingt nach Grippe, ist aber ein Bakterium.",
+      "buch": {
+        "was": "Trotz des Namens kein Grippevirus, sondern ein Bakterium. Der Typ b, kurz Hib, kann Hirnhautentzündung, Kehldeckelentzündung, Lungenentzündung und Blutvergiftung auslösen, vor allem bei kleinen Kindern.",
+        "uebertragung": "Vor allem über Tröpfchen, aber auch über gemeinsam benutzte Gegenstände wie Trinkgläser.",
+        "schutz": "Gegen Typ b empfiehlt die STIKO die Impfung für alle Säuglinge, meist als Teil der Sechsfachimpfung. Gegen andere Typen gibt es keine Impfung.",
+        "arzt": "Eine Hib-Erkrankung ist ein Notfall: Lebensbedrohliche Folgen können innerhalb von Stunden auftreten. Sie wird so schnell wie möglich mit Antibiotika behandelt."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), Hib-Impfung",
+        "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/hib-impfung-bei-kindern/"
+      }
+    },
+    "rota": {
+      "name": "Rotavirus",
+      "art": "virus",
+      "farbe": "#3f7dff",
+      "radius": 12,
+      "leben": 15,
+      "tempo": 78,
+      "schaden": 7,
+      "energie": 1,
+      "calli": "Rotaviren trifft man vor allem bei kleinen Kindern. Auch sie brauchen fremde Zellen.",
+      "buch": {
+        "was": "Rotaviren gehören zu den häufigsten Ursachen für Magen-Darm-Erkrankungen bei kleinen Kindern. Typisch sind wässriger Durchfall, Erbrechen und Bauchschmerzen.",
+        "uebertragung": "Meist über kleinste Stuhlreste an den Händen, auch über Gegenstände wie Armaturen oder Handtücher.",
+        "schutz": "Für Säuglinge empfiehlt die STIKO eine Schluckimpfung. Für alle gilt: Hände mit Seife waschen. Antibiotika wirken nicht gegen Viren.",
+        "arzt": "Bei Säuglingen und kleinen Kindern früh, denn der Flüssigkeitsverlust kann gefährlich werden. Auch Schwangere, Ältere und Geschwächte sollten nicht lange warten."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), Rotaviren",
+        "url": "https://www.infektionsschutz.de/erregersteckbriefe/rotaviren/"
+      },
+      "quelle2": {
+        "name": "infektionsschutz.de (BIÖG), Viren",
+        "url": "https://www.infektionsschutz.de/infektionen/erregerarten/viren/"
+      }
+    },
+    "noro": {
+      "name": "Norovirus",
+      "art": "virus",
+      "farbe": "#00d5c8",
+      "radius": 13,
+      "leben": 22,
+      "tempo": 84,
+      "schaden": 8,
+      "energie": 2,
+      "calli": "Noroviren sind sehr ansteckend. Wasch dir die Hände gründlich mit Seife.",
+      "boss": {
+        "name": "Norovirus-Ausbruch",
+        "radius": 60,
+        "leben": 2700,
+        "tempo": 50,
+        "schaden": 16,
+        "farbe": "#00c9d6",
+        "farbe2": "#ff3fa4",
+        "brut": "noro",
+        "muster": [
+          "brut",
+          "ring"
+        ],
+        "calli": "Ein Norovirus-Ausbruch! Weich den Tröpfchen aus.",
+        "wandel": "Der Ausbruch wird heftiger. Jetzt fliegen mehr Tröpfchen!"
+      },
+      "buch": {
+        "was": "Noroviren verursachen Brechdurchfall, der meist plötzlich beginnt und oft nach ein bis zwei Tagen abklingt. Hauptsaison ist von Oktober bis März.",
+        "uebertragung": "Meist von Mensch zu Mensch über die Hände, über Tröpfchen beim Erbrechen, über Gegenstände wie Türgriffe und über Lebensmittel.",
+        "schutz": "Hände mit Wasser und Seife waschen, Kontakt zu Erkrankten bis zwei Tage nach Abklingen meiden. Eine Impfung gibt es laut Quelle bislang nicht. Antibiotika sind unwirksam.",
+        "arzt": "Kleine Kinder, Schwangere, Ältere und Geschwächte sollten ärztlichen Rat suchen, vor allem bei häufigem Durchfall oder Erbrechen. Schwindel und Schwäche können auf Flüssigkeitsmangel hinweisen."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), Noroviren",
+        "url": "https://www.infektionsschutz.de/erregersteckbriefe/noroviren/"
+      }
+    },
+    "salmonella": {
+      "name": "Salmonellen",
+      "art": "bakterium",
+      "farbe": "#c6f21a",
+      "radius": 14,
+      "leben": 30,
+      "tempo": 56,
+      "schaden": 9,
+      "energie": 2,
+      "teilung": 9.5,
+      "calli": "Salmonellen sind Bakterien. Oft stecken sie in rohen Eiern oder rohem Hackfleisch.",
+      "buch": {
+        "was": "Salmonellen sind Bakterien. Sie lösen eine typische Lebensmittelinfektion mit Durchfall, Kopf- und Bauchschmerzen und oft leichtem Fieber aus. Selten gelangen sie ins Blut.",
+        "uebertragung": "Am häufigsten über Lebensmittel wie rohe Eier, Speisen mit rohem Ei oder rohes Hackfleisch, seltener von Mensch zu Mensch oder durch Tiere.",
+        "schutz": "Lebensmittel gut kühlen und durchgaren, Schneidbretter trennen, Hände waschen. Einfrieren tötet Salmonellen nicht ab.",
+        "arzt": "Säuglinge, kleine Kinder, Schwangere, Ältere und Geschwächte sollten früh ärztliche Hilfe bekommen. Wichtig ist, viel zu trinken."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), Salmonellen",
+        "url": "https://www.infektionsschutz.de/erregersteckbriefe/salmonellen/"
+      }
+    },
+    "campylo": {
+      "name": "Campylobacter",
+      "art": "bakterium",
+      "farbe": "#ff4fb0",
+      "radius": 13,
+      "leben": 24,
+      "tempo": 70,
+      "schaden": 8,
+      "energie": 2,
+      "teilung": 11,
+      "calli": "Campylobacter: in Deutschland der häufigste bakterielle Durchfallerreger. Oft steckt er in Geflügel.",
+      "buch": {
+        "was": "Campylobacter sind Bakterien und in Deutschland die häufigsten bakteriellen Durchfallerreger. Oft beginnt es mit Fieber, Kopf- und Muskelschmerzen, dann folgen Bauchkrämpfe und Durchfall.",
+        "uebertragung": "Vor allem über Lebensmittel, oft Geflügelfleisch, auch über Rohmilch, rohes Hackfleisch und unsaubere Schneidbretter.",
+        "schutz": "Geflügel ganz durchgaren und nicht abwaschen, Bretter und Messer trennen, Rohmilch abkochen, Hände waschen.",
+        "arzt": "Kleine Kinder und Ältere, wenn der Durchfall länger als zwei bis drei Tage anhält. Meist heilt es von selbst, manchmal wird mit Antibiotika behandelt."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), Campylobacter",
+        "url": "https://www.infektionsschutz.de/erregersteckbriefe/campylobacter/"
+      }
+    },
+    "staph": {
+      "name": "Staphylokokken",
+      "art": "bakterium",
+      "farbe": "#ffb300",
+      "radius": 14,
+      "leben": 28,
+      "tempo": 58,
+      "schaden": 9,
+      "energie": 2,
+      "teilung": 9.5,
+      "calli": "Staphylokokken leben bei vielen Menschen auf der Haut, ohne zu stören. Heikel wird es in Wunden.",
+      "buch": {
+        "was": "Gemeint ist hier Staphylococcus aureus. Dieses Bakterium lebt auf Haut und Schleimhäuten vieler gesunder Menschen. Über Wunden kann es Infektionen auslösen.",
+        "uebertragung": "Vor allem durch direkten Kontakt, meist über die Hände, auch über gemeinsam benutzte Gegenstände.",
+        "schutz": "Hände waschen, Wunden sauber abdecken, Handtücher und Rasierer nicht teilen.",
+        "arzt": "Bitte abklären lassen, wenn sich eine Wunde stark rötet, eitert oder du dich dabei krank fühlst."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), MRSA",
+        "url": "https://www.infektionsschutz.de/erregersteckbriefe/mrsa/"
+      }
+    },
+    "pilz": {
+      "name": "Fußpilz",
+      "art": "pilz",
+      "farbe": "#f2f5ff",
+      "radius": 16,
+      "leben": 46,
+      "tempo": 34,
+      "schaden": 8,
+      "energie": 3,
+      "calli": "Das ist ein Hautpilz, weder Virus noch Bakterium. Antibiotika wirken nicht. Er frisst sich schnell durch deinen Wall.",
+      "boss": {
+        "name": "Pilzgeflecht",
+        "radius": 68,
+        "leben": 2700,
+        "tempo": 34,
+        "schaden": 16,
+        "farbe": "#f4f0ff",
+        "farbe2": "#c4ff3d",
+        "brut": "pilz",
+        "muster": [
+          "brut",
+          "flecken"
+        ],
+        "calli": "Das große Pilzgeflecht! Zieh ihm eine dicke Linie in den Weg, dann prallt es ab.",
+        "wandel": "Jetzt rammt es schneller. Zieh früh genug!"
+      },
+      "buch": {
+        "was": "Fußpilz wird durch Hautpilze ausgelöst, meist zwischen den Zehen. Die Haut rötet sich, schuppt, reißt ein und juckt. Bei gesunden Menschen ist er harmlos, geht aber meist nicht von allein weg.",
+        "uebertragung": "Über direkten Hautkontakt oder Hautschuppen, etwa in Gemeinschaftsduschen. Feuchte, warme Schuhe begünstigen ihn.",
+        "schutz": "Füße gut abtrocknen, luftige Schuhe tragen, Badeschlappen nutzen, Handtücher nicht teilen. Wie gut das vorbeugt, ist laut Quelle nicht gut untersucht.",
+        "arzt": "Meist helfen rezeptfreie Mittel gegen Pilze. Wenn es nicht besser wird, sich ausbreitet oder du unsicher bist, frag in der Hausarztpraxis nach."
+      },
+      "quelle": {
+        "name": "gesundheitsinformation.de (IQWiG), Fußpilz",
+        "url": "https://www.gesundheitsinformation.de/fusspilz.html"
+      },
+      "quelle2": {
+        "name": "Sozialministerium Österreich, Fragen zu Resistenzen",
+        "url": "https://www.sozialministerium.gv.at/Themen/Gesundheit/Antimikrobielle-Resistenzen/H%C3%A4ufig-gestellte-Fragen-(FAQ).html"
+      }
+    },
+    "mrsa": {
+      "name": "MRSA",
+      "art": "bakterium",
+      "farbe": "#b23cff",
+      "radius": 15,
+      "leben": 40,
+      "tempo": 54,
+      "schaden": 10,
+      "energie": 3,
+      "teilung": 12,
+      "immerResistent": true,
+      "calli": "MRSA! Gegen dieses Bakterium wirken die meisten Antibiotika nicht mehr.",
+      "boss": {
+        "name": "MRSA, der Widerständige",
+        "radius": 66,
+        "leben": 3000,
+        "tempo": 56,
+        "schaden": 17,
+        "farbe": "#a020ff",
+        "farbe2": "#ff2fa0",
+        "brut": "mrsa",
+        "muster": [
+          "brut",
+          "ansturm",
+          "schild",
+          "ring"
+        ],
+        "calli": "MRSA! Normale Antibiotika prallen ab. Greif an, wenn der Schild unten ist.",
+        "wandel": "Der Widerständige wird wütend. Achte auf seinen Schild!"
+      },
+      "buch": {
+        "was": "MRSA sind Staphylokokken, gegen die die meisten Antibiotika nicht mehr wirken. Oft besiedeln sie nur die Haut. Über Wunden können sie Infektionen bis hin zur Blutvergiftung auslösen.",
+        "uebertragung": "Am häufigsten direkt von Mensch zu Mensch, vor allem über die Hände, auch über Gegenstände wie Türklinken.",
+        "schutz": "Händehygiene ist am wichtigsten. Wunden abdecken und eigene Handtücher benutzen.",
+        "arzt": "Bei entzündeten oder eitrigen Wunden, besonders nach einem Krankenhausaufenthalt oder bei geschwächter Abwehr. Bei einer Erkrankung wirken meist noch besondere Reserve-Antibiotika."
+      },
+      "quelle": {
+        "name": "infektionsschutz.de (BIÖG), MRSA",
+        "url": "https://www.infektionsschutz.de/erregersteckbriefe/mrsa/"
+      }
+    }
+  },
+  "antibiotika": {
+    "text": "Antibiotika wirken gegen Bakterien, nicht gegen Viren. Falsch eingesetzt helfen sie widerstandsfähigen Bakterien, zu überleben und sich zu vermehren. Darum gilt: nur ärztlich verordnet und genau nach Anweisung.",
+    "quelle": {
+      "name": "infektionsschutz.de (BIÖG), Antibiotika",
+      "url": "https://www.infektionsschutz.de/infektionen/behandlungsmoeglichkeiten/antibiotika/"
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "puls": {
+    "name": "Herzschlag-Lauf",
+    "zeichen": "🐕",
+    "satz": "Tippe, wenn das Herz auf dem Feld schlägt.",
+    "laden": "Calli bindet die Schuhe …",
+    "demo": "Kurzes Bild: Ein Tipp auf dem leuchtenden Herzfeld lässt die Zelle über das Hindernis springen.",
+    "hilfe": [
+      [
+        "💗",
+        "Im Takt auf dem Herzfeld tippen"
+      ],
+      [
+        "🐕",
+        "Bei jedem Stolpern kommt der Schweinehund näher"
+      ],
+      [
+        "🔥",
+        "Zwölf genaue Sprünge geben ein Herz zurück"
+      ]
+    ],
+    "sterne": [
+      "Ins Ziel gelaufen",
+      "Höchstens ein Herz verloren",
+      "60 Prozent genau im Takt"
+    ],
+    "sieg": "Schweinehund abgehängt!",
+    "aus": "Der Schweinehund war schneller!",
+    "regel": "Aufwärmen, laufen, auslaufen: Für Erwachsene werden mindestens 150 Minuten mäßig anstrengende Bewegung pro Woche empfohlen.",
+    "quelle": {
+      "name": "Gesund durch Bewegung, gesund.bund.de",
+      "url": "https://gesund.bund.de/gesund-durch-bewegung"
+    }
+  },
+  "kraft": {
+    "name": "Kraftwerk",
+    "zeichen": "🐈",
+    "satz": "Hebe im grünen Bereich und mach rechtzeitig Pause.",
+    "laden": "Calli holt die Hanteln …",
+    "demo": "Kurzes Bild: Heben im grünen Bereich sammelt Funken, in der Pause werden sie zu Strom für die Stadt.",
+    "hilfe": [
+      [
+        "🟢",
+        "Tippen, wenn der Zeiger im grünen Bereich ist"
+      ],
+      [
+        "😴",
+        "Nicht tippen heißt Pause: Erst jetzt wird aus Funken Kraft"
+      ],
+      [
+        "🔴",
+        "Balken voll? Dann erst ausruhen, sonst kostet es ein Herz"
+      ]
+    ],
+    "sterne": [
+      "Die ganze Stadt leuchtet",
+      "Nie überlastet",
+      "Die Hälfte genau getroffen"
+    ],
+    "sieg": "Muskelkater gezähmt!",
+    "aus": "Zu wenig Pause, zu wenig Strom!",
+    "regel": "Training braucht Erholung. Für Erwachsene wird Muskelkräftigung an mindestens zwei Tagen pro Woche empfohlen.",
+    "quelle": {
+      "name": "Gesund durch Bewegung, gesund.bund.de",
+      "url": "https://gesund.bund.de/gesund-durch-bewegung"
+    }
+  },
+  "schlaf": {
+    "name": "Schlafgarten",
+    "zeichen": "📱",
+    "satz": "Tippe die Störer weg. Schafe lässt du laufen.",
+    "laden": "Calli löscht das Licht …",
+    "demo": "Kurzes Bild: Handy und Kaffee werden angetippt, bevor sie das Bett erreichen. Das Schaf darf vorbeilaufen.",
+    "hilfe": [
+      [
+        "📱",
+        "Störer antippen, bevor sie das Bett erreichen"
+      ],
+      [
+        "⏰",
+        "Der Wecker braucht zwei Tipps"
+      ],
+      [
+        "🐑",
+        "Schafe in Ruhe lassen, sie bringen Punkte"
+      ]
+    ],
+    "sterne": [
+      "Durchgeschlafen",
+      "Höchstens einmal aufgewacht",
+      "Kein Schaf erschreckt"
+    ],
+    "sieg": "Durchgeschlafen!",
+    "aus": "Hellwach!",
+    "regel": "Für die Nacht: Schlafzimmer ruhig und dunkel, eine Weile vorher nicht mehr am Smartphone arbeiten oder spielen. Halten Schlafprobleme an, sprich mit einer Ärztin oder einem Arzt.",
+    "quelle": {
+      "name": "Was tun bei Schlafproblemen? gesundheitsinformation.de",
+      "url": "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html"
+    }
+  },
+  "zucker": {
+    "name": "Zucker-Detektiv",
+    "zeichen": "👑",
+    "satz": "Wo steckt am meisten Zucker drin?",
+    "laden": "Calli holt die Lupe …",
+    "demo": "Kurzes Bild: Zwei Produkte stehen im Regal. Das mit den meisten Zuckerwürfeln wird angetippt.",
+    "hilfe": [
+      [
+        "🔍",
+        "Tippe auf das Produkt mit dem meisten Zucker"
+      ],
+      [
+        "🧊",
+        "Die Würfel zeigen den Zucker in 100 Gramm"
+      ],
+      [
+        "👑",
+        "Der Zuckerkönig vertauscht die Produkte"
+      ]
+    ],
+    "sterne": [
+      "Zuckerkönig enttarnt",
+      "Höchstens ein Fehler",
+      "Acht richtige in Folge"
+    ],
+    "sieg": "Zuckerkönig enttarnt!",
+    "aus": "Gut getarnt, der Zucker!",
+    "regel": "Beispiele einzelner Produkte von Januar 2019, ein Würfel steht für 3 Gramm. Andere Sorten können abweichen, die Nährwerttabelle auf der Packung zeigt es genau.",
+    "quelle": {
+      "name": "Zuckerverstecke in Lebensmitteln, Verbraucherzentrale Brandenburg",
+      "url": "https://www.verbraucherzentrale-brandenburg.de/sites/default/files/2019-05/190410_VZB_Uebersichtstabelle_Zuckerverstecke_final.pdf"
+    }
+  },
+  "labor": {
+    "name": "KI-Labor",
+    "zeichen": "🌀",
+    "satz": "Finde die Zelle, die anders ist. Der Roboter kann sich irren.",
+    "laden": "Calli weckt den Roboter …",
+    "demo": "Kurzes Bild: Der Roboter zeigt auf die falsche Zelle, der Finger tippt auf die richtige.",
+    "hilfe": [
+      [
+        "🔬",
+        "Tippe auf die Zelle, die anders ist"
+      ],
+      [
+        "🤖",
+        "Der gelbe Rahmen ist nur ein Vorschlag, schau selbst hin"
+      ],
+      [
+        "⏳",
+        "Sei fertig, bevor der Balken voll ist"
+      ]
+    ],
+    "sterne": [
+      "Datenwirbel gestoppt",
+      "Höchstens ein Herz verloren",
+      "Auf keinen falschen Vorschlag gehört"
+    ],
+    "sieg": "Datenwirbel gestoppt!",
+    "aus": "Der Roboter war schneller!",
+    "regel": "KI kann beim Suchen helfen. Über die Behandlung sollen Menschen entscheiden, so die Weltgesundheitsorganisation.",
+    "quelle": {
+      "name": "Leitlinien zu KI in der Gesundheit, WHO (englisch)",
+      "url": "https://www.who.int/news/item/28-06-2021-who-issues-first-global-report-on-ai-in-health-and-six-guiding-principles-for-its-design-and-use"
+    }
+  },
+  "murmel": {
+    "name": "Murmel-Balance",
+    "zeichen": "🏁",
+    "satz": "Roll die Kugel ins Ziel, ohne herunterzufallen.",
+    "laden": "Calli poliert die Kugel …",
+    "demo": "Kurzes Bild: Der Finger zieht nach oben, die Kugel rollt über eine schmale Bahn.",
+    "hilfe": [
+      [
+        "👆",
+        "Ziehen: Die Kugel rollt in diese Richtung"
+      ],
+      [
+        "🔴",
+        "Weich roten Blöcken und Pendeln aus"
+      ],
+      [
+        "🚩",
+        "Bei der letzten Fahne geht es weiter, wenn du fällst"
+      ]
+    ],
+    "sterne": [
+      "Ins Ziel gerollt",
+      "Höchstens ein Herz verloren",
+      "80 Prozent der Kristalle geholt"
+    ],
+    "sieg": "Ins Ziel gerollt!",
+    "aus": "Diesmal war der Rand schneller!"
+  },
+  "wolken": {
+    "name": "Wolkensprung",
+    "zeichen": "🏁",
+    "satz": "Lauf und spring von Insel zu Insel.",
+    "laden": "Calli bläst die Wolken auf …",
+    "demo": "Kurzes Bild: Die Zelle springt über eine Lücke und landet auf dem Erreger.",
+    "hilfe": [
+      [
+        "👆",
+        "Ziehen: laufen"
+      ],
+      [
+        "⬆️",
+        "Knopf: springen, in der Luft noch einmal"
+      ],
+      [
+        "👾",
+        "Spring den Erregern auf den Kopf"
+      ]
+    ],
+    "sterne": [
+      "Ziel erreicht",
+      "Höchstens ein Herz verloren",
+      "80 Prozent der Kristalle geholt"
+    ],
+    "sieg": "Oben angekommen!",
+    "aus": "Diesmal war der Himmel tiefer!"
+  },
+  "helix": {
+    "name": "Helix-Sturz",
+    "zeichen": "⭐",
+    "satz": "Dreh den Turm und lass die Zelle durch die Lücken fallen.",
+    "laden": "Calli dreht den Turm …",
+    "demo": "Kurzes Bild: Der Finger dreht den Turm, die Zelle fällt durch die Lücke.",
+    "finger": "👈👉",
+    "hilfe": [
+      [
+        "👆",
+        "Wischen: Der Turm dreht sich"
+      ],
+      [
+        "🔺",
+        "Rote Stacheln kosten ein Herz"
+      ],
+      [
+        "🔥",
+        "Drei Ebenen am Stück: Die Zelle zerschlägt die nächste"
+      ]
+    ],
+    "sterne": [
+      "Unten angekommen",
+      "Höchstens ein Herz verloren",
+      "Drei Ebenen zerschlagen"
+    ],
+    "sieg": "Unten angekommen!",
+    "aus": "Die Stacheln waren schneller!"
+  }
+}
