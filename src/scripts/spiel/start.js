@@ -351,7 +351,7 @@ function starte(wurzel) {
 
   const klick = (n, f) => $(n).addEventListener('click', f, { signal });
   // Aus der Körperwelt gestartet? Dann geht es nach der Runde auch dorthin zurück.
-  const hub = erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten, inseln, erreger, offen, naechsteWelt, ruhig, spiele: (w, art) => { ausHub = true; if (w.id === 'ballon') { ballon.oeffne(); return; } if (w.id === 'teller') { teller.oeffne(); return; } if (INSELSPIELE.includes(w.id)) { insel.oeffne(w.id); return; } beginne(w, art); }, verlassen: () => { ausHub = false; held?.schalte(true); zeigeStand(); $('start').focus({ preventScroll: true }); }, faelltAus: () => { ausHub = false; $('ersatz').hidden = false; held?.schalte(true); zeigeStand(); $('ersatz').scrollIntoView({ block: 'center' }); } });
+  const hub = erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten, inseln, erreger, offen, naechsteWelt, ruhig, spiele: (w, art) => { if (w.id === 'wattrennen') { window.location.assign('/spiel/wattrennen/index.html'); return; } ausHub = true; if (w.id === 'ballon') { ballon.oeffne(); return; } if (w.id === 'teller') { teller.oeffne(); return; } if (INSELSPIELE.includes(w.id)) { insel.oeffne(w.id); return; } beginne(w, art); }, verlassen: () => { ausHub = false; held?.schalte(true); zeigeStand(); $('start').focus({ preventScroll: true }); }, faelltAus: () => { ausHub = false; $('ersatz').hidden = false; held?.schalte(true); zeigeStand(); $('ersatz').scrollIntoView({ block: 'center' }); } });
   const ballon = erstelleAtemballon({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck: () => hub.oeffne('ballon') });
   const teller = erstelleTellerturm({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck: () => hub.oeffne('teller') });
   const insel = erstelleInselspiel({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck: (id) => hub.oeffne(id) });
@@ -390,6 +390,8 @@ function starte(wurzel) {
   }).catch(() => {});
   if (!navigator.connection?.saveData) (window.requestIdleCallback || ((f) => setTimeout(f, 300)))(wecke3d, { timeout: 1500 });
   zeigeStand(); $('start').disabled = false;
+  // Zurück aus dem Wattrennen geht es gleich wieder in die Spielwelt.
+  { const adresse = new URL(window.location.href); if (adresse.searchParams.get('von') === 'wattrennen') { adresse.searchParams.delete('von'); window.history.replaceState(window.history.state, '', adresse); if ($('ersatz').hidden) hub.oeffne('wattrennen'); } }
   if (import.meta.env.DEV) window.__lucidus = { hub, ballon, teller, insel, get welt() { return welt; }, get ansicht() { return ansichtName; }, get halt() { return halt; }, stand, R, F };
   return () => { abbruch.abort(); schliesse(); held?.zerstoere(); ton.ende(); };
 }

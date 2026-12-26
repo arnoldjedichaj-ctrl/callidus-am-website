@@ -11,7 +11,10 @@ import { zeichneSzene } from './szenen.js';
 import { baueBallon, zeichneBallonbild } from './ballonform.js';
 import { speiseForm, zeichneTellerbild } from './speisen.js';
 import { VORSCHAU } from './vorschau.js';
-import { BRUECKE, ENDLOS, FIGUR, GIPFEL, INSELN, RICHTUNG, brueckenhoehe, PLATTEN, RADIUS, SOCKEL, TORE, TRAMPOLINE, TURM } from '../koerperwelt.js';
+import { baueRenntor } from './renntor.js';
+import { BRUECKE, ENDLOS, FIGUR, GIPFEL, INSELN, RICHTUNG, brueckenhoehe, PLATTEN, RADIUS, RENNTOR, SOCKEL, TORE, TRAMPOLINE, TURM } from '../koerperwelt.js';
+
+import rennbild from '../../../assets/spiel/wattrennen-tafel.webp';
 
 const atem = () => new Promise((weiter) => { setTimeout(weiter, 12); });
 const faerbe = (geo, farbe) => {
@@ -203,6 +206,7 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
       const st = sterne(t.id); tafel(schildbild(insel.torfarbe, [[insel.name, 84, 74], [[0, 1, 2].map((n) => (st[n] ? '★' : '☆')).join(' '), 62, 150, '#ffe94d']]), 6.2, t.x, 9, t.z); return { l, map, stern, t, male };
     });
   });
+  { const tor = baueRenntor({ faerbe, leinwandbild, bild: rennbild.src }); tor.g.position.set(RENNTOR.x, 0, RENNTOR.z); tor.g.rotation.y = RENNTOR.dreh; szene.add(tor.g); beweglich.push(tor.bewege); }
   const pfeil = netz(new ConeGeometry(0.75, 1.5, 4).rotateX(Math.PI), new MeshStandardMaterial({ color: '#ffe94d', emissive: '#c08a00', roughness: 0.3 }), 0, 0, 0);
   const statisch = netz(mergeGeometries(teile), bunt); statisch.matrixAutoUpdate = false; await atem();
 
