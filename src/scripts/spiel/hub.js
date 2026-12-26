@@ -5,6 +5,7 @@ import { erstelleEingabe } from './eingabe.js';
 export function erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten, inseln, erreger, offen, naechsteWelt, ruhig, spiele, verlassen, faelltAus }) {
   const $ = (n) => wurzel.querySelector(`[data-lh="${n}"]`); const box = $('hub'); const eingabe = erstelleEingabe($('feld'), $('knauf'), signal);
   let h = null; let bild = null; let leinwand = null; let gebaut = ''; let auf = false; let rahmen = 0; let letzte = 0; let uhr = 0; let rest = 0; let bilder = 0; let dauer = 0; let lauf = 0; let hinweisEnde = 0;
+  const RENNEN = { id: K.RENNTOR.id, name: 'Wattrennen', torfarbe: '#063e6b' };
   const sterne = (id) => stand.welten[id]?.sterne || [];
   const tagesstand = () => { if (stand.hub.tag !== heute()) stand.hub = { tag: heute(), funken: [], krone: false }; return stand.hub; };
   const setze = (n, t) => { const e = $(n); if (e.textContent !== t) e.textContent = t; };
@@ -18,7 +19,7 @@ export function erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten
   async function oeffne(von = '') {
     if (auf) return; auf = true; const dieser = ++lauf; const tag = tagesstand();
     box.hidden = false; box.classList.add('ist-laden'); $('kreis').hidden = true; $('hinweis').hidden = true; document.documentElement.classList.add('lc-spielt'); wurzel.querySelectorAll('.section').forEach((s) => { s.inert = true; });
-    h = K.erstelleKoerperwelt({ tore: welten.map((w, i) => ({ id: w.id, offen: offen(i), endlos: Boolean(sterne(w.id)[0]) })), ziel: naechsteWelt().id, gesammelt: tag.funken, krone: tag.krone, von }); zeigeZahlen(); $('geste').hidden = Boolean(von); ton.wecke(); ton.musik('atemwege');
+    h = K.erstelleKoerperwelt({ tore: welten.map((w, i) => ({ id: w.id, offen: offen(i), endlos: Boolean(sterne(w.id)[0]) })), ziel: naechsteWelt().id, gesammelt: tag.funken, krone: tag.krone, von }); zeigeZahlen(); $('geste').hidden = Boolean(von); stumm = von === RENNEN.id; if (!stumm) { ton.wecke(); ton.musik('atemwege'); }
     try {
       const jetzt = merke();
       if (!bild || gebaut !== jetzt) {
@@ -41,7 +42,7 @@ export function erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten
     if (e.art === 'funke') { if (!tag.funken.includes(e.i)) { tag.funken.push(e.i); stand.xp += e.alle ? 11 : 1; sichere(); } ton.spiele(e.alle ? 'sicht' : 'karte'); zeigeZahlen(); huepf('funken'); if (e.alle) { K.freue(h, 3); sage('✨🏆 +10 XP', 'Alle Funken gefunden! 10 Spiel-XP extra.'); } }
     if (e.art === 'krone') { tag.krone = true; stand.xp += 10; sichere(); ton.spiele('sieg'); K.freue(h, 5); sage('👑 +10 XP', 'Du hast die Krone! 10 Spiel-XP.'); }
     if (e.art === 'zu') { const i = welten.findIndex((w) => w.id === e.id); ton.spiele('leer'); K.staune(h); sage(`🔒➜👑 ${erreger[welten[i - 1].boss].boss.name}`, `${welten[i].name} ist noch verschlossen. Besiege zuerst: ${erreger[welten[i - 1].boss].boss.name}.`); }
-    if (e.art === 'tor') durchs([...welten, ...inseln].find((w) => w.id === e.id), e.modus);
+    if (e.art === 'tor') durchs([...welten, ...inseln, RENNEN].find((w) => w.id === e.id), e.modus);
   }
   function durchs(welt, modus = 'welt') {
     ton.spiele('schutz'); const k = $('kreis'); k.style.setProperty('--farbe', welt.torfarbe || welt.farben.boden); setze('kreisname', modus === 'endlos' ? `∞ ${welt.name}` : welt.name); k.hidden = false; const dieser = lauf;
@@ -63,6 +64,9 @@ export function erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten
     if (e.code === 'Escape') { e.preventDefault(); $('raus').click(); } else if (e.code === 'Space') { if (e.target.closest?.('button')) return; e.preventDefault(); if (!e.repeat) springe(); } else if (eingabe.taste(e)) e.preventDefault();
   }, { signal });
   window.addEventListener('resize', messe, { signal });
+  // Wer direkt aus dem Wattrennen kommt, hat hier noch nichts berührt: Ton erst mit der ersten Berührung.
+  let stumm = false; const wecke = () => { if (stumm && auf) { stumm = false; ton.wecke(); ton.musik('atemwege'); } };
+  window.addEventListener('pointerdown', wecke, { signal }); window.addEventListener('keydown', wecke, { signal });
   document.addEventListener('visibilitychange', () => { if (auf) ton.musik(document.hidden ? null : 'atemwege'); }, { signal });
   signal.addEventListener('abort', () => { zu(); raeume(); });
   return { oeffne, get auf() { return auf; }, get h() { return h; }, get bild() { return bild; } };

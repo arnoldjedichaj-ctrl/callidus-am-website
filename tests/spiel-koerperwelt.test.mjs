@@ -40,3 +40,8 @@ test('Auch die Insel Ernährung ist zu Fuß erreichbar und führt in den Teller-
 test('Jedes Inseltor ist vom Startplatz aus zu Fuß erreichbar', () => {
   for (const ins of K.INSELN) for (const t of ins.tore) { const h = K.erstelleKoerperwelt({ tore: ids.map((id) => ({ id, offen: true })), ziel: 'atemwege' }); const s = h.spieler; const e = []; for (const p of [{ x: ins.dir.x * 36, z: ins.dir.z * 36 }, { x: ins.dir.x * 62, z: ins.dir.z * 62 }, t]) for (let i = 0; i < 1200 && Math.hypot(p.x - s.x, p.z - s.z) > 1.5; i += 1) { h.blick = Math.atan2(p.x - s.x, p.z - s.z) + Math.PI; K.schritt(h, 1 / 60, { x: 0, y: -1 }); e.push(...K.holeEreignisse(h)); } assert.equal(e.find((x) => x.art === 'tor')?.id, t.id); assert.equal(h.zielort.id, t.id); const z = K.erstelleKoerperwelt({ tore: ids.map((id) => ({ id, offen: true })), ziel: 'atemwege', von: t.id }).spieler; assert.ok(Math.hypot(z.x - ins.x, z.z - ins.z) < ins.r - 1); }
 });
+test('Geradeaus vom Start führt durchs Renntor ins Wattrennen, daran vorbei kommt man zum Kletterturm', () => {
+  const h = neu(); const e = geheZu(h, K.RENNTOR, 6); assert.equal(e.find((x) => x.art === 'tor')?.id, 'wattrennen'); assert.ok(h.zeit < 5);
+  const v = neu(); const f = [{ x: 5.5, z: -9 }, { x: 0, z: -18.5 }].flatMap((p) => geheZu(v, p, 6)); assert.ok(!f.some((x) => x.art === 'tor')); assert.ok(v.spieler.z < -17);
+  const r = neu({ von: 'wattrennen' }); for (let i = 0; i < 180; i += 1) K.schritt(r, 1 / 60, { x: 0, y: 0 }); assert.ok(!arten(r).includes('tor'));
+});

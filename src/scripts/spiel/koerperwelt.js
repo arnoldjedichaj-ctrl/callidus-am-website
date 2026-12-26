@@ -28,6 +28,8 @@ export function halteAufInsel(x, z) {
   return [kreis(0, 0, RADIUS - 1), ...INSELN.flatMap((i) => [bruecke(i), kreis(i.x, i.z, i.r - 1)])].map((p) => ({ ...p, d: Math.hypot(p.x - x, p.z - z) })).reduce((a, b) => (b.d < a.d ? b : a));
 }
 export const START = { x: 0, z: 11 };
+// Großes Renntor mit Bildtafel mitten im Startblick: führt ins Kartrennen „Wattrennen“ auf eigener Seite.
+export const RENNTOR = { id: 'wattrennen', x: 0, z: -9.5, dreh: 0 };
 
 // Der Kletterpfad: schwebende Zellen, die sich zur Krone hochschrauben.
 export const TURM = { x: 0, z: -27 };
@@ -103,7 +105,7 @@ export function schritt(h, dt, zug) {
     }
   }
   h.tore.forEach((t, i) => { if (!h.sperre && t.endlos && s.y < 3 && abstand(s, ENDLOS[i]) < 1.3) { h.sperre = 9; h.ereignisse.push({ art: 'tor', id: t.id, modus: 'endlos' }); } });
-  for (const t of h.inseltore) if (!h.sperre && s.y < 4 && abstand(s, t) < 2.1) { h.sperre = 9; h.ereignisse.push({ art: 'tor', id: t.id }); }
+  for (const t of [...h.inseltore, RENNTOR]) if (!h.sperre && s.y < 4 && abstand(s, t) < 2.1) { h.sperre = 9; h.ereignisse.push({ art: 'tor', id: t.id }); }
   fuehre(h, dt, an);
 }
 
