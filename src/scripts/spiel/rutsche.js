@@ -2,15 +2,14 @@
 // gute Bakterien sammeln. Kennt wie regeln.js weder Bildschirm noch DOM.
 import { erstelleZufall, istRiskant } from './regeln.js';
 
-// luft: Abstand der Reihen, eng: wie oft zwei Bahnen zugleich zu sind, ladung: gute Bakterien bis zum Schutz, pause: Sekunden unverwundbar nach einem Treffer.
 export const STUFEN = {
-  entspannt: { tempo: 0.82, luft: 1.4, schaden: 0.5, boss: 0.55, eng: 0.3, ladung: 18, pause: 1.8, xp: 1 },
-  normal: { tempo: 1, luft: 1.18, schaden: 0.8, boss: 0.7, eng: 0.55, ladung: 20, pause: 1.6, xp: 1.25 },
-  schwer: { tempo: 1.16, luft: 0.9, schaden: 1.5, boss: 1.25, eng: 1, ladung: 26, pause: 1.2, xp: 1.75 },
+  entspannt: { tempo: 0.82, luft: 1.22, schaden: 0.75, boss: 0.8, xp: 1 },
+  normal: { tempo: 1, luft: 1, schaden: 1.15, boss: 1, xp: 1.25 },
+  schwer: { tempo: 1.16, luft: 0.9, schaden: 1.5, boss: 1.25, xp: 1.75 },
 };
 export const SICHTWEITE = 92;
 export const BOSS_VORAUS = 30;
-const SCHUTZ = 4.5; const SPRUNG = 0.66; const BOSS_LEBEN = 80;
+const LADUNG = 26; const SCHUTZ = 4.5; const SPRUNG = 0.66; const BOSS_LEBEN = 80;
 const BAHNEN = [-1, 0, 1];
 
 export function erstelleWelt({ erreger, rutschkarten, region, stufe = 'normal', heute = [], kraefte = {}, saat = Date.now(), modus = 'welt' }) {
@@ -20,7 +19,7 @@ export function erstelleWelt({ erreger, rutschkarten, region, stufe = 'normal', 
     zeit: 0, phase: 'wellen', weg: 0, tempo: 0, bis: 34, dinge: [], warnungen: [], wuerfe: [], naechsteId: 1,
     spieler: { spur: 0, x: 0, y: 0, sprung: 0, hp: maxHp, maxHp, unverwundbar: 0, erholung: heute.includes('geschlafen') ? 0.4 : 0 },
     // „xp“ ist hier die Ladung aus guten Bakterien: Ist sie voll, schützt sie dich.
-    xp: 0, xpZiel: (STUFEN[stufe] || STUFEN.normal).ladung, level: 1, schutz: 0, magnet: heute.includes('bewegt') ? 8 : 0, gesammelt: 0,
+    xp: 0, xpZiel: LADUNG, level: 1, schutz: 0, magnet: heute.includes('bewegt') ? 8 : 0, gesammelt: 0,
     sicht: 3, still: { rest: 0, pause: 0, dauer: 3 + k('geist') * 0.15, abklingzeit: heute.includes('ruhe') ? 16 : 20 },
     antibiotika: 1, boss: null, bosse: 0, naechsterBoss: region.bossZeit, treffer: 1 + k('zukunft') * 0.04,
     symbolZeit: 7, welleZeit: 20, welleBis: 0, genommen: {}, effekte: [], ereignisse: [],
@@ -69,7 +68,7 @@ function legeReihe(w, z) {
     const [von, nach, frei] = w.zufall() < 0.5 ? [0, a || b, -(a || b)] : [a || b, 0, -(a || b)];
     legeErreger(w, von, z, { nach, typ: w.zeit > (w.region.phasen[2]?.ab ?? 0) && w.zufall() < 0.6 ? 'campylo' : undefined }); spurGut(w, frei, z - 2.6, 3); return;
   }
-  if (wurf < 0.42 + (0.08 + p * 0.3) * STUFEN[w.stufe].eng) { legeErreger(w, a, z); legeErreger(w, b, z); spurGut(w, c, z - 3, 4); return; }
+  if (wurf < 0.5 + p * 0.3) { legeErreger(w, a, z); legeErreger(w, b, z); spurGut(w, c, z - 3, 4); return; }
   legeErreger(w, a, z); spurGut(w, w.zufall() < 0.7 ? b : c, z - 5, 5);
 }
 
@@ -99,7 +98,7 @@ function bewegeBoss(w, zeit) {
   if (b.pause <= 0) {
     b.pause = (b.gewandelt ? 1.12 : 1.4) * STUFEN[w.stufe].luft; b.wuerfe += 1; const [a, c, frei] = [...BAHNEN].sort(() => w.zufall() - 0.5); b.ziel = a;
     if (b.wuerfe % 5 === 0) w.warnungen.push({ rest: 0.7, dauer: 0.7, falte: true, spuren: [-1, 0, 1], gut: a });
-    else w.warnungen.push({ rest: 0.7, dauer: 0.7, spuren: w.zufall() < (b.gewandelt ? 1 : 0.45) * STUFEN[w.stufe].eng ? [a, c] : [a], gut: frei, symbol: b.wuerfe % 7 === 3 });
+    else w.warnungen.push({ rest: 0.7, dauer: 0.7, spuren: b.gewandelt || w.zufall() < 0.45 ? [a, c] : [a], gut: frei, symbol: b.wuerfe % 7 === 3 });
   }
   for (const x of w.warnungen) {
     x.rest -= zeit; if (x.rest > 0) continue;
@@ -136,7 +135,7 @@ function lade(w, menge) {
 
 function verletze(w, d) {
   const verlust = 17 * STUFEN[w.stufe].schaden; const s = w.spieler;
-  s.hp = Math.max(0, s.hp - verlust); s.unverwundbar = STUFEN[w.stufe].pause; w.kette = 0; w.statistik.erlitten += verlust; d.beruehrt = true;
+  s.hp = Math.max(0, s.hp - verlust); s.unverwundbar = 1.2; w.kette = 0; w.statistik.erlitten += verlust; d.beruehrt = true;
   melde(w, 'getroffen');
   if (s.hp <= 0) { w.phase = 'verloren'; melde(w, 'ende', { gewonnen: false }); }
 }
