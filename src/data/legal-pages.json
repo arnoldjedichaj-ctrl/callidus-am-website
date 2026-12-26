@@ -474,6 +474,13 @@
           "Die Prüfung läuft über Google Cloud Functions in Rechenzentren in den USA (Region us-central1); die Kursvideos und Arbeitsblätter liegen in einem nicht öffentlichen Google-Cloud-Speicher in Frankfurt am Main und werden nur über zeitlich begrenzte Links (vier Stunden) ausgeliefert. Für die Übermittlung in die USA stützen wir uns auf den Angemessenheitsbeschluss der EU-Kommission (EU-US Data Privacy Framework), unter dem Google zertifiziert ist, sowie auf Standardvertragsklauseln.",
           "Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung des gekauften Kurses). Die Kaufdaten bewahren wir auf, solange Ihr Kurszugang besteht, und darüber hinaus nur, soweit gesetzliche Aufbewahrungspflichten bestehen."
         ]
+      },
+      {
+        "heading": "28. Online-Rennen im Spiel Wattrennen",
+        "paragraphs": [
+          "Wenn Sie im Spiel Wattrennen auf „Rennen eröffnen“ oder „Beitreten“ tippen, wird eine Verbindung zur Firebase Realtime Database von Google hergestellt (Speicherort der Datenbank: Belgien). Verarbeitet werden Ihre IP-Adresse, eine zufällige Kennung für dieses Rennen, der freiwillig eingetragene Spitzname, die gewählte Figur und die Fahrdaten. Ein Nutzerkonto ist nicht nötig.",
+          "Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der von Ihnen aufgerufenen Spielfunktion). Die Daten des Rennens werden gelöscht, sobald Sie den Raum verlassen oder die Verbindung endet. Bitte verwenden Sie keinen vollständigen Namen. Ohne Online-Rennen findet diese Verbindung nicht statt."
+        ]
       }
     ]
   },
