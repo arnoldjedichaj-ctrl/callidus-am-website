@@ -5,12 +5,16 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import erregerDaten from '../../data/spiel-erreger.json';
 import kartenDaten from '../../data/spiel-karten.json';
 import weltDaten from '../../data/spiel-welten.json';
+import calliDaten from '../../data/spiel-calli.json';
+import { TEILE } from '../../scripts/spiel/avatar.js';
 
 // Der Name steht nur an dieser Stelle. Vor der Veröffentlichung Markenrecherche (DPMA/EUIPO).
 const NAME = 'LUCIDUS';
 const { erreger, antibiotika, hinweis } = erregerDaten;
 const { kraefte, heute } = kartenDaten;
-const { welten } = weltDaten;
+const { welten, inseln } = weltDaten;
+const zielgruppen = [['Körper', welten], ...[...new Set(inseln.map((i) => i.insel))].map((n) => [n, inseln.filter((i) => i.insel === n)]), ['Rennen', [{ id: 'wattrennen', name: 'Wattrennen', torfarbe: '#063e6b' }]]];
+const TEILNAMEN = { farbe: 'Farbe', gesicht: 'Gesicht', hut: 'Hut', brille: 'Brille' };
 const ART = { virus: 'Virus', bakterium: 'Bakterium', pilz: 'Pilz' };
 const HEUTE = { bewegt: ['🚶', 'Bewegt'], gegessen: ['🥗', 'Gut gegessen'], geschlafen: ['😴', 'Gut geschlafen'], ruhe: ['🧘', 'Ruhiger Moment'] };
 const stufen = [['entspannt', 'Entspannt'], ['normal', 'Normal'], ['schwer', 'Schwer']];
@@ -32,9 +36,12 @@ const stufen = [['entspannt', 'Entspannt'], ['normal', 'Normal'], ['schwer', 'Sc
             </button>
             <canvas class="lc-held" width="360" height="360" data-lc-calli="raum" aria-hidden="true"></canvas>
           </div>
-          <fieldset class="lc-stufen"><legend>Schwierigkeit</legend>
-            {stufen.map(([id, n]) => <label><input type="radio" name="lc-stufe" value={id} data-lc-stufe /><span>{n}</span></label>)}
-          </fieldset>
+          <div class="lc-vorab">
+            <fieldset class="lc-stufen"><legend>Schwierigkeit</legend>
+              {stufen.map(([id, n]) => <label><input type="radio" name="lc-stufe" value={id} data-lc-stufe /><span>{n}</span></label>)}
+            </fieldset>
+            <button class="lc-figurknopf" type="button" data-lc="figur"><i aria-hidden="true">👕</i>Deine Figur</button>
+          </div>
         </div>
         {/* Nur wenn das Gerät kein 3D kann: dann öffnen diese Karten die Spiele. */}
         <div data-lc="ersatz" hidden>
@@ -96,12 +103,27 @@ const stufen = [['entspannt', 'Entspannt'], ['normal', 'Normal'], ['schwer', 'Sc
       <div class="lc-feld" data-lh="feld" tabindex="-1"></div>
       <div class="lc-knauf" data-lh="knauf" hidden><i></i></div>
       <div class="lh-oben"><p><i aria-hidden="true">✨</i><b data-lh="funken">0/23</b><span class="lc-sr">Funken heute</span></p><p><i aria-hidden="true">⭐</i><b data-lh="sterne">0/12</b><span class="lc-sr">Sterne</span></p>
-        <button type="button" data-lh="raus" aria-label="Körperwelt verlassen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div>
+        <button type="button" data-lh="kleider" aria-label="Deine Figur gestalten"><span aria-hidden="true">👕</span></button><button type="button" data-lh="raus" aria-label="Körperwelt verlassen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div>
       <p class="lh-hinweis" data-lh="hinweis" aria-hidden="true" hidden></p><p class="lc-sr" role="status" data-lh="ansage"></p>
       <div class="lh-geste" data-lh="geste" aria-hidden="true"><span class="lh-finger"><i>👆</i></span><span class="lh-tasten"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span></div>
       <button class="lh-sprung" type="button" data-lh="sprung" aria-label="Springen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M5.5 12 12 5.5 18.5 12"></path></svg><kbd>Leertaste</kbd></button>
+      <button class="lh-fragknopf" type="button" data-lh="fragknopf" hidden><i aria-hidden="true">💬</i>Calli fragen<kbd>E</kbd></button>
       <div class="lh-laden" role="status"><b>Körperwelt</b><span>Calli öffnet die Tore …</span></div>
       <div class="lh-kreis" data-lh="kreis" hidden><b data-lh="kreisname"></b></div>
+      <div class="lc-fenster" data-lh="fragen" role="dialog" aria-modal="true" aria-labelledby="lh-ft" hidden><div class="lc-tafel lh-tafel">
+        <div class="lh-fragkopf"><canvas width="240" height="240" data-lh="fragebild" aria-hidden="true"></canvas><h2 id="lh-ft">Wohin möchtest du?</h2><button type="button" data-lh="fragezu" aria-label="Schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div>
+        <button class="lc-haupt lh-tipp" type="button" data-lh="tipp"></button>
+        <div class="lh-gruppen">{zielgruppen.map(([name, liste]) => <div class="lh-gruppe"><h3>{name}</h3><div>{liste.map((w) => <button type="button" data-lh-ziel={w.id} style={`--farbe:${w.torfarbe || w.farben.boden}`}><b>{w.name}</b><small></small></button>)}</div></div>)}</div>
+        <div class="lh-wissen"><h3>Gut zu wissen</h3>{calliDaten.fragen.map((f) => <details name="calli"><summary>{f.frage}</summary><p>{f.antwort}</p></details>)}</div>
+      </div></div>
+    </div>
+
+    <div class="lf-fenster" data-lf="fenster" role="dialog" aria-modal="true" aria-labelledby="lf-t" hidden>
+      <h2 id="lf-t">Deine Figur</h2><div class="lf-buehne" data-lf="buehne" aria-hidden="true"></div>
+      <div class="lf-wahl">
+        {Object.entries(TEILE).map(([teil, liste]) => <div class="lf-reihe" role="group" aria-label={TEILNAMEN[teil]}><h3>{TEILNAMEN[teil]}</h3><div>{liste.map((x) => <button type="button" aria-pressed="false" aria-label={x.name} title={x.name} data-teil={teil} data-wert={x.id} style={x.f ? `--f:${x.f}` : undefined}>{x.f ? <i></i> : <><canvas width="132" height="132" aria-hidden="true"></canvas><span>{x.name}</span></>}</button>)}</div></div>)}
+        <div class="lf-taten"><button type="button" data-lf="zufall"><i aria-hidden="true">🎲</i>Zufall</button><button class="lf-fertig" type="button" data-lf="fertig">Fertig</button></div>
+      </div>
     </div>
 
     <div class="lc-hub la-ballon" data-la="ballon" role="application" aria-label="Atem-Ballon: Halten zum Einatmen, loslassen zum Ausatmen" hidden>
@@ -208,6 +230,14 @@ const stufen = [['entspannt', 'Entspannt'], ['normal', 'Normal'], ['schwer', 'Sc
     .lc-hub{position:fixed;inset:0;z-index:10000;overflow:hidden;background:linear-gradient(#0b1f5c,#28b0c4 60%,#ffe2a6);color:#fff;user-select:none;-webkit-user-select:none}
     .lh-oben{position:absolute;z-index:3;top:max(.8rem,env(safe-area-inset-top));left:max(.8rem,env(safe-area-inset-left));right:max(.8rem,env(safe-area-inset-right));display:flex;gap:.6rem;align-items:center;pointer-events:none}.lc-hub p{color:#fff}.lh-oben p{display:flex;gap:.4rem;align-items:center;margin:0;padding:.35rem .95rem .35rem .6rem;border:3px solid #fff;border-radius:2rem;background:#12304f;font-size:1.3rem;font-weight:900;font-variant-numeric:tabular-nums}.lh-oben i{font-style:normal}.lh-oben button{display:grid;place-items:center;width:52px;height:52px;margin-left:auto;border:3px solid #fff;border-radius:50%;background:#12304f;color:#fff;cursor:pointer;pointer-events:auto}.lc-hub svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
     .lh-sprung{position:absolute;z-index:3;right:max(1.3rem,env(safe-area-inset-right));bottom:max(1.6rem,env(safe-area-inset-bottom));display:grid;place-items:center;align-content:center;width:98px;height:98px;border:4px solid #fff;border-radius:50%;background:#0b6b50;color:#fff;box-shadow:0 6px 0 #063f2f;cursor:pointer;touch-action:manipulation}.lh-sprung:active{transform:translateY(5px);box-shadow:0 1px 0 #063f2f}.lh-sprung svg{width:44px;height:44px}.lc-hub .lh-sprung kbd{font-weight:800}@media(hover:none){.lh-sprung kbd,.lh-tasten{display:none!important}}@media(hover:hover){.lh-finger{display:none!important}}
+    .lh-oben button+button{margin-left:0}.lh-oben [data-lh="kleider"]{border-color:#12304f;background:#fff}.lh-oben button span{font-size:1.6rem;line-height:1}
+    .lh-fragknopf{position:absolute;z-index:3;left:50%;bottom:max(9.5rem,calc(env(safe-area-inset-bottom) + 8rem));display:flex;gap:.6rem;align-items:center;min-height:62px;padding:0 1.5rem;transform:translateX(-50%);border:4px solid #fff;border-radius:2rem;background:#1565b0;color:#fff;box-shadow:0 6px 0 #0a3b6d;font:inherit;font-size:1.3rem;font-weight:900;white-space:nowrap;cursor:pointer;touch-action:manipulation}.lh-fragknopf:active{transform:translate(-50%,5px);box-shadow:0 1px 0 #0a3b6d}.lh-fragknopf[hidden]{display:none}.lh-fragknopf i{font-style:normal}.lh-fragknopf kbd{padding:.1rem .5rem;border:2px solid rgba(255,255,255,.7);border-radius:.4rem;font:inherit;font-size:.9rem}@media(pointer:coarse){.lh-fragknopf kbd{display:none}}
+    .lh-tafel{width:min(100%,900px)}@media(min-width:760px){.lh-gruppen{display:grid;grid-template-columns:1fr 1fr;gap:0 1.2rem}.lh-gruppe:first-child{grid-column:1/-1}}.lh-fragkopf{display:flex;gap:.8rem;align-items:center;margin-bottom:.8rem}.lh-fragkopf canvas{width:76px;height:76px}.lh-fragkopf h2{flex:1;margin:0}@media(max-width:520px){.lh-fragkopf canvas{width:58px;height:58px}.lh-fragkopf h2{font-size:1.3rem}}.lh-fragkopf button{display:grid;place-items:center;width:52px;height:52px;padding:0;border-radius:50%}.lh-tafel .lh-tipp{width:100%;min-height:58px;font-size:1.2rem}.lh-tafel h3{margin:.8rem 0 .3rem;font-size:1rem;color:#4a4332}.lh-gruppe>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.5rem}.lh-tafel .lh-gruppe button{display:grid;gap:.1rem;min-height:60px;padding:.5rem .7rem;border-color:var(--farbe);background:var(--farbe);color:#fff;text-align:left}.lh-gruppe button b{font-size:1.02rem;line-height:1.2}.lh-gruppe button small{font-size:.9rem}.lh-tafel .lh-gruppe button:disabled{border-color:#565c6e;background:#565c6e;cursor:default}.lh-wissen details{margin-bottom:.4rem;border-radius:.8rem;background:#efe6cf}.lh-wissen summary{padding:.8rem 1rem;font-weight:800;cursor:pointer}.lh-tafel .lh-wissen p{margin:0;padding:0 1rem .9rem}
+    .lc-vorab.lc-vorab{grid-area:stufen}.lc-vorab{display:flex;flex-wrap:wrap;gap:.7rem}.lc-figurknopf{display:flex;gap:.5rem;align-items:center;min-height:48px;padding:0 1.1rem;border:2px solid #1565b0;border-radius:.8rem;background:#1565b0;color:#fff;font:inherit;font-weight:800;cursor:pointer}.lc-figurknopf i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;font-size:1.15rem;font-style:normal}@media(max-width:620px){.lc-figurknopf{flex:1;justify-content:center}}
+    .lf-fenster{position:fixed;inset:0;z-index:10001;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) minmax(0,1.15fr);gap:0 1.5rem;padding:max(1rem,env(safe-area-inset-top)) max(1.2rem,env(safe-area-inset-right)) max(1rem,env(safe-area-inset-bottom)) max(1.2rem,env(safe-area-inset-left));background:radial-gradient(circle at 28% 45%,#38c6d8,#1a7fa8 45%,#0b1f5c);color:#fff}.lf-fenster[hidden]{display:none}.lf-fenster h2{grid-column:1/-1;margin:0;color:#fff;font-size:clamp(1.5rem,4vw,2.3rem);line-height:1.1}.lf-buehne{min-height:0;position:relative;touch-action:none;cursor:grab}.lf-buehne canvas{position:absolute;inset:0;width:100%;height:100%}
+    .lf-wahl{display:flex;flex-direction:column;justify-content:center;gap:.5rem;min-width:0;min-height:0;overflow-y:auto}.lf-reihe h3{margin:0 0 .2rem;color:#fff;font-size:1rem}.lf-reihe>div{display:flex;gap:.45rem;overflow-x:auto;padding:4px;scrollbar-width:thin}.lf-reihe button{flex:none;display:grid;place-items:center;width:78px;height:78px;padding:0;overflow:hidden;border:4px solid transparent;border-radius:1rem;background:#dff4fb;color:#0b2d4a;font:inherit;font-size:.72rem;font-weight:800;cursor:pointer}.lf-reihe button[data-teil="farbe"]{width:54px;height:54px;border-radius:50%;background:var(--f)}.lf-reihe button[aria-pressed="true"]{border-color:#ffe94d;box-shadow:0 0 0 2px #0b1f5c}.lf-reihe canvas{width:100%;height:100%}.lf-reihe span{display:none}.ist-ohnebild .lf-reihe canvas{display:none}.ist-ohnebild .lf-reihe span{display:block}
+    .lf-taten{display:flex;gap:.7rem;padding:.5rem 4px 6px}.lf-taten button{display:flex;gap:.5rem;align-items:center;justify-content:center;min-height:58px;padding:0 1.4rem;border:4px solid #fff;border-radius:2rem;background:#12304f;color:#fff;font:inherit;font-size:1.15rem;font-weight:900;cursor:pointer}.lf-taten i{font-style:normal}.lf-taten .lf-fertig{flex:1;max-width:280px;background:#0b6b50}
+    @media(max-width:760px) and (orientation:portrait){.lf-fenster{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}.lf-reihe button{width:66px;height:66px}.lf-reihe button[data-teil="farbe"]{width:46px;height:46px}.lf-wahl{gap:.25rem}.lf-taten .lf-fertig{max-width:none}}@media(min-width:761px) and (min-height:700px){.lf-reihe>div{flex-wrap:wrap}}@media(max-height:520px){.lf-wahl{justify-content:flex-start}}
     .lh-hinweis{position:absolute;z-index:3;top:18%;left:50%;max-width:92vw;margin:0;padding:.4rem 1.3rem;transform:translateX(-50%);border:3px solid #ffe94d;border-radius:1rem;background:#2a0830;font-size:1.35rem;font-weight:900;text-align:center;white-space:nowrap;animation:lc-hin .2s ease-out;pointer-events:none}@keyframes lc-hin{from{opacity:0;margin-top:-12px}}
     .lh-geste{position:absolute;z-index:3;left:50%;bottom:max(2.4rem,env(safe-area-inset-bottom));transform:translateX(-50%);pointer-events:none}.lh-finger{display:grid;place-items:center;width:112px;height:112px;border:3px solid rgba(255,255,255,.75);border-radius:50%;background:rgba(18,48,79,.35)}.lh-finger i{font-size:2.9rem;font-style:normal;animation:lh-zieh 2.2s ease-in-out infinite}@keyframes lh-zieh{0%,15%{transform:translate(0,14px)}45%,65%{transform:translate(0,-34px)}85%,100%{transform:translate(0,14px)}}.lh-tasten{display:grid;grid-template-columns:repeat(3,52px);gap:.35rem}.lc-hub .lh-tasten kbd{display:grid;place-items:center;height:52px;border:3px solid #fff;border-radius:.8rem;background:#12304f;font-size:1.3rem;font-weight:900}.lh-tasten kbd:first-child{grid-column:2}.lh-tasten kbd:nth-child(2){grid-column:1}
     .lh-laden{position:absolute;inset:0;z-index:5;display:none;place-items:center;place-content:center;gap:.4rem;background:linear-gradient(#0b1f5c,#1a7fa8 70%,#28b0c4);text-align:center}.ist-laden .lh-laden{display:grid}.lh-laden b{font-size:clamp(2.4rem,9vw,4.4rem);font-weight:900;line-height:1}.lh-laden span{font-size:1.2rem;font-weight:700;animation:lh-puls 1s ease-in-out infinite alternate}@keyframes lh-puls{to{opacity:.55}}

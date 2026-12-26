@@ -19,7 +19,7 @@ test('Alle Funken sind erreichbar: am Boden, auf Trampolinen und Platten', () =>
   const h = neu({ alle: false }); h.tore.forEach((t) => { t.offen = false; });
   for (const f of h.funken) { if (f.weg) continue; const p = K.PLATTEN.find((q) => q.x === f.x && q.z === f.z); if (p) { h.spieler.x = p.x; h.spieler.z = p.z; h.spieler.y = p.y; h.spieler.vy = 0; K.schritt(h, 1 / 60, { x: 0, y: 0 }); } else { h.spieler.y = 0; geheZu(h, f, 12); for (let i = 0; i < 90 && !f.weg; i += 1) K.schritt(h, 1 / 60, { x: 0, y: 0 }); } assert.ok(f.weg, `Funke ${f.i}`); }
 });
-test('Zufälliges Laufen bleibt auf der Insel, Calli bleibt in der Nähe', () => { const h = neu(); h.tore.forEach((t) => { t.offen = false; }); let s = 3; const z = () => { s = (s * 16807) % 2147483647; return s / 2147483647; }; let zug = { x: 0, y: -1 }; for (let i = 0; i < 60 * 120; i += 1) { if (i % 50 === 0) zug = { x: z() * 2 - 1, y: z() * 2 - 1 }; if (z() < 0.02) K.springe(h); K.schritt(h, 1 / 60, zug); K.holeEreignisse(h); assert.ok(K.halteAufInsel(h.spieler.x, h.spieler.z).d < 1e-6); assert.ok(h.spieler.y >= 0 && Number.isFinite(h.calli.x)); assert.ok(Math.hypot(h.calli.x - h.spieler.x, h.calli.z - h.spieler.z) < 27); } });
+test('Zufälliges Laufen bleibt auf der Insel, Calli bleibt an seiner Station', () => { const h = neu(); h.tore.forEach((t) => { t.offen = false; }); let s = 3; const z = () => { s = (s * 16807) % 2147483647; return s / 2147483647; }; let zug = { x: 0, y: -1 }; for (let i = 0; i < 60 * 120; i += 1) { if (i % 50 === 0) zug = { x: z() * 2 - 1, y: z() * 2 - 1 }; if (z() < 0.02) K.springe(h); K.schritt(h, 1 / 60, zug); K.holeEreignisse(h); assert.ok(K.halteAufInsel(h.spieler.x, h.spieler.z).d < 1e-6); assert.ok(h.spieler.y >= 0 && Number.isFinite(h.calli.x)); assert.equal(h.calli.x, K.CALLI.x); assert.equal(h.calli.z, K.CALLI.z); if (h.spieler.y < 1.2) assert.ok(Math.hypot(h.calli.x - h.spieler.x, h.calli.z - h.spieler.z) > K.CALLI.r); } });
 test('Das Endlos-Tor gibt es erst nach dem Sieg, und es startet die Endlos-Runde', () => {
   K.ENDLOS.forEach((p, i) => { for (const endlos of [false, true]) { const h = K.erstelleKoerperwelt({ tore: ids.map((id) => ({ id, offen: true, endlos })), ziel: 'atemwege', von: ids[i] }); const e = geheZu(h, p, 6).find((x) => x.art === 'tor'); assert.equal(e?.modus, endlos ? 'endlos' : undefined); if (endlos) assert.equal(e.id, ids[i]); } });
 });
@@ -45,3 +45,16 @@ test('Geradeaus vom Start führt durchs Renntor ins Wattrennen, daran vorbei kom
   const v = neu(); const f = [{ x: 5.5, z: -9 }, { x: 0, z: -18.5 }].flatMap((p) => geheZu(v, p, 6)); assert.ok(!f.some((x) => x.art === 'tor')); assert.ok(v.spieler.z < -17);
   const r = neu({ von: 'wattrennen' }); for (let i = 0; i < 180; i += 1) K.schritt(r, 1 / 60, { x: 0, y: 0 }); assert.ok(!arten(r).includes('tor'));
 });
+test('Calli fragen geht nur in seiner Nähe, und zu ihm kommt man in wenigen Schritten', () => {
+  const h = neu(); K.schritt(h, 1 / 60, { x: 0, y: 0 }); assert.equal(h.nah, false); geheZu(h, { x: K.CALLI.x + 1.8, z: K.CALLI.z + 1.8 }, 4); assert.equal(h.nah, true); assert.ok(h.zeit < 2.5);
+  geheZu(h, { x: 0, z: 20 }, 5); assert.equal(h.nah, false);
+});
+test('Calli führt von überall zu jedem Tor: Wer nur den Pfeilen folgt, kommt an', () => {
+  const alle = ids.map((id) => ({ id, offen: true, endlos: true })); const orte = ['', 'wattrennen', ...ids, ...K.INSELN.flatMap((i) => i.tore.map((t) => t.id))]; const ziele = K.alleTore(K.erstelleKoerperwelt({ tore: alle, ziel: 'atemwege' })).map((t) => t.id); assert.equal(ziele.length, 15);
+  for (const von of orte) for (const id of ziele) {
+    const h = K.erstelleKoerperwelt({ tore: alle, ziel: 'atemwege', von }); const s = h.spieler; assert.ok(K.fuehreZu(h, id)); let e = null;
+    for (let i = 0; i < 60 * 40 && !e; i += 1) { const p = K.wegspur(h, 7)[0] || h.zielort; h.blick = Math.atan2(p.x - s.x, p.z - s.z) + Math.PI; K.schritt(h, 1 / 60, { x: 0, y: -1 }); e = K.holeEreignisse(h).find((x) => x.art === 'tor'); }
+    assert.equal(e?.id, id, `von ${von || 'Start'} nach ${id}: ${e?.id}, ${s.x.toFixed(1)}/${s.z.toFixed(1)}`);
+  }
+});
+test('Zu einem verschlossenen Tor führt Calli nicht', () => { const h = neu(); assert.equal(K.fuehreZu(h, 'blut'), false); assert.equal(h.fuehrt, ''); });

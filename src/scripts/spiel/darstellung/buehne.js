@@ -4,7 +4,7 @@ import {
 } from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { baueCalli, bewegeCalli, raeumeAuf, umgebung } from './calli3d.js';
-import { baueZelle } from './koerperwelt.js';
+import { baueZelle } from './figur.js';
 
 const speicher = new Map(); const farbwert = (f) => { let c = speicher.get(f); if (!c) { c = new Color(f); speicher.set(f, c); } return c; };
 export const teil = (geo, f, x = 0, y = 0, z = 0) => { const g = geo.index ? geo.toNonIndexed() : geo; g.translate(x, y, z); g.deleteAttribute('uv'); const c = farbwert(f); const n = g.attributes.position.count; const a = new Float32Array(n * 3); for (let i = 0; i < n; i += 1) c.toArray(a, i * 3); g.setAttribute('color', new BufferAttribute(a, 3)); return g; };

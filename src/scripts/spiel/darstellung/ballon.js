@@ -6,7 +6,7 @@ import {
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { baueCalli, bewegeCalli, raeumeAuf, umgebung } from './calli3d.js';
 import { baueBallon } from './ballonform.js';
-import { baueZelle } from './koerperwelt.js';
+import { baueZelle } from './figur.js';
 import { spur } from '../ballon.js';
 
 export const EIN = '#8ff3ff'; export const AUS = '#ffc22e';
