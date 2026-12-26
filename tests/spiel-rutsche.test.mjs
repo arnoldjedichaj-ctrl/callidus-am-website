@@ -12,16 +12,16 @@ const leer = (o) => { const w = neu(o); w.bis = 1e9; return w; };
 const ding = (w, art, spur, vor, extra = {}) => { const d = { id: w.naechsteId++, art, spur, x: spur, z: w.weg + vor, y: 0, ...extra }; w.dinge.push(d); return d; };
 const laufe = (w, sek) => { for (let i = 0; i < sek * 60; i += 1) F.schritt(w, 1 / 60); };
 
-// Ein Testspieler: „gut“ sieht 13 Einheiten voraus, „mittel“ reagiert später und verpasst manches.
+// Ein Testspieler: „gut“ sieht 13 Einheiten voraus, „mittel“ reagiert später und verpasst manches, „neuling“ reagiert spät und verpasst vieles.
 function spiele(stufe, koennen, saat, modus = 'welt', grenze = 260) {
   const w = neu({ stufe, saat, modus }); let marke = -1; let passt = true; let z = saat * 7919 % 997;
   const los = () => { z = (z * 16807 + 11) % 2147483647; return z / 2147483647; };
   while (F.laeuft(w) && w.zeit < grenze) {
     if (koennen !== 'still') {
-      const weit = koennen === 'gut' ? 15 : 10.5; const s = w.spieler;
+      const weit = koennen === 'gut' ? 15 : koennen === 'mittel' ? 10.5 : 9; const s = w.spieler;
       const vor = w.dinge.filter((d) => !d.beruehrt && d.z > w.weg - 0.9 && d.z < w.weg + weit);
       const reihe = vor.find((d) => d.art === 'falte' || d.art === 'erreger');
-      if (reihe && reihe.id !== marke) { marke = reihe.id; passt = koennen === 'gut' || los() < 0.8; }
+      if (reihe && reihe.id !== marke) { marke = reihe.id; passt = koennen === 'gut' || los() < (koennen === 'mittel' ? 0.8 : 0.62); }
       if (passt) {
         if (vor.some((d) => d.art === 'falte' && d.z - w.weg < w.tempo * 0.36)) F.springe(w);
         const wert = (b) => vor.reduce((n, d) => {
@@ -76,11 +76,12 @@ test('Symbole wirken, Bahnen haben Grenzen', () => {
 test('Jede Stufe ist zu gewinnen und zu verlieren, Endlos geht nach dem Endgegner weiter', () => {
   const tafel = {};
   for (const stufe of Object.keys(F.STUFEN)) {
-    const n = 12; const lauf = (k) => Array.from({ length: n }, (_, i) => spiele(stufe, k, i * 31 + 5)); const g = lauf('gut'); const m = lauf('mittel'); const s = lauf('still');
+    const n = 12; const lauf = (k) => Array.from({ length: n }, (_, i) => spiele(stufe, k, i * 31 + 5)); const g = lauf('gut'); const m = lauf('mittel'); const a = lauf('neuling'); const s = lauf('still');
     const siege = (r) => r.filter((w) => w.phase === 'gewonnen').length; const d = (r, f) => Math.round(r.reduce((a, w) => a + f(w), 0) / n);
-    tafel[stufe] = { gut: siege(g), mittel: siege(m), still: siege(s), zeitGut: d(g, (w) => w.zeit), zeitMittel: d(m, (w) => w.zeit), zeitStill: d(s, (w) => w.zeit), hpGut: d(g, (w) => w.spieler.hp), xp: d(m, F.berechneXp), schutz: d(m, (w) => w.level - 1) };
+    tafel[stufe] = { gut: siege(g), mittel: siege(m), neuling: siege(a), still: siege(s), zeitGut: d(g, (w) => w.zeit), zeitMittel: d(m, (w) => w.zeit), zeitNeuling: d(a, (w) => w.zeit), zeitStill: d(s, (w) => w.zeit), hpGut: d(g, (w) => w.spieler.hp), xp: d(m, F.berechneXp), schutz: d(m, (w) => w.level - 1) };
   }
   console.table(tafel);
   for (const [k, q] of Object.entries(tafel)) { assert.ok(q.gut >= 9, `${k} kaum gewinnbar`); assert.equal(q.still, 0, `${k} ohne Zutun gewonnen`); }
+  assert.ok(tafel.normal.neuling >= 5, 'Normal ist für Neulinge zu schwer'); assert.ok(tafel.entspannt.neuling >= 8, 'Entspannt ist für Neulinge zu schwer'); assert.ok(tafel.schwer.neuling <= tafel.normal.neuling);
   const e = spiele('entspannt', 'gut', 5, 'endlos', 300); assert.ok(e.bosse >= 1, 'Endlos ohne besiegten Endgegner'); assert.deepEqual(F.berechneSterne(e), [false, false, false]);
 });

@@ -11,8 +11,9 @@ import { zeichneSzene } from './szenen.js';
 import { baueBallon, zeichneBallonbild } from './ballonform.js';
 import { speiseForm, zeichneTellerbild } from './speisen.js';
 import { VORSCHAU } from './vorschau.js';
+import { baueZelle, raeumeFigur } from './figur.js';
 import { baueRenntor } from './renntor.js';
-import { BRUECKE, ENDLOS, FIGUR, GIPFEL, INSELN, RICHTUNG, brueckenhoehe, PLATTEN, RADIUS, RENNTOR, SOCKEL, TORE, TRAMPOLINE, TURM } from '../koerperwelt.js';
+import { BRUECKE, CALLI, ENDLOS, FIGUR, GIPFEL, INSELN, RICHTUNG, brueckenhoehe, PLATTEN, RADIUS, RENNTOR, SOCKEL, TORE, TRAMPOLINE, TURM, wegspur } from '../koerperwelt.js';
 
 import rennbild from '../../../assets/spiel/wattrennen-tafel.webp';
 
@@ -29,21 +30,6 @@ const wuerfel = (saat) => { let s = saat; return () => { s = (s * 16807) % 21474
 function herzForm() {
   const s = new Shape(); s.moveTo(0, -1.15); s.bezierCurveTo(-0.35, -0.75, -1.25, -0.25, -1.25, 0.45); s.bezierCurveTo(-1.25, 1.1, -0.4, 1.25, 0, 0.6); s.bezierCurveTo(0.4, 1.25, 1.25, 1.1, 1.25, 0.45); s.bezierCurveTo(1.25, -0.25, 0.35, -0.75, 0, -1.15);
   return new ExtrudeGeometry(s, { depth: 0.5, bevelEnabled: true, bevelThickness: 0.35, bevelSize: 0.28, bevelSegments: 6, curveSegments: 18 }).translate(0, 0, -0.25);
-}
-
-// Die Abwehrzelle als kleine Figur mit Gesicht, Händen und Füßen.
-export function baueZelle() {
-  const g = new Group(); const rumpf = new Group(); g.add(rumpf);
-  const haut = new MeshStandardMaterial({ color: '#4fe3b0', emissive: '#0c5a41', roughness: 0.28 }); const dunkel = new MeshBasicMaterial({ color: '#06302f' }); const weiss = new MeshStandardMaterial({ color: '#ffffff', roughness: 0.3 });
-  const glatt = new IcosahedronGeometry(0.82, 6); glatt.deleteAttribute('uv'); glatt.deleteAttribute('normal'); const kugel = mergeVertices(glatt, 0.001); const p = kugel.attributes.position; const v = new Vector3();
-  for (let i = 0; i < p.count; i += 1) { v.fromBufferAttribute(p, i); const n = v.clone().normalize(); v.addScaledVector(n, (Math.sin(n.x * 6) * Math.cos(n.y * 5) * Math.sin(n.z * 6 + 1)) * 0.028); p.setXYZ(i, v.x, v.y, v.z); }
-  kugel.computeVertexNormals(); const setze = (eltern, geo, mat, x = 0, y = 0, z = 0) => { const m = new Mesh(geo, mat); m.position.set(x, y, z); eltern.add(m); return m; };
-  setze(rumpf, kugel, haut); const huelle = setze(rumpf, kugel, new MeshBasicMaterial({ color: '#ffffff', side: BackSide })); huelle.scale.setScalar(1.05);
-  const augen = [-1, 1].map((s) => { const a = new Group(); a.position.set(s * 0.27, 0.14, 0.72); a.rotation.y = s * 0.3; rumpf.add(a); setze(a, new SphereGeometry(1, 18, 14).scale(0.19, 0.23, 0.09), weiss); setze(a, new SphereGeometry(1, 14, 10).scale(0.1, 0.13, 0.05), dunkel, -s * 0.02, 0, 0.065); setze(a, new SphereGeometry(0.035, 8, 6), new MeshBasicMaterial({ color: '#fff' }), 0.03, 0.05, 0.115); return a; });
-  setze(rumpf, new TorusGeometry(0.17, 0.035, 8, 18, Math.PI).rotateZ(Math.PI), dunkel, 0, -0.14, 0.8);
-  const haende = [-1, 1].map((s) => setze(rumpf, new SphereGeometry(0.2, 16, 12), haut, s * 0.98, -0.12, 0.1));
-  const fuesse = [-1, 1].map((s) => setze(g, new SphereGeometry(1, 16, 12).scale(0.24, 0.17, 0.33), new MeshStandardMaterial({ color: '#0f8a68', roughness: 0.4 }), s * 0.34, 0.16, 0.05));
-  rumpf.position.y = 1.02; return { g, rumpf, augen, haende, fuesse };
 }
 
 export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, erreger, buch, sterne, rekord, ruhig }) {
@@ -163,7 +149,7 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
     const s = SOCKEL[i]; const kennt = Boolean(buch[typ]); bau(new CylinderGeometry(s.r * 0.9, s.r, 1.1, 24), '#fff3da', s.x, 0.55, s.z); bau(new TorusGeometry(s.r * 0.9, 0.12, 8, 28).rotateX(Math.PI / 2), kennt ? '#ffc21a' : '#b9a9c4', s.x, 1.1, s.z);
     const m = netz(erregerForm(typ, 0.92, kennt ? erreger[typ].farbe : '#6d6078'), new MeshStandardMaterial(kennt ? { vertexColors: true, roughness: 0.4 } : { color: '#574a63', roughness: 0.9 }), s.x, 2.5, s.z); return { m, kennt };
   });
-  const tafel = (male, b, x, y, z, breit = 512, hoch = 200) => { const m = new Sprite(new SpriteMaterial({ map: leinwandbild(breit, hoch, male), depthWrite: false, fog: false })); m.renderOrder = 3; m.scale.set(b, b * hoch / breit, 1); m.position.set(x, y, z); szene.add(m); return m; };
+  const tafeln = []; const tafel = (male, b, x, y, z, breit = 512, hoch = 200) => { const m = new Sprite(new SpriteMaterial({ map: leinwandbild(breit, hoch, male), depthWrite: false, fog: false })); m.renderOrder = 3; m.scale.set(b, b * hoch / breit, 1); m.position.set(x, y, z); szene.add(m); tafeln.push(m); return m; };
   const schildbild = (farbe, zeilen) => (c, l) => { c.fillStyle = farbe; c.strokeStyle = '#ffffff'; c.lineWidth = 12; c.beginPath(); c.roundRect(8, 8, l.width - 16, l.height - 16, 44); c.fill(); c.stroke(); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = '#fff'; zeilen.forEach(([text, groesse, y, f]) => { c.fillStyle = f || '#ffffff'; let m = groesse; do { c.font = `900 ${m}px system-ui,"Segoe UI",sans-serif`; m -= 4; } while (c.measureText(text).width > l.width - 60 && m > 20); c.fillText(text, l.width / 2, y); }); };
   tafel(schildbild('#12304f', [['Abwehrbuch', 76, 100]]), 5.6, (SOCKEL[3].x + SOCKEL[4].x) / 2, 5.6, (SOCKEL[3].z + SOCKEL[4].z) / 2 + 0.5);
 
@@ -194,8 +180,8 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
     return { g, l, map, w: schau, offen, sog, kranz, stern };
   });
   // Tore der kleinen Inseln, immer offen. Am Platz weist je ein Mast mit Schildern den Weg.
-  const INSELART = { ballon: { licht: '#7fb4ff', glut: '#5a96ff', zeichen: '🎈', platz: 4.4, hoch: 3.85 }, teller: { licht: '#a6ec62', glut: '#5fc42e', zeichen: '🥦', platz: -4.4, hoch: 3.85 }, puls: { licht: '#ff9a5a', glut: '#ff6a1f', zeichen: '🏃', platz: -4.4, hoch: 2.75, zurueck: '↙' }, labor: { licht: '#ffe07a', glut: '#ffb52e', zeichen: '🤖', platz: 4.4, hoch: 2.75, zurueck: '↘' }, murmel: { licht: '#5cf0e0', glut: '#1fc4c8', zeichen: '🏔️', platz: 4.4, hoch: 1.65, zurueck: '↓' } };
-  const MALER = { ballon: zeichneBallonbild, teller: zeichneTellerbild, ...VORSCHAU }; for (const v of [-4.4, 4.4]) bau(new CylinderGeometry(0.1, 0.13, 3.9, 10), '#fff6e2', v, 1.95, 0.25);
+  const INSELART = { ballon: { licht: '#7fb4ff', glut: '#5a96ff', zeichen: '🎈', platz: 4.4, hoch: 3.85 }, teller: { licht: '#a6ec62', glut: '#5fc42e', zeichen: '🥦', platz: -4.4, hoch: 5 }, puls: { licht: '#ff9a5a', glut: '#ff6a1f', zeichen: '🏃', platz: -4.4, hoch: 3.9, zurueck: '↙' }, labor: { licht: '#ffe07a', glut: '#ffb52e', zeichen: '🤖', platz: 4.4, hoch: 2.75, zurueck: '↘' }, murmel: { licht: '#5cf0e0', glut: '#1fc4c8', zeichen: '🏔️', platz: 4.4, hoch: 1.65, zurueck: '↓' } };
+  const MALER = { ballon: zeichneBallonbild, teller: zeichneTellerbild, ...VORSCHAU }; for (const [v, l] of [[-4.4, 5], [4.4, 3.9]]) bau(new CylinderGeometry(0.1, 0.13, l, 10), '#fff6e2', v, l / 2, 0.25);
   const inseltore = INSELN.flatMap((ins) => {
     const { licht, glut: gl, zeichen, platz, hoch, zurueck } = INSELART[ins.id]; const erste = inseln.find((x) => x.id === ins.id); const glut = new MeshStandardMaterial({ color: licht, emissive: gl, emissiveIntensity: 0.6, roughness: 0.25 });
     tafel(schildbild(erste.torfarbe, [[zurueck ? `${zurueck} ${zeichen} ${erste.kurz || erste.insel}` : `${zeichen} ${erste.insel}`, 70, 100]]), 2.7, platz, hoch, 0.8);
@@ -207,6 +193,9 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
     });
   });
   { const tor = baueRenntor({ faerbe, leinwandbild, bild: rennbild.src }); tor.g.position.set(RENNTOR.x, 0, RENNTOR.z); tor.g.rotation.y = RENNTOR.dreh; szene.add(tor.g); beweglich.push(tor.bewege); }
+  // Callis Infostation: Podest mit goldenem Rand, darüber schwebt sein Fragezeichen.
+  bau(new CylinderGeometry(1.5, 1.7, 0.34, 40), '#fff6e2', CALLI.x, 0.17, CALLI.z); bau(new TorusGeometry(1.5, 0.1, 10, 40).rotateX(Math.PI / 2), '#ffc21a', CALLI.x, 0.34, CALLI.z);
+  const frage = tafel((c) => { c.fillStyle = '#1565b0'; c.strokeStyle = '#ffffff'; c.lineWidth = 14; c.beginPath(); c.roundRect(10, 10, 236, 190, 60); c.fill(); c.stroke(); c.beginPath(); c.moveTo(100, 196); c.lineTo(128, 246); c.lineTo(156, 196); c.closePath(); c.fillStyle = '#ffffff'; c.fill(); c.font = '900 160px system-ui,"Segoe UI",sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('?', 128, 112); }, 1, CALLI.x, 3.4, CALLI.z, 256, 256);
   const pfeil = netz(new ConeGeometry(0.75, 1.5, 4).rotateX(Math.PI), new MeshStandardMaterial({ color: '#ffe94d', emissive: '#c08a00', roughness: 0.3 }), 0, 0, 0);
   const statisch = netz(mergeGeometries(teile), bunt); statisch.matrixAutoUpdate = false; await atem();
 
@@ -218,7 +207,10 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
   for (let i = 0; i < staubzahl; i += 1) staub.setColorAt(i, farbe.set('#ffffff'));
   const wirf = (x, y, z, n, kraft, art) => { for (let i = 0; i < n && koerner.length < staubzahl; i += 1) { const a = zufall() * 6.283; koerner.push({ x, y, z, vx: Math.cos(a) * kraft * zufall(), vy: kraft * (0.4 + zufall()), vz: Math.sin(a) * kraft * zufall(), rest: 0.8, f: art ? bunte[i % 4] : '#fff3dc' }); } };
 
-  const held = baueZelle(); szene.add(held.g); const calli = baueCalli(); calli.g.scale.setScalar(0.92); szene.add(calli.g);
+  // Hat man Calli nach dem Weg gefragt, zeigen Pfeile am Boden bis zum Tor.
+  const spurform = new Shape(); [[0, 0.62], [0.62, -0.1], [0.62, -0.5], [0, 0.18], [-0.62, -0.5], [-0.62, -0.1]].forEach(([x, y], i) => spurform[i ? 'lineTo' : 'moveTo'](x, y)); spurform.closePath();
+  const SPUR = 7; const spur = viele(new ExtrudeGeometry(spurform, { depth: 0.1, bevelEnabled: false }).rotateX(Math.PI / 2), new MeshStandardMaterial({ color: '#ff6a00', emissive: '#e03c00', emissiveIntensity: 0.7, roughness: 0.4 }), SPUR);
+  let held = baueZelle(); szene.add(held.g); const calli = baueCalli(); calli.g.scale.setScalar(0.92); szene.add(calli.g);
   const auge = new Vector3(); const blickziel = new Vector3(); const soll = new Vector3(); let anflug = ruhig ? 1 : 0; let zuletzt = 0; let laufzeit = 0; let bild = 0; let hochkant = false; let gross = 1;
   const kameraSoll = () => { const s = h.spieler; const weit = hochkant ? 10.5 : 9.2; soll.set(s.x + Math.sin(h.blick) * weit, Math.max(1.2, s.y + (hochkant ? 5.6 : 4.4)), s.z + Math.cos(h.blick) * weit); };
   await r.compileAsync(szene, kamera);
@@ -237,7 +229,7 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
       held.g.position.set(s.x, s.y, s.z); held.g.rotation.y = s.dreh; held.g.scale.set(FIGUR / Math.sqrt(stauch), FIGUR * stauch, FIGUR / Math.sqrt(stauch)); held.rumpf.position.y = 1.02 + Math.abs(Math.cos(laufzeit)) * 0.1 * gang; held.rumpf.rotation.set(gang * 0.13, 0, w1 * 0.07 * gang);
       held.fuesse.forEach((f, i) => { const v = i ? 1 : -1; f.position.set(v * 0.34, s.steht ? 0.16 + Math.max(0, w1 * v) * 0.3 * gang : 0.08, 0.05 - Math.cos(laufzeit) * v * 0.42 * gang); }); held.haende.forEach((f, i) => { const v = i ? 1 : -1; f.position.set(v * 0.98, s.steht ? -0.12 + Math.abs(w1) * 0.08 * gang : 0.55, 0.1 + Math.cos(laufzeit) * v * 0.45 * gang); });
       const lid = t % 4.1 < 0.12 ? 0.1 : 1; held.augen.forEach((a) => { a.scale.y = lid; }); if (gang > 0.6 && bild % 9 === 0) wirf(s.x, s.y + 0.1, s.z, 1, 1.1);
-      const c = h.calli; calli.g.position.set(c.x, 1.44 + c.y, c.z); calli.g.rotation.y = c.dreh; const z = h.zielort; const neig = Math.sin(Math.atan2(z.x - c.x, z.z - c.z) - c.dreh); bewegeCalli(calli, dt, { zeit: t, pose: c.pose, seite: c.seite, nadel: -neig * 0.8, blick: [c.pose === 'zeigt' && t % 4 < 1.6 ? neig * 0.9 : 0, 0.15] });
+      const c = h.calli; calli.g.position.set(c.x, 1.44 + c.y, c.z); frage.position.y = c.y + 2.9 + Math.sin(t * 2.4) * 0.08; { const punkte = h.fuehrt ? wegspur(h, SPUR) : []; spur.count = punkte.length; punkte.forEach((q, i) => { const puls = 1.55 + Math.max(0, Math.sin(t * 5 - i * 0.9)) * 0.4; stelle(spur, i, q.x, q.y + 0.16, q.z, puls, 0, q.dreh, 0); }); } calli.g.rotation.y = c.dreh; const z = h.zielort; const neig = Math.sin(Math.atan2(z.x - c.x, z.z - c.z) - c.dreh); bewegeCalli(calli, dt, { zeit: t, pose: c.pose, seite: c.seite, nadel: -neig * 0.8, blick: [c.pose === 'zeigt' && t % 4 < 1.6 ? neig * 0.9 : 0, 0.15] });
       for (const q of tore) { q.stern.rotation.y = t * 1.1; if (q.sog) { q.sog.rotation.z = -t * 0.55; q.kranz.rotation.z = t * 0.35; } }
       for (const q of inseltore) { q.stern.rotation.y = t * 1.1; if (!ruhig && bild % 3 === 0 && Math.hypot(q.t.x - s.x, q.t.z - s.z) < 40) { q.male(q.l, t); q.map.needsUpdate = true; } }
       pfeil.position.set(z.x, 11.8 + Math.sin(t * 3.4) * 0.45, z.z); pfeil.rotation.y = t * 1.6;
@@ -246,17 +238,20 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
       rotplatz.forEach(([x, y, q, v], i) => stelle(rot, i, x, y + Math.sin(t * 0.9 + v) * 0.6, q, 1, v + t * 0.25, v * 2 + t * 0.3, 0)); haarplatz.forEach(([x, q], i) => stelle(haar, i, x, 0, q, 1, Math.sin(t * 2.1 + x * 0.5) * 0.28, 0, Math.cos(t * 2.1 + q * 0.5) * 0.18));
       guteplatz.forEach(([x, q], i) => { const y = Math.abs(Math.sin(t * 2.6 + i)) * 0.7; stelle(gute, i, x, 0.45 + y, q, 1, 0, i + Math.sin(t + i) * 0.5, Math.sin(t * 5 + i) * 0.12); stelle(schatten, 2 + i, x, 0.03, q, 0.6 - y * 0.25); }); blasenort.forEach(([x, y, q, m], i) => stelle(blasen, i, x, y + Math.sin(t * 0.35 + i) * 2.4, q, m));
       const grund = h.grund || 0; stelle(schatten, 0, s.x, grund + 0.04, s.z, Math.max(0.35, 0.95 - (s.y - grund) * 0.07)); stelle(schatten, 1, c.x, c.y + 0.035, c.z, 0.85 - calli.jetzt.y * 0.4);
-      platten.forEach((p, i) => { p.rotation.y = t * 0.25 * (i % 2 ? 1 : -1); }); krone.visible = !h.krone || h.jubel > h.zeit; krone.scale.setScalar(h.krone ? 0.62 : 1); krone.position.set(GIPFEL.x, h.krone ? s.y + held.rumpf.position.y + 0.98 : GIPFEL.y + 1.5 + Math.sin(t * 2) * 0.2, GIPFEL.z); if (h.krone) { krone.position.x = s.x; krone.position.z = s.z; } krone.rotation.y = t * 1.3;
+      platten.forEach((p, i) => { p.rotation.y = t * 0.25 * (i % 2 ? 1 : -1); }); krone.visible = !h.krone || h.jubel > h.zeit; krone.scale.setScalar(h.krone ? 0.62 : 1); krone.position.set(GIPFEL.x, h.krone ? s.y + held.rumpf.position.y + 0.98 : GIPFEL.y + 1.5 + Math.sin(t * 2) * 0.2, GIPFEL.z); if (h.krone) { krone.position.x = s.x; krone.position.z = s.z; } held.hut.visible = !krone.visible || !h.krone; krone.rotation.y = t * 1.3;
       matten.forEach((m, i) => { const q = h.zeit - (h.trampoline[i].takt ?? -9); m.scale.y = q < 0.7 ? 1 - Math.cos(q * 20) * Math.exp(-q * 6) * 0.9 : 1; }); statuen.forEach(({ m, kennt }, i) => { m.rotation.y = kennt ? t * 0.7 : i; m.position.y = 2.5 + (kennt ? Math.sin(t * 1.7 + i) * 0.14 : 0); });
       let nah = 0; let weite = 99; tore.forEach((q, i) => { const d = Math.hypot(TORE[i].x - s.x, TORE[i].z - s.z); if (d < weite) { weite = d; nah = i; } }); const vor = tore[ruhig ? -1 : nah]; if (vor?.offen && bild % 4 === 0 && weite < 34) { zeichneSzene(vor.l, vor.w, erreger, t); vor.map.needsUpdate = true; }
       for (let i = koerner.length - 1; i >= 0; i -= 1) { const k = koerner[i]; k.rest -= dt; k.vy -= 14 * dt; k.x += k.vx * dt; k.y += k.vy * dt; k.z += k.vz * dt; if (k.rest <= 0) koerner.splice(i, 1); } koerner.forEach((k, i) => { stelle(staub, i, k.x, k.y, k.z, k.rest * 1.3, k.rest * 9, k.rest * 7); staub.setColorAt(i, farbe.set(k.f)); }); staub.count = koerner.length; if (staub.instanceColor) staub.instanceColor.needsUpdate = true;
 
       // Zu Beginn begrüßen einen beide aus der Nähe, dann fährt die Kamera zurück und zeigt die Welt.
-      kameraSoll(); if (anflug < 1) { anflug = Math.min(1, anflug + dt / 3.4); const e = Math.max(0, (anflug - 0.35) / 0.65); const q = e * e * (3 - 2 * e); const m = hochkant ? 6.6 : 5.2; auge.set(s.x + 1.1 + Math.sin(h.blick) * m, s.y + 2, s.z + Math.cos(h.blick) * m).lerp(soll, q); }
-      const nahe = 1 - Math.exp(-dt * 8); auge.lerp(soll, nahe); if (anflug < 1) blickziel.set(s.x + 1.1 * (1 - anflug), s.y + 1.4 + anflug * 0.8, s.z - 2.4 * anflug); else blickziel.lerp(pos.set(s.x - Math.sin(h.blick) * 2.4, s.y + (hochkant ? 2.4 : 2.2), s.z - Math.cos(h.blick) * 2.4), 1 - Math.exp(-dt * 5)); kamera.position.copy(auge); kamera.lookAt(blickziel);
+      kameraSoll(); if (anflug < 1) { anflug = Math.min(1, anflug + dt / 3.4); const e = Math.max(0, (anflug - 0.35) / 0.65); const q = e * e * (3 - 2 * e); const m = hochkant ? 6.6 : 5.2; auge.set(s.x + 0.4 + Math.sin(h.blick) * m, s.y + 2, s.z + Math.cos(h.blick) * m).lerp(soll, q); }
+      const nahe = 1 - Math.exp(-dt * 8); auge.lerp(soll, nahe); if (anflug < 1) blickziel.set(s.x, s.y + 1.4 + anflug * 0.8, s.z - 2.4 * anflug); else blickziel.lerp(pos.set(s.x - Math.sin(h.blick) * 2.4, s.y + (hochkant ? 2.4 : 2.2), s.z - Math.cos(h.blick) * 2.4), 1 - Math.exp(-dt * 5)); kamera.position.copy(auge); kamera.lookAt(blickziel);
       sonne.position.set(s.x + Math.sin(h.blick - 0.6) * 20, 30, s.z + Math.cos(h.blick - 0.6) * 20); sonne.target.position.set(s.x, 0, s.z); sonne.target.updateMatrixWorld();
+      // Schilder direkt vor der Kamera werden durchsichtig, damit sie nie die Sicht versperren.
+      for (const q of tafeln) { const nahe = Math.min(1, Math.max(0, (q.position.distanceTo(auge) - 5) / 4)); q.visible = nahe > 0.02; q.material.opacity = nahe; }
       r.render(szene, kamera);
     },
+    trage() { raeumeFigur(held); held = baueZelle(); szene.add(held.g); },
     ort(x, y, z) { pos.set(x, y, z).project(kamera); return [(pos.x + 1) / 2, (1 - pos.y) / 2]; },
     zerstoere() { for (const t of Object.values(calli.muender)) t.dispose(); raeumeAuf(szene, r); },
   };

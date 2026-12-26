@@ -17,6 +17,7 @@ import { erstelleFlug, weiteFuer } from './darstellung/flug.js';
 import { zeichneSzene, zeichneSprechbild } from './darstellung/szenen.js';
 import { zeichnePortraet } from './darstellung/calli.js';
 import { erstelleHub } from './hub.js';
+import { erstelleFigurwahl } from './figurwahl.js';
 import { erstelleAtemballon } from './atemballon.js';
 import { erstelleTellerturm } from './tellerturm.js';
 import { INSELSPIELE, erstelleInselspiel } from './inselspiel.js';
@@ -351,11 +352,13 @@ function starte(wurzel) {
 
   const klick = (n, f) => $(n).addEventListener('click', f, { signal });
   // Aus der Körperwelt gestartet? Dann geht es nach der Runde auch dorthin zurück.
-  const hub = erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten, inseln, erreger, offen, naechsteWelt, ruhig, spiele: (w, art) => { if (w.id === 'wattrennen') { window.location.assign('/spiel/wattrennen/index.html'); return; } ausHub = true; if (w.id === 'ballon') { ballon.oeffne(); return; } if (w.id === 'teller') { teller.oeffne(); return; } if (INSELSPIELE.includes(w.id)) { insel.oeffne(w.id); return; } beginne(w, art); }, verlassen: () => { ausHub = false; held?.schalte(true); zeigeStand(); $('start').focus({ preventScroll: true }); }, faelltAus: () => { ausHub = false; $('ersatz').hidden = false; held?.schalte(true); zeigeStand(); $('ersatz').scrollIntoView({ block: 'center' }); } });
+  const figur = erstelleFigurwahl({ wurzel, signal, ton, stand, sichere, ruhig });
+  const hub = erstelleHub({ figur, wurzel, signal, ton, stand, sichere, heute, welten, inseln, erreger, offen, naechsteWelt, ruhig, spiele: (w, art) => { if (w.id === 'wattrennen') { window.location.assign('/spiel/wattrennen/index.html'); return; } ausHub = true; if (w.id === 'ballon') { ballon.oeffne(); return; } if (w.id === 'teller') { teller.oeffne(); return; } if (INSELSPIELE.includes(w.id)) { insel.oeffne(w.id); return; } beginne(w, art); }, verlassen: () => { ausHub = false; held?.schalte(true); zeigeStand(); $('start').focus({ preventScroll: true }); }, faelltAus: () => { ausHub = false; $('ersatz').hidden = false; held?.schalte(true); zeigeStand(); $('ersatz').scrollIntoView({ block: 'center' }); } });
   const ballon = erstelleAtemballon({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck: () => hub.oeffne('ballon') });
   const teller = erstelleTellerturm({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck: () => hub.oeffne('teller') });
   const insel = erstelleInselspiel({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck: (id) => hub.oeffne(id) });
   const heim = () => { const hier = region.id; const zurueck = ausHub; schliesse(); if (zurueck) { held?.schalte(false); hub.oeffne(hier); } else $('start').focus(); };
+  klick('figur', () => { held?.schalte(false); figur.oeffne(() => { document.documentElement.classList.remove('lc-spielt'); held?.schalte(true); $('figur').focus({ preventScroll: true }); }); });
   klick('start', () => { if (!$('ersatz').hidden) { $('ersatz').scrollIntoView({ block: 'center' }); return; } const tor = $('start'); tor.classList.add('ist-auf'); setTimeout(() => { tor.classList.remove('ist-auf'); if (signal.aborted) return; held?.schalte(false); hub.oeffne(); }, ruhig ? 0 : 480); }); klick('nochmal', () => { if (performance.now() > frei) beginne(region, modus); }); klick('weiter', weiter); klick('anleitung', weiter);
   klick('naechste', () => { if (performance.now() > frei) beginne(welten[welten.indexOf(region) + 1]); });
   alle('welt').forEach((b) => { const x = welten.find((y) => y.id === b.dataset.lcWelt); b.querySelector('[data-spiel]').addEventListener('click', () => { ausHub = false; beginne(x); }, { signal }); b.querySelector('[data-endlos]').addEventListener('click', () => { ausHub = false; beginne(x, 'endlos'); }, { signal }); }); klick('pauseknopf', pausiere);
@@ -386,13 +389,13 @@ function starte(wurzel) {
   // Calli auf der Startseite: erst als Bild, dann lebendig in 3D, sobald die Seite Luft hat.
   const wecke3d = () => import('./darstellung/calli3d.js').then(({ erstelleCalliBild }) => {
     if (signal.aborted) return; const flach = wurzel.querySelector('.lc-held'); const neu = el('canvas', 'lc-held'); neu.setAttribute('aria-hidden', 'true'); neu.style.position = 'absolute'; neu.style.opacity = '0'; flach.after(neu);
-    try { held = erstelleCalliBild(neu, ruhig); neu.removeAttribute('style'); flach.remove(); if (welt || hub.auf || ballon.auf || teller.auf || insel.auf) held.schalte(false); neu.addEventListener('webglcontextlost', () => { held = null; neu.replaceWith(flach); }); } catch (_) { neu.remove(); }
+    try { held = erstelleCalliBild(neu, ruhig); neu.removeAttribute('style'); flach.remove(); if (welt || figur.auf || hub.auf || ballon.auf || teller.auf || insel.auf) held.schalte(false); neu.addEventListener('webglcontextlost', () => { held = null; neu.replaceWith(flach); }); } catch (_) { neu.remove(); }
   }).catch(() => {});
   if (!navigator.connection?.saveData) (window.requestIdleCallback || ((f) => setTimeout(f, 300)))(wecke3d, { timeout: 1500 });
   zeigeStand(); $('start').disabled = false;
   // Zurück aus dem Wattrennen geht es gleich wieder in die Spielwelt.
   { const adresse = new URL(window.location.href); if (adresse.searchParams.get('von') === 'wattrennen') { adresse.searchParams.delete('von'); window.history.replaceState(window.history.state, '', adresse); if ($('ersatz').hidden) hub.oeffne('wattrennen'); } }
-  if (import.meta.env.DEV) window.__lucidus = { hub, ballon, teller, insel, get welt() { return welt; }, get ansicht() { return ansichtName; }, get halt() { return halt; }, stand, R, F };
+  if (import.meta.env.DEV) window.__lucidus = { hub, figur, ballon, teller, insel, get welt() { return welt; }, get ansicht() { return ansichtName; }, get halt() { return halt; }, stand, R, F };
   return () => { abbruch.abort(); schliesse(); held?.zerstoere(); ton.ende(); };
 }
 

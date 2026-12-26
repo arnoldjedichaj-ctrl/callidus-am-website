@@ -4,7 +4,7 @@ import {
   MeshStandardMaterial, PerspectiveCamera, PlaneGeometry, Quaternion, RepeatWrapping, Scene, SphereGeometry, SRGBColorSpace, TorusGeometry, TubeGeometry, Vector3, WebGLRenderer,
 } from 'three';
 import { baueCalli, bewegeCalli, raeumeAuf, umgebung } from './calli3d.js';
-import { baueZelle } from './koerperwelt.js';
+import { baueZelle } from './figur.js';
 import { GRUPPENFARBE, speiseForm } from './speisen.js';
 import { FALLWEG, HOEHE, SPEISEN, naechstes, schwankung } from '../teller.js';
 

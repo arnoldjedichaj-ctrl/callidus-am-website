@@ -31,6 +31,9 @@ export const START = { x: 0, z: 11 };
 // Großes Renntor mit Bildtafel mitten im Startblick: führt ins Kartrennen „Wattrennen“ auf eigener Seite.
 export const RENNTOR = { id: 'wattrennen', x: 0, z: -9.5, dreh: 0 };
 
+// Callis Infostation: fester Platz neben dem Startweg, hier fragt man ihn nach dem Weg.
+export const CALLI = { x: -2.7, z: 6.2, y: 0.34, r: 1.5, nah: 4.6 };
+
 // Der Kletterpfad: schwebende Zellen, die sich zur Krone hochschrauben.
 export const TURM = { x: 0, z: -27 };
 export const PLATTEN = Array.from({ length: 12 }, (_, i) => { const a = 1.57 + i * 0.72; return { x: TURM.x + Math.cos(a) * 5.2, z: TURM.z + Math.sin(a) * 5.2, r: 1.75, y: 1.3 + i * 1.35 }; });
@@ -53,12 +56,12 @@ export function erstelleKoerperwelt({ tore, ziel, gesammelt = [], krone = false,
   const h = {
     zeit: 0, ereignisse: [], blick: 0, ruhe: 0, gelaufen: 0, sperre: 1, ziel: Math.max(0, tore.findIndex((t) => t.id === ziel)), krone,
     grund: 0, trampoline: TRAMPOLINE.map((t) => ({ ...t })), tore: tore.map((t, i) => ({ ...TORE[i], ...t })), funken: FUNKEN.map((f, i) => ({ ...f, i, weg: gesammelt.includes(i) })),
-    spieler: { ...START, y: 0, vx: 0, vz: 0, vy: 0, dreh: 0, steht: true, federt: 0 }, calli: { x: 2.3, z: 9.6, y: 0, dreh: 0, tempo: 0, pose: 'winkt' },
+    spieler: { ...START, y: 0, vx: 0, vz: 0, vy: 0, dreh: 0, steht: true, federt: 0 }, calli: { x: CALLI.x, z: CALLI.z, y: CALLI.y, dreh: 0.4, pose: 'winkt', seite: 1 }, nah: false, fuehrt: '', schau: null,
   };
-  h.inseltore = INSELN.flatMap((i) => i.tore); h.zielort = h.tore[h.ziel];
+  h.zeigt = 0; h.inseltore = INSELN.flatMap((i) => i.tore); h.zielort = h.tore[h.ziel];
   const tor = [...h.tore, ...h.inseltore].find((t) => t.id === von);
   if (tor) { // Nach einem Spiel steht man ein Stück vor dem Tor und schaut in die Welt.
-    const s = h.spieler; s.x = tor.x + Math.sin(tor.dreh) * 13; s.z = tor.z + Math.cos(tor.dreh) * 13; h.blick = Math.atan2(s.x - START.x, s.z - 6); s.dreh = h.blick + Math.PI; h.calli.x = s.x - Math.sin(h.blick) * 4; h.calli.z = s.z - Math.cos(h.blick) * 4;
+    const s = h.spieler; s.x = tor.x + Math.sin(tor.dreh) * 13; s.z = tor.z + Math.cos(tor.dreh) * 13; h.blick = Math.atan2(s.x - START.x, s.z - 6); s.dreh = h.blick + Math.PI;
   }
   return h;
 }
@@ -78,14 +81,14 @@ export function schritt(h, dt, zug) {
   const kraft = Math.min(1, Math.hypot(zug.x, zug.y)); const an = kraft > 0.12;
   if (an) {
     // Seitwärts lenkt zugleich die Kamera, so reicht ein Finger.
-    h.blick -= zug.x * 1.55 * dt; h.ruhe = 0; h.gelaufen += dt;
-  } else h.ruhe += dt;
+    h.blick -= zug.x * 1.55 * dt; h.ruhe = 0; h.gelaufen += dt; h.schau = null;
+  } else { h.ruhe += dt; if (h.schau !== null) h.blick = dreheZu(h.blick, h.schau, 1 - Math.exp(-dt * 4)); }
   const sin = Math.sin(h.blick); const cos = Math.cos(h.blick); const teiler = Math.max(1, Math.hypot(zug.x, zug.y));
   const zx = an ? (zug.x * cos + zug.y * sin) / teiler * TEMPO : 0; const zz = an ? (-zug.x * sin + zug.y * cos) / teiler * TEMPO : 0;
   const griff = 1 - Math.exp(-dt * (s.steht ? 14 : 7)); s.vx += (zx - s.vx) * griff; s.vz += (zz - s.vz) * griff;
   s.x += s.vx * dt; s.z += s.vz * dt; if (an) s.dreh = dreheZu(s.dreh, Math.atan2(s.vx, s.vz), 1 - Math.exp(-dt * 14));
   const rand = halteAufInsel(s.x, s.z); if (rand.d > 1e-6) { s.x = rand.x; s.z = rand.z; }
-  for (const p of SOCKEL) { const d = abstand(s, p); const m = p.r + 0.7; if (d < m && s.y < 1.2) { s.x = p.x + (s.x - p.x) / (d || 1) * m; s.z = p.z + (s.z - p.z) / (d || 1) * m; } }
+  for (const p of [...SOCKEL, CALLI]) { const d = abstand(s, p); const m = p.r + 0.7; if (d < m && s.y < 1.2) { s.x = p.x + (s.x - p.x) / (d || 1) * m; s.z = p.z + (s.z - p.z) / (d || 1) * m; } }
 
   const alt = s.y; s.vy -= FALL * dt; s.y += s.vy * dt; const grund = boden(s.x, s.z, alt); if (s.steht && s.vy <= 0 && s.y - grund < 0.25) s.y = grund; /* Bergab auf der Brücke am Boden bleiben. */ h.grund = grund; s.federt = Math.max(0, s.federt - dt * 4);
   if (s.vy <= 0 && s.y <= grund) {
@@ -106,24 +109,54 @@ export function schritt(h, dt, zug) {
   }
   h.tore.forEach((t, i) => { if (!h.sperre && t.endlos && s.y < 3 && abstand(s, ENDLOS[i]) < 1.3) { h.sperre = 9; h.ereignisse.push({ art: 'tor', id: t.id, modus: 'endlos' }); } });
   for (const t of [...h.inseltore, RENNTOR]) if (!h.sperre && s.y < 4 && abstand(s, t) < 2.1) { h.sperre = 9; h.ereignisse.push({ art: 'tor', id: t.id }); }
-  fuehre(h, dt, an);
+  weise(h, dt);
 }
 
-// Calli läuft ein Stück voraus Richtung nächstes Tor, dreht sich um und zeigt hin.
-function fuehre(h, dt, an) {
-  const c = h.calli; const s = h.spieler; const drueben = INSELN.find((i) => laengs(i, s.x, s.z) > (BRUECKE.von + BRUECKE.bis) / 2 && Math.abs(quer(i, s.x, s.z)) < i.r); h.zielort = drueben ? drueben.tore.reduce((a, b) => (abstand(b, s) < abstand(a, s) - (a === h.zielort ? 2 : 0) ? b : a)) : h.tore[h.ziel]; const t = h.zielort; const d = abstand(s, t); let zx; let zz;
-  if (h.zeit < 2.6 && !h.gelaufen) { zx = c.x; zz = c.z; } else if (d < 9) { zx = t.x + Math.sin(t.dreh) * 2.4 - Math.cos(t.dreh) * 5.6; zz = t.z + Math.cos(t.dreh) * 2.4 + Math.sin(t.dreh) * 5.6; } else {
-    const rx = (t.x - s.x) / d; const rz = (t.z - s.z) / d; const v = an ? 6 : 4.6; zx = s.x + rx * v + rz * -1.9; zz = s.z + rz * v + rx * 1.9;
-    // Er bleibt im Bild: steht die Kamera anders, geht er vor die Figur.
-    const fx = -Math.sin(h.blick); const fz = -Math.cos(h.blick); if (rx * fx + rz * fz < 0.55) { const seite = Math.sign(fx * rz - fz * rx) || 1; zx = s.x + fx * 5 + -fz * seite * 2.3; zz = s.z + fz * 5 + fx * seite * 2.3; }
+// Alle Tore, zu denen Calli den Weg kennt.
+export const alleTore = (h) => [...h.tore, ...h.inseltore, RENNTOR];
+// Auf welcher kleinen Insel (oder Brücke dorthin) liegt der Punkt? Ohne Treffer ist es die große Insel.
+const inselVon = (p) => INSELN.find((i) => laengs(i, p.x, p.z) > BRUECKE.von && Math.abs(quer(i, p.x, p.z)) < i.r);
+const aufWeg = (i, l) => ({ x: i.dir.x * l, z: i.dir.z * l });
+// Wegpunkte bis zum Ziel: zurück über die eigene Brücke, hinüber über die andere, dann zum Tor.
+export function wegZu(h, ziel) {
+  const s = h.spieler; const hier = inselVon(s); const dort = inselVon(ziel); const punkte = []; const l = hier && laengs(hier, s.x, s.z);
+  if (hier && hier !== dort) { if (l > BRUECKE.bis + 1) punkte.push(aufWeg(hier, BRUECKE.bis)); punkte.push(aufWeg(hier, BRUECKE.von - 1)); }
+  if (dort) { if (hier !== dort) punkte.push(aufWeg(dort, BRUECKE.von - 1)); if (hier !== dort || l < BRUECKE.bis) punkte.push(aufWeg(dort, BRUECKE.bis + 1)); }
+  return umTore(h, ziel, [...punkte, { x: ziel.x, z: ziel.z }]);
+}
+// Liegt ein fremdes Tor auf dem Weg, geht es seitlich daran vorbei.
+function umTore(h, ziel, punkte) {
+  const fremd = [...alleTore(h), ...h.tore.flatMap((t, i) => (t.endlos ? [ENDLOS[i]] : [])), ...TRAMPOLINE].filter((t) => t.x !== ziel.x || t.z !== ziel.z); const aus = []; let a = h.spieler;
+  for (const b of punkte) {
+    const d = abstand(a, b) || 1; const rx = (b.x - a.x) / d; const rz = (b.z - a.z) / d; const im = [];
+    for (const t of fremd) { const l = (t.x - a.x) * rx + (t.z - a.z) * rz; const q = (t.x - a.x) * -rz + (t.z - a.z) * rx; if (l > 0 && l < d && Math.abs(q) < 2.8) { const m = q - (Math.sign(q) || 1) * 4; im.push({ l, x: a.x + rx * l - rz * m, z: a.z + rz * l + rx * m }); } }
+    aus.push(...im.sort((x, y) => x.l - y.l), b); a = b;
   }
-  const weg = Math.hypot(zx - c.x, zz - c.z); if (weg > 26) { c.x = zx; c.z = zz; }
-  const soll = weg > 0.5 ? Math.min(15, weg * 3.4) : 0; c.tempo += (soll - c.tempo) * (1 - Math.exp(-dt * 9));
-  if (c.tempo > 0.4 && weg > 0.05) { const g = Math.min(weg, c.tempo * dt); c.x += (zx - c.x) / weg * g; c.z += (zz - c.z) / weg * g; }
-  { const p = halteAufInsel(c.x, c.z); c.x = p.x; c.z = p.z; } const laeuft = c.tempo > 2.2; c.dreh = dreheZu(c.dreh, laeuft ? Math.atan2(zx - c.x, zz - c.z) : Math.atan2(s.x + Math.sin(h.blick) * 6 - c.x, s.z + Math.cos(h.blick) * 6 - c.z), 1 - Math.exp(-dt * 9));
-  c.y = brueckenhoehe(c.x, c.z); c.pose = laeuft ? 'laeuft' : h.jubel > h.zeit ? 'jubelt' : h.staunt > h.zeit ? 'staunt' : h.zeit < 3 || (h.ruhe > 6 && h.ruhe % 8 < 2) ? 'winkt' : 'zeigt';
-  // Auf welcher Seite liegt das Tor aus Callis Sicht? Danach richtet sich der Zeigearm.
-  const w = Math.atan2(t.x - c.x, t.z - c.z) - c.dreh; c.seite = Math.sin(w) >= 0 ? 1 : -1;
+  return aus;
+}
+// Pfeile am Boden ein Stück voraus, in gleichem Abstand auf dem Weg.
+export function wegspur(h, n, schritt = 2.5) {
+  const aus = []; let a = h.spieler; let offenerRest = 2.6;
+  for (const b of wegZu(h, h.zielort)) {
+    const d = abstand(a, b); if (d < 0.01) continue; const dreh = Math.atan2(b.x - a.x, b.z - a.z); let m = offenerRest;
+    for (; m < d && aus.length < n; m += schritt) { const x = a.x + (b.x - a.x) * m / d; const z = a.z + (b.z - a.z) * m / d; aus.push({ x, z, y: brueckenhoehe(x, z), dreh }); }
+    offenerRest = m - d; if (aus.length >= n) break; a = b;
+  }
+  return aus;
+}
+export function fuehreZu(h, id) {
+  const t = alleTore(h).find((x) => x.id === id); if (!t || t.offen === false) return false;
+  h.fuehrt = id; h.zielort = t; h.zeigt = h.zeit + 4; const p = wegZu(h, t)[0]; h.schau = Math.atan2(h.spieler.x - p.x, h.spieler.z - p.z); h.spieler.dreh = h.schau + Math.PI; return true;
+}
+
+// Calli bleibt an seiner Station, schaut zur Figur, winkt und zeigt auf Wunsch zum Ziel.
+function weise(h, dt) {
+  const c = h.calli; const s = h.spieler;
+  if (!h.fuehrt) { const drueben = INSELN.find((i) => laengs(i, s.x, s.z) > (BRUECKE.von + BRUECKE.bis) / 2 && Math.abs(quer(i, s.x, s.z)) < i.r); h.zielort = drueben ? drueben.tore.reduce((a, b) => (abstand(b, s) < abstand(a, s) - (a === h.zielort ? 2 : 0) ? b : a)) : h.tore[h.ziel]; }
+  const d = abstand(s, c); h.nah = d < CALLI.nah && s.y < 3; const t = h.zielort;
+  c.dreh = dreheZu(c.dreh, d < 26 ? Math.atan2(s.x - c.x, s.z - c.z) : 0, 1 - Math.exp(-dt * 6));
+  c.pose = h.jubel > h.zeit ? 'jubelt' : h.staunt > h.zeit ? 'staunt' : h.zeigt > h.zeit ? 'zeigt' : h.zeit < 4 || h.zeit % 7 < 2.2 ? 'winkt' : 'steht';
+  c.seite = Math.sin(Math.atan2(t.x - c.x, t.z - c.z) - c.dreh) >= 0 ? 1 : -1;
 }
 export function freue(h, dauer = 1.6) { h.jubel = h.zeit + dauer; }
 export function staune(h, dauer = 1.6) { h.staunt = h.zeit + dauer; }
