@@ -476,10 +476,11 @@
         ]
       },
       {
-        "heading": "28. Online-Rennen im Spiel Wattrennen",
+        "heading": "28. Online-Rennen im Spiel Wattrennen und Gruppen in der Spielwelt",
         "paragraphs": [
           "Wenn Sie im Spiel Wattrennen auf „Rennen eröffnen“ oder „Beitreten“ tippen, wird eine Verbindung zur Firebase Realtime Database von Google hergestellt (Speicherort der Datenbank: Belgien). Verarbeitet werden Ihre IP-Adresse, eine zufällige Kennung für dieses Rennen, der freiwillig eingetragene Spitzname, die gewählte Figur und die Fahrdaten. Ein Nutzerkonto ist nicht nötig.",
-          "Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der von Ihnen aufgerufenen Spielfunktion). Die Daten des Rennens werden gelöscht, sobald Sie den Raum verlassen oder die Verbindung endet. Bitte verwenden Sie keinen vollständigen Namen. Ohne Online-Rennen findet diese Verbindung nicht statt."
+          "Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der von Ihnen aufgerufenen Spielfunktion). Die Daten des Rennens werden gelöscht, sobald Sie den Raum verlassen oder die Verbindung endet. Bitte verwenden Sie keinen vollständigen Namen. Ohne Online-Rennen findet diese Verbindung nicht statt.",
+          "Wenn Sie in der Spielwelt von LUCIDUS auf „Gruppe eröffnen“ oder „Beitreten“ tippen, wird dieselbe Datenbank genutzt. Verarbeitet werden Ihre IP-Adresse, eine zufällige Kennung, der freiwillig eingetragene Spitzname, das Aussehen Ihrer Figur, ihre Position in der Spielwelt und das zuletzt gezeigte Emoji. Freie Textnachrichten gibt es nicht. Sichtbar ist das nur für Personen mit dem Gruppencode. Die Daten werden gelöscht, sobald Sie die Gruppe verlassen oder die Verbindung endet. Spitzname und Gruppencode merkt sich außerdem Ihr Browser, den Code nur bis zum Schließen des Tabs. Rechtsgrundlage ist auch hier Art. 6 Abs. 1 lit. b DSGVO. Ohne Gruppe findet diese Verbindung nicht statt."
         ]
       }
     ]

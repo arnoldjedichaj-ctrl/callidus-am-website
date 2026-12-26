@@ -17,7 +17,7 @@ export function verschiebe(schluessel, tage) {
 const leer = () => ({
   xp: 0, runden: 0, siege: 0, tage: [], buch: {}, kraefte: {}, gesehen: [], sichtMax: 1,
   ansicht: 'auto', hinweise: 'viel', ton: true, stufe: 'normal', impfung: '', heute: { tag: '', wahl: [] }, kein3d: false,
-  welten: {}, musik: true, hub: { tag: '', funken: [], krone: false }, avatar: {},
+  welten: {}, musik: true, hub: { tag: '', funken: [], krone: false }, avatar: {}, name: '',
 });
 
 export function lade(speicher) {

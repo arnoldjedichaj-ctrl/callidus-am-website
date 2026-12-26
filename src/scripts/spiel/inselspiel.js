@@ -1,4 +1,5 @@
 // Steuert die kleinen Inselspiele: Anleitung, Spiel, Pause und Ergebnis. Regeln und Bild bringt jedes Spiel selbst mit.
+import { erstelleTaktwaechter } from './schaerfe.js';
 import daten from '../../data/spiel-inseln.json';
 import { erstelleEingabe } from './eingabe.js';
 const SPIELE = {
@@ -16,7 +17,7 @@ export const INSELSPIELE = Object.keys(SPIELE);
 
 export function erstelleInselspiel({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck }) {
   const $ = (n) => wurzel.querySelector(`[data-ls="${n}"]`); const box = $('spiel'); const feld = $('feld'); const kurz = document.documentElement;
-  let id = ''; let R = null; let w = null; let bild = null; let leinwand = null; let auf = false; let halt = ''; let rahmen = 0; let letzte = 0; let uhr = 0; let rest = 0; let bilder = 0; let dauer = 0; let lauf = 0; let malt = null; let frei = 0; let kettenEnde = 0; let zeiger = null; let eingabe = null; let griff = null;
+  let id = ''; let R = null; let w = null; let bild = null; let leinwand = null; let auf = false; let halt = ''; let rahmen = 0; let letzte = 0; let uhr = 0; let rest = 0; let waechter = erstelleTaktwaechter(); let lauf = 0; let malt = null; let frei = 0; let kettenEnde = 0; let zeiger = null; let eingabe = null; let griff = null;
   const setze = (n, t) => { const e = $(n); if (e.textContent !== t) e.textContent = t; }; const zucke = (e, k) => { e.classList.remove(k); void e.offsetWidth; e.classList.add(k); }; const el = (art, text, klasse) => { const e = document.createElement(art); if (text !== undefined) e.textContent = text; if (klasse) e.className = klasse; return e; };
   const messe = () => bild?.groesse(window.innerWidth, window.innerHeight, window.devicePixelRatio || 1);
   function fenster(n) { halt = n; eingabe?.leere(); frei = performance.now() + 350; for (const f of ['anleitung', 'pause', 'ende']) $(f).hidden = f !== n; ton.stimmung({ leise: Boolean(n) }); if (n) $(n).querySelector('.lc-haupt').focus({ preventScroll: true }); else feld.focus({ preventScroll: true }); }
@@ -26,7 +27,7 @@ export function erstelleInselspiel({ wurzel, signal, ton, stand, sichere, heute,
     const d = daten[id]; for (const n of ['name', 'name2']) setze(n, d.name); setze('satz', d.satz); setze('laden', d.laden); setze('ziel', d.zeichen); setze('finger', d.finger || '👆'); box.setAttribute('aria-label', `${d.name}: ${d.satz}`); $('demo').setAttribute('aria-label', d.demo);
     for (const n of ['hilfe1', 'hilfe2']) $(n).replaceChildren(...d.hilfe.map(([z, t]) => { const li = el('li'); li.append(el('i', z), el('span', t)); return li; })); const q = $('quelle'); q.hidden = !d.quelle; $('regel').hidden = !d.regel; if (d.quelle) { q.textContent = `Quelle: ${d.quelle.name}`; q.href = d.quelle.url; } setze('regel', d.regel || '');
   }
-  function neu() { w = R.erstelle({ stufe: stand.stufe }); uhr = 0; rest = 0; letzte = 0; bilder = 0; dauer = 0; kettenEnde = 0; zeiger = null; $('kette').hidden = true; $('finger').hidden = false; $('extra').replaceChildren(); zeigeStand(); bild?.neustart(w, $('extra')); }
+  function neu() { w = R.erstelle({ stufe: stand.stufe }); uhr = 0; rest = 0; letzte = 0; waechter = erstelleTaktwaechter(); kettenEnde = 0; zeiger = null; $('kette').hidden = true; $('finger').hidden = false; $('extra').replaceChildren(); zeigeStand(); bild?.neustart(w, $('extra')); }
 
   async function oeffne(neueId) {
     if (auf) return; auf = true; id = neueId; const s = SPIELE[id]; const dieser = ++lauf; $('sprung').hidden = !s.sprung; if (s.steuern) steuere(s.steuern); box.dataset.spiel = id; beschrifte(); box.hidden = false; box.classList.add('ist-laden'); for (const f of ['anleitung', 'pause', 'ende']) $(f).hidden = true; $('extra').replaceChildren(); setze('herzen', ''); $('kette').hidden = true; $('finger').hidden = true; kurz.classList.add('lc-spielt'); wurzel.querySelectorAll('.section').forEach((x) => { x.inert = true; }); tonknopf(); ton.wecke(); ton.musik(s.musik || null);
@@ -60,7 +61,7 @@ export function erstelleInselspiel({ wurzel, signal, ton, stand, sichere, heute,
     if (halt === 'anleitung') malt($('demo'), ruhig ? 2.4 : t / 1000); if (halt && halt !== 'ende') return; uhr += dt; rest += dt;
     if (eingabe) R.lenke(w, eingabe.lies()); while (rest >= 1 / 60) { rest -= 1 / 60; R.schritt(w, 1 / 60); } for (const e of R.holeEreignisse(w)) verarbeite(e);
     $('balken').style.transform = `scaleX(${R.fortschritt(w).toFixed(3)})`; if (kettenEnde && uhr > kettenEnde) { kettenEnde = 0; $('kette').hidden = true; }
-    if (roh > 0 && roh < 0.4) { bilder += 1; dauer += roh; if (bilder >= 90) { if (dauer / bilder > 0.036 && bild.vereinfache()) messe(); bilder = 0; dauer = 0; } } bild.zeichne(uhr, zeiger);
+    if (waechter(roh) && bild.vereinfache()) messe(); bild.zeichne(uhr, zeiger);
   }
   const pausiere = () => { if (auf && bild && !halt && w.phase === 'laeuft') fenster('pause'); }; const weiter = () => { if (performance.now() < frei) return; letzte = 0; fenster(''); };
   const treffe = (px, py) => { const q = bild.treffe(px / window.innerWidth, py / window.innerHeight); if (q !== null && q !== undefined) R.tippe(w, q); };
@@ -75,7 +76,7 @@ export function erstelleInselspiel({ wurzel, signal, ton, stand, sichere, heute,
     const pfeil = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1], KeyA: [-1, 0], KeyD: [1, 0], KeyW: [0, 1], KeyS: [0, -1] }[e.code];
     if (SPIELE[id].ziel && pfeil) { e.preventDefault(); wandere(...pfeil); } else if (e.code === 'Space' || e.code === 'Enter' || e.code === 'ArrowUp') { e.preventDefault(); if (e.repeat) return; if (!SPIELE[id].ziel) R.tippe(w); else { const q = R.ziele(w).find((x) => x.id === zeiger) || R.ziele(w)[0]; if (q) R.tippe(w, id === 'schlaf' ? { x: q.x, y: q.y } : q.id); } }
   }, { signal });
-  const klick = (n, f) => $(n).addEventListener('click', f, { signal }); klick('los', weiter); klick('weiter', weiter); klick('pauseknopf', pausiere); klick('beenden', heim); klick('heim', heim); klick('nochmal', () => { if (performance.now() < frei) return; ton.musik(SPIELE[id].musik || null); neu(); fenster(''); });
+  const klick = (n, f) => $(n).addEventListener('click', f, { signal }); klick('los', weiter); klick('weiter', weiter); klick('pauseknopf', pausiere); klick('beenden', heim); klick('haus', heim); klick('heim', heim); klick('nochmal', () => { if (performance.now() < frei) return; ton.musik(SPIELE[id].musik || null); neu(); fenster(''); });
   klick('ton', () => { stand.ton = !stand.ton; stand.musik = stand.ton; ton.setze(stand.ton); ton.setzeMusik(stand.musik); sichere(); tonknopf(); wurzel.dispatchEvent(new Event('lc-ton')); });
   $('sprung').addEventListener('pointerdown', (e) => { e.preventDefault(); if (auf && bild && !halt) R.tippe(w); }, { signal }); $('sprung').addEventListener('click', (e) => { if (e.detail === 0 && auf && bild && !halt) R.tippe(w); }, { signal });
   window.addEventListener('resize', messe, { signal }); document.addEventListener('visibilitychange', () => { if (document.hidden) pausiere(); }, { signal }); window.addEventListener('blur', pausiere, { signal }); signal.addEventListener('abort', () => { if (auf) zu(); });

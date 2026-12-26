@@ -3,6 +3,7 @@
     { "frage": "Was bringen die Funken ✨?", "antwort": "Jeder Funke gibt 1 Spiel-XP. Findest du alle 24 an einem Tag, gibt es 10 extra. Morgen sind sie wieder da." },
     { "frage": "Wie öffne ich ein verschlossenes Tor?", "antwort": "Besiege den Endgegner der Welt davor. Dann geht das nächste Tor auf." },
     { "frage": "Wo ist die Krone 👑?", "antwort": "Ganz oben auf dem Kletterturm, hinter dem Renntor. Spring von Platte zu Platte. Oben warten 10 Spiel-XP." },
-    { "frage": "Wo lerne ich mehr über Erreger?", "antwort": "Im Abwehrbuch auf der Startseite. Für jeden besiegten Erreger öffnet sich dort eine Seite." }
+    { "frage": "Wo lerne ich mehr über Erreger?", "antwort": "Im Abwehrbuch auf der Startseite. Für jeden besiegten Erreger öffnet sich dort eine Seite." },
+    { "frage": "Wie treffe ich meine Freunde 👥?", "antwort": "Tippe oben auf 👥 und eröffne eine Gruppe. Deine Freunde geben den Code ein. Bis zu 6 können zusammen herumlaufen und Emojis zeigen." }
   ]
 }

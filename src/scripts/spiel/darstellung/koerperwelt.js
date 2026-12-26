@@ -1,4 +1,5 @@
 // Die Körperwelt in 3D: eine Insel, auf der jede Körperregion ein Tor in ihr Spiel hat.
+import { pixel } from '../schaerfe.js';
 import {
   BackSide, BoxGeometry, BufferAttribute, BufferGeometry, CanvasTexture, CapsuleGeometry, CatmullRomCurve3, CircleGeometry, Color, ConeGeometry, CylinderGeometry, DirectionalLight, DoubleSide,
   Euler, ExtrudeGeometry, Fog, Group, HemisphereLight, IcosahedronGeometry, InstancedMesh, Matrix4, Mesh, MeshBasicMaterial, MeshStandardMaterial, OctahedronGeometry, PerspectiveCamera, PlaneGeometry,
@@ -13,6 +14,7 @@ import { speiseForm, zeichneTellerbild } from './speisen.js';
 import { VORSCHAU } from './vorschau.js';
 import { baueZelle, raeumeFigur } from './figur.js';
 import { baueRenntor } from './renntor.js';
+import { erstelleMitspieler } from './mitspieler.js';
 import { BRUECKE, CALLI, ENDLOS, FIGUR, GIPFEL, INSELN, RICHTUNG, brueckenhoehe, PLATTEN, RADIUS, RENNTOR, SOCKEL, TORE, TRAMPOLINE, TURM, wegspur } from '../koerperwelt.js';
 
 import rennbild from '../../../assets/spiel/wattrennen-tafel.webp';
@@ -210,16 +212,16 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
   // Hat man Calli nach dem Weg gefragt, zeigen Pfeile am Boden bis zum Tor.
   const spurform = new Shape(); [[0, 0.62], [0.62, -0.1], [0.62, -0.5], [0, 0.18], [-0.62, -0.5], [-0.62, -0.1]].forEach(([x, y], i) => spurform[i ? 'lineTo' : 'moveTo'](x, y)); spurform.closePath();
   const SPUR = 7; const spur = viele(new ExtrudeGeometry(spurform, { depth: 0.1, bevelEnabled: false }).rotateX(Math.PI / 2), new MeshStandardMaterial({ color: '#ff6a00', emissive: '#e03c00', emissiveIntensity: 0.7, roughness: 0.4 }), SPUR);
-  let held = baueZelle(); szene.add(held.g); const calli = baueCalli(); calli.g.scale.setScalar(0.92); szene.add(calli.g);
-  const auge = new Vector3(); const blickziel = new Vector3(); const soll = new Vector3(); let anflug = ruhig ? 1 : 0; let zuletzt = 0; let laufzeit = 0; let bild = 0; let hochkant = false; let gross = 1;
+  let held = baueZelle(); szene.add(held.g); const gruppe = erstelleMitspieler(szene); const calli = baueCalli(); calli.g.scale.setScalar(0.92); szene.add(calli.g);
+  const auge = new Vector3(); const blickziel = new Vector3(); const soll = new Vector3(); let anflug = ruhig ? 1 : 0; let zuletzt = 0; let laufzeit = 0; let bild = 0; let hochkant = false; let gross = 1; let sparsam = 1;
   const kameraSoll = () => { const s = h.spieler; const weit = hochkant ? 10.5 : 9.2; soll.set(s.x + Math.sin(h.blick) * weit, Math.max(1.2, s.y + (hochkant ? 5.6 : 4.4)), s.z + Math.cos(h.blick) * weit); };
   await r.compileAsync(szene, kamera);
 
   return {
-    groesse(b, hoehe, dpr) { r.setPixelRatio(Math.min(dpr, 2) * gross); r.setSize(b, hoehe, false); kamera.aspect = b / hoehe; hochkant = b < hoehe; kamera.fov = hochkant ? 66 : 54; kamera.updateProjectionMatrix(); },
+    groesse(b, hoehe, dpr) { r.setPixelRatio(pixel(dpr, gross)); r.setSize(b, hoehe, false); kamera.aspect = b / hoehe; hochkant = b < hoehe; kamera.fov = hochkant ? 66 : 54; kamera.updateProjectionMatrix(); },
     // Schwache Geräte zeichnen gröber, statt zu ruckeln. Zurück kommt false, wenn das schon geschehen ist.
-    vereinfache() { if (gross <= 0.5) return false; gross -= 0.25; return true; },
-    setze(neu) { h = neu; anflug = 1; zuletzt = 0; kameraSoll(); auge.copy(soll); blickziel.set(h.spieler.x, h.spieler.y + 1.9, h.spieler.z); },
+    vereinfache() { sparsam = 4; if (gross <= 0.5) return false; gross -= 0.25; return true; },
+    setze(neu) { h = neu; gross = 1; sparsam = 1; anflug = 1; zuletzt = 0; kameraSoll(); auge.copy(soll); blickziel.set(h.spieler.x, h.spieler.y + 1.9, h.spieler.z); },
     ereignis(e) {
       const s = h.spieler; if (e.art === 'funke') { const f = h.funken[e.i]; wirf(f.x, f.y, f.z, 14, 5, true); } if (e.art === 'landung') wirf(s.x, s.y + 0.1, s.z, 7, 2.2); if (e.art === 'feder') wirf(s.x, 0.6, s.z, 12, 5, true); if (e.art === 'krone' || e.alle) wirf(s.x, s.y + 1.5, s.z, 46, 9, true);
     },
@@ -231,7 +233,7 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
       const lid = t % 4.1 < 0.12 ? 0.1 : 1; held.augen.forEach((a) => { a.scale.y = lid; }); if (gang > 0.6 && bild % 9 === 0) wirf(s.x, s.y + 0.1, s.z, 1, 1.1);
       const c = h.calli; calli.g.position.set(c.x, 1.44 + c.y, c.z); frage.position.y = c.y + 2.9 + Math.sin(t * 2.4) * 0.08; { const punkte = h.fuehrt ? wegspur(h, SPUR) : []; spur.count = punkte.length; punkte.forEach((q, i) => { const puls = 1.55 + Math.max(0, Math.sin(t * 5 - i * 0.9)) * 0.4; stelle(spur, i, q.x, q.y + 0.16, q.z, puls, 0, q.dreh, 0); }); } calli.g.rotation.y = c.dreh; const z = h.zielort; const neig = Math.sin(Math.atan2(z.x - c.x, z.z - c.z) - c.dreh); bewegeCalli(calli, dt, { zeit: t, pose: c.pose, seite: c.seite, nadel: -neig * 0.8, blick: [c.pose === 'zeigt' && t % 4 < 1.6 ? neig * 0.9 : 0, 0.15] });
       for (const q of tore) { q.stern.rotation.y = t * 1.1; if (q.sog) { q.sog.rotation.z = -t * 0.55; q.kranz.rotation.z = t * 0.35; } }
-      for (const q of inseltore) { q.stern.rotation.y = t * 1.1; if (!ruhig && bild % 3 === 0 && Math.hypot(q.t.x - s.x, q.t.z - s.z) < 40) { q.male(q.l, t); q.map.needsUpdate = true; } }
+      for (const q of inseltore) { q.stern.rotation.y = t * 1.1; if (!ruhig && bild % (3 * sparsam) === 0 && Math.hypot(q.t.x - s.x, q.t.z - s.z) < 40) { q.male(q.l, t); q.map.needsUpdate = true; } }
       pfeil.position.set(z.x, 11.8 + Math.sin(t * 3.4) * 0.45, z.z); pfeil.rotation.y = t * 1.6;
 
       h.funken.forEach((f, i) => { const m = f.weg ? 0 : 1; const y = f.y + Math.sin(t * 2.6 + i) * 0.16; stelle(funken, i, f.x, y, f.z, m, 0, t * 2 + i, 0, m * 1.3); });
@@ -240,17 +242,18 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
       const grund = h.grund || 0; stelle(schatten, 0, s.x, grund + 0.04, s.z, Math.max(0.35, 0.95 - (s.y - grund) * 0.07)); stelle(schatten, 1, c.x, c.y + 0.035, c.z, 0.85 - calli.jetzt.y * 0.4);
       platten.forEach((p, i) => { p.rotation.y = t * 0.25 * (i % 2 ? 1 : -1); }); krone.visible = !h.krone || h.jubel > h.zeit; krone.scale.setScalar(h.krone ? 0.62 : 1); krone.position.set(GIPFEL.x, h.krone ? s.y + held.rumpf.position.y + 0.98 : GIPFEL.y + 1.5 + Math.sin(t * 2) * 0.2, GIPFEL.z); if (h.krone) { krone.position.x = s.x; krone.position.z = s.z; } held.hut.visible = !krone.visible || !h.krone; krone.rotation.y = t * 1.3;
       matten.forEach((m, i) => { const q = h.zeit - (h.trampoline[i].takt ?? -9); m.scale.y = q < 0.7 ? 1 - Math.cos(q * 20) * Math.exp(-q * 6) * 0.9 : 1; }); statuen.forEach(({ m, kennt }, i) => { m.rotation.y = kennt ? t * 0.7 : i; m.position.y = 2.5 + (kennt ? Math.sin(t * 1.7 + i) * 0.14 : 0); });
-      let nah = 0; let weite = 99; tore.forEach((q, i) => { const d = Math.hypot(TORE[i].x - s.x, TORE[i].z - s.z); if (d < weite) { weite = d; nah = i; } }); const vor = tore[ruhig ? -1 : nah]; if (vor?.offen && bild % 4 === 0 && weite < 34) { zeichneSzene(vor.l, vor.w, erreger, t); vor.map.needsUpdate = true; }
+      let nah = 0; let weite = 99; tore.forEach((q, i) => { const d = Math.hypot(TORE[i].x - s.x, TORE[i].z - s.z); if (d < weite) { weite = d; nah = i; } }); const vor = tore[ruhig ? -1 : nah]; if (vor?.offen && bild % (4 * sparsam) === 0 && weite < 34) { zeichneSzene(vor.l, vor.w, erreger, t); vor.map.needsUpdate = true; }
       for (let i = koerner.length - 1; i >= 0; i -= 1) { const k = koerner[i]; k.rest -= dt; k.vy -= 14 * dt; k.x += k.vx * dt; k.y += k.vy * dt; k.z += k.vz * dt; if (k.rest <= 0) koerner.splice(i, 1); } koerner.forEach((k, i) => { stelle(staub, i, k.x, k.y, k.z, k.rest * 1.3, k.rest * 9, k.rest * 7); staub.setColorAt(i, farbe.set(k.f)); }); staub.count = koerner.length; if (staub.instanceColor) staub.instanceColor.needsUpdate = true;
 
       // Zu Beginn begrüßen einen beide aus der Nähe, dann fährt die Kamera zurück und zeigt die Welt.
       kameraSoll(); if (anflug < 1) { anflug = Math.min(1, anflug + dt / 3.4); const e = Math.max(0, (anflug - 0.35) / 0.65); const q = e * e * (3 - 2 * e); const m = hochkant ? 6.6 : 5.2; auge.set(s.x + 0.4 + Math.sin(h.blick) * m, s.y + 2, s.z + Math.cos(h.blick) * m).lerp(soll, q); }
-      const nahe = 1 - Math.exp(-dt * 8); auge.lerp(soll, nahe); if (anflug < 1) blickziel.set(s.x, s.y + 1.4 + anflug * 0.8, s.z - 2.4 * anflug); else blickziel.lerp(pos.set(s.x - Math.sin(h.blick) * 2.4, s.y + (hochkant ? 2.4 : 2.2), s.z - Math.cos(h.blick) * 2.4), 1 - Math.exp(-dt * 5)); kamera.position.copy(auge); kamera.lookAt(blickziel);
+      const nahe = 1 - Math.exp(-dt * 8); if (anflug >= 1) auge.lerp(soll, nahe); if (anflug < 1) blickziel.set(s.x, s.y + 1.4 + anflug * 0.8, s.z - 2.4 * anflug); else blickziel.lerp(pos.set(s.x - Math.sin(h.blick) * 2.4, s.y + (hochkant ? 2.4 : 2.2), s.z - Math.cos(h.blick) * 2.4), 1 - Math.exp(-dt * 5)); kamera.position.copy(auge); kamera.lookAt(blickziel);
       sonne.position.set(s.x + Math.sin(h.blick - 0.6) * 20, 30, s.z + Math.cos(h.blick - 0.6) * 20); sonne.target.position.set(s.x, 0, s.z); sonne.target.updateMatrixWorld();
       // Schilder direkt vor der Kamera werden durchsichtig, damit sie nie die Sicht versperren.
       for (const q of tafeln) { const nahe = Math.min(1, Math.max(0, (q.position.distanceTo(auge) - 5) / 4)); q.visible = nahe > 0.02; q.material.opacity = nahe; }
-      r.render(szene, kamera);
+      gruppe.zeichne(dt, t, s, kamera); r.render(szene, kamera);
     },
+    leute: gruppe.setze, weg: gruppe.lage, emoji: gruppe.emoji,
     trage() { raeumeFigur(held); held = baueZelle(); szene.add(held.g); },
     ort(x, y, z) { pos.set(x, y, z).project(kamera); return [(pos.x + 1) / 2, (1 - pos.y) / 2]; },
     zerstoere() { for (const t of Object.values(calli.muender)) t.dispose(); raeumeAuf(szene, r); },

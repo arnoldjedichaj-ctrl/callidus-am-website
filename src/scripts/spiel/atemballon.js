@@ -1,14 +1,15 @@
 // Steuert den Atem-Ballon: Anleitung, Fahrt, Pause und Ankunft.
+import { erstelleTaktwaechter } from './schaerfe.js';
 import * as A from './ballon.js';
 
 export function erstelleAtemballon({ wurzel, signal, ton, stand, sichere, heute, ruhig, zurueck }) {
   const $ = (n) => wurzel.querySelector(`[data-la="${n}"]`); const box = $('ballon'); const ring = $('ring');
-  let w = null; let bild = null; let leinwand = null; let auf = false; let halt = ''; let haelt = false; let rahmen = 0; let letzte = 0; let uhr = 0; let rest = 0; let bilder = 0; let dauer = 0; let lauf = 0; let malt = null; let frei = 0;
+  let w = null; let bild = null; let leinwand = null; let auf = false; let halt = ''; let haelt = false; let rahmen = 0; let letzte = 0; let uhr = 0; let rest = 0; let waechter = erstelleTaktwaechter(); let lauf = 0; let malt = null; let frei = 0;
   const setze = (n, t) => { const e = $(n); if (e.textContent !== t) e.textContent = t; };
   const messe = () => bild?.groesse(window.innerWidth, window.innerHeight, window.devicePixelRatio || 1);
   function fenster(n) { halt = n; haelt = false; frei = performance.now() + 350; for (const f of ['anleitung', 'pause', 'ende']) $(f).hidden = f !== n; ton.atem.leise(Boolean(n)); if (n) $(n).querySelector('.lc-haupt').focus({ preventScroll: true }); else $('feld').focus({ preventScroll: true }); }
   const tonknopf = () => { $('ton').setAttribute('aria-pressed', String(stand.ton)); $('ton').setAttribute('aria-label', stand.ton ? 'Ton ausschalten' : 'Ton einschalten'); };
-  function neu() { w = A.erstelleFlug({ stufe: stand.stufe }); uhr = 0; rest = 0; letzte = 0; bilder = 0; dauer = 0; setze('lichter', '0'); $('weg').style.setProperty('--weg', 0); bild?.neustart(w); }
+  function neu() { w = A.erstelleFlug({ stufe: stand.stufe }); uhr = 0; rest = 0; letzte = 0; waechter = erstelleTaktwaechter(); setze('lichter', '0'); $('weg').style.setProperty('--weg', 0); bild?.neustart(w); }
 
   async function oeffne() {
     if (auf) return; auf = true; const dieser = ++lauf; box.hidden = false; box.classList.add('ist-laden'); for (const f of ['anleitung', 'pause', 'ende']) $(f).hidden = true; document.documentElement.classList.add('lc-spielt'); wurzel.querySelectorAll('.section').forEach((s) => { s.inert = true; }); neu(); tonknopf(); ton.wecke(); ton.musik(null); ton.atem.start();
@@ -45,7 +46,7 @@ export function erstelleAtemballon({ wurzel, signal, ton, stand, sichere, heute,
     while (rest >= 1 / 60) { rest -= 1 / 60; A.schritt(w, 1 / 60, haelt); }
     for (const e of A.holeEreignisse(w)) verarbeite(e);
     const lage = A.spur(w, w.zeit); const ein = lage.ein || Boolean(lage.bald); ring.dataset.phase = w.phase === 'fertig' ? 'weg' : ein ? 'ein' : 'aus'; ring.classList.toggle('ist-gut', ein === haelt); ring.classList.toggle('ist-neu', lage.zug < 2); ring.style.setProperty('--voll', (0.62 + lage.hoehe * 0.38).toFixed(3)); setze('wort', ein ? 'Ein' : 'Aus'); $('weg').style.setProperty('--weg', A.fortschritt(w).toFixed(4)); ton.atem.wind(Math.abs(w.tempo) * 2.6, w.hoehe);
-    if (roh > 0 && roh < 0.4) { bilder += 1; dauer += roh; if (bilder >= 90) { if (dauer / bilder > 0.036 && bild.vereinfache()) messe(); bilder = 0; dauer = 0; } }
+    if (waechter(roh) && bild.vereinfache()) messe();
     bild.zeichne(uhr, haelt);
   }
   const pausiere = () => { if (auf && bild && !halt && w.phase === 'laeuft') fenster('pause'); }; const weiter = () => { if (performance.now() < frei) return; letzte = 0; fenster(''); };
@@ -61,7 +62,7 @@ export function erstelleAtemballon({ wurzel, signal, ton, stand, sichere, heute,
     if (!halt && HALTEN.includes(e.code) && !(e.code === 'Space' && e.target.closest?.('button'))) { e.preventDefault(); haelt = true; }
   }, { signal });
   window.addEventListener('keyup', (e) => { if (HALTEN.includes(e.code) && zeiger === null) haelt = false; }, { signal });
-  const klick = (n, f) => $(n).addEventListener('click', f, { signal }); klick('los', weiter); klick('weiter', weiter); klick('pauseknopf', pausiere); klick('beenden', heim); klick('heim', heim); klick('nochmal', () => { if (performance.now() < frei) return; neu(); fenster(''); });
+  const klick = (n, f) => $(n).addEventListener('click', f, { signal }); klick('los', weiter); klick('weiter', weiter); klick('pauseknopf', pausiere); klick('beenden', heim); klick('haus', heim); klick('heim', heim); klick('nochmal', () => { if (performance.now() < frei) return; neu(); fenster(''); });
   klick('ton', () => { stand.ton = !stand.ton; stand.musik = stand.ton; ton.setze(stand.ton); ton.setzeMusik(stand.musik); sichere(); tonknopf(); wurzel.dispatchEvent(new Event('lc-ton')); });
   window.addEventListener('resize', messe, { signal }); document.addEventListener('visibilitychange', () => { if (document.hidden) pausiere(); }, { signal }); window.addEventListener('blur', pausiere, { signal }); signal.addEventListener('abort', () => { if (auf) zu(); });
   return { oeffne, get auf() { return auf; }, get w() { return w; }, halte(x) { haelt = x; } };
