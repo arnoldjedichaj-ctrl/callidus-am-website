@@ -44,8 +44,8 @@ export const books = [
     teaser: 'Band 5 von „Einfach besser essen ab 40“: Selbsttest mit Fett-Hitliste, 26 Tauschkarten für Butter, Wurst, Käse und Sahne, Omega-3 ohne Verwirrung, sechs Tagesbeispiele und ein Vier-Wochen-Plan.',
     href: '/buecher/fette-einfach-tauschen/',
     cover: '/assets/books/fette-einfach-tauschen/cover.jpg',
-    status: 'Erscheint in Kürze',
-    isNew: false,
+    status: 'Neu erschienen',
+    isNew: true,
   },
   {
     id: 'dein-feed-ist-dein-karma',
@@ -72,8 +72,8 @@ export const books = [
     teaser: 'Band 1 von „Seele trifft Zukunft“: drei zugespitzte Sätze über KI als Beichtvater, geprüft in zehn Kapiteln. Mit Quellen, neun Zukunftsszenen, Hype-Checks und Denkanstößen.',
     href: '/buecher/beichte-bei-der-maschine/',
     cover: '/assets/books/beichte-bei-der-maschine/cover.jpg',
-    status: 'Erscheint in Kürze',
-    isNew: false,
+    status: 'Neu erschienen',
+    isNew: true,
   },
   {
     id: 'die-toten-schreiben-zurueck',
