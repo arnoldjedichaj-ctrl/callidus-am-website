@@ -1,10 +1,10 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 // Buchseite „Fette einfach tauschen“ (Callidus, KDP 2026, Reihe „Einfach besser essen ab 40“, Band 5).
-// Das Buch verweist auf keinen Download. Noch nicht bei Amazon: amazonUrl leer lassen, nach Freigabe auf /dp/<ASIN> setzen.
+// Das Buch verweist auf keinen Download. Taschenbuch (ASIN B0HX17SPV3) und Kindle (ASIN B0HXYX8BTL) live seit 27.12.2026, beide Formate auf derselben Amazon-Seite.
 const asset = '/assets/books/fette-einfach-tauschen';
 const readingSample = `${asset}/leseprobe.pdf`;
-const amazonUrl = '';
+const amazonUrl = 'https://www.amazon.de/dp/B0HX17SPV3';
 
 const inside = [
   { title: 'Selbsttest mit Fett-Hitliste', text: 'Du schätzt deinen eigenen Tag und findest deine größten Quellen gesättigter Fette. Dazu die fettreichsten Alltagsportionen aus der Buch-Tabelle.', accent: 'mint' },
@@ -129,7 +129,7 @@ const editions = [
           <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
         </div>
       )}
-      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Das Kindle-E-Book folgt in Kürze und erscheint dann auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
+      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Taschenbuch und Kindle-E-Book findest du auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
     </div>
   </section>
 
