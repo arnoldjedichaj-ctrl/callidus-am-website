@@ -2961,20 +2961,20 @@
         "kaufen"
       ],
       "summary": "Valus (VAL) ist das interne Gesundheits-Guthaben von callidus A&M: kein Krypto-Token, sondern nicht-übertragbares Rabatt-Guthaben.",
-      "text": "Valus (VAL) ist das interne Bonus-Guthaben von callidus A&M unter /valus/. Wichtig: VAL ist kein Krypto-Token, kein Investment und kein Finanzprodukt, sondern ein nicht-übertragbares Rabatt-Guthaben. Es gibt drei Wege zu VAL: NEXUS-XP im Wallet umwandeln, VAL-Pakete kaufen (10, 25 oder 50 VAL) oder Aktionen mitmachen. Einlösen lässt sich VAL als Rabatt auf Callidus-Angebote, zum Beispiel die Kinderbuch-Bände von Callis Gesundheits-Kompass. Das persönliche Guthaben ist im Wallet unter /wallet/ sichtbar. Hintergründe stehen im Valus Litepaper (/valus-litepaper.html), die rechtliche Einordnung im Krypto-Hinweis (/krypto-hinweis/).",
+      "text": "Valus (VAL) ist das interne Bonus-Guthaben von callidus A&M unter /valus/. Wichtig: VAL ist kein Krypto-Token, kein Investment und kein Finanzprodukt, sondern ein nicht-übertragbares Rabatt-Guthaben: 1 VAL ist 1 Euro Rabatt. VAL-Pakete sind zurzeit nicht erhältlich, man kann VAL also nicht kaufen. VAL bekommst du, indem du bestätigte Belohnungs-XP im Wallet umwandelst, zum Beispiel aus der täglichen Aufgabe im Portal unter /portal/: 10.000 Belohnungs-XP ergeben 1 VAL, höchstens 10 VAL pro Monat. Selbst eingetragene Aktivitäten in NEXUS und MOMUS zählen für den App-Fortschritt, lassen sich aber nicht in VAL umwandeln. Einlösen lässt sich VAL als Rabatt auf den Stress-Reset-Kurs (/stress-reset-kurs/) und auf die eigenen Produkte (/unsere-produkte/). Eine Auszahlung in Euro gibt es nicht. Das persönliche Guthaben ist im Wallet unter /wallet/ sichtbar. Hintergründe stehen im Valus Litepaper (/valus-litepaper.html), die rechtliche Einordnung im Krypto-Hinweis (/krypto-hinweis/).",
       "sourceIds": [
         "valus-litepaper",
         "krypto-hinweis"
       ]
     },
     {
-      "title": "Wallet: NEXUS-XP in VAL umwandeln und einlösen",
+      "title": "Wallet: Belohnungs-XP in VAL umwandeln und einlösen",
       "path": "/wallet/",
       "kind": "tool",
       "app": "callidus",
       "topics": [
         "Wallet",
-        "NEXUS-XP",
+        "Belohnungs-XP",
         "Umwandeln",
         "Einlösen",
         "Konto"
@@ -2992,8 +2992,8 @@
         "login",
         "guthaben"
       ],
-      "summary": "Im Wallet unter /wallet/ wandelst du NEXUS-XP in VAL um (10.000 XP = 1 VAL, max. 10 VAL pro Monat) und löst VAL als Rabatt ein.",
-      "text": "Das Callidus Wallet unter /wallet/ zeigt nach Anmeldung mit dem Callidus-Konto (E-Mail und Passwort oder Google) das persönliche VAL-Guthaben. Dort lassen sich NEXUS-XP in VAL umwandeln: 10.000 NEXUS-XP ergeben 1 VAL, umgewandelt wird in 10.000er-Schritten, maximal 10 VAL pro Monat. VAL kann anschließend als Rabatt eingelöst werden, zum Beispiel für die Kinderbuch-Bände unter /kinderbuch/. Optional lässt sich eine externe Wallet-Adresse mit dem Konto verknüpfen. Das gleiche Konto funktioniert auch im Portal unter /portal/.",
+      "summary": "Im Wallet unter /wallet/ wandelst du bestätigte Belohnungs-XP in VAL um (10.000 XP = 1 VAL, max. 10 VAL pro Monat).",
+      "text": "Das Callidus Wallet unter /wallet/ zeigt nach Anmeldung mit dem Callidus-Konto (E-Mail und Passwort oder Google) das persönliche VAL-Guthaben. Umwandeln lassen sich nur bestätigte Belohnungs-XP, zum Beispiel aus der täglichen Aufgabe im Portal: 10.000 Belohnungs-XP ergeben 1 VAL, umgewandelt wird in 10.000er-Schritten, maximal 10 VAL pro Monat. Selbst eingetragene Aktivitäten in NEXUS und MOMUS zählen nicht dazu; bisherige App-XP und Level bleiben erhalten. VAL wird als Rabatt eingelöst, und zwar direkt auf der Seite des Stress-Reset-Kurses (/stress-reset-kurs/) oder bei den eigenen Produkten (/unsere-produkte/). Optional lässt sich eine externe Wallet-Adresse mit dem Konto verknüpfen. Das gleiche Konto funktioniert auch im Portal unter /portal/.",
       "sourceIds": []
     },
     {
@@ -3106,7 +3106,7 @@
         "kinderbuchserie"
       ],
       "summary": "Callis Gesundheits-Kompass ist eine sechsbändige Bilderbuchserie (5–8 Jahre) über Körpergefühl, Zucker, Bewegung, Schlaf, Gefühle und Immunsystem.",
-      "text": "Callis Gesundheits-Kompass unter /kinderbuch/ ist die Kinderbuchserie von callidus A&M für Kinder von etwa 5 bis 8 Jahren, mit warmen Aquarellbildern und der Leitfigur Calli. Die sechs Bände: Band 1 „Hör auf deinen Körper“, Band 2 „Das Zucker-Monster“, Band 3 „Der Zappelmotor“, Band 4 „Die Schlaf-Werkstatt“, Band 5 „Das Gefühls-Wetter“ und Band 6 „Die Abwehr-Polizei“ (Serienfinale). Jeder Band kostet 9,90 Euro und ist über Digistore24 erhältlich; Band 5 gibt es zusätzlich als Amazon-Taschenbuch. Wer in der NEXUS App XP gesammelt und im Wallet in VAL umgewandelt hat, kann Bände auch mit VAL-Guthaben einlösen.",
+      "text": "Callis Gesundheits-Kompass unter /kinderbuch/ ist die Kinderbuchserie von callidus A&M für Kinder von etwa 5 bis 8 Jahren, mit warmen Aquarellbildern und der Leitfigur Calli. Die sechs Bände: Band 1 „Hör auf deinen Körper“, Band 2 „Das Zucker-Monster“, Band 3 „Der Zappelmotor“, Band 4 „Die Schlaf-Werkstatt“, Band 5 „Das Gefühls-Wetter“ und Band 6 „Die Abwehr-Polizei“ (Serienfinale). Jeder Band kostet 9,90 Euro und ist über Digistore24 erhältlich; Band 5 gibt es zusätzlich als Amazon-Taschenbuch.",
       "sourceIds": []
     },
     {
