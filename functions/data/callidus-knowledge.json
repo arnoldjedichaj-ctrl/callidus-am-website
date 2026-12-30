@@ -539,6 +539,20 @@
         "cdc-sleep",
         "physical-activity-mental-health-review",
         "bfr-max-supplements"
+      ],
+      "alltag": [
+        "müde",
+        "müdigkeit",
+        "energie",
+        "erschöpft",
+        "schlapp",
+        "antriebslos",
+        "gesünder",
+        "anfangen",
+        "ausgebrannt",
+        "esse",
+        "essen",
+        "ernährung"
       ]
     },
     {
@@ -556,6 +570,19 @@
         "pss-cohen-1983",
         "who-stress-guide",
         "cdc-sleep"
+      ],
+      "alltag": [
+        "gestresst",
+        "stress",
+        "ausgebrannt",
+        "überfordert",
+        "überforderung",
+        "erschöpft",
+        "burnout",
+        "gedanken",
+        "grübeln",
+        "gedankenkarussell",
+        "unruhe"
       ]
     },
     {
@@ -579,6 +606,13 @@
         "nih-zinc",
         "dge-vitamin-b12",
         "bfr-max-supplements"
+      ],
+      "alltag": [
+        "müde",
+        "müdigkeit",
+        "mangel",
+        "nährstoffmangel",
+        "schlapp"
       ]
     },
     {
@@ -591,11 +625,36 @@
         "Stress",
         "Energie"
       ],
-      "text": "Atemübungen können als niedrigschwellige Routine helfen, Anspannung zu reduzieren und den Körper in Richtung Ruhe zu bewegen. Callidus empfiehlt kurze, wiederholbare Übungen mit langer Ausatmung und klarer Grenze: keine Therapie, sondern Alltagspraxis.",
+      "text": "Eine ruhige Atemübung kann helfen, in einem stressigen Moment kurz innezuhalten. Drei Varianten: gleichmäßig atmen, zum Beispiel bis drei ein und bis drei aus; etwas länger ausatmen, zum Beispiel drei Zählschritte ein und vier aus; kurze Box-Atmung mit einatmen, kurzer Pause, ausatmen, kurzer Pause. Bequem hinsetzen, ohne Druck und ohne besonders tief einzuatmen, einige Minuten genügen. Wenn es unangenehm wird, normal weiteratmen und aufhören. Studien zeigen im Mittel etwas weniger empfundenen Stress. Bei anhaltender Müdigkeit oder Atemnot ersetzt die Übung nicht die ärztliche Suche nach der Ursache.",
       "sourceIds": [
         "breathwork-meta-2023",
         "slow-breathing-hrv-2022",
         "who-stress-guide"
+      ],
+      "alltag": [
+        "atmen",
+        "atme",
+        "atmung",
+        "atemübung",
+        "atemübungen",
+        "atemtechnik",
+        "abschalten",
+        "beruhigen",
+        "beruhigt",
+        "beruhigung",
+        "ruhe",
+        "ruhiger",
+        "runterkommen",
+        "entspannen",
+        "entspannung",
+        "nervös",
+        "angespannt",
+        "anspannung",
+        "unruhig",
+        "unruhe",
+        "stress",
+        "gestresst",
+        "abends"
       ]
     },
     {
@@ -608,10 +667,28 @@
         "Stress",
         "Gehirn"
       ],
-      "text": "Bewegung wird bei Callidus als Stressventil und Energiehebel eingeordnet. Schon einfache Routinen wie Gehen oder kurze Trainingseinheiten können helfen, Spannung abzubauen und mentale Klarheit zu fördern.",
+      "text": "Bewegung kann helfen, nach einem stressigen Tag Abstand zu gewinnen. Für den Einstieg reicht ein zügiger Spaziergang oder eine lockere Runde auf dem Rad. Nach viel Sitzen: fünf bis zehn Minuten vor die Tür oder durchs Treppenhaus gehen. Bei müden Beinen passt eine ruhigere, kürzere Einheit. Wie viel eine einzelne Einheit bringt, hängt von Situation und Tagesform ab.",
       "sourceIds": [
         "physical-activity-mental-health-review",
         "who-stress-guide"
+      ],
+      "alltag": [
+        "stress",
+        "gestresst",
+        "arbeit",
+        "anspannung",
+        "angespannt",
+        "abschalten",
+        "müde",
+        "erschöpft",
+        "spaziergang",
+        "spazieren",
+        "bewegung",
+        "bewegen",
+        "verspannt",
+        "verspannungen",
+        "sitzen",
+        "feierabend"
       ]
     },
     {
@@ -624,10 +701,31 @@
         "Regeneration",
         "Abendroutine"
       ],
-      "text": "Der Schlaf-Reset betont Schlafrhythmus, Abendroutine, Reizreduktion und Regeneration. Callidus stellt Schlaf als Basis für Energie, Stimmung, Training und Stressregulation dar.",
+      "text": "Der Schlaf-Reset gibt Tipps für besseren Schlaf und ruhigere Abende. Richtwert für Erwachsene von 18 bis 60 Jahren: regelmäßig mindestens sieben Stunden Schlaf, möglichst zu ähnlichen Zeiten. Das kannst du ausprobieren: ab etwa einer Stunde vor dem Schlafen Licht dimmen und Bildschirme reduzieren; Kaffee am besten bis etwa 8 Stunden vor dem Schlafengehen; Alkohol ist kein Schlafmittel; warm duschen oder baden 1 bis 2 Stunden vor dem Schlafen; mehrmals pro Woche bewegen, intensive Einheiten nicht direkt vor dem Schlafen. Der Artikel enthält einen 14-Tage-Plan. Halten Schlafprobleme an und belasten sie den Tag, ist ärztlicher Rat sinnvoll; bei einer anhaltenden Schlafstörung ist die kognitive Verhaltenstherapie laut deutscher Leitlinie die erste Behandlungsoption.",
       "sourceIds": [
         "cdc-sleep",
         "who-stress-guide"
+      ],
+      "alltag": [
+        "schlaf",
+        "schlafen",
+        "einschlafen",
+        "durchschlafen",
+        "aufwachen",
+        "wache",
+        "nachts",
+        "nacht",
+        "abends",
+        "abend",
+        "abschalten",
+        "schlaflos",
+        "schlafprobleme",
+        "schlafstörung",
+        "schlafstörungen",
+        "müde",
+        "müdigkeit",
+        "bett",
+        "runterkommen"
       ]
     },
     {
@@ -640,10 +738,24 @@
         "Stress",
         "Schlaf"
       ],
-      "text": "Digital Detox bedeutet bei Callidus keine Technikfeindlichkeit, sondern bewusste Reizsteuerung. Ziel ist weniger Dauerinput, bessere Erholung und klarere Abendgrenzen.",
+      "text": "Digital Detox bedeutet hier eine bewusst gewählte Pause von bestimmten digitalen Gewohnheiten, nicht den Verzicht auf Technik. Zum Ausprobieren: weniger Benachrichtigungen, den Nachrichtenfeed nach dem Abendessen schließen, elektronische Geräte mindestens eine halbe Stunde vor dem Schlafengehen ausschalten oder das Handy außerhalb des Schlafzimmers laden. Der Artikel beschreibt einen Versuch über sieben Tage. Ob es spürbar hilft, hängt von der bisherigen Nutzung ab.",
       "sourceIds": [
         "cdc-sleep",
         "who-stress-guide"
+      ],
+      "alltag": [
+        "handy",
+        "smartphone",
+        "bildschirm",
+        "bildschirmzeit",
+        "scrollen",
+        "abschalten",
+        "abends",
+        "konzentrieren",
+        "konzentration",
+        "ablenkung",
+        "abgelenkt",
+        "reizüberflutung"
       ]
     },
     {
@@ -932,6 +1044,12 @@
         "stress-reset-kurs",
         "stress reset kurs",
         "kurs"
+      ],
+      "alltag": [
+        "stress",
+        "gestresst",
+        "überfordert",
+        "ausgebrannt"
       ]
     },
     {
@@ -2939,6 +3057,20 @@
       "text": "Unter /sport-energie/ zeigt callidus A&M Training, das zum Alltag passt: ein Wochenüberblick für Sport und Energie, Hinweise zur Ernährung rund ums Training sowie passende Artikel und Hilfsmittel. Nach dem Login mit dem Callidus-Konto erstellt der KI-Sport-Coach einen persönlichen Trainingsplan und speichert Trainings-Logs. Die Inhalte sind Orientierung für gesunde Erwachsene und ersetzen bei Beschwerden keine ärztliche Abklärung.",
       "sourceIds": [
         "physical-activity-mental-health-review"
+      ],
+      "alltag": [
+        "sport",
+        "training",
+        "trainieren",
+        "energie",
+        "fitness",
+        "fit",
+        "anfangen",
+        "einstieg",
+        "abnehmen",
+        "esse",
+        "essen",
+        "ernährung"
       ]
     },
     {
@@ -3008,7 +3140,20 @@
       ],
       "summary": "Der Audio-Raum unter /audio/ bietet geführte Audio-Sessions von rund 15 Minuten für Klarheit, Fokus und innere Ordnung.",
       "text": "Im Audio-Raum unter /audio/ gibt es geführte Audio-Sessions von callidus A&M für Momente, in denen der Kopf zu voll ist: rund 15 Minuten, ein ruhiger Ort, keine Leistung. Die Folgen führen durch die Schritte Sortieren, Fokussieren und Handeln und unterstützen ruhige Mikro-Routinen im Alltag. Es erscheinen laufend neue Folgen. Die Sessions sind Alltagsbegleitung und keine Therapie oder medizinische Behandlung.",
-      "sourceIds": []
+      "sourceIds": [],
+      "alltag": [
+        "gedanken",
+        "grübeln",
+        "gedankenkarussell",
+        "konzentrieren",
+        "konzentration",
+        "abschalten",
+        "ruhe",
+        "meditation",
+        "meditieren",
+        "entspannen",
+        "fokus"
+      ]
     },
     {
       "title": "Health-IQ-Wissensquiz",

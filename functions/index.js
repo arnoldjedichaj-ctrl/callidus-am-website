@@ -548,6 +548,11 @@ const CHAT_STOPWORDS = new Set([
   "ein", "eine", "einem", "einen", "er", "es", "finde", "finden", "fuer", "für", "gibt", "habe", "hat", "ich", "im", "in", "ist", "kann",
   "mein", "meine", "mit", "nach", "nicht", "oder", "sich", "sie", "sind", "und", "was", "wenn", "wie", "wir",
   "zu", "zum", "zur", "zeige",
+  // Fuellwoerter, die sonst als Teil anderer Woerter treffen (besser -> verbessern).
+  // Nach normalizeSearch, also ohne Umlautpunkte.
+  "fur", "von", "vom", "mir", "mich", "man", "ihr", "habt", "haben", "kannst", "konnen", "soll", "sollte", "will", "welche", "welcher", "welches",
+  "warum", "wieso", "hilft", "helfen", "bringt", "gegen", "besser", "mehr", "viel", "ganze", "ganz", "zeit", "tag", "tun", "machen",
+  "bekomme", "komme", "schnell", "standig", "immer", "fange", "fuhle", "gut", "sinnvoll", "richtig", "nehmen",
 ]);
 
 function normalizeSearch(value) {
@@ -589,6 +594,12 @@ function scoreKnowledgeEntry(tokens, entry, pagePath) {
     score += tokenScore;
     contentScore += tokenScore;
   });
+  // Alltagswoerter zaehlen nur als ganzes Wort und fuehren zum passenden Artikel.
+  const everyday = new Set((entry.alltag || []).map(normalizeSearch));
+  const everydayHits = tokens.filter((token) => everyday.has(token)).length;
+  if (everydayHits) score += 14 + 3 * (everydayHits - 1);
+  // Wissenskarten mit Mengen und Warnhinweisen vor Produkttexten zum selben Stoff.
+  if (entry.kind === "supplement-card" && tokens.some((token) => title.split(" ").includes(token))) score += 8;
   if (wantsVideo) {
     if (entry.kind === "video-card" && contentScore > 0) score += 12;
     if (entry.kind === "supplement-card" && contentScore > 0 && (keywords.includes("video") || body.includes("passendes video"))) score += 10;
