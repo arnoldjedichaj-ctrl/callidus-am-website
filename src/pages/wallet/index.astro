@@ -434,7 +434,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         const normalizeBalance = (payload = {}) => {
           const raw = payload.balance || payload.balances || payload;
           const userDoc = payload.user || payload.userDoc || {};
-          const valus = valusFromSources(raw, userDoc);
+          // Reserviertes und noch zu verrechnendes VAL ist nicht einloesbar.
+          const heldCents = (Number(raw.valus_reserved_cents) || 0) + (Number(raw.valus_debt_cents) || 0);
+          const valus = Math.max(0, Math.round(valusFromSources(raw, userDoc) * 100 - heldCents) / 100);
           const xp = raw.xpPolicy === 'server_verified_only' ? Number(raw.xp ?? 0) : 0;
           return {
             valus: Number.isFinite(valus) ? valus : 0,

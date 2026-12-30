@@ -79,7 +79,9 @@ const { modules: kursRedemptionModules } = Astro.props;
     const normalizeBalance = (payload = {}) => {
       const raw = payload.balance || payload.balances || payload;
       const user = payload.user || payload.userDoc || {};
-      const valus = Math.max(0, Number(raw.valus ?? raw.val ?? user.valus ?? user.val ?? user.valus_balance ?? 0) || 0);
+      // Reserviertes und noch zu verrechnendes VAL ist nicht einloesbar.
+      const heldCents = (Number(raw.valus_reserved_cents) || 0) + (Number(raw.valus_debt_cents) || 0);
+      const valus = Math.max(0, Math.round((Number(raw.valus ?? raw.val ?? user.valus ?? user.val ?? user.valus_balance ?? 0) || 0) * 100 - heldCents) / 100);
       const xp = Math.max(0, Number(raw.xp ?? raw.current_xp ?? raw.total_xp ?? user.current_xp ?? user.total_xp ?? 0) || 0);
       return { valus, xp };
     };
