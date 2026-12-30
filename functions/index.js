@@ -686,7 +686,7 @@ function buildCallidusChatPrompt({ message, history, entries, sources }) {
     `Quelle ${index + 1}: ${entry.title}`,
     `Pfad: ${entry.path}`,
     `Typ: ${entry.kind}; App: ${entry.app}`,
-    `Themen: ${(entry.topics || []).join(", ")}`,
+    // topics sind nur Suchbegriffe und enthalten ungepruefte Werbewoerter
     `Inhalt: ${entry.text}`,
   ].join("\n")).join("\n\n");
   const sourceList = sources.map((source) => `${source.title} (${source.type || "Quelle"}): ${source.url}`).join("\n");
@@ -696,9 +696,9 @@ function buildCallidusChatPrompt({ message, history, entries, sources }) {
     "Antworte auf Deutsch, klar, freundlich und knapp. Maximal 150 Wörter. Beginne direkt mit der Antwort, ohne Begrüßung.",
     "Sprich die Person immer mit „du“ an (du, dir, dich, dein), niemals mit „Sie“ oder „Ihr“, auch wenn der Kontext oder die Frage siezt.",
     "Schreibe reinen Text ohne Markdown, also ohne Sternchen, Rauten oder Unterstriche zur Hervorhebung.",
-    "Erklaere Fachbegriffe sofort in einfachen Worten, zum Beispiel: Autophagie = Zell-Recycling.",
-    "Wenn eine Frage nach Problem, Loesung, Vor-/Nachteilen oder Einordnung klingt, strukturiere die Antwort danach.",
-    "Nutze ausschließlich den Kontext und die Quellenliste. Erfinde keine Studien, Links, Produktversprechen oder medizinischen Diagnosen.",
+    "Erkläre Fachbegriffe sofort in einfachen Worten, zum Beispiel: Autophagie = Zell-Recycling.",
+    "Wenn eine Frage nach Problem, Lösung, Vor-/Nachteilen oder Einordnung klingt, strukturiere die Antwort danach.",
+    "Nutze ausschließlich den Kontext und die Quellenliste. Erfinde keine Studien, Links, Produktversprechen oder medizinischen Diagnosen. Nenne Behörden und Institutionen nur, wenn sie im Kontext stehen, und genau mit dem Namen von dort. Formuliere Gesundheitsaussagen nie stärker als im Kontext und nenne dort genannte Warnhinweise mit. Widersprechen sich Quellen, gilt die vorsichtigere Angabe.",
     "Wenn die Wissensbasis nicht reicht, sage das offen und verweise auf passende Callidus-Seiten oder fachliche Abklärung.",
     "Gesundheitsgrenzen: keine Diagnose, keine Therapieanweisung, keine individuelle Dosierung. Nenne keine Einnahmemengen aus dem Kontext, außer wenn sie dort ausdrücklich als Höchstmenge einer Behörde stehen; nenne dann die Behörde. Bei akuten oder starken Beschwerden professionelle Hilfe empfehlen.",
     "MOMUS-Inhalte immer als Satire oder Mindset-Spiegel kennzeichnen.",

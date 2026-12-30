@@ -75,14 +75,33 @@ test('Vorgaben an die KI: du, reiner Text, keine Einnahmemengen', () => {
   assert.match(prompt, /immer mit „du“/);
   assert.match(prompt, /ohne Markdown/);
   assert.match(prompt, /Nenne keine Einnahmemengen/);
+  assert.match(prompt, /Nenne Behörden und Institutionen nur, wenn sie im Kontext stehen/);
+  assert.ok(!/Loesung|Erklaere/.test(prompt));
+  const mitKontext = ctx.buildCallidusChatPrompt({ message: 'Frage', history: [], sources: [], entries: [{ title: 'T', text: 'Inhalt', topics: ['Kortisol senken'] }] });
+  assert.ok(!mitKontext.includes('Kortisol senken'));
 });
 
 test('Magnesium nennt auf Karte und im Assistenten die BfR-Höchstmenge', () => {
   const card = require('../src/data/supplement-cards.json').find((c) => c.id === 'magnesium');
-  const entry = require('../functions/data/callidus-knowledge.json').entries.find((e) => e.text.startsWith('Magnesium: Beteiligt'));
+  const entry = require('../functions/data/callidus-knowledge.json').entries.find((e) => e.title === 'Gesundheits-Wissen: Magnesium');
   assert.match(card.dosierung, /^Höchstens 250 mg/);
   assert.ok(entry.text.includes(card.dosierung));
   assert.ok(!entry.text.includes('300–400 mg'));
+});
+
+test('Wissenskarten: amtliche Mengen, keine Krankheitswerbung, gleicher Stand im Assistenten', () => {
+  const cards = require('../src/data/supplement-cards.json');
+  const entries = require('../functions/data/callidus-knowledge.json').entries;
+  const dose = (id) => cards.find((c) => c.id === id).dosierung;
+  for (const [id, text] of [['zink', '6,5 mg'], ['vitamin-d3-k2', '20 µg Vitamin D (800 IE)'], ['vitamin-d3-k2', '25 µg Vitamin K2'], ['vitamin-c', '250 mg'], ['vitamin-e', '30 mg'], ['selen', '40 µg'], ['vitamin-b-komplex', '0,9 mg Vitamin B6'], ['omega-3', '1,5 g']]) {
+    assert.ok(dose(id).includes(text), `${id}: ${text}`);
+  }
+  for (const card of cards) {
+    const effects = [card.subtitle, card.summary, ...card.wirkung].join(' ');
+    assert.ok(!/Metformin(?! oder andere)|Krebspr|Depression|Kortisol|Burnout|Entgiftung|Alzheimer|Insulinresistenz/i.test(effects), card.id);
+    const entry = entries.find((e) => e.title === `Gesundheits-Wissen: ${card.name}`);
+    if (entry && !['cordyceps', 'kurkuma', 'kreatin', 'l-glutamin', 'kollagen', 'fisetin', 'spermidin'].includes(card.id)) assert.ok(entry.text.includes(card.dosierung) && entry.text.includes(card.summary), card.id);
+  }
 });
 
 test('abgeschnittene und überlange Antworten enden mit einem ganzen Satz', async () => {
