@@ -1,7 +1,23 @@
+// Abmelde-Beobachter der zuletzt aufgebauten Portalseite.
+let stopPortalAuth = null;
+
+// Frueher lag der Coach-Plan zusaetzlich im Browser, auch nach dem Abmelden.
+// Er enthaelt Gesundheitsangaben und wird deshalb entfernt.
+function removeStoredCoachPlans() {
+  try {
+    Object.keys(localStorage)
+      .filter((key) => key.startsWith('callidus-sport-coach-plan:'))
+      .forEach((key) => localStorage.removeItem(key));
+  } catch (error) {
+    // Speicher gesperrt: dann liegt dort auch nichts von uns.
+  }
+}
+
 function bootPortal() {
   const root = document.querySelector('[data-portal-view]');
   if (!root || root.dataset.portalBooted === 'true') return;
   root.dataset.portalBooted = 'true';
+  removeStoredCoachPlans();
 
   const configNode = document.getElementById('portal-config');
   const firebaseConfig = configNode ? JSON.parse(configNode.textContent || '{}') : {};
@@ -30,7 +46,9 @@ function bootPortal() {
   const XP_PER_VALUS = 10000;
   let courseRequest = 0;
 
-  const $ = (id) => document.getElementById(id);
+  // Verspaetete Antworten einer verlassenen Seite duerfen nichts in die neue
+  // Seite schreiben, dort kann schon ein anderes Konto angemeldet sein.
+  const $ = (id) => (root.isConnected ? document.getElementById(id) : null);
   const text = (id, value) => {
     const el = $(id);
     if (el) el.textContent = value == null || value === '' ? '-' : String(value);
@@ -617,8 +635,12 @@ function bootPortal() {
         setError('portal-auth-error', 'Bitte E-Mail eintragen.');
         return;
       }
-      await state.api.sendPasswordResetEmail(state.auth, email);
-      setError('portal-auth-error', 'E-Mail zum Zuruecksetzen wurde gesendet.');
+      try {
+        await state.api.sendPasswordResetEmail(state.auth, email);
+        setError('portal-auth-error', 'E-Mail zum Zurücksetzen wurde gesendet.');
+      } catch (error) {
+        setError('portal-auth-error', mapAuthError(error.code));
+      }
     });
     $('portal-signout')?.addEventListener('click', () => state.api.signOut(state.auth));
     $('portal-course-retry')?.addEventListener('click', () => {
@@ -644,8 +666,21 @@ function bootPortal() {
     state.ready = true;
 
     setupAuthHandlers();
-    authApi.onAuthStateChanged(state.auth, async (user) => {
+    if (!root.isConnected) return;
+    stopPortalAuth?.();
+    stopPortalAuth = authApi.onAuthStateChanged(state.auth, async (user) => {
+      if (!root.isConnected) return;
+      const previousUid = state.user?.uid;
       state.user = user;
+      if (previousUid && previousUid !== user?.uid) {
+        // Abmeldung oder anderes Konto: Formulare leeren und neu laden, damit
+        // weder Anzeige noch laufende Abfragen des vorigen Kontos bleiben.
+        show('portal-loading');
+        root.querySelectorAll('form').forEach((form) => form.reset());
+        root.querySelectorAll('textarea').forEach((field) => { field.value = ''; });
+        window.location.reload();
+        return;
+      }
       resetCourses();
       if (!user) {
         show('portal-auth');
@@ -1753,39 +1788,6 @@ function bootPortal() {
     );
   }
 
-  function coachCacheKey(user) {
-    return user?.uid ? `callidus-sport-coach-plan:${user.uid}` : '';
-  }
-
-  function saveCoachCache(user, payload = {}) {
-    const key = coachCacheKey(user);
-    if (!key) return;
-    try {
-      localStorage.setItem(key, JSON.stringify({
-        plan: payload.plan || null,
-        planId: payload.planId || '',
-        provider: payload.provider || 'gemini',
-        model: payload.model || '',
-        createdAt: payload.createdAt || new Date().toISOString(),
-        preferences: payload.preferences || null,
-      }));
-    } catch (error) {
-      console.warn('Coach cache write failed', error);
-    }
-  }
-
-  function readCoachCache(user) {
-    const key = coachCacheKey(user);
-    if (!key) return null;
-    try {
-      const cached = JSON.parse(localStorage.getItem(key) || 'null');
-      return cached?.plan ? cached : null;
-    } catch (error) {
-      console.warn('Coach cache read failed', error);
-      return null;
-    }
-  }
-
   async function fetchCoachPlanViaFunction() {
     try {
       const callable = state.api.httpsCallable(state.fns, 'getSportEnergyPlan');
@@ -1836,17 +1838,9 @@ function bootPortal() {
         coachJournal.previousWeek = null;
         coachJournal.dirty = false;
         renderCoachJournal();
-        saveCoachCache(user, {
-          plan: payload.plan,
-          planId: payload.planId || '',
-          provider: 'gemini',
-          model: payload.model || 'Gemini',
-          createdAt: payload.createdAt || new Date().toISOString(),
-          preferences,
-        });
         setPill('coach-gemini-state', { state: 'ok', label: 'KI aktiv' });
         setStatus('coach-status', 'Plan wurde erstellt und gespeichert.', 'ok');
-        await loadCoach(user, { skipFormSetup: true });
+        await loadCoach(user, { skipFormSetup: true, createdAt: payload.createdAt });
       } catch (error) {
         console.warn('Coach generation failed', error);
         setPill('coach-gemini-state', { state: 'pending', label: 'Funktion prüfen' });
@@ -1898,25 +1892,12 @@ function bootPortal() {
         created_at_iso: callablePlan.createdAt,
       };
       plan = callablePlan.plan;
-      saveCoachCache(user, {
-        plan,
-        planId: callablePlan.planId || '',
-        provider: callablePlan.provider,
-        model: callablePlan.model,
-        createdAt: callablePlan.createdAt,
-        preferences: callablePlan.preferences,
-      });
     }
-    const cachedPlan = Object.keys(plan).length ? null : readCoachCache(user);
-    if (!Object.keys(plan).length && cachedPlan?.plan) {
-      latest = {
-        plan: cachedPlan.plan,
-        plan_id: cachedPlan.planId || '',
-        provider: cachedPlan.provider,
-        model: cachedPlan.model,
-        created_at_iso: cachedPlan.createdAt,
-      };
-      plan = cachedPlan.plan;
+    // Direkt nach dem Erstellen den angezeigten Plan behalten, falls das
+    // Nachladen scheitert.
+    if (!Object.keys(plan).length && options.skipFormSetup) {
+      plan = coachJournal.plan || {};
+      latest = { plan, plan_id: coachJournal.planId, created_at_iso: options.createdAt };
     }
     const nexusToday = nexusContext.today || {};
     const momusShield = momusContext.energy_shield || {};

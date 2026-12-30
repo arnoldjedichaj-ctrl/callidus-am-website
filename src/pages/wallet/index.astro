@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
 <BaseLayout
   title="Valus Wallet | callidus A&M"
-  description="Dein persönliches Valus-Guthaben (VAL) — kaufen, einlösen und Wallet verbinden."
+  description="Dein persönliches Valus-Guthaben (VAL) — ansehen, XP umwandeln und Wallet verbinden."
   lang="de"
 >
   <section class="section wallet-section">
@@ -12,7 +12,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <!-- AUTH VIEWS -->
       <div id="view-loading" class="wallet-view" style="text-align:center;padding:4rem 0">
         <div class="valus-spinner"></div>
-        <p class="muted" style="margin-top:1rem">Lade...</p>
+        <p class="muted" id="wallet-loading-text" style="margin-top:1rem">Lade...</p>
       </div>
 
       <!-- LOGIN -->
@@ -114,52 +114,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           <p id="wallet-status" class="wallet-status" hidden></p>
         </div>
 
-        <!-- VAL KAUFEN -->
-        <div data-reveal style="margin-top:2.5rem">
-          <h2>VAL kaufen</h2>
-          <p class="muted">Kaufe Valus-Guthaben und löse es für Rabatte ein.</p>
-          <div class="grid valus-packages" style="margin-top:1rem">
-            <button class="wallet-card valus-package-card" data-package="valus_10" data-valus="10" data-eur="7.50">
-              <span class="valus-amount">10 VAL</span>
-              <span class="valus-price">7,50 €</span>
-              <span class="valus-value-note">= 10,00 € Rabattwert</span>
-            </button>
-            <button class="wallet-card valus-package-card" data-package="valus_25" data-valus="25" data-eur="18.75">
-              <span class="valus-badge">Beliebt</span>
-              <span class="valus-amount">25 VAL</span>
-              <span class="valus-price">18,75 €</span>
-              <span class="valus-value-note">= 25,00 € Rabattwert</span>
-            </button>
-            <button class="wallet-card valus-package-card" data-package="valus_50" data-valus="50" data-eur="37.50">
-              <span class="valus-amount">50 VAL</span>
-              <span class="valus-price">37,50 €</span>
-              <span class="valus-value-note">= 50,00 € Rabattwert</span>
-            </button>
-          </div>
-          <p id="valus-purchase-error" class="form-error" hidden style="margin-top:.75rem"></p>
-          <p class="muted" style="font-size:.75rem;margin-top:.5rem">
-            * Nach dem Klick wirst du sicher zu Digistore24 weitergeleitet (SSL-verschlüsselt).
-          </p>
-        </div>
-
-        <!-- STRESS RESET MIT VAL -->
+        <!-- VAL-Kauf und Rabattlink sind ausgeblendet: Der Kauf ist nicht
+             eingerichtet, und der Link brachte keinen Rabatt. Eingeloest wird
+             auf der Kursseite. -->
         <div class="wallet-card valus-redeem-card" data-reveal style="margin-top:2rem">
-          <div style="display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap">
-            <div style="flex:1;min-width:200px">
-              <span class="badge gold">Exklusiv</span>
-              <h3 style="margin:.75rem 0 .5rem">Stress-Reset-Kurs</h3>
-              <p class="muted" style="font-size:.9rem">Löse VAL als Rabatt auf den vollständigen Kurs ein. Maximal 50% des Preises mit VAL.</p>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:.5rem;align-items:flex-end;min-width:160px">
-              <div class="valus-redeem-input">
-                <label style="font-size:.8rem;color:var(--muted)">VAL einsetzen</label>
-                <input type="number" id="redeem-amount" min="1" max="50" value="10" style="width:80px;text-align:center" />
-              </div>
-              <button id="btn-redeem" class="button primary">Rabattlink erhalten</button>
-            </div>
-          </div>
-          <p id="redeem-result" class="form-success" hidden></p>
-          <p id="redeem-error" class="form-error" hidden></p>
+          <span class="badge gold">Einlösen</span>
+          <h3 style="margin:.75rem 0 .5rem">Stress-Reset-Kurs</h3>
+          <p class="muted" style="font-size:.9rem;margin-bottom:1rem">Dein VAL-Guthaben löst du direkt auf der Kursseite als Rabatt ein.</p>
+          <a class="button primary" href="/stress-reset-kurs/#xp-einloesung">Zur Einlösung auf der Kursseite</a>
         </div>
 
         <!-- XP UMWANDELN -->
@@ -241,17 +203,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     .balance-sub { font-size: .78rem; color: var(--muted); }
     .wallet-balance-error { margin: .75rem 0 0; }
 
-    .valus-packages { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
-    .valus-package-card { display: flex; flex-direction: column; gap: .4rem; position: relative; }
-    .valus-package-card[disabled] { opacity: .65; cursor: progress; }
-    .valus-amount { font-size: 1.5rem; font-weight: 700; }
-    .valus-price { font-size: 1.1rem; color: var(--gold); font-weight: 600; }
-    .valus-value-note { font-size: .78rem; color: var(--muted); }
-    .valus-badge { position: absolute; top: .75rem; right: .75rem; background: var(--gold); color: var(--on-accent); font-size: .7rem; font-weight: 700; padding: .15rem .5rem; border-radius: 999px; text-transform: uppercase; }
-
     .valus-redeem-card { border-color: rgba(var(--gold-rgb),.3); }
-    .valus-redeem-input { display: flex; flex-direction: column; gap: .25rem; align-items: flex-end; }
-    .valus-redeem-input input { padding: .4rem .6rem; border: 1px solid var(--line); border-radius: .375rem; background: var(--bg-soft); color: var(--text); }
 
     .ledger-list { display: flex; flex-direction: column; gap: .5rem; margin-top: .75rem; }
     .ledger-item { display: flex; justify-content: space-between; align-items: center; padding: .75rem 1rem; background: var(--panel); border: 1px solid var(--line); border-radius: .625rem; font-size: .875rem; }
@@ -279,13 +231,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         appId: import.meta.env.PUBLIC_FIREBASE_APP_ID,
       };
 
-      // Digistore24 Pakete (muss mit Cloud Functions übereinstimmen)
-      const PACKAGES = {
-        valus_10: { valus: 10, eur: 7.50, label: '10 VAL' },
-        valus_25: { valus: 25, eur: 18.75, label: '25 VAL' },
-        valus_50: { valus: 50, eur: 37.50, label: '50 VAL' },
-      };
-
       // ── View helpers ──────────────────────────────────────────
       const show = (id) => {
         ['view-loading','view-auth','view-dashboard'].forEach(v => {
@@ -295,7 +240,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       };
       const $ = (id) => document.getElementById(id);
       const setError = (id, msg) => { const el = $(id); if (el) { el.textContent = msg; el.hidden = !msg; } };
-      const setSuccess = (id, msg) => { const el = $(id); if (el) { el.textContent = msg; el.hidden = !msg; } };
+      const formatAmount = (value) => new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 }).format(Number(value) || 0);
 
       // ── Tab switching ─────────────────────────────────────────
       const setupTabs = () => {
@@ -322,82 +267,129 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       };
 
       // ── Firebase init (lazy via CDN) ─────────────────────────
-      let firebaseReady = false;
-      let auth, db, fns;
+      // Das Modul wird einmal geladen; die Seite selbst kann ueber die
+      // Seitennavigation mehrfach neu aufgebaut werden.
+      let firebasePromise = null;
+      let stopAuth = null;
 
-      async function initFirebase() {
-        if (firebaseReady) return;
-        const { initializeApp, getApps } = await import('https://www.gstatic.com/firebasejs/11.8.1/firebase-app.js');
-        const { getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword, signOut, GoogleAuthProvider, signInWithPopup, sendPasswordResetEmail, updateProfile } =
-          await import('https://www.gstatic.com/firebasejs/11.8.1/firebase-auth.js');
-        const { getFirestore, doc, getDoc, collection, query, orderBy, limit, getDocs } =
-          await import('https://www.gstatic.com/firebasejs/11.8.1/firebase-firestore.js');
-        const { getFunctions, httpsCallable } =
-          await import('https://www.gstatic.com/firebasejs/11.8.1/firebase-functions.js');
+      function loadFirebase() {
+        firebasePromise ??= (async () => {
+          const [appApi, authApi, storeApi, fnsApi] = await Promise.all([
+            import('https://www.gstatic.com/firebasejs/11.8.1/firebase-app.js'),
+            import('https://www.gstatic.com/firebasejs/11.8.1/firebase-auth.js'),
+            import('https://www.gstatic.com/firebasejs/11.8.1/firebase-firestore.js'),
+            import('https://www.gstatic.com/firebasejs/11.8.1/firebase-functions.js'),
+          ]);
+          const app = appApi.getApps().length === 0 ? appApi.initializeApp(FB_CONFIG) : appApi.getApps()[0];
+          const auth = authApi.getAuth(app);
+          const db = storeApi.getFirestore(app);
+          const fns = fnsApi.getFunctions(app, 'us-central1');
+          return { auth, db, fns, api: { ...authApi, ...storeApi, ...fnsApi } };
+        })().catch((error) => {
+          firebasePromise = null;
+          throw error;
+        });
+        return firebasePromise;
+      }
 
-        const app = getApps().length === 0 ? initializeApp(FB_CONFIG) : getApps()[0];
-        auth = getAuth(app);
-        db = getFirestore(app);
-        fns = getFunctions(app, 'us-central1');
-        firebaseReady = true;
+      function bindAuthForms({ auth, api }) {
+        $('form-login')?.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          setError('login-error', '');
+          try {
+            await api.signInWithEmailAndPassword(auth, $('login-email').value, $('login-password').value);
+          } catch (err) {
+            setError('login-error', mapAuthError(err.code));
+          }
+        });
 
-        // ── Auth state ──────────────────────────────────────────
-        onAuthStateChanged(auth, async (user) => {
+        $('form-register')?.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          setError('reg-error', '');
+          try {
+            const cred = await api.createUserWithEmailAndPassword(auth, $('reg-email').value, $('reg-password').value);
+            await api.updateProfile(cred.user, { displayName: $('reg-name').value });
+          } catch (err) {
+            setError('reg-error', mapAuthError(err.code));
+          }
+        });
+
+        const googleSignIn = (errorId) => async () => {
+          setError(errorId, '');
+          try {
+            await api.signInWithPopup(auth, new api.GoogleAuthProvider());
+          } catch (err) {
+            if (['auth/popup-closed-by-user', 'auth/cancelled-popup-request'].includes(err.code)) return;
+            setError(errorId, mapAuthError(err.code));
+          }
+        };
+        $('btn-google-login')?.addEventListener('click', googleSignIn('login-error'));
+        $('btn-google-reg')?.addEventListener('click', googleSignIn('reg-error'));
+
+        $('btn-reset-pw')?.addEventListener('click', async () => {
+          const email = $('login-email').value.trim();
+          if (!email) { setError('login-error', 'Bitte E-Mail eingeben'); return; }
+          setError('login-error', '');
+          try {
+            await api.sendPasswordResetEmail(auth, email);
+            alert('E-Mail zum Zurücksetzen wurde gesendet.');
+          } catch (err) {
+            setError('login-error', mapAuthError(err.code, 'E-Mail konnte nicht gesendet werden. Bitte erneut versuchen.'));
+          }
+        });
+
+        $('btn-logout')?.addEventListener('click', () => api.signOut(auth));
+      }
+
+      async function bootWallet() {
+        const root = document.querySelector('.wallet-section');
+        // Genau einmal je Seitenaufbau, sonst reagiert jeder Knopf mehrfach.
+        if (!root || root.dataset.ready === 'true') return;
+        root.dataset.ready = 'true';
+        setupTabs();
+        setupXpPreview();
+        show('view-loading');
+
+        let firebase;
+        try {
+          firebase = await loadFirebase();
+        } catch (error) {
+          console.error('Firebase load failed', error);
+          if (!root.isConnected) return;
+          $('wallet-loading-text').textContent = 'Wallet konnte nicht geladen werden. Bitte Verbindung prüfen und die Seite neu laden.';
+          root.querySelector('.valus-spinner').hidden = true;
+          return;
+        }
+        if (!root.isConnected) return;
+
+        const { auth, db, fns, api } = firebase;
+        bindAuthForms(firebase);
+
+        let shownUid = null;
+        stopAuth?.();
+        stopAuth = api.onAuthStateChanged(auth, (user) => {
+          if (!root.isConnected) return;
+          if (shownUid && shownUid !== user?.uid) {
+            // Abmeldung oder anderes Konto: sauber neu starten, damit nichts
+            // vom vorigen Konto stehen bleibt.
+            show('view-loading');
+            window.location.reload();
+            return;
+          }
           if (!user) { show('view-auth'); return; }
+          if (shownUid === user.uid) return;
+          shownUid = user.uid;
           show('view-dashboard');
           $('user-greeting').textContent = `Hallo, ${user.displayName || user.email?.split('@')[0] || 'Mitglied'}`;
           const shortUid = `${user.uid.slice(0, 8)}...${user.uid.slice(-4)}`;
           $('wallet-account-id').textContent = user.email
             ? `Eingeloggt als ${user.email} · Konto ${shortUid}`
             : `Eingeloggt mit Konto ${shortUid}`;
-          loadDashboard(user, db, fns, { doc, getDoc, collection, query, orderBy, limit, getDocs, httpsCallable });
+          loadDashboard(root, user, db, fns, api);
         });
-
-        // ── Login ───────────────────────────────────────────────
-        $('form-login')?.addEventListener('submit', async (e) => {
-          e.preventDefault();
-          setError('login-error', '');
-          try {
-            await signInWithEmailAndPassword(auth, $('login-email').value, $('login-password').value);
-          } catch (err) {
-            setError('login-error', mapAuthError(err.code));
-          }
-        });
-
-        // ── Register ────────────────────────────────────────────
-        $('form-register')?.addEventListener('submit', async (e) => {
-          e.preventDefault();
-          setError('reg-error', '');
-          try {
-            const cred = await createUserWithEmailAndPassword(auth, $('reg-email').value, $('reg-password').value);
-            await updateProfile(cred.user, { displayName: $('reg-name').value });
-          } catch (err) {
-            setError('reg-error', mapAuthError(err.code));
-          }
-        });
-
-        // ── Google ──────────────────────────────────────────────
-        const googleSignIn = async () => {
-          try { await signInWithPopup(auth, new GoogleAuthProvider()); }
-          catch (err) { console.error(err); }
-        };
-        $('btn-google-login')?.addEventListener('click', googleSignIn);
-        $('btn-google-reg')?.addEventListener('click', googleSignIn);
-
-        // ── Password reset ───────────────────────────────────────
-        $('btn-reset-pw')?.addEventListener('click', async () => {
-          const email = $('login-email').value;
-          if (!email) { setError('login-error', 'Bitte E-Mail eingeben'); return; }
-          await sendPasswordResetEmail(auth, email);
-          setError('login-error', '');
-          alert('E-Mail zum Zurücksetzen wurde gesendet.');
-        });
-
-        // ── Logout ───────────────────────────────────────────────
-        $('btn-logout')?.addEventListener('click', () => signOut(auth));
       }
 
-      async function loadDashboard(user, db, fns, helpers) {
+      async function loadDashboard(root, user, db, fns, helpers) {
         const { doc, getDoc, collection, query, orderBy, limit, getDocs, httpsCallable } = helpers;
 
         const numericValues = (...values) => values
@@ -469,34 +461,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           return Number.isFinite(amount) ? amount : 0;
         };
         const renderBalance = (bal) => {
-          $('valus-balance').textContent = bal.valus.toFixed(0);
-          $('xp-balance').textContent = bal.xp.toFixed(0);
+          $('valus-balance').textContent = formatAmount(bal.valus);
+          $('xp-balance').textContent = formatAmount(bal.xp);
         };
-
-        // Only the callable can supply verified, convertible XP.
-        try {
-          setError('balance-error', '');
-          const fn = httpsCallable(fns, 'getValusBalance');
-          const result = await fn({});
-          renderBalance(normalizeBalance(result.data || {}));
-        } catch (callableErr) {
-          try {
-            const [balSnap, userSnap] = await Promise.all([
-              getDoc(doc(db, 'users', user.uid, 'balances', 'current')),
-              getDoc(doc(db, 'users', user.uid)),
-            ]);
-            renderBalance(normalizeBalance({
-              balance: balSnap.exists() ? balSnap.data() : {},
-              user: userSnap.exists() ? userSnap.data() : {},
-            }));
-            setError('balance-error', '');
-          } catch (directErr) {
-            $('valus-balance').textContent = '—';
-            $('xp-balance').textContent = '—';
-            setError('balance-error', 'Guthaben konnte nicht geladen werden. Bitte abmelden, neu anmelden oder Support mit der oben sichtbaren Konto-ID kontaktieren.');
-            console.error('Balance load failed', callableErr, directErr);
-          }
-        }
 
         // Wallet address
         // Die angezeigte Adresse stammt aus dem Nutzerdokument, nicht aus
@@ -524,8 +491,107 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           }
         };
 
+        // Knoepfe vor den Ladevorgaengen binden, sonst sind sie sekundenlang ohne Funktion.
+        // XP umwandeln
+        $('btn-xp-convert')?.addEventListener('click', async () => {
+          setError('xp-error', '');
+          const xpAmount = parseInt($('xp-convert-amount')?.value || '0');
+          if (xpAmount < 10000) { setError('xp-error', 'Minimum 10000 XP.'); return; }
+          if (xpAmount % 10000 !== 0) { setError('xp-error', 'Bitte in 10000-XP-Schritten umwandeln.'); return; }
+          const valusAmount = Math.floor(xpAmount / 10000);
+          if (!window.confirm(`${xpAmount} bestätigte Belohnungs-XP wirklich in ${valusAmount} VAL umwandeln? Dieser Schritt kann nicht automatisch rueckgaengig gemacht werden.`)) return;
+          const button = $('btn-xp-convert');
+          button.disabled = true;
+          try {
+            const fn = httpsCallable(fns, 'convertNexusXpToValus');
+            await fn({ xpAmount, source: 'nexus' });
+            if (root.isConnected) window.location.reload();
+          } catch (err) {
+            if (!root.isConnected) return;
+            setError('xp-error', err.message || 'Umwandlung fehlgeschlagen.');
+            button.disabled = false;
+          }
+        });
+
+        // Wallet verbinden (MetaMask)
+        $('btn-connect-wallet')?.addEventListener('click', async () => {
+          if (!window.ethereum) {
+            $('wallet-address-display').textContent = 'Keine Browser-Wallet erkannt. MetaMask wird geoeffnet.';
+            window.location.href = 'https://metamask.io/download/';
+            return;
+          }
+          try {
+            const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
+            const address = accounts[0];
+            const message = `Callidus Wallet-Verknüpfung für ${user.uid} — ${Date.now()}`;
+            const signature = await window.ethereum.request({
+              method: 'personal_sign',
+              params: [message, address],
+            });
+            const fn = httpsCallable(fns, 'linkWalletAddress');
+            await fn({ address, message, signature });
+            if (!root.isConnected) return;
+            renderWallet(address);
+            setWalletStatus('Wallet verknüpft.', 'ok');
+          } catch (err) {
+            alert('Wallet-Verknüpfung fehlgeschlagen: ' + (err.message || err));
+          }
+        });
+
+        // Wallet trennen
+        $('btn-unlink-wallet')?.addEventListener('click', async () => {
+          const ok = window.confirm(
+            'Wallet wirklich von diesem Konto trennen? Die Adresse wird aus deinem Konto entfernt. '
+            + 'Du kannst jederzeit wieder eine Wallet verbinden.',
+          );
+          if (!ok) return;
+
+          const button = $('btn-unlink-wallet');
+          button.disabled = true;
+          setWalletStatus('Wallet wird getrennt…', 'pending');
+          try {
+            await httpsCallable(fns, 'unlinkWalletAddress')({});
+            if (!root.isConnected) return;
+            renderWallet(null);
+            setWalletStatus('Wallet getrennt. Die Adresse ist nicht mehr deinem Konto zugeordnet.', 'ok');
+          } catch (err) {
+            setWalletStatus('Trennen fehlgeschlagen: ' + (err.message || err), 'error');
+          } finally {
+            button.disabled = false;
+          }
+        });
+
+        // Only the callable can supply verified, convertible XP.
+        try {
+          setError('balance-error', '');
+          const fn = httpsCallable(fns, 'getValusBalance');
+          const result = await fn({});
+          if (!root.isConnected) return;
+          renderBalance(normalizeBalance(result.data || {}));
+        } catch (callableErr) {
+          try {
+            const [balSnap, userSnap] = await Promise.all([
+              getDoc(doc(db, 'users', user.uid, 'balances', 'current')),
+              getDoc(doc(db, 'users', user.uid)),
+            ]);
+            if (!root.isConnected) return;
+            renderBalance(normalizeBalance({
+              balance: balSnap.exists() ? balSnap.data() : {},
+              user: userSnap.exists() ? userSnap.data() : {},
+            }));
+            setError('balance-error', '');
+          } catch (directErr) {
+            if (!root.isConnected) return;
+            $('valus-balance').textContent = '—';
+            $('xp-balance').textContent = '—';
+            setError('balance-error', 'Guthaben konnte nicht geladen werden. Bitte abmelden, neu anmelden oder Support mit der oben sichtbaren Konto-ID kontaktieren.');
+            console.error('Balance load failed', callableErr, directErr);
+          }
+        }
+
         try {
           const userSnap = await getDoc(doc(db, 'users', user.uid));
+          if (!root.isConnected) return;
           renderWallet(userSnap.data()?.wallet_address);
         } catch (_) {}
 
@@ -549,7 +615,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
             return `<div class="ledger-item">
               <span class="ledger-desc">${escapeHtml(description)}</span>
               <span class="ledger-date">${escapeHtml(date)}</span>
-              <span class="ledger-valus ${cls}">${sign}${amount} VAL</span>
+              <span class="ledger-valus ${cls}">${sign}${formatAmount(amount)} VAL</span>
             </div>`;
           }).join('');
         };
@@ -557,6 +623,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         try {
           const fn = httpsCallable(fns, 'getValusLedger');
           const result = await fn({ limit: 20 });
+          if (!root.isConnected) return;
           renderLedger(result.data?.entries || []);
         } catch (callableErr) {
           try {
@@ -565,124 +632,22 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
               getDocs(query(collection(db, 'users', user.uid, 'valus_ledger'), orderBy('created_at', 'desc'), limit(20))),
               getDocs(query(collection(db, 'users', user.uid, legacyLedgerName), orderBy('created_at', 'desc'), limit(20))).catch(() => ({ docs: [], empty: true })),
             ]);
+            if (!root.isConnected) return;
             const entries = [...valusSnap.docs, ...legacySnap.docs]
               .map(d => ({ id: d.id, ...d.data() }))
               .sort((a, b) => ledgerTime(b) - ledgerTime(a))
               .slice(0, 20);
             renderLedger(entries);
           } catch (directErr) {
+            if (!root.isConnected) return;
             $('ledger-list').innerHTML = '<p class="muted">Transaktionen konnten nicht geladen werden.</p>';
             console.error('Ledger load failed', callableErr, directErr);
           }
         }
 
-        // VAL kaufen → Digistore24
-        document.querySelectorAll('.valus-package-card').forEach(card => {
-          card.addEventListener('click', async () => {
-            const packageId = card.dataset.package;
-            setError('valus-purchase-error', '');
-            card.disabled = true;
-            card.setAttribute('aria-busy', 'true');
-            try {
-              const fn = httpsCallable(fns, 'getValusCheckoutUrl');
-              const result = await fn({ packageId });
-              if (result.data?.url) {
-                window.location.href = result.data.url;
-              }
-            } catch (err) {
-              const detail = err?.message || err?.details || 'Bitte versuche es erneut.';
-              setError('valus-purchase-error', `Checkout konnte nicht gestartet werden: ${detail}`);
-              console.error(err);
-            } finally {
-              card.disabled = false;
-              card.removeAttribute('aria-busy');
-            }
-          });
-        });
-
-        // Stress Reset einlösen
-        $('btn-redeem')?.addEventListener('click', async () => {
-          setError('redeem-error', '');
-          setSuccess('redeem-result', '');
-          const valusAmount = parseInt($('redeem-amount')?.value || '0');
-          if (valusAmount < 1) { setError('redeem-error', 'Bitte Betrag eingeben.'); return; }
-          try {
-            const fn = httpsCallable(fns, 'redeemValus');
-            const result = await fn({ productId: 'stress_reset_kurs', valusAmount });
-            if (result.data?.discountUrl) {
-              setSuccess('redeem-result', `Dein Rabattlink wurde erstellt. VAL werden erst nach bestaetigtem Kauf abgezogen. Du wirst weitergeleitet...`);
-              setTimeout(() => window.open(result.data.discountUrl, '_blank'), 1500);
-            }
-          } catch (err) {
-            setError('redeem-error', err.message || 'Einlösung fehlgeschlagen.');
-          }
-        });
-
-        // XP umwandeln
-        $('btn-xp-convert')?.addEventListener('click', async () => {
-          setError('xp-error', '');
-          const xpAmount = parseInt($('xp-convert-amount')?.value || '0');
-          if (xpAmount < 10000) { setError('xp-error', 'Minimum 10000 XP.'); return; }
-          if (xpAmount % 10000 !== 0) { setError('xp-error', 'Bitte in 10000-XP-Schritten umwandeln.'); return; }
-          const valusAmount = Math.floor(xpAmount / 10000);
-          if (!window.confirm(`${xpAmount} bestätigte Belohnungs-XP wirklich in ${valusAmount} VAL umwandeln? Dieser Schritt kann nicht automatisch rueckgaengig gemacht werden.`)) return;
-          try {
-            const fn = httpsCallable(fns, 'convertNexusXpToValus');
-            await fn({ xpAmount, source: 'nexus' });
-            window.location.reload();
-          } catch (err) {
-            setError('xp-error', err.message || 'Umwandlung fehlgeschlagen.');
-          }
-        });
-
-        // Wallet verbinden (MetaMask)
-        $('btn-connect-wallet')?.addEventListener('click', async () => {
-          if (!window.ethereum) {
-            $('wallet-address-display').textContent = 'Keine Browser-Wallet erkannt. MetaMask wird geoeffnet.';
-            window.location.href = 'https://metamask.io/download/';
-            return;
-          }
-          try {
-            const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
-            const address = accounts[0];
-            const message = `Callidus Wallet-Verknüpfung für ${user.uid} — ${Date.now()}`;
-            const signature = await window.ethereum.request({
-              method: 'personal_sign',
-              params: [message, address],
-            });
-            const fn = httpsCallable(fns, 'linkWalletAddress');
-            await fn({ address, message, signature });
-            renderWallet(address);
-            setWalletStatus('Wallet verknüpft.', 'ok');
-          } catch (err) {
-            alert('Wallet-Verknüpfung fehlgeschlagen: ' + (err.message || err));
-          }
-        });
-
-        // Wallet trennen
-        $('btn-unlink-wallet')?.addEventListener('click', async () => {
-          const ok = window.confirm(
-            'Wallet wirklich von diesem Konto trennen? Die Adresse wird aus deinem Konto entfernt. '
-            + 'Du kannst jederzeit wieder eine Wallet verbinden.',
-          );
-          if (!ok) return;
-
-          const button = $('btn-unlink-wallet');
-          button.disabled = true;
-          setWalletStatus('Wallet wird getrennt…', 'pending');
-          try {
-            await httpsCallable(fns, 'unlinkWalletAddress')({});
-            renderWallet(null);
-            setWalletStatus('Wallet getrennt. Die Adresse ist nicht mehr deinem Konto zugeordnet.', 'ok');
-          } catch (err) {
-            setWalletStatus('Trennen fehlgeschlagen: ' + (err.message || err), 'error');
-          } finally {
-            button.disabled = false;
-          }
-        });
       }
 
-      function mapAuthError(code) {
+      function mapAuthError(code, fallback = 'Anmeldung fehlgeschlagen. Bitte erneut versuchen.') {
         const map = {
           'auth/invalid-email': 'Ungültige E-Mail-Adresse.',
           'auth/user-not-found': 'Kein Konto mit dieser E-Mail gefunden.',
@@ -692,19 +657,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           'auth/too-many-requests': 'Zu viele Versuche. Bitte warten.',
           'auth/invalid-credential': 'E-Mail oder Passwort ungültig.',
         };
-        return map[code] || 'Anmeldung fehlgeschlagen. Bitte erneut versuchen.';
+        return map[code] || fallback;
       }
 
-      setupTabs();
-      setupXpPreview();
-      show('view-loading');
-      initFirebase();
-
-      document.addEventListener('astro:page-load', () => {
-        setupTabs();
-        setupXpPreview();
-        if (!firebaseReady) { show('view-loading'); initFirebase(); }
-      });
+      bootWallet();
+      document.addEventListener('astro:page-load', bootWallet);
     })();
   </script>
 </BaseLayout>

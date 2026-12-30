@@ -215,7 +215,14 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
     import { doc, getDoc } from 'firebase/firestore';
     import { auth, db, getValusBalance, createShopifyRedemption } from '../lib/firebase-client.js';
 
-    (() => {
+    // Ein erstellter Code gilt 24 Stunden und soll einen Seitenwechsel ueberleben.
+    const CODE_TTL_MS = 24 * 60 * 60 * 1000;
+    let activeRedemption = null;
+    let stopAuth = null;
+    let pageEvents = null;
+
+    // Laeuft bei jedem Seitenaufbau, auch nach interner Navigation.
+    const bootShop = () => {
       const CENTS_PER_EURO = 100;
       const MAX_QTY = 20;
       const CART_KEY = 'callidus-warenkorb';
@@ -225,6 +232,10 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
       const drawer = document.getElementById('wk-drawer');
       if (!drawer || drawer.dataset.ready === 'true' || !items.length) return;
       drawer.dataset.ready = 'true';
+      stopAuth?.();
+      pageEvents?.abort();
+      pageEvents = new AbortController();
+      if (activeRedemption && activeRedemption.expiresAt <= Date.now()) activeRedemption = null;
 
       const $ = (id) => document.getElementById(id);
       const formatEuro = (cents) => new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' })
@@ -236,7 +247,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
         user: null,
         balance: { xp: 0, valus: 0 },
         // Aktive Einloesung: haelt Code und Betrag, bis der Warenkorb sich aendert.
-        redemption: null,
+        redemption: activeRedemption,
       };
 
       const cart = new Map();
@@ -297,9 +308,17 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
         render();
       }
 
+      function setRedemption(redemption) {
+        state.redemption = redemption;
+        activeRedemption = redemption;
+      }
+
       function clearRedemption() {
-        state.redemption = null;
-        setStatus('');
+        const previous = state.redemption;
+        setRedemption(null);
+        setStatus(previous
+          ? `Rabatt entfernt. Code ${previous.code} bleibt an der Kasse 24 Stunden ab Erstellung gültig. Das eingesetzte VAL ist so lange reserviert und wird spätestens rund 25 Stunden nach Erstellung wieder frei.`
+          : '');
       }
 
       // ---- Schublade -----------------------------------------------------
@@ -333,6 +352,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
         document.body.style.overflow = '';
         clearTimeout(hideTimer);
         hideTimer = setTimeout(() => {
+          if (!drawer.isConnected) return;
           drawer.hidden = true;
           $('wk-overlay').hidden = true;
         }, 240);
@@ -405,7 +425,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
         const max = Math.min(selected?.preisCents || 0, creditCents());
         const euro = $('wk-val-euro');
         euro.max = (max / CENTS_PER_EURO).toFixed(2);
-        if (!euro.value || Number(euro.value) * CENTS_PER_EURO > max) {
+        if (!(Number(euro.value) > 0) || Number(euro.value) * CENTS_PER_EURO > max) {
           euro.value = (max / CENTS_PER_EURO).toFixed(2);
         }
 
@@ -415,6 +435,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
       }
 
       function render() {
+        if (!drawer.isConnected) return;
         const count = [...cart.values()].reduce((a, b) => a + b, 0);
         const fab = $('wk-fab');
         fab.hidden = count === 0;
@@ -477,6 +498,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
       async function loadBalance(user) {
         try {
           const result = await getValusBalance()({});
+          if (state.user?.uid !== user.uid) return;
           state.balance = normalizeBalance(result.data || {});
         } catch (error) {
           try {
@@ -484,11 +506,13 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
               getDoc(doc(db, 'users', user.uid, 'balances', 'current')),
               getDoc(doc(db, 'users', user.uid)),
             ]);
+            if (state.user?.uid !== user.uid) return;
             state.balance = normalizeBalance({
               balance: balanceSnap.exists() ? balanceSnap.data() : {},
               user: userSnap.exists() ? userSnap.data() : {},
             });
           } catch (fallbackError) {
+            if (state.user?.uid !== user.uid) return;
             console.warn('Guthaben konnte nicht geladen werden', error, fallbackError);
             state.balance = { xp: 0, valus: 0 };
           }
@@ -509,8 +533,8 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
       $('wk-close').addEventListener('click', closeDrawer);
       $('wk-overlay').addEventListener('click', closeDrawer);
       document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && !drawer.hidden) closeDrawer();
-      });
+        if (event.key === 'Escape' && drawer.isConnected && !drawer.hidden) closeDrawer();
+      }, { signal: pageEvents.signal });
 
       $('wk-clear').addEventListener('click', () => {
         cart.clear();
@@ -549,20 +573,31 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
           return;
         }
 
+        const uid = state.user.uid;
         const button = $('wk-val-submit');
         button.disabled = true;
         setStatus('Rabattcode wird erstellt…', 'pending');
         try {
           const result = await createShopifyRedemption()({ productKey: item.id, creditCents: credit });
           const data = result.data || {};
-          state.redemption = {
+          // Massgeblich ist das jetzt angemeldete Konto: Nach einem Seitenwechsel
+          // bekommt dieser alte Aufbau keine Anmeldewechsel mehr mit.
+          if (auth.currentUser?.uid !== uid) return;
+          const redemption = {
+            uid,
             code: data.code,
             creditCents: data.creditCents || credit,
             productId: item.id,
+            expiresAt: Date.now() + CODE_TTL_MS,
           };
+          // Auch merken, wenn der Kunde inzwischen weitergeblaettert hat.
+          activeRedemption = redemption;
+          if (!drawer.isConnected) return;
+          state.redemption = redemption;
           setStatus(`Code ${data.code} ist aktiv und gilt 24 Stunden. Dein Guthaben wird erst nach bestätigter Zahlung abgebucht.`, 'ok');
           render();
         } catch (error) {
+          if (!drawer.isConnected || auth.currentUser?.uid !== uid) return;
           setStatus(error?.message || 'Einlösung konnte nicht erstellt werden.', 'error');
         } finally {
           button.disabled = false;
@@ -576,8 +611,15 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
       showValView('wk-val-loading');
 
       try {
-        onAuthStateChanged(auth, async (user) => {
+        stopAuth = onAuthStateChanged(auth, async (user) => {
           state.user = user;
+          // Code und Guthaben gehoeren zu einem Konto.
+          state.balance = { xp: 0, valus: 0 };
+          if (state.redemption && state.redemption.uid !== user?.uid) {
+            setRedemption(null);
+            setStatus('');
+          }
+          render();
           if (!user) {
             showValView('wk-val-auth');
             return;
@@ -589,7 +631,10 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
         console.warn('Firebase-Init fehlgeschlagen', error);
         showValView('wk-val-auth');
       }
-    })();
+    };
+
+    bootShop();
+    document.addEventListener('astro:page-load', bootShop);
   </script>
 </BaseLayout>
 
