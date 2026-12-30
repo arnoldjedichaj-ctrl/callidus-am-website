@@ -71,3 +71,32 @@ test('Ohne Frage nach einem Buch gibt es keine Buchwerbung', () => {
     assert.ok(!search(question).some((e) => e.kind === 'book'), question);
   }
 });
+
+test('Notfallantwort kommt ohne Links, auch ohne Produktlinks', async () => {
+  const run = { module: {}, exports: {}, callidusKnowledge: ctx.callidusKnowledge, logger: console, ensureArray: (value) => (Array.isArray(value) ? value : []), SOURCE_BY_ID: new Map((ctx.callidusKnowledge.sources || []).map((e) => [e.id, e])),
+    onCall: (_options, handler) => handler, enforcePublicChatRate: async () => { throw new Error('Limit darf im Notfall nicht greifen'); } };
+  vm.createContext(run);
+  const part = (start, end) => { const a = source.indexOf(start), b = source.indexOf(end, a); assert.ok(a >= 0 && b > a, start); return source.slice(a, b); };
+  const handler = part('exports.askCallidus = onCall(', '// Öffentliche Rezept-Inhalte');
+  // Nur die Einstellungen der Funktion ersetzen, der Ablauf bleibt der echte.
+  const body = `exports.askCallidus = onCall({}, ${handler.slice(handler.indexOf('async (request) =>'))}`;
+  vm.runInContext([part('function cleanString(', 'function cleanEnum('), part('const CHAT_STOPWORDS', 'function buildCallidusChatPrompt('),
+    part('const SELF_HARM_PATTERN', 'function requireAuth('), body].join('\n'), run);
+  for (const message of ['Ich habe eine Lähmung im Arm', 'Ich habe starke Schmerzen in der Brust', 'Ich will nicht mehr leben']) {
+    const result = await run.exports.askCallidus({ data: { message, sessionId: 'test' } });
+    assert.equal(result.provider, 'safety', message);
+    assert.match(result.answer, /112/);
+    assert.equal(result.sources.length, 0, message);
+  }
+});
+
+test('VALUS-Wissen passt zu Wallet und VALUS-Seite', () => {
+  const entries = search('Kann ich VAL kaufen?');
+  const valus = entries.find((e) => e.path === '/valus/');
+  assert.ok(valus);
+  assert.match(valus.text, /zurzeit nicht erhältlich/);
+  const all = ctx.callidusKnowledge.entries.map((e) => `${e.title} ${e.summary || ''} ${e.text}`).join('\n');
+  assert.doesNotMatch(all, /VAL-Pakete kaufen|NEXUS-XP (in VAL|im Wallet) umwandeln|auch mit VAL-Guthaben/);
+  assert.match(fs.readFileSync(require('node:path').join(__dirname, '../src/pages/valus/index.astro'), 'utf8'), /VAL-Pakete sind zurzeit/,
+    'VAL-Pakete wieder im Verkauf? Dann auch die Wissensbasis anpassen.');
+});

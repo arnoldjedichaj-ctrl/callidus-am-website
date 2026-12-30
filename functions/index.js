@@ -3226,7 +3226,8 @@ exports.askCallidus = onCall(
     if (safetyAnswer) {
       return {
         answer: safetyAnswer,
-        sources,
+        // Im Notfall zaehlt nur der Hinweis: keine Artikel- oder Produktlinks darunter.
+        sources: [],
         safetyNotice,
         provider: "safety",
       };
