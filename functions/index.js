@@ -580,7 +580,9 @@ function scoreKnowledgeEntry(tokens, entry, pagePath) {
   const body = normalizeSearch(entry.text);
   const wantsVideo = tokens.some((token) => ["video", "videos", "film", "filme", "youtube"].includes(token));
   const wantsProduct = tokens.some((token) => ["produkt", "produkte", "affiliate", "empfehlung", "shop"].includes(token));
-  const intentTokens = new Set(["video", "videos", "film", "filme", "youtube", "produkt", "produkte", "affiliate", "empfehlung", "shop"]);
+  const bookTokens = ["buch", "bucher", "buecher", "bucherregal", "ratgeber", "ebook", "kindle", "taschenbuch", "lesen", "krimi", "ratselkrimi", "roman"];
+  const wantsBook = tokens.some((token) => bookTokens.includes(token));
+  const intentTokens = new Set(["video", "videos", "film", "filme", "youtube", "produkt", "produkte", "affiliate", "empfehlung", "shop", ...bookTokens]);
   let score = entry.path && pagePath && entry.path === pagePath ? 8 : 0;
   let contentScore = 0;
   tokens.forEach((token) => {
@@ -596,7 +598,8 @@ function scoreKnowledgeEntry(tokens, entry, pagePath) {
   });
   // Alltagswoerter zaehlen nur als ganzes Wort und fuehren zum passenden Artikel.
   const everyday = new Set((entry.alltag || []).map(normalizeSearch));
-  const everydayHits = tokens.filter((token) => everyday.has(token)).length;
+  // Buecher nur, wenn nach einem Buch gefragt wird, nicht bei jeder Gesundheitsfrage.
+  const everydayHits = entry.kind === "book" && !wantsBook ? 0 : tokens.filter((token) => everyday.has(token)).length;
   if (everydayHits) score += 14 + 3 * (everydayHits - 1);
   // Wissenskarten mit Mengen und Warnhinweisen vor Produkttexten zum selben Stoff.
   if (entry.kind === "supplement-card" && tokens.some((token) => title.split(" ").includes(token))) score += 8;

@@ -47,3 +47,27 @@ test('Produkt-, Kurs- und VAL-Fragen bleiben erhalten', () => {
 test('Füllwörter allein treffen nichts Zufälliges', () => {
   assert.equal(search('Was hilft besser und mehr am Tag?').length, 0);
 });
+
+test('Bücherregal: gleicher Stand wie books.js', async () => {
+  const { bookEntries } = await import('./build-books-knowledge.mjs');
+  const stored = ctx.callidusKnowledge.entries.filter((e) => e.kind === 'book');
+  assert.deepEqual(stored, bookEntries(), 'Bitte node scripts/build-books-knowledge.mjs ausführen');
+});
+
+test('Buchfragen finden das passende Buch', () => {
+  assert.equal(search('Welche Bücher habt ihr?')[0].title, 'Bücherregal: alle Bücher von Callidus');
+  for (const [question, title] of [
+    ['Habt ihr ein Buch über Grübeln?', 'Heute mal nicht weiterdenken'],
+    ['Habt ihr ein Buch zum Abnehmen?', 'Satt essen mit leichteren Tellern'],
+    ['Habt ihr ein Buch für Kinder?', 'Callis Gesundheits-Kompass'],
+    ['Habt ihr einen Krimi?', 'Der falsche Anruf'],
+    ['Wann erscheint Die Toten schreiben zurück?', 'Die Toten schreiben zurück'],
+    ['Habt ihr ein Buch zu ADHS?', 'ADHS bei Männern – spät erkannt'],
+  ]) assert.ok(search(question).some((e) => e.title === `Buch: ${title}`), `${question} -> ${title}`);
+});
+
+test('Ohne Frage nach einem Buch gibt es keine Buchwerbung', () => {
+  for (const question of ['Meine Gedanken kreisen die ganze Zeit', 'Was hilft gegen Stress?', 'Ich kann nicht einschlafen', 'Wie kann ich abnehmen?']) {
+    assert.ok(!search(question).some((e) => e.kind === 'book'), question);
+  }
+});
