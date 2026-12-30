@@ -61,6 +61,30 @@ test('Markdown-Zeichen erscheinen nicht auf der Seite', async () => {
   assert.equal(result.answer, 'Vorteile Hilft beim Entspannen. Gut für Muskeln Hinweis Bitte 5 * 3 beachten.');
 });
 
+test('einzelne Sternchen verschwinden, echte Sternchen bleiben', async () => {
+  const result = await setup(gemini('Gut zu wissen. *Hinweis:* Lass es _ärztlich_ klären (*wichtig*). 5 * 3 * 2 bleibt, Nutzer*innen und Leser*innen auch.')).ask();
+  assert.equal(result.answer, 'Gut zu wissen. Hinweis: Lass es ärztlich klären (wichtig). 5 * 3 * 2 bleibt, Nutzer*innen und Leser*innen auch.');
+});
+
+test('Vorgaben an die KI: du, reiner Text, keine Einnahmemengen', () => {
+  const a = source.indexOf('function buildCallidusChatPrompt('), b = source.indexOf('function fallbackChatAnswer(', a);
+  const ctx = {};
+  vm.createContext(ctx);
+  vm.runInContext(source.slice(a, b), ctx);
+  const prompt = ctx.buildCallidusChatPrompt({ message: 'Frage', history: [], entries: [], sources: [] });
+  assert.match(prompt, /immer mit „du“/);
+  assert.match(prompt, /ohne Markdown/);
+  assert.match(prompt, /Nenne keine Einnahmemengen/);
+});
+
+test('Magnesium nennt auf Karte und im Assistenten die BfR-Höchstmenge', () => {
+  const card = require('../src/data/supplement-cards.json').find((c) => c.id === 'magnesium');
+  const entry = require('../functions/data/callidus-knowledge.json').entries.find((e) => e.text.startsWith('Magnesium: Beteiligt'));
+  assert.match(card.dosierung, /^Höchstens 250 mg/);
+  assert.ok(entry.text.includes(card.dosierung));
+  assert.ok(!entry.text.includes('300–400 mg'));
+});
+
 test('abgeschnittene und überlange Antworten enden mit einem ganzen Satz', async () => {
   const cut = await setup(gemini(`${sentence.repeat(3)}Außerdem ist es wich`, 'MAX_TOKENS')).ask();
   assert.equal(cut.answer, sentence.repeat(3).trim());
