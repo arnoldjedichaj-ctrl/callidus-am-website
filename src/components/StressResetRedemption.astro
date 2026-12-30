@@ -107,10 +107,14 @@ const { modules: kursRedemptionModules } = Astro.props;
     };
 
     const loadBalance = async () => {
+      const uid = state.user?.uid;
+      const stale = () => !root.isConnected || state.user?.uid !== uid;
       try {
         const result = await getValusBalance()({});
+        if (stale()) return;
         state.balance = normalizeBalance(result.data || {});
       } catch (error) {
+        if (stale()) return;
         console.warn('Kurs balance load failed', error);
         state.balance = { xp: 0, valus: 0 };
         setStatus('Guthaben konnte gerade nicht geladen werden. Bitte im Portal anmelden und erneut versuchen.', 'error');
@@ -139,7 +143,10 @@ const { modules: kursRedemptionModules } = Astro.props;
       button.disabled = true; button.setAttribute('aria-busy', 'true');
       setStatus('Rabattcode wird erstellt...', 'pending');
       try {
+        const uid = state.user.uid;
         const result = await createKursRedemption()({ moduleId: mod.id, creditCents: credit });
+        // Seite verlassen oder Konto gewechselt: Code nicht dem naechsten Konto zeigen.
+        if (!root.isConnected || state.user?.uid !== uid) return;
         const data = result.data || {};
         const rest = formatEuro(data.remainingCents || 0);
         const checkoutUrl = data.checkoutUrl || data.product?.checkoutUrl;
@@ -155,7 +162,16 @@ const { modules: kursRedemptionModules } = Astro.props;
     });
 
     show('sr-redeem-loading');
-    onAuthStateChanged(auth, async (user) => {
+    const stopAuth = onAuthStateChanged(auth, async (user) => {
+      if (!root.isConnected) { stopAuth(); return; }
+      if (state.user && state.user.uid !== user?.uid) {
+        // Rabattlink und Guthaben gehoeren zum vorigen Konto.
+        state.balance = { xp: 0, valus: 0 };
+        setStatus('');
+        const link = $('sr-redeem-checkout');
+        if (link) { link.hidden = true; link.removeAttribute('href'); }
+        updateBalanceView();
+      }
       state.user = user;
       if (!user) { show('sr-redeem-auth'); return; }
       show('sr-redeem-dashboard');

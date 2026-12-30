@@ -216,6 +216,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
     import { auth, db, getValusBalance, createShopifyRedemption } from '../lib/firebase-client.js';
 
     // Ein erstellter Code gilt 24 Stunden und soll einen Seitenwechsel ueberleben.
+    const CODE_TTL_MS = 24 * 60 * 60 * 1000;
     let activeRedemption = null;
     let stopAuth = null;
     let pageEvents = null;
@@ -234,6 +235,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
       stopAuth?.();
       pageEvents?.abort();
       pageEvents = new AbortController();
+      if (activeRedemption && activeRedemption.expiresAt <= Date.now()) activeRedemption = null;
 
       const $ = (id) => document.getElementById(id);
       const formatEuro = (cents) => new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' })
@@ -315,7 +317,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
         const previous = state.redemption;
         setRedemption(null);
         setStatus(previous
-          ? `Rabatt entfernt. Code ${previous.code} bleibt bei der Kasse 24 Stunden ab Erstellung gültig. So lange ist das eingesetzte VAL reserviert, danach wird es wieder frei.`
+          ? `Rabatt entfernt. Code ${previous.code} bleibt an der Kasse 24 Stunden ab Erstellung gültig. Das eingesetzte VAL ist so lange reserviert und wird spätestens rund 25 Stunden nach Erstellung wieder frei.`
           : '');
       }
 
@@ -578,19 +580,24 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
         try {
           const result = await createShopifyRedemption()({ productKey: item.id, creditCents: credit });
           const data = result.data || {};
-          if (state.user?.uid !== uid) return;
+          // Massgeblich ist das jetzt angemeldete Konto: Nach einem Seitenwechsel
+          // bekommt dieser alte Aufbau keine Anmeldewechsel mehr mit.
+          if (auth.currentUser?.uid !== uid) return;
           const redemption = {
             uid,
             code: data.code,
             creditCents: data.creditCents || credit,
             productId: item.id,
+            expiresAt: Date.now() + CODE_TTL_MS,
           };
           // Auch merken, wenn der Kunde inzwischen weitergeblaettert hat.
           activeRedemption = redemption;
+          if (!drawer.isConnected) return;
           state.redemption = redemption;
           setStatus(`Code ${data.code} ist aktiv und gilt 24 Stunden. Dein Guthaben wird erst nach bestätigter Zahlung abgebucht.`, 'ok');
           render();
         } catch (error) {
+          if (!drawer.isConnected || auth.currentUser?.uid !== uid) return;
           setStatus(error?.message || 'Einlösung konnte nicht erstellt werden.', 'error');
         } finally {
           button.disabled = false;

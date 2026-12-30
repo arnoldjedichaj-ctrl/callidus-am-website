@@ -372,6 +372,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           if (shownUid && shownUid !== user?.uid) {
             // Abmeldung oder anderes Konto: sauber neu starten, damit nichts
             // vom vorigen Konto stehen bleibt.
+            show('view-loading');
             window.location.reload();
             return;
           }

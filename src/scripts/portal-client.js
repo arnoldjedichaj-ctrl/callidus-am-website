@@ -46,7 +46,9 @@ function bootPortal() {
   const XP_PER_VALUS = 10000;
   let courseRequest = 0;
 
-  const $ = (id) => document.getElementById(id);
+  // Verspaetete Antworten einer verlassenen Seite duerfen nichts in die neue
+  // Seite schreiben, dort kann schon ein anderes Konto angemeldet sein.
+  const $ = (id) => (root.isConnected ? document.getElementById(id) : null);
   const text = (id, value) => {
     const el = $(id);
     if (el) el.textContent = value == null || value === '' ? '-' : String(value);
@@ -673,6 +675,7 @@ function bootPortal() {
       if (previousUid && previousUid !== user?.uid) {
         // Abmeldung oder anderes Konto: Formulare leeren und neu laden, damit
         // weder Anzeige noch laufende Abfragen des vorigen Kontos bleiben.
+        show('portal-loading');
         root.querySelectorAll('form').forEach((form) => form.reset());
         root.querySelectorAll('textarea').forEach((field) => { field.value = ''; });
         window.location.reload();
