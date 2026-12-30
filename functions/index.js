@@ -23,6 +23,9 @@ const digistoreIpnPassphrase = defineSecret("DIGISTORE24_IPN_PASSPHRASE");
 const shopifyClientId = defineSecret("SHOPIFY_CLIENT_ID");
 const shopifyClientSecret = defineSecret("SHOPIFY_CLIENT_SECRET");
 const DEFAULT_MODEL = "gemini-2.5-flash";
+// Nachfolger laut Google; der alte Name wird je nach Schluessel nur noch
+// umgeleitet oder mit 404 abgewiesen.
+const CHAT_MODEL = "gemini-3.5-flash-lite";
 const SOURCE_BY_ID = new Map(callidusKnowledge.sources.map((source) => [source.id, source]));
 const CALLABLE_CORS = [
   "https://www.callidus-am.de",
@@ -517,7 +520,6 @@ async function callGeminiText({ apiKey, model, prompt }) {
         },
       ],
       generationConfig: {
-        temperature: 0.25,
         // Reserve fuer 150 Woerter. Internes "thinking" zaehlt hier mit.
         maxOutputTokens: 2048,
       },
@@ -3230,7 +3232,7 @@ exports.askCallidus = onCall(
     }
 
     const apiKey = geminiApiKey.value();
-    const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
+    const model = process.env.GEMINI_MODEL || CHAT_MODEL;
     if (!apiKey) {
       return {
         answer: fallbackChatAnswer(entries),

@@ -10,14 +10,14 @@ function setup(reply) {
   const requests = [];
   class HttpsError extends Error {}
   const ctx = {
-    exports: {}, HttpsError, onCall: (_, fn) => fn, CALLABLE_CORS: [], process: { env: {} }, DEFAULT_MODEL: 'test',
+    exports: {}, HttpsError, onCall: (_, fn) => fn, CALLABLE_CORS: [], process: { env: {} }, CHAT_MODEL: source.match(/const CHAT_MODEL = "([^"]+)"/)[1],
     logger: { warn: (m, d) => warnings.push([m, d]), error() {} },
     geminiApiKey: { value: () => 'test' }, enforcePublicChatRate: async () => {}, safetyAnswerFor: () => '',
     sanitizeChatHistory: () => [], retrieveCallidusKnowledge: () => [{ title: 'Magnesium' }],
     collectChatSources: () => [], directVideoAnswer: () => null, buildCallidusChatPrompt: () => 'Frage',
     fallbackChatAnswer: () => 'ERSATZ',
-    fetch: async (_, init) => {
-      requests.push(JSON.parse(init.body));
+    fetch: async (url, init) => {
+      requests.push({ url, ...JSON.parse(init.body) });
       return { ok: reply.ok !== false, status: 500, text: async () => 'Fehler', json: async () => reply };
     },
   };
@@ -46,6 +46,8 @@ test('normale Antwort über 1000 Zeichen wird gezeigt', async () => {
   assert.equal(result.provider, 'gemini');
   assert.equal(result.answer, text);
   assert.ok(s.requests[0].generationConfig.maxOutputTokens >= 2048);
+  assert.match(s.requests[0].url, /models\/gemini-3\.5-flash-lite:generateContent/);
+  assert.equal(s.requests[0].generationConfig.temperature, undefined);
 });
 
 test('vollständige Antworten ohne Schlusspunkt und kurze Antworten zählen', async () => {
