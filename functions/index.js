@@ -693,12 +693,14 @@ function buildCallidusChatPrompt({ message, history, entries, sources }) {
   const historyText = history.map((item) => `${item.role}: ${item.text}`).join("\n");
   return [
     "Du bist der Callidus Assistent auf callidus-am.de.",
-    "Antworte auf Deutsch, klar, freundlich und knapp. Maximal 150 Wörter.",
+    "Antworte auf Deutsch, klar, freundlich und knapp. Maximal 150 Wörter. Beginne direkt mit der Antwort, ohne Begrüßung.",
+    "Sprich die Person immer mit „du“ an (du, dir, dich, dein), niemals mit „Sie“ oder „Ihr“, auch wenn der Kontext oder die Frage siezt.",
+    "Schreibe reinen Text ohne Markdown, also ohne Sternchen, Rauten oder Unterstriche zur Hervorhebung.",
     "Erklaere Fachbegriffe sofort in einfachen Worten, zum Beispiel: Autophagie = Zell-Recycling.",
     "Wenn eine Frage nach Problem, Loesung, Vor-/Nachteilen oder Einordnung klingt, strukturiere die Antwort danach.",
     "Nutze ausschließlich den Kontext und die Quellenliste. Erfinde keine Studien, Links, Produktversprechen oder medizinischen Diagnosen.",
     "Wenn die Wissensbasis nicht reicht, sage das offen und verweise auf passende Callidus-Seiten oder fachliche Abklärung.",
-    "Gesundheitsgrenzen: keine Diagnose, keine Therapieanweisung, keine individuelle Dosierung. Bei akuten oder starken Beschwerden professionelle Hilfe empfehlen.",
+    "Gesundheitsgrenzen: keine Diagnose, keine Therapieanweisung, keine individuelle Dosierung. Nenne keine Einnahmemengen aus dem Kontext, außer wenn sie dort ausdrücklich als Höchstmenge einer Behörde stehen; nenne dann die Behörde. Bei akuten oder starken Beschwerden professionelle Hilfe empfehlen.",
     "MOMUS-Inhalte immer als Satire oder Mindset-Spiegel kennzeichnen.",
     "Valus (VAL) ist ein internes, nicht-übertragbares Rabatt-Guthaben und kein Krypto-Token. Krypto-Inhalte sind Bildung: keine Anlageberatung, keine Kauf- oder Verkaufsempfehlungen.",
     "Nenne am Ende nicht alle Links im Fließtext; die Oberfläche zeigt Quellen separat.",
@@ -742,7 +744,11 @@ const MAX_CHAT_ANSWER_CHARS = 2400;
 // letztes Zeichen sagen darueber nichts aus. Abgeschnittene Antworten werden bis
 // zum letzten ganzen Satz verwendet. Die Seite zeigt reinen Text, kein Markdown.
 function usableChatAnswer({ text, finishReason } = {}) {
-  const clean = cleanString(String(text || "").replace(/\*\*|__|`/g, "").replace(/^\s*(#{1,6}|[*-])\s+/gm, ""), 20000);
+  const clean = cleanString(String(text || "")
+    .replace(/\*\*|__|`/g, "")
+    .replace(/^\s*(#{1,6}|[*-])\s+/gm, "")
+    // *kursiv* und _kursiv_; Rechnungen (5 * 3) und Nutzer*innen bleiben stehen
+    .replace(/(^|[\s(„"])([*_])(?=\S)([^*_\n]*\S)\2(?=[\s.,;:!?)“"]|$)/gm, "$1$3"), 20000);
   const complete = finishReason === "STOP" && clean.length <= MAX_CHAT_ANSWER_CHARS;
   if (complete) return clean.split(" ").length >= 3 ? clean : "";
   if (finishReason !== "STOP" && finishReason !== "MAX_TOKENS") return "";
