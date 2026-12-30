@@ -518,7 +518,8 @@ async function callGeminiText({ apiKey, model, prompt }) {
       ],
       generationConfig: {
         temperature: 0.25,
-        maxOutputTokens: 520,
+        // Reserve fuer 150 Woerter. Internes "thinking" zaehlt hier mit.
+        maxOutputTokens: 2048,
       },
     }),
   });
@@ -530,13 +531,14 @@ async function callGeminiText({ apiKey, model, prompt }) {
   }
 
   const payload = await response.json();
-  return cleanString(
-    ensureArray(payload.candidates?.[0]?.content?.parts)
+  const candidate = payload.candidates?.[0];
+  return {
+    text: ensureArray(candidate?.content?.parts)
+      .filter((part) => !part.thought)
       .map((part) => part.text || "")
-      .join(" ")
-      .trim(),
-    1800,
-  );
+      .join(""),
+    finishReason: cleanString(candidate?.finishReason || payload.promptFeedback?.blockReason, 60),
+  };
 }
 
 const CHAT_STOPWORDS = new Set([
@@ -731,10 +733,19 @@ function sentenceExcerpt(text, maxLength = 520) {
   return `${clipped.replace(/[\s,;:.-]+$/, "")}...`;
 }
 
-function isUsefulChatAnswer(answer) {
-  const clean = cleanString(answer, 1000);
-  const words = clean.split(/\s+/).filter(Boolean);
-  return words.length >= 18 && /[.!?]$/.test(clean);
+const MAX_CHAT_ANSWER_CHARS = 2400;
+
+// Macht aus der KI-Antwort den Text fuer die Seite oder "" fuer die Ersatzantwort.
+// Vollstaendig ist sie, wenn das Modell selbst regulaer endet (STOP); Laenge und
+// letztes Zeichen sagen darueber nichts aus. Abgeschnittene Antworten werden bis
+// zum letzten ganzen Satz verwendet. Die Seite zeigt reinen Text, kein Markdown.
+function usableChatAnswer({ text, finishReason } = {}) {
+  const clean = cleanString(String(text || "").replace(/\*\*|__|`/g, "").replace(/^\s*(#{1,6}|[*-])\s+/gm, ""), 20000);
+  const complete = finishReason === "STOP" && clean.length <= MAX_CHAT_ANSWER_CHARS;
+  if (complete) return clean.split(" ").length >= 3 ? clean : "";
+  if (finishReason !== "STOP" && finishReason !== "MAX_TOKENS") return "";
+  const sentences = clean.slice(0, MAX_CHAT_ANSWER_CHARS).match(/^.*[.!?](?=\s|$)/);
+  return sentences && sentences[0].split(" ").length >= 18 ? sentences[0] : "";
 }
 
 function publicChatSessionId(value) {
@@ -3231,9 +3242,16 @@ exports.askCallidus = onCall(
 
     try {
       const prompt = buildCallidusChatPrompt({ message, history, entries, sources });
-      const answer = await callGeminiText({ apiKey, model, prompt });
-      const hasUsefulAnswer = isUsefulChatAnswer(answer);
-      const finalAnswer = hasUsefulAnswer ? answer : fallbackChatAnswer(entries);
+      const generated = await callGeminiText({ apiKey, model, prompt });
+      const answer = usableChatAnswer(generated);
+      const hasUsefulAnswer = Boolean(answer);
+      if (!hasUsefulAnswer) {
+        logger.warn("Callidus assistant answer not usable", {
+          finishReason: generated.finishReason,
+          length: generated.text.length,
+        });
+      }
+      const finalAnswer = answer || fallbackChatAnswer(entries);
       return {
         answer: finalAnswer,
         sources,
