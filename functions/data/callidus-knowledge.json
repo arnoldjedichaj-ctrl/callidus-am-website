@@ -539,6 +539,20 @@
         "cdc-sleep",
         "physical-activity-mental-health-review",
         "bfr-max-supplements"
+      ],
+      "alltag": [
+        "müde",
+        "müdigkeit",
+        "energie",
+        "erschöpft",
+        "schlapp",
+        "antriebslos",
+        "gesünder",
+        "anfangen",
+        "ausgebrannt",
+        "esse",
+        "essen",
+        "ernährung"
       ]
     },
     {
@@ -556,6 +570,19 @@
         "pss-cohen-1983",
         "who-stress-guide",
         "cdc-sleep"
+      ],
+      "alltag": [
+        "gestresst",
+        "stress",
+        "ausgebrannt",
+        "überfordert",
+        "überforderung",
+        "erschöpft",
+        "burnout",
+        "gedanken",
+        "grübeln",
+        "gedankenkarussell",
+        "unruhe"
       ]
     },
     {
@@ -579,6 +606,13 @@
         "nih-zinc",
         "dge-vitamin-b12",
         "bfr-max-supplements"
+      ],
+      "alltag": [
+        "müde",
+        "müdigkeit",
+        "mangel",
+        "nährstoffmangel",
+        "schlapp"
       ]
     },
     {
@@ -591,11 +625,36 @@
         "Stress",
         "Energie"
       ],
-      "text": "Atemübungen können als niedrigschwellige Routine helfen, Anspannung zu reduzieren und den Körper in Richtung Ruhe zu bewegen. Callidus empfiehlt kurze, wiederholbare Übungen mit langer Ausatmung und klarer Grenze: keine Therapie, sondern Alltagspraxis.",
+      "text": "Eine ruhige Atemübung kann helfen, in einem stressigen Moment kurz innezuhalten. Drei Varianten: gleichmäßig atmen, zum Beispiel bis drei ein und bis drei aus; etwas länger ausatmen, zum Beispiel drei Zählschritte ein und vier aus; kurze Box-Atmung mit einatmen, kurzer Pause, ausatmen, kurzer Pause. Bequem hinsetzen, ohne Druck und ohne besonders tief einzuatmen, einige Minuten genügen. Wenn es unangenehm wird, normal weiteratmen und aufhören. Studien zeigen im Mittel etwas weniger empfundenen Stress. Bei anhaltender Müdigkeit oder Atemnot ersetzt die Übung nicht die ärztliche Suche nach der Ursache.",
       "sourceIds": [
         "breathwork-meta-2023",
         "slow-breathing-hrv-2022",
         "who-stress-guide"
+      ],
+      "alltag": [
+        "atmen",
+        "atme",
+        "atmung",
+        "atemübung",
+        "atemübungen",
+        "atemtechnik",
+        "abschalten",
+        "beruhigen",
+        "beruhigt",
+        "beruhigung",
+        "ruhe",
+        "ruhiger",
+        "runterkommen",
+        "entspannen",
+        "entspannung",
+        "nervös",
+        "angespannt",
+        "anspannung",
+        "unruhig",
+        "unruhe",
+        "stress",
+        "gestresst",
+        "abends"
       ]
     },
     {
@@ -608,10 +667,28 @@
         "Stress",
         "Gehirn"
       ],
-      "text": "Bewegung wird bei Callidus als Stressventil und Energiehebel eingeordnet. Schon einfache Routinen wie Gehen oder kurze Trainingseinheiten können helfen, Spannung abzubauen und mentale Klarheit zu fördern.",
+      "text": "Bewegung kann helfen, nach einem stressigen Tag Abstand zu gewinnen. Für den Einstieg reicht ein zügiger Spaziergang oder eine lockere Runde auf dem Rad. Nach viel Sitzen: fünf bis zehn Minuten vor die Tür oder durchs Treppenhaus gehen. Bei müden Beinen passt eine ruhigere, kürzere Einheit. Wie viel eine einzelne Einheit bringt, hängt von Situation und Tagesform ab.",
       "sourceIds": [
         "physical-activity-mental-health-review",
         "who-stress-guide"
+      ],
+      "alltag": [
+        "stress",
+        "gestresst",
+        "arbeit",
+        "anspannung",
+        "angespannt",
+        "abschalten",
+        "müde",
+        "erschöpft",
+        "spaziergang",
+        "spazieren",
+        "bewegung",
+        "bewegen",
+        "verspannt",
+        "verspannungen",
+        "sitzen",
+        "feierabend"
       ]
     },
     {
@@ -624,10 +701,31 @@
         "Regeneration",
         "Abendroutine"
       ],
-      "text": "Der Schlaf-Reset betont Schlafrhythmus, Abendroutine, Reizreduktion und Regeneration. Callidus stellt Schlaf als Basis für Energie, Stimmung, Training und Stressregulation dar.",
+      "text": "Der Schlaf-Reset gibt Tipps für besseren Schlaf und ruhigere Abende. Richtwert für Erwachsene von 18 bis 60 Jahren: regelmäßig mindestens sieben Stunden Schlaf, möglichst zu ähnlichen Zeiten. Das kannst du ausprobieren: ab etwa einer Stunde vor dem Schlafen Licht dimmen und Bildschirme reduzieren; Kaffee am besten bis etwa 8 Stunden vor dem Schlafengehen; Alkohol ist kein Schlafmittel; warm duschen oder baden 1 bis 2 Stunden vor dem Schlafen; mehrmals pro Woche bewegen, intensive Einheiten nicht direkt vor dem Schlafen. Der Artikel enthält einen 14-Tage-Plan. Halten Schlafprobleme an und belasten sie den Tag, ist ärztlicher Rat sinnvoll; bei einer anhaltenden Schlafstörung ist die kognitive Verhaltenstherapie laut deutscher Leitlinie die erste Behandlungsoption.",
       "sourceIds": [
         "cdc-sleep",
         "who-stress-guide"
+      ],
+      "alltag": [
+        "schlaf",
+        "schlafen",
+        "einschlafen",
+        "durchschlafen",
+        "aufwachen",
+        "wache",
+        "nachts",
+        "nacht",
+        "abends",
+        "abend",
+        "abschalten",
+        "schlaflos",
+        "schlafprobleme",
+        "schlafstörung",
+        "schlafstörungen",
+        "müde",
+        "müdigkeit",
+        "bett",
+        "runterkommen"
       ]
     },
     {
@@ -640,10 +738,24 @@
         "Stress",
         "Schlaf"
       ],
-      "text": "Digital Detox bedeutet bei Callidus keine Technikfeindlichkeit, sondern bewusste Reizsteuerung. Ziel ist weniger Dauerinput, bessere Erholung und klarere Abendgrenzen.",
+      "text": "Digital Detox bedeutet hier eine bewusst gewählte Pause von bestimmten digitalen Gewohnheiten, nicht den Verzicht auf Technik. Zum Ausprobieren: weniger Benachrichtigungen, den Nachrichtenfeed nach dem Abendessen schließen, elektronische Geräte mindestens eine halbe Stunde vor dem Schlafengehen ausschalten oder das Handy außerhalb des Schlafzimmers laden. Der Artikel beschreibt einen Versuch über sieben Tage. Ob es spürbar hilft, hängt von der bisherigen Nutzung ab.",
       "sourceIds": [
         "cdc-sleep",
         "who-stress-guide"
+      ],
+      "alltag": [
+        "handy",
+        "smartphone",
+        "bildschirm",
+        "bildschirmzeit",
+        "scrollen",
+        "abschalten",
+        "abends",
+        "konzentrieren",
+        "konzentration",
+        "ablenkung",
+        "abgelenkt",
+        "reizüberflutung"
       ]
     },
     {
@@ -932,6 +1044,12 @@
         "stress-reset-kurs",
         "stress reset kurs",
         "kurs"
+      ],
+      "alltag": [
+        "stress",
+        "gestresst",
+        "überfordert",
+        "ausgebrannt"
       ]
     },
     {
@@ -2939,6 +3057,20 @@
       "text": "Unter /sport-energie/ zeigt callidus A&M Training, das zum Alltag passt: ein Wochenüberblick für Sport und Energie, Hinweise zur Ernährung rund ums Training sowie passende Artikel und Hilfsmittel. Nach dem Login mit dem Callidus-Konto erstellt der KI-Sport-Coach einen persönlichen Trainingsplan und speichert Trainings-Logs. Die Inhalte sind Orientierung für gesunde Erwachsene und ersetzen bei Beschwerden keine ärztliche Abklärung.",
       "sourceIds": [
         "physical-activity-mental-health-review"
+      ],
+      "alltag": [
+        "sport",
+        "training",
+        "trainieren",
+        "energie",
+        "fitness",
+        "fit",
+        "anfangen",
+        "einstieg",
+        "abnehmen",
+        "esse",
+        "essen",
+        "ernährung"
       ]
     },
     {
@@ -3008,7 +3140,20 @@
       ],
       "summary": "Der Audio-Raum unter /audio/ bietet geführte Audio-Sessions von rund 15 Minuten für Klarheit, Fokus und innere Ordnung.",
       "text": "Im Audio-Raum unter /audio/ gibt es geführte Audio-Sessions von callidus A&M für Momente, in denen der Kopf zu voll ist: rund 15 Minuten, ein ruhiger Ort, keine Leistung. Die Folgen führen durch die Schritte Sortieren, Fokussieren und Handeln und unterstützen ruhige Mikro-Routinen im Alltag. Es erscheinen laufend neue Folgen. Die Sessions sind Alltagsbegleitung und keine Therapie oder medizinische Behandlung.",
-      "sourceIds": []
+      "sourceIds": [],
+      "alltag": [
+        "gedanken",
+        "grübeln",
+        "gedankenkarussell",
+        "konzentrieren",
+        "konzentration",
+        "abschalten",
+        "ruhe",
+        "meditation",
+        "meditieren",
+        "entspannen",
+        "fokus"
+      ]
     },
     {
       "title": "Health-IQ-Wissensquiz",
@@ -3059,6 +3204,367 @@
       "sourceIds": [
         "bfr-max-supplements"
       ]
+    },
+    {
+      "title": "Bücherregal: alle Bücher von Callidus",
+      "path": "/buecher/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Bücher",
+        "Ratgeber",
+        "Bücherregal"
+      ],
+      "alltag": [
+        "buch",
+        "bücher",
+        "buecher",
+        "bücherregal",
+        "ratgeber",
+        "ebook",
+        "kindle",
+        "taschenbuch",
+        "lesen"
+      ],
+      "text": "Im Bücherregal unter /buecher/ stehen alle Bücher von Callidus nach Rubriken, mit kostenlosen Vordrucken und Materialien. Sport & Energie: „Krafttraining ohne Bodenübungen für Frauen ab 40“, „Krafttraining für Frauen ab 40 – Die nächste Stufe“, „Krafttraining für Frauen ab 40“. Körper & Ernährung: „Satt essen mit leichteren Tellern“, „Zucker einfach ersetzen“, „Salz einfach reduzieren“, „Fette einfach tauschen“, „Protein einfach ersetzen“, „Ballaststoffe einfach steigern“. Geist & Seele: „Dein Feed ist dein Karma“ (erscheint in Kürze), „Beichte bei der Maschine“, „Die Toten schreiben zurück“ (erscheint in Kürze), „Heute mal nicht Ja sagen“, „Heute mal nicht weiterdenken“, „ADHS bei Männern – spät erkannt“, „Heute mal nicht alles“. Kinderbücher: „Callis Gesundheits-Kompass“. Sonstiges: „Der falsche Anruf“, „Digitaler Nachlass für Angehörige“. Englische Ausgaben stehen unter /en/books/. Preise und Bezugsquellen stehen auf der jeweiligen Buchseite."
+    },
+    {
+      "title": "Buch: Satt essen mit leichteren Tellern",
+      "path": "/buecher/satt-essen-mit-leichteren-tellern/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Körper & Ernährung"
+      ],
+      "alltag": [
+        "essen",
+        "satt",
+        "kalorien",
+        "abnehmen",
+        "hunger",
+        "ernährung"
+      ],
+      "text": "„Satt essen mit leichteren Tellern“ – Der Ratgeber für Frauen ab 40: Frühstück, Hauptgerichte und Snacks clever tauschen – ohne Rezepte, ohne Waage, in kleinen Schritten zu weniger Kalorien auf dem Teller. Band 6 von „Einfach besser essen ab 40“: Energiedichte einfach erklärt, 26 Tauschkarten für Frühstück, Hauptgerichte, Snacks und Getränke, drei Tagesbeispiele und ein Vier-Wochen-Plan. Ohne Diät und ohne Kalorienziel. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/satt-essen-mit-leichteren-tellern/."
+    },
+    {
+      "title": "Buch: Zucker einfach ersetzen",
+      "path": "/buecher/zucker-einfach-ersetzen/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Körper & Ernährung"
+      ],
+      "alltag": [
+        "zucker",
+        "süßes",
+        "süßigkeiten",
+        "essen",
+        "ernährung"
+      ],
+      "text": "„Zucker einfach ersetzen“ – Der Ratgeber für Frauen ab 40: Getränke, Frühstück, Süßes und Fertiges clever tauschen – ohne Rezepte, ohne Waage, in kleinen Schritten zu weniger Zucker am Tag. Band 3 von „Einfach besser essen ab 40“: Selbst-Check in Teelöffeln, Etiketten lesen, 24 Tauschkarten für Getränke, Frühstück, Süßes und Fertiges, sechs Tagesbeispiele und ein Vier-Wochen-Plan. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/zucker-einfach-ersetzen/."
+    },
+    {
+      "title": "Buch: Salz einfach reduzieren",
+      "path": "/buecher/salz-einfach-reduzieren/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Körper & Ernährung"
+      ],
+      "alltag": [
+        "salz",
+        "blutdruck",
+        "bluthochdruck",
+        "essen",
+        "ernährung"
+      ],
+      "text": "„Salz einfach reduzieren“ – Der Blutdruck-Ratgeber für Frauen ab 40: Brot, Wurst, Käse und Fertiges clever tauschen – ohne Rezepte, ohne Waage, in kleinen Schritten Richtung 6 g am Tag. Band 4 von „Einfach besser essen ab 40“: Selbst-Check mit Salz-Hitliste, 24 Tauschkarten für Brot, Wurst, Käse und Fertiges, sechs Tagesbeispiele und ein Vier-Wochen-Plan Richtung 6 g Salz am Tag. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/salz-einfach-reduzieren/."
+    },
+    {
+      "title": "Buch: Fette einfach tauschen",
+      "path": "/buecher/fette-einfach-tauschen/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Körper & Ernährung"
+      ],
+      "alltag": [
+        "fett",
+        "fette",
+        "butter",
+        "cholesterin",
+        "omega",
+        "essen",
+        "ernährung"
+      ],
+      "text": "„Fette einfach tauschen“ – Der Ratgeber für Frauen ab 40: Butter, Wurst, Käse und Sahne clever ersetzen – ohne Rezepte, ohne Waage, in kleinen Schritten zu besseren Fetten am Tag. Band 5 von „Einfach besser essen ab 40“: Selbsttest mit Fett-Hitliste, 26 Tauschkarten für Butter, Wurst, Käse und Sahne, Omega-3 ohne Verwirrung, sechs Tagesbeispiele und ein Vier-Wochen-Plan. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/fette-einfach-tauschen/."
+    },
+    {
+      "title": "Buch: Dein Feed ist dein Karma",
+      "path": "/buecher/dein-feed-ist-dein-karma/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Geist & Seele"
+      ],
+      "alltag": [
+        "ki",
+        "seele",
+        "feed",
+        "social",
+        "spiritualität",
+        "handy"
+      ],
+      "text": "„Dein Feed ist dein Karma“ – Wenn KI unsere Wünsche formt – wer lenkt dann unsere Seele?. Band 3 von „Seele trifft Zukunft“: zwei Zwillingsschwestern, zwei Feeds, vierzehn Jahre. Zehn Kapitel über Wünsche, Zorn und Umkehr, mit Quellen, zehn Übungen und sieben Betrachtungen. Das Buch ist laut Buchseite noch nicht erschienen, es erscheint in Kürze. Preis und Bezugsquelle stehen auf der Buchseite /buecher/dein-feed-ist-dein-karma/."
+    },
+    {
+      "title": "Buch: Beichte bei der Maschine",
+      "path": "/buecher/beichte-bei-der-maschine/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Geist & Seele"
+      ],
+      "alltag": [
+        "ki",
+        "seele",
+        "beichte",
+        "glaube",
+        "spiritualität"
+      ],
+      "text": "„Beichte bei der Maschine“ – Wenn KI vergibt, nie schweigt und nie vergisst – was wird aus unserer Seele?. Band 1 von „Seele trifft Zukunft“: drei zugespitzte Sätze über KI als Beichtvater, geprüft in zehn Kapiteln. Mit Quellen, neun Zukunftsszenen, Hype-Checks und Denkanstößen. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/beichte-bei-der-maschine/."
+    },
+    {
+      "title": "Buch: Die Toten schreiben zurück",
+      "path": "/buecher/die-toten-schreiben-zurueck/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Geist & Seele"
+      ],
+      "alltag": [
+        "ki",
+        "seele",
+        "tod",
+        "trauer",
+        "abschied",
+        "spiritualität"
+      ],
+      "text": "„Die Toten schreiben zurück“ – Wenn KI den Tod abschafft – was bleibt von unserer Seele?. Band 2 von „Seele trifft Zukunft“: eine Familie, vierzehn Jahre, jeder Wendepunkt zweimal erzählt. Zehn Kapitel über Stille, Sehnsucht und Abschied, mit Quellen, zehn Übungen und sieben stillen Abenden. Das Buch ist laut Buchseite noch nicht erschienen, es erscheint in Kürze. Preis und Bezugsquelle stehen auf der Buchseite /buecher/die-toten-schreiben-zurueck/."
+    },
+    {
+      "title": "Buch: Protein einfach ersetzen",
+      "path": "/buecher/protein-einfach-ersetzen/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Körper & Ernährung"
+      ],
+      "alltag": [
+        "protein",
+        "eiweiß",
+        "fleisch",
+        "vegetarisch",
+        "essen",
+        "ernährung"
+      ],
+      "text": "„Protein einfach ersetzen“ – Der Eiweiß-Ratgeber für Frauen ab 40: wie viel du brauchst und was Fleisch, Ei und Milch ersetzt – in Alltagsmaßen statt Gramm, mit Nährstoff-Check. Band 1 von „Einfach besser essen ab 40“: Tagesorientierung in Eiweiß-Bausteinen, 26 Tauschkarten für Fleisch, Fisch, Ei und Milch, sechs Tagesbeispiele und ein Nährstoff-Check. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/protein-einfach-ersetzen/."
+    },
+    {
+      "title": "Buch: Ballaststoffe einfach steigern",
+      "path": "/buecher/ballaststoffe-einfach-steigern/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Körper & Ernährung"
+      ],
+      "alltag": [
+        "ballaststoffe",
+        "darm",
+        "verdauung",
+        "essen",
+        "ernährung"
+      ],
+      "text": "„Ballaststoffe einfach steigern“ – Der Ratgeber für Frauen ab 40: Brot, Frühstück, Beilagen und Snacks clever tauschen – ohne Rezepte, ohne Waage, in kleinen Schritten Richtung 30 g am Tag. Band 2 von „Einfach besser essen ab 40“: Selbsttest, 25 Tauschkarten in Alltagsmaßen, sechs Tagesbeispiele und ein Vier-Wochen-Plan Richtung 30 g Ballaststoffe am Tag. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/ballaststoffe-einfach-steigern/."
+    },
+    {
+      "title": "Buch: Krafttraining ohne Bodenübungen für Frauen ab 40",
+      "path": "/buecher/krafttraining-ohne-bodenuebungen/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Sport & Energie"
+      ],
+      "alltag": [
+        "krafttraining",
+        "sport",
+        "training",
+        "übungen",
+        "stuhl",
+        "fitness",
+        "übergewicht"
+      ],
+      "text": "„Krafttraining ohne Bodenübungen für Frauen ab 40“ – 40 Übungen im Stehen und am Stuhl – mit 12-Wochen-Plan, drei Einstiegsstufen und Anpassungen auch bei Übergewicht. Kein Hinlegen, kein Knien, kein Springen: 40 illustrierte Übungen im Stehen, am Stuhl und an der Wand, drei Einstiegsstufen und ein 12-Wochen-Plan. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/krafttraining-ohne-bodenuebungen/."
+    },
+    {
+      "title": "Buch: Heute mal nicht Ja sagen",
+      "path": "/buecher/heute-mal-nicht-ja-sagen/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Geist & Seele"
+      ],
+      "alltag": [
+        "nein",
+        "grenzen",
+        "people",
+        "pleasing",
+        "ja",
+        "psychologie"
+      ],
+      "text": "„Heute mal nicht Ja sagen“ – People Pleasing verstehen: In 4 Wochen Nein sagen und Grenzen setzen üben. Band 3 der Reihe: Psychologie in normalem Ton, jede Situation auch aus Sicht der Person, die fragt. 6 Werkzeuge, 4 Mythen-Labore, kein Pauschal-Nein. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/heute-mal-nicht-ja-sagen/."
+    },
+    {
+      "title": "Buch: Heute mal nicht weiterdenken",
+      "path": "/buecher/heute-mal-nicht-weiterdenken/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Geist & Seele"
+      ],
+      "alltag": [
+        "grübeln",
+        "overthinking",
+        "gedanken",
+        "gedankenkarussell",
+        "psychologie"
+      ],
+      "text": "„Heute mal nicht weiterdenken“ – Overthinking verstehen: In 4 Wochen Grübelschleifen erkennen und wieder handeln. Band 2 der Reihe: jeden Lerntag erst ein Aha mit Quelle, dann eine kleine Übung. 6 Werkzeuge, 4 Mythen-Labore, kein Schlafversprechen. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/heute-mal-nicht-weiterdenken/."
+    },
+    {
+      "title": "Buch: Der falsche Anruf",
+      "path": "/buecher/der-falsche-anruf/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Sonstiges"
+      ],
+      "alltag": [
+        "krimi",
+        "rätsel",
+        "rätselkrimi",
+        "betrug",
+        "telefonbetrug"
+      ],
+      "text": "„Der falsche Anruf“ – Ein Rätselkrimi zum Mitermitteln. 20 Fälle rund um Telefontricks, gefälschte Nachrichten und KI-Betrug. Mit Kommissarin a. D. Hanne Albrecht prüfst du Chats, Notizen und Kamerabilder und entscheidest selbst. Von Marie Kerner. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/der-falsche-anruf/."
+    },
+    {
+      "title": "Buch: Digitaler Nachlass für Angehörige",
+      "path": "/digitaler-nachlass/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Sonstiges"
+      ],
+      "alltag": [
+        "nachlass",
+        "todesfall",
+        "konten",
+        "erbe",
+        "angehörige",
+        "tod"
+      ],
+      "text": "„Digitaler Nachlass für Angehörige“ – Handy, Konten, Fotos und Abos nach einem Todesfall Schritt für Schritt regeln. 30 Schritte mit Checklisten: was du in den ersten Tagen besser lässt, welche Fristen zählen und wie du bei Google, Apple, PayPal & Co. offiziell vorgehst. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /digitaler-nachlass/."
+    },
+    {
+      "title": "Buch: ADHS bei Männern – spät erkannt",
+      "path": "/buecher/adhs-bei-maennern/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Geist & Seele"
+      ],
+      "alltag": [
+        "adhs",
+        "männer",
+        "konzentration"
+      ],
+      "text": "„ADHS bei Männern – spät erkannt“ – Werkzeuge für Job, Beziehung und Vatersein. 42 kurze Kapitel mit je einem Werkzeug, einzeln lesbar, mit Quellen und ohne Heilversprechen. Vom Projektleiter, nicht vom Arzt. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/adhs-bei-maennern/."
+    },
+    {
+      "title": "Buch: Heute mal nicht alles",
+      "path": "/buecher/heute-mal-nicht-alles/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Geist & Seele"
+      ],
+      "alltag": [
+        "stress",
+        "nervensystem",
+        "anspannung",
+        "vagus",
+        "entspannung",
+        "psychologie"
+      ],
+      "text": "„Heute mal nicht alles“ – Nervensystem regulieren: Das ehrliche 4-Wochen-Programm gegen Daueranspannung. Band 1 der Reihe: vier Wochen, acht kleine Werkzeuge, etwa 10 Minuten am Tag – und sechs Mythen-Labore, die Vagus-Versprechen ehrlich prüfen. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/heute-mal-nicht-alles/."
+    },
+    {
+      "title": "Buch: Krafttraining für Frauen ab 40 – Die nächste Stufe",
+      "path": "/buecher/krafttraining-frauen-ab-40-die-naechste-stufe/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Sport & Energie"
+      ],
+      "alltag": [
+        "krafttraining",
+        "sport",
+        "training",
+        "hanteln",
+        "fitness",
+        "muskeln"
+      ],
+      "text": "„Krafttraining für Frauen ab 40 – Die nächste Stufe“ – Dein 12-Wochen-Aufbauplan mit Hanteln, Intervalltraining, Ernährung und Erholung. Band 2 für Fortgeschrittene: Aufbauplan in drei Blöcken, 13 Übungsgruppen mit Varianten, freiwillige Einheit auf Zeit, 16 eiweißreiche Rezepte und Beweglichkeitsroutinen. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/krafttraining-frauen-ab-40-die-naechste-stufe/."
+    },
+    {
+      "title": "Buch: Krafttraining für Frauen ab 40",
+      "path": "/buecher/krafttraining-frauen-ab-40/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Sport & Energie"
+      ],
+      "alltag": [
+        "krafttraining",
+        "sport",
+        "training",
+        "hanteln",
+        "fitness",
+        "muskeln",
+        "anfänger"
+      ],
+      "text": "„Krafttraining für Frauen ab 40“ – Dein 12-Wochen-Hantelplan für zu Hause. Zwei Einheiten pro Woche à etwa 30 Minuten, 12 illustrierte Übungen mit je drei Stufen, Rezepte und Trainingsprotokoll. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/krafttraining-frauen-ab-40/."
+    },
+    {
+      "title": "Buch: Callis Gesundheits-Kompass",
+      "path": "/kinderbuch/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Kinderbücher"
+      ],
+      "alltag": [
+        "kinder",
+        "kind",
+        "kinderbuch",
+        "bilderbuch",
+        "vorlesen",
+        "sohn",
+        "tochter",
+        "enkel"
+      ],
+      "text": "„Callis Gesundheits-Kompass“ – Bilderbuch-Reihe für Kinder von 5 bis 8 – 6 Bände. Calli, Mira und Noah entdecken Körpersignale, Essen, Bewegung, Schlaf, Gefühle und das Immunsystem. Zum Vorlesen, ohne Angst und Verbote. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /kinderbuch/."
     }
   ]
 }
