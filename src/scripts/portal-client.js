@@ -270,7 +270,9 @@ function bootPortal() {
   function normalizeBalance(payload = {}) {
     const raw = payload.balance || payload.balances || payload;
     const user = payload.user || payload.userDoc || {};
-    const valus = valusFromSources(raw, user);
+    // Reserviertes und noch zu verrechnendes VAL ist nicht einloesbar.
+    const heldCents = (Number(raw.valus_reserved_cents) || 0) + (Number(raw.valus_debt_cents) || 0);
+    const valus = Math.max(0, Math.round(valusFromSources(raw, user) * 100 - heldCents) / 100);
     const xp = raw.xpPolicy === 'server_verified_only' ? num(raw.xp) : 0;
     return {
       valus,

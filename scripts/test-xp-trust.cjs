@@ -31,7 +31,7 @@ function setup(initial = {}) {
   const ctx = { exports: {}, db, onCall: (_, fn) => fn, HttpsError,
     requireAuth: r => { if (!r.auth?.uid) throw new HttpsError('unauthenticated', 'login'); return r.auth.uid; },
     cleanString: v => String(v || '').trim(), numberValue: (v, d) => Number.isFinite(Number(v)) ? Number(v) : d,
-    valusFromSources: b => b.valus || 0, CALLABLE_CORS: [], XP_PER_VALUS: 10000,
+    valusFromSources: b => b.valus || 0, CALLABLE_CORS: [], XP_PER_VALUS: 10000, CENTS_PER_EURO: 100,
     MONTHLY_VALUS_LIMIT: 10, DAILY_TASK_XP: 100, DAILY_TASK_MILESTONES: [],
     monthKey: () => '2026-09', publicFoodDateKey: () => '2026-09-28',
     FieldValue: { serverTimestamp: () => 'now', increment: n => ({ increment: n }) },
@@ -40,6 +40,8 @@ function setup(initial = {}) {
   vm.createContext(ctx);
   for (const [start, end] of [
     ['function xpFromSources(', '// Fuer offene Rabattcodes'],
+    ['function centsFromValus(', 'function parseCreditCents('],
+    ['function reservedValusCents(', 'function availableValusCents('],
     ['function verifiedXp(', 'function publicBalance('],
     ['exports.convertNexusXpToValus =', '// Compatibility endpoint'],
     ['exports.creditMomusXp =', '// Verschiebt einen'],
