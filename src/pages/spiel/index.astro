@@ -14,7 +14,7 @@ const NAME = 'LUCIDUS';
 const { erreger, antibiotika, hinweis } = erregerDaten;
 const { kraefte, heute } = kartenDaten;
 const { welten, inseln } = weltDaten;
-const zielgruppen = [['Körper', welten], ...[...new Set(inseln.map((i) => i.insel))].map((n) => [n, inseln.filter((i) => i.insel === n)]), ['Rennen', [{ id: 'wattrennen', name: 'Wattrennen', torfarbe: '#063e6b' }]]];
+const zielgruppen = [['Körper', welten], ...[...new Set(inseln.map((i) => i.insel))].map((n) => [n, inseln.filter((i) => i.insel === n)]), ['Rennen', [{ id: 'wattrennen', name: 'Wattrennen', torfarbe: '#063e6b' }]], ['Zeitreise', [{ id: 'zeitbande', name: 'Die Zeitbande', torfarbe: '#8a3a10' }]]];
 const TEILNAMEN = { farbe: 'Farbe', gesicht: 'Gesicht', hut: 'Hut', brille: 'Brille' };
 const ART = { virus: 'Virus', bakterium: 'Bakterium', pilz: 'Pilz' };
 const HEUTE = { bewegt: ['🚶', 'Bewegt'], gegessen: ['🥗', 'Gut gegessen'], geschlafen: ['😴', 'Gut geschlafen'], ruhe: ['🧘', 'Ruhiger Moment'] };
@@ -54,6 +54,7 @@ const stufen = [['entspannt', 'Entspannt'], ['normal', 'Normal'], ['schwer', 'Sc
             </li>)}
           </ol>
           <p><a href="/spiel/wattrennen/index.html">Wattrennen: Kartrennen auf 12 Strecken</a></p>
+          <p><a href="/spiel/zeitbande/index.html">Die Zeitbande: Hüpfspiel durch vier Zeiten</a></p>
         </div>
         <p class="lc-ziel"><i data-lc="zielbild" aria-hidden="true">🎯</i><span><strong data-lc="zieltitel">Dein erstes Ziel</strong><span data-lc="zieltext">Besiege einen Erreger.</span></span></p>
         <dl class="lc-werte lc-kurz" data-lc="kurzwerte" hidden><div><dt>Serie</dt><dd data-lc="streak">0 Tage</dd></div><div><dt>Sterne</dt><dd data-lc="sterne">0</dd></div><div><dt>Spiel-XP</dt><dd data-lc="xp">0</dd></div></dl>
