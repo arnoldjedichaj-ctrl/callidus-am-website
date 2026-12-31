@@ -45,12 +45,16 @@ test('Geradeaus vom Start führt durchs Renntor ins Wattrennen, daran vorbei kom
   const v = neu(); const f = [{ x: 5.5, z: -9 }, { x: 0, z: -18.5 }].flatMap((p) => geheZu(v, p, 6)); assert.ok(!f.some((x) => x.art === 'tor')); assert.ok(v.spieler.z < -17);
   const r = neu({ von: 'wattrennen' }); for (let i = 0; i < 180; i += 1) K.schritt(r, 1 / 60, { x: 0, y: 0 }); assert.ok(!arten(r).includes('tor'));
 });
+test('Das Zeittor ist zu Fuß erreichbar, führt in die Zeitbande und löst nach der Rückkehr nicht gleich wieder aus', () => {
+  const h = neu(); const e = geheZu(h, K.ZEITTOR, 6); assert.equal(e.find((x) => x.art === 'tor')?.id, 'zeitbande'); assert.ok(h.zeit < 5); assert.ok(!e.some((x) => x.art === 'feder'), 'Trampolin im Weg');
+  const r = neu({ von: 'zeitbande' }); for (let i = 0; i < 180; i += 1) K.schritt(r, 1 / 60, { x: 0, y: 0 }); assert.ok(!arten(r).includes('tor')); assert.ok(Math.hypot(r.spieler.x - K.ZEITTOR.x, r.spieler.z - K.ZEITTOR.z) < 17); assert.equal(r.spieler.y, 0); assert.equal(geheZu(r, K.ZEITTOR, 5).find((x) => x.art === 'tor')?.id, 'zeitbande');
+});
 test('Calli fragen geht nur in seiner Nähe, und zu ihm kommt man in wenigen Schritten', () => {
   const h = neu(); K.schritt(h, 1 / 60, { x: 0, y: 0 }); assert.equal(h.nah, false); geheZu(h, { x: K.CALLI.x + 1.8, z: K.CALLI.z + 1.8 }, 4); assert.equal(h.nah, true); assert.ok(h.zeit < 2.5);
   geheZu(h, { x: 0, z: 20 }, 5); assert.equal(h.nah, false);
 });
 test('Calli führt von überall zu jedem Tor: Wer nur den Pfeilen folgt, kommt an', () => {
-  const alle = ids.map((id) => ({ id, offen: true, endlos: true })); const orte = ['', 'wattrennen', ...ids, ...K.INSELN.flatMap((i) => i.tore.map((t) => t.id))]; const ziele = K.alleTore(K.erstelleKoerperwelt({ tore: alle, ziel: 'atemwege' })).map((t) => t.id); assert.equal(ziele.length, 15);
+  const alle = ids.map((id) => ({ id, offen: true, endlos: true })); const orte = ['', 'wattrennen', 'zeitbande', ...ids, ...K.INSELN.flatMap((i) => i.tore.map((t) => t.id))]; const ziele = K.alleTore(K.erstelleKoerperwelt({ tore: alle, ziel: 'atemwege' })).map((t) => t.id); assert.equal(ziele.length, 16);
   for (const von of orte) for (const id of ziele) {
     const h = K.erstelleKoerperwelt({ tore: alle, ziel: 'atemwege', von }); const s = h.spieler; assert.ok(K.fuehreZu(h, id)); let e = null;
     for (let i = 0; i < 60 * 40 && !e; i += 1) { const p = K.wegspur(h, 7)[0] || h.zielort; h.blick = Math.atan2(p.x - s.x, p.z - s.z) + Math.PI; K.schritt(h, 1 / 60, { x: 0, y: -1 }); e = K.holeEreignisse(h).find((x) => x.art === 'tor'); }

@@ -30,6 +30,9 @@ export function halteAufInsel(x, z) {
 export const START = { x: 0, z: 11 };
 // Großes Renntor mit Bildtafel mitten im Startblick: führt ins Kartrennen „Wattrennen“ auf eigener Seite.
 export const RENNTOR = { id: 'wattrennen', x: 0, z: -9.5, dreh: 0 };
+// Rechts dahinter das Zeittor: führt ins Hüpfspiel „Die Zeitbande“, auch eine eigene Seite.
+export const ZEITTOR = { id: 'zeitbande', x: 19.5, z: -12.5, dreh: Math.atan2(-19.5, 23.5) };
+const SEITENTORE = [RENNTOR, ZEITTOR];
 
 // Callis Infostation: fester Platz neben dem Startweg, hier fragt man ihn nach dem Weg.
 export const CALLI = { x: -2.7, z: 6.2, y: 0.34, r: 1.5, nah: 4.6 };
@@ -38,7 +41,8 @@ export const CALLI = { x: -2.7, z: 6.2, y: 0.34, r: 1.5, nah: 4.6 };
 export const TURM = { x: 0, z: -27 };
 export const PLATTEN = Array.from({ length: 12 }, (_, i) => { const a = 1.57 + i * 0.72; return { x: TURM.x + Math.cos(a) * 5.2, z: TURM.z + Math.sin(a) * 5.2, r: 1.75, y: 1.3 + i * 1.35 }; });
 export const GIPFEL = { x: TURM.x, z: TURM.z, r: 2.7, y: PLATTEN.at(-1).y + 1.5 };
-export const TRAMPOLINE = [[-12, -3], [12, -3], [-9, 17], [9, 17]].map(([x, z]) => ({ x, z, r: 2.1 }));
+// Das vordere rechte Trampolin steht neben dem Weg zum Zeittor, sonst springt man darüber hinweg.
+export const TRAMPOLINE = [[-12, -3], [10.5, -8], [-9, 17], [9, 17]].map(([x, z]) => ({ x, z, r: 2.1 }));
 // Zwischen den Statuen bleiben die Wege zu den drei hinteren Brücken frei.
 export const SOCKEL = [-78, -67, -56, -34, -22, -10, 10, 22, 34, 56, 67].map((grad) => { const a = grad * Math.PI / 180; return { x: Math.sin(a) * 27, z: 6 + Math.cos(a) * 27, r: 1.5 }; });
 
@@ -59,7 +63,7 @@ export function erstelleKoerperwelt({ tore, ziel, gesammelt = [], krone = false,
     spieler: { ...START, y: 0, vx: 0, vz: 0, vy: 0, dreh: 0, steht: true, federt: 0 }, calli: { x: CALLI.x, z: CALLI.z, y: CALLI.y, dreh: 0.4, pose: 'winkt', seite: 1 }, nah: false, fuehrt: '', schau: null,
   };
   h.zeigt = 0; h.inseltore = INSELN.flatMap((i) => i.tore); h.zielort = h.tore[h.ziel];
-  const tor = [...h.tore, ...h.inseltore].find((t) => t.id === von);
+  const tor = [...h.tore, ...h.inseltore, ZEITTOR].find((t) => t.id === von);
   if (tor) { // Nach einem Spiel steht man ein Stück vor dem Tor und schaut in die Welt.
     const s = h.spieler; s.x = tor.x + Math.sin(tor.dreh) * 13; s.z = tor.z + Math.cos(tor.dreh) * 13; h.blick = Math.atan2(s.x - START.x, s.z - 6); s.dreh = h.blick + Math.PI;
   }
@@ -108,12 +112,12 @@ export function schritt(h, dt, zug) {
     }
   }
   h.tore.forEach((t, i) => { if (!h.sperre && t.endlos && s.y < 3 && abstand(s, ENDLOS[i]) < 1.3) { h.sperre = 9; h.ereignisse.push({ art: 'tor', id: t.id, modus: 'endlos' }); } });
-  for (const t of [...h.inseltore, RENNTOR]) if (!h.sperre && s.y < 4 && abstand(s, t) < 2.1) { h.sperre = 9; h.ereignisse.push({ art: 'tor', id: t.id }); }
+  for (const t of [...h.inseltore, ...SEITENTORE]) if (!h.sperre && s.y < 4 && abstand(s, t) < 2.1) { h.sperre = 9; h.ereignisse.push({ art: 'tor', id: t.id }); }
   weise(h, dt);
 }
 
 // Alle Tore, zu denen Calli den Weg kennt.
-export const alleTore = (h) => [...h.tore, ...h.inseltore, RENNTOR];
+export const alleTore = (h) => [...h.tore, ...h.inseltore, ...SEITENTORE];
 // Auf welcher kleinen Insel (oder Brücke dorthin) liegt der Punkt? Ohne Treffer ist es die große Insel.
 const inselVon = (p) => INSELN.find((i) => laengs(i, p.x, p.z) > BRUECKE.von && Math.abs(quer(i, p.x, p.z)) < i.r);
 const aufWeg = (i, l) => ({ x: i.dir.x * l, z: i.dir.z * l });

@@ -14,10 +14,12 @@ import { speiseForm, zeichneTellerbild } from './speisen.js';
 import { VORSCHAU } from './vorschau.js';
 import { baueZelle, raeumeFigur } from './figur.js';
 import { baueRenntor } from './renntor.js';
+import { baueZeittor } from './zeittor.js';
 import { erstelleMitspieler } from './mitspieler.js';
-import { BRUECKE, CALLI, ENDLOS, FIGUR, GIPFEL, INSELN, RICHTUNG, brueckenhoehe, PLATTEN, RADIUS, RENNTOR, SOCKEL, TORE, TRAMPOLINE, TURM, wegspur } from '../koerperwelt.js';
+import { BRUECKE, CALLI, ENDLOS, FIGUR, GIPFEL, INSELN, RICHTUNG, brueckenhoehe, PLATTEN, RADIUS, RENNTOR, SOCKEL, TORE, TRAMPOLINE, TURM, ZEITTOR, wegspur } from '../koerperwelt.js';
 
 import rennbild from '../../../assets/spiel/wattrennen-tafel.webp';
+import zeitbild from '../../../assets/spiel/zeitbande-tafel.webp';
 
 const atem = () => new Promise((weiter) => { setTimeout(weiter, 12); });
 const faerbe = (geo, farbe) => {
@@ -126,8 +128,10 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
   // Darm: Zotten, und dahinter die Darmschlingen als großes Rohr.
   for (let i = 0; i < 44; i += 1) { const v = i % 2 ? 1 : -1; const [x, z] = amTor(1, v * (5 + zufall() * 4.5), -9 + zufall() * 17); if (Math.hypot(x - TURM.x, z - TURM.z) < 8.5) continue; const l = 0.7 + zufall() * 1.3; bau(new CapsuleGeometry(0.36, l, 6, 12), i % 3 ? '#ff9a3c' : '#ffc267', x, l / 2 + 0.3, z); }
   { const [x, z] = amTor(1, -1, -13); const punkte = Array.from({ length: 8 }, (_, i) => [new Vector3(-7, i * 1.75, (i % 2) * 1.2), new Vector3(7, i * 1.75 + 0.5, (i % 2) * 1.2)]).flatMap(([a, b], i) => (i % 2 ? [b, a] : [a, b])); const g = netz(new TubeGeometry(new CatmullRomCurve3(punkte), 150, 1.05, 12), plastik({ color: '#ff8a2a' }), x, 1, z); g.rotation.y = TORE[1].dreh; beweglich.push((t) => { g.scale.y = 1 + Math.sin(t * 1.1) * 0.02; }); }
+  // Der Platz vor dem Zeittor bleibt frei von Deko.
+  const vorZeittor = (x, z) => { const dx = x - ZEITTOR.x; const dz = z - ZEITTOR.z; const s = Math.sin(ZEITTOR.dreh); const c = Math.cos(ZEITTOR.dreh); const vor = dx * s + dz * c; return vor > -1.5 && vor < 16 && Math.abs(dx * c - dz * s) < 4.8; };
   // Haut: Hautschichten als Terrassen mit Haaren.
-  for (const [x, z, m] of [[-6.8, -3, 1.2], [7, -2, 1.1], [8.5, 5, 0.8], [-8.5, 4, 0.8]]) { const [px, pz] = amTor(2, x, z); if (Math.hypot(px - TURM.x, pz - TURM.z) < 8) continue; ['#ff8f7a', '#ffb491', '#ffd9b8'].forEach((f, k) => bau(new CylinderGeometry((2.2 - k * 0.35) * m, (2.4 - k * 0.35) * m, 0.65 * m, 22), f, px, (0.32 + k * 0.62) * m, pz)); for (let k = 0; k < 4; k += 1) { const a = k * 1.7; bau(new ConeGeometry(0.09, 3.2 * m, 6).rotateZ(0.25), '#4a2a28', px + Math.cos(a) * 0.8 * m, 3.2 * m, pz + Math.sin(a) * 0.8 * m); } }
+  for (const [x, z, m] of [[-6.8, -3, 1.2], [7, -2, 1.1], [8.5, 5, 0.8], [-8.5, 4, 0.8]]) { const [px, pz] = amTor(2, x, z); if (Math.hypot(px - TURM.x, pz - TURM.z) < 8 || vorZeittor(px, pz)) continue; ['#ff8f7a', '#ffb491', '#ffd9b8'].forEach((f, k) => bau(new CylinderGeometry((2.2 - k * 0.35) * m, (2.4 - k * 0.35) * m, 0.65 * m, 22), f, px, (0.32 + k * 0.62) * m, pz)); for (let k = 0; k < 4; k += 1) { const a = k * 1.7; bau(new ConeGeometry(0.09, 3.2 * m, 6).rotateZ(0.25), '#4a2a28', px + Math.cos(a) * 0.8 * m, 3.2 * m, pz + Math.sin(a) * 0.8 * m); } }
   { const [x, z] = amTor(2, 0, -13); const g = new Group(); g.position.set(x, 0, z); g.rotation.y = TORE[2].dreh; szene.add(g); [['#e8505e', 3], ['#ff9f86', 3], ['#ffc7a2', 2.6], ['#ffe2c4', 1.4]].reduce((y, [f, d]) => { netz(new CapsuleGeometry(d / 2, 17, 8, 16).rotateZ(Math.PI / 2).scale(1, 1, 1.3), plastik({ color: f }), 0, y + d / 2, 0, g); return y + d * 0.82; }, 0); for (let k = 0; k < 7; k += 1) { const s = netz(new ConeGeometry(0.2, 5.5, 7), plastik({ color: '#4a2a28' }), -7.5 + k * 2.5, 10.4, 0, g); beweglich.push((t) => { s.rotation.z = 0.22 + Math.sin(t * 1.2 + k * 0.6) * 0.09; }); } }
   // Blutbahn: das große Herz schlägt, rote Blutkörperchen schweben.
   { const [x, z] = amTor(3, 0, -12.5); const g = netz(herzForm(), plastik({ color: '#f0183c', roughness: 0.3 }), x, 8.2, z); g.rotation.y = TORE[3].dreh; beweglich.push((t) => { const s = t % 1.15; const q = 4.3 * (1 + 0.09 * Math.exp(-s * 9) + 0.06 * (s > 0.24 ? Math.exp(-(s - 0.24) * 9) : 0)); g.scale.setScalar(q); }); }
@@ -135,7 +139,7 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
   const bunt = new MeshStandardMaterial({ vertexColors: true, roughness: 0.5 }); const m4 = new Matrix4(); const pos = new Vector3(); const quat = new Quaternion(); const gr = new Vector3(); const eul = new Euler();
   const stelle = (m, i, x, y, z, s = 1, rx = 0, ry = 0, rz = 0, sy = s) => { m.setMatrixAt(i, m4.compose(pos.set(x, y, z), quat.setFromEuler(eul.set(rx, ry, rz)), gr.set(s, sy, s))); m.instanceMatrix.needsUpdate = true; };
   const viele = (geo, mat, n) => { const m = new InstancedMesh(geo, mat, n); m.frustumCulled = false; szene.add(m); return m; };
-  const rot = viele(koerperchen, bunt, 16); const rotplatz = Array.from({ length: 16 }, (_, i) => { const [x, z] = amTor(3, (i % 2 ? 1 : -1) * (5 + zufall() * 5), -8 + zufall() * 17); return [x, 1.3 + zufall() * 4.5, z, zufall() * 6]; }).map(([x, y, z, v]) => { const quer = z - 6 - x * (RICHTUNG.z * 38 - 6) / (RICHTUNG.x * 38); return quer > -4.5 ? [x, y, z - quer - 5 - v * 0.5, v] : [x, y, z, v]; }); // Der Weg zur Brücke bleibt frei.
+  const rot = viele(koerperchen, bunt, 16); const rotplatz = Array.from({ length: 16 }, (_, i) => { const [x, z] = amTor(3, (i % 2 ? 1 : -1) * (5 + zufall() * 5), -8 + zufall() * 17); return [x, 1.3 + zufall() * 4.5, z, zufall() * 6]; }).map(([x, y, z, v]) => { const quer = z - 6 - x * (RICHTUNG.z * 38 - 6) / (RICHTUNG.x * 38); return quer > -4.5 ? [x, y, z - quer - 5 - v * 0.5, v] : [x, y, z, v]; }).filter(([x, , z]) => !vorZeittor(x, z)); rot.count = rotplatz.length; // Der Weg zur Brücke bleibt frei.
   // Flimmerhärchen wiegen sich am Weg zu den Atemwegen, gute Bakterien hüpfen im Darm.
   const haar = viele(new CapsuleGeometry(0.1, 1.5, 4, 8).translate(0, 0.85, 0), plastik({ color: '#dff2ff' }), 70); const haarplatz = Array.from({ length: 70 }, (_, i) => amTor(0, (i % 2 ? 1 : -1) * (3.2 + zufall() * 6), 1 + zufall() * 11)).filter(([x, z]) => Math.hypot(x - ENDLOS[0].x, z - ENDLOS[0].z) > 2.4 && z < 2.6 - x * 0.104); haar.count = haarplatz.length;
   const gute = viele(new CapsuleGeometry(0.42, 0.6, 8, 14).rotateZ(Math.PI / 2), plastik({ color: '#35d04a' }), 9); const guteplatz = Array.from({ length: 9 }, (_, i) => amTor(1, (i % 2 ? 1 : -1) * (3 + zufall() * 2.4), 1 + i * 1.3));
@@ -195,6 +199,7 @@ export async function erstelleKoerperweltbild(leinwand, h, { welten, inseln, err
     });
   });
   { const tor = baueRenntor({ faerbe, leinwandbild, bild: rennbild.src }); tor.g.position.set(RENNTOR.x, 0, RENNTOR.z); tor.g.rotation.y = RENNTOR.dreh; szene.add(tor.g); beweglich.push(tor.bewege); }
+  { const tor = baueZeittor({ faerbe, leinwandbild, bild: zeitbild.src }); tor.g.position.set(ZEITTOR.x, 0, ZEITTOR.z); tor.g.rotation.y = ZEITTOR.dreh; szene.add(tor.g); beweglich.push(tor.bewege); }
   // Callis Infostation: Podest mit goldenem Rand, darüber schwebt sein Fragezeichen.
   bau(new CylinderGeometry(1.5, 1.7, 0.34, 40), '#fff6e2', CALLI.x, 0.17, CALLI.z); bau(new TorusGeometry(1.5, 0.1, 10, 40).rotateX(Math.PI / 2), '#ffc21a', CALLI.x, 0.34, CALLI.z);
   const frage = tafel((c) => { c.fillStyle = '#1565b0'; c.strokeStyle = '#ffffff'; c.lineWidth = 14; c.beginPath(); c.roundRect(10, 10, 236, 190, 60); c.fill(); c.stroke(); c.beginPath(); c.moveTo(100, 196); c.lineTo(128, 246); c.lineTo(156, 196); c.closePath(); c.fillStyle = '#ffffff'; c.fill(); c.font = '900 160px system-ui,"Segoe UI",sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('?', 128, 112); }, 1, CALLI.x, 3.4, CALLI.z, 256, 256);
