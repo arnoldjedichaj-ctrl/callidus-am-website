@@ -190,6 +190,7 @@ const footerGroups = [
       { href: t.paths.apps, label: t.nav.apps },
       { href: lang === 'en' ? '/en/books/' : '/buecher/', label: lang === 'en' ? 'Books' : 'Bücher' },
       { href: '/kinderbuch/', label: t.footerExtras?.kinderbuch ?? 'Kinderbuch' },
+      { href: '/welt/', label: lang === 'en' ? 'Website as a 3D world (in German)' : 'Webseite als 3D-Welt' },
       { href: '/spiel/', label: lang === 'en' ? 'Games (in German)' : 'Spielwelt und Wattrennen' },
     ],
   },
@@ -320,6 +321,13 @@ const socialIcons = {
           <small>{t.brandSubline}</small>
         </span>
       </a>
+      <div class="view-switch" role="group" aria-label={lang === 'en' ? 'Ways to explore this website' : 'Ansicht der Webseite'}>
+        <span class="view-switch-now" aria-current="true">{lang === 'en' ? 'Read' : 'Lesen'}</span>
+        <a href="/welt/" data-astro-reload title={lang === 'en' ? 'Walk through this website as a 3D world (in German)' : 'Dieselbe Webseite als begehbare 3D-Welt'}>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9Z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>
+          <span class="view-switch-long">{lang === 'en' ? 'Walk in 3D' : 'In 3D begehen'}</span><span class="view-switch-short">{lang === 'en' ? '3D world' : '3D-Welt'}</span>
+        </a>
+      </div>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label={labels.menuOpen}>
         <span></span>
         <span></span>

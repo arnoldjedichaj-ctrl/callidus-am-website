@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev --host 127.0.0.1",
-    "build": "astro build",
+    "build": "astro build && npm run build:welt",
+    "build:welt": "vite build --config welt-3d/vite.config.js && node scripts/welt-daten.mjs",
     "preview": "astro preview --host 127.0.0.1",
     "extract:articles": "node scripts/extract-articles.mjs",
     "extract:recommendations": "node scripts/extract-recommendations.mjs",
