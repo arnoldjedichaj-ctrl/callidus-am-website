@@ -6,45 +6,105 @@ const description = 'Die callidus A&M Eigenmarke – sorgfältig formulierte Nah
 
 const shop = 'https://ywg7pa-bq.myshopify.com';
 
+// Angaben entsprechen den gedruckten Etiketten (Stand Dezember 2026).
 const products = [
   {
     key: 'magnesium',
     preisCents: 1999,
     name: '4-fach Magnesium Komplex',
+    gross: 'Magnesium',
+    zusatz: '4-fach Komplex',
+    menge: '200 mg',
+    mengeText: 'Magnesium pro Tablette',
+    packung: '60 vegane Tabletten',
     category: 'Körper & Ernährung',
-    color: '#3f7f5a',
-    image: '/assets/produkte/magnesium-flasche.webp',
-    desc: 'Vier hochwertige Magnesiumverbindungen mit 200 mg elementarem Magnesium. 60 vegane Tabletten.',
+    linie: 'koerper',
+    image: '/assets/produkte/kante-magnesium.webp',
+    imageW: 1400,
+    imageH: 1200,
+    alt: 'Schwarze Dose callidus A&M Magnesium, daneben weiße Tabletten',
+    desc: 'Vier Magnesiumverbindungen in einer Tablette: Bisglycinat, Citrat, Malat und Taurat.',
     price: '19,99 €',
-    grundpreis: '21,82 €/100 g · 91,6 g',
+    grundpreis: '21,82 €/100 g',
     variant: '58671561113925',
     lab: 'https://cdn.shopify.com/s/files/1/1080/3281/9525/files/callidus-laborbericht-magnesium-komplex.pdf',
-  },
-  {
-    key: 'curcuma',
-    preisCents: 1999,
-    name: 'Curcuma + Piperin',
-    category: 'Körper & Ernährung',
-    color: '#3f7f5a',
-    image: '/assets/produkte/curcuma-flasche.webp',
-    desc: 'Curcuma-Wurzelpulver mit schwarzem Pfeffer Extrakt. Rein pflanzlich. 60 vegane Kapseln.',
-    price: '19,99 €',
-    grundpreis: '44,72 €/100 g · 44,7 g',
-    variant: '58671554167109',
-    lab: 'https://cdn.shopify.com/s/files/1/1080/3281/9525/files/callidus-laborbericht-curcuma-piperin.pdf',
+    dosis: 'Pro Tagesdosis (1 Tablette)',
+    werte: [
+      ['Magnesium', '200 mg', '53 %'],
+      ['davon aus Bisglycinat', '160 mg', ''],
+      ['davon aus Citrat', '22,5 mg', ''],
+      ['davon aus Malat', '11,5 mg', ''],
+      ['davon aus Taurat', '6 mg', ''],
+    ],
+    fussnote: '*NRV = Nährstoffbezugswert nach VO (EU) 1169/2011',
+    zutaten: 'Magnesiumbisglycinat (76 %), Magnesiumcitrat (9,8 %), Magnesiummalat (5 %), Magnesiumtaurat (4,9 %), Überzugsmittel: Hydroxypropylmethylcellulose, Trennmittel: Magnesiumstearat.',
+    verzehr: 'Täglich 1 Tablette mit 250 ml Wasser einnehmen.',
+    hinweis: '',
+    inhalt: '60 Tabletten = 91,6 g',
   },
   {
     key: 'd3k2',
     preisCents: 1699,
     name: 'Vitamin D3 + K2 Tropfen',
+    gross: 'D3+K2',
+    zusatz: 'Vitamin-Tropfen',
+    menge: '1.000 I.E.',
+    mengeText: 'Vitamin D3 pro Tropfen',
+    packung: '50 ml',
     category: 'Sport & Energie',
-    color: '#26301f',
-    image: '/assets/produkte/vitamin-d3-k2-flasche.webp',
-    desc: '1.000 I.E. Vitamin D3 pro Tropfen, kombiniert mit Vitamin K2 als MK-7. 50 ml.',
+    linie: 'sport',
+    image: '/assets/produkte/kante-d3k2.webp',
+    imageW: 1200,
+    imageH: 1200,
+    alt: 'Braune Tropfflasche callidus A&M Vitamin D3 + K2 mit schwarzem Etikett',
+    desc: 'Vitamin D3, kombiniert mit Vitamin K2 als MK-7, gelöst in MCT-Öl aus Kokosöl.',
     price: '16,99 €',
-    grundpreis: '33,98 €/100 ml · 50 ml',
+    grundpreis: '33,98 €/100 ml',
     variant: '58671539224901',
     lab: '/assets/laborberichte/vitamin-d3-k2-A0206BODDK.pdf',
+    dosis: 'Pro Tagesdosis (1 Tropfen)',
+    werte: [
+      ['Vitamin D3', '25 µg (1.000 I.E.)', '500 %'],
+      ['Vitamin K2', '20 µg', '27 %'],
+    ],
+    fussnote: '*NRV = Nährstoffbezugswert nach VO (EU) 1169/2011',
+    zutaten: 'Mittelkettige Triglyceride aus Kokosöl (96,5 %), Cholecalciferol (2,5 %), Menachinon-7 (1 %).',
+    verzehr: 'Täglich 1 Tropfen einnehmen.',
+    hinweis: 'Bei Einnahme von Gerinnungshemmern vorher ärztlichen Rat einholen.',
+    inhalt: '50 ml',
+  },
+  {
+    key: 'curcuma',
+    preisCents: 1999,
+    name: 'Curcuma + Piperin',
+    gross: 'Curcuma',
+    zusatz: 'mit Piperin',
+    menge: '600 mg',
+    mengeText: 'Curcuma-Pulver pro Kapsel',
+    packung: '60 vegane Kapseln',
+    category: 'Körper & Ernährung',
+    linie: 'koerper',
+    image: '/assets/produkte/kante-curcuma.webp',
+    imageW: 1200,
+    imageH: 1200,
+    alt: 'Schwarze Dose callidus A&M Curcuma, daneben gelbe Kapseln',
+    desc: 'Pulver aus der Curcuma-Wurzel mit einem Extrakt aus schwarzem Pfeffer.',
+    price: '19,99 €',
+    grundpreis: '44,72 €/100 g',
+    variant: '58671554167109',
+    lab: 'https://cdn.shopify.com/s/files/1/1080/3281/9525/files/callidus-laborbericht-curcuma-piperin.pdf',
+    dosis: 'Pro Tagesdosis (1 Kapsel)',
+    werte: [
+      ['Curcuma-Pulver', '600 mg', '**'],
+      ['davon Curcumin', '33 mg', '**'],
+      ['Schwarzer-Pfeffer-Extrakt', '5 mg', '**'],
+      ['davon Piperin', '4,8 mg', '**'],
+    ],
+    fussnote: '*NRV = Nährstoffbezugswert nach VO (EU) 1169/2011. **Kein NRV festgelegt.',
+    zutaten: 'Curcuma-Wurzel-Pulver (Curcuma longa), Überzugsmittel: Hydroxypropylmethylcellulose, Schwarzer-Pfeffer-Frucht-Extrakt (Piper nigrum).',
+    verzehr: 'Täglich 1 Kapsel mit 250 ml Wasser einnehmen.',
+    hinweis: 'Nicht für Schwangere und Stillende. Bei Leber- oder Gallenerkrankungen und bei Einnahme von Medikamenten vorher ärztlichen Rat einholen.',
+    inhalt: '60 Kapseln = 44,7 g',
   },
 ];
 
@@ -57,83 +117,94 @@ const redemptionProducts = products.map((p) => ({
 
 // Muss zu den Versandeinstellungen im Shopify-Shop passen.
 const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
+
+const euro = (cents) => `${(cents / 100).toFixed(2).replace('.', ',')} €`;
+const versandText = `${euro(versand.pauschaleCents)} pro Bestellung, ab ${euro(versand.gratisAbCents).replace(',00', '')} kostenlos.`;
 ---
 
 <BaseLayout lang="de" title={title} description={description}>
-  <section class="section produkte-hero">
-    <div class="container">
-      <div class="produkte-intro" data-reveal>
-        <p class="eyebrow">callidus A&M · Unsere Eigenmarke</p>
+  <div class="kante">
+    <section class="kt-hero">
+      <picture class="kt-hero-bild">
+        <source media="(max-width: 820px)" srcset="/assets/produkte/kante-trio-mobil.webp" width="1080" height="990" />
+        <img src="/assets/produkte/kante-trio.webp" width="2400" height="1200" fetchpriority="high"
+          alt="Die drei Produkte der callidus A&M Eigenmarke: Magnesium, Vitamin D3 + K2 und Curcuma" />
+      </picture>
+      <div class="kt-hero-text">
         <h1>Wir stehen mit unserem Namen dahinter.</h1>
-        <p class="lede">Wir empfehlen nicht nur – wir haben auch eine Eigenmarke. Unsere Produkte werden in der EU hergestellt, einmal im Jahr unabhängig im Labor geprüft und aus Deutschland versendet. Sicher bezahlt wird über Shopify.</p>
+        <p>Drei Produkte unserer Eigenmarke. In der EU hergestellt und einmal im Jahr unabhängig im Labor geprüft.</p>
+        <a class="kt-knopf" href="#produkte">Produkte ansehen</a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section produkte-section">
-    <div class="container">
-      <div class="produkte-grid">
-        {products.map((p, i) => (
-          <article class="produkt-card" data-reveal={i === 0 ? undefined : String((i % 2) + 2)}>
-            <span class="produkt-band" style={`background:${p.color}`}></span>
-            <div class="produkt-img">
-              <img src={p.image} alt={`callidus A&M ${p.name}`} loading="lazy" width="320" height="320" />
-            </div>
-            <div class="produkt-body">
-              <span class="produkt-cat"><span class="produkt-dot" style={`background:${p.color}`}></span>{p.category}</span>
-              <h2 class="produkt-name">{p.name}</h2>
-              <p class="produkt-desc">{p.desc}</p>
-              <div class="produkt-foot">
-                <span class="produkt-pricebox">
-                  <span class="produkt-price">{p.price}</span>
-                  <span class="produkt-grund">{p.grundpreis}</span>
-                </span>
-                <button class="produkt-buy produkt-add" type="button" data-key={p.key}>In den Warenkorb</button>
-              </div>
-              <div class="produkt-meta">
-                <span class="produkt-secure">🔒 Sichere Bezahlung über Shopify</span>
-                <a class="produkt-lab" href={p.lab} target="_blank" rel="noopener">🔬 Laborbericht</a>
-              </div>
-            </div>
-          </article>
-        ))}
-
-        <article class="produkt-card produkt-card--soon" data-reveal="2">
-          <span class="produkt-band produkt-band--soon"></span>
-          <div class="produkt-img produkt-img--soon" aria-hidden="true">
-            <span class="produkt-soon-mark">+</span>
+    <section class="kt-produkte" id="produkte" aria-label="Unsere Produkte">
+      {products.map((p) => (
+        <article class={`kt-produkt kt-produkt--${p.key} kt-linie--${p.linie}`} aria-labelledby={`kt-${p.key}`}>
+          <p class="kt-band"><span>{p.category}</span></p>
+          <div class="kt-bild">
+            <img src={p.image} alt={p.alt} width={p.imageW} height={p.imageH} loading="lazy" />
           </div>
-          <div class="produkt-body">
-            <span class="produkt-cat"><span class="produkt-dot produkt-dot--soon"></span>In Vorbereitung</span>
-            <h2 class="produkt-name">Weitere Eigenprodukte folgen.</h2>
-            <p class="produkt-desc">
-              Wir arbeiten bereits an den nächsten Formulierungen unserer Eigenmarke – nach denselben
-              Maßstäben: EU-Herstellung, jährliche unabhängige Laborprüfung, Versand aus Deutschland.
-              Neue Produkte gehen erst online, wenn sie diese Prüfung bestanden haben.
-            </p>
-            <p class="produkt-soon-hint">Schau gern wieder vorbei – hier erscheinen sie zuerst.</p>
+          <div class="kt-info">
+            <h2 id={`kt-${p.key}`}><span class="kt-gross">{p.gross}</span> <span class="kt-zusatz">{p.zusatz}</span></h2>
+            <p class="kt-menge"><strong>{p.menge}</strong> {p.mengeText}<br />{p.packung}</p>
+            <p class="kt-desc">{p.desc}</p>
+            <div class="kt-kauf">
+              <p class="kt-preis">
+                <strong>{p.price}</strong>
+                <span>{p.grundpreis}, zzgl. <a href="/agb/">Versand</a></span>
+              </p>
+              <button class="kt-knopf produkt-add" type="button" data-key={p.key}>In den Warenkorb</button>
+            </div>
+            <details class="kt-details">
+              <summary>Nährwerte und Zutaten</summary>
+              <div class="kt-details-inhalt">
+                <table>
+                  <caption>{p.dosis}</caption>
+                  <thead><tr><th scope="col">Inhaltsstoff</th><th scope="col">Menge</th><th scope="col">NRV*</th></tr></thead>
+                  <tbody>
+                    {p.werte.map(([stoff, menge, nrv]) => (
+                      <tr class={stoff.startsWith('davon') ? 'kt-davon' : undefined}><td>{stoff}</td><td>{menge}</td><td>{nrv}</td></tr>
+                    ))}
+                  </tbody>
+                </table>
+                <p class="kt-klein">{p.fussnote}</p>
+                <p><strong>Zutaten:</strong> {p.zutaten}</p>
+                <p><strong>Verzehrempfehlung:</strong> {p.verzehr}</p>
+                {p.hinweis && <p><strong>Hinweis:</strong> {p.hinweis}</p>}
+                <p><strong>Inhalt:</strong> {p.inhalt}</p>
+              </div>
+            </details>
+            <a class="kt-labor" href={p.lab} target="_blank" rel="noopener">Laborbericht ansehen (PDF)</a>
           </div>
         </article>
+      ))}
+    </section>
+
+    <section class="kt-versprechen">
+      <div class="kt-versprechen-haupt" data-reveal>
+        <h2>Einmal im Jahr unabhängig im Labor geprüft.</h2>
+        <p>Den Bericht findest du direkt beim jeweiligen Produkt. Neue Produkte gehen erst online, wenn sie diese Prüfung bestanden haben.</p>
       </div>
+      <dl class="kt-fakten" data-reveal="2">
+        <div><dt>Herstellung in der EU</dt><dd>Das gilt für alle drei Produkte.</dd></div>
+        <div><dt>Versand aus Deutschland</dt><dd>{versandText}</dd></div>
+        <div><dt>Bezahlung über Shopify</dt><dd>Du bezahlst sicher auf der Kassenseite unseres Shops.</dd></div>
+      </dl>
+    </section>
 
-      <ul class="produkte-trust" data-reveal>
-        <li><strong>✓</strong> Herstellung in der EU</li>
-        <li><strong>✓</strong> Jährlich unabhängig laborgeprüft</li>
-        <li><strong>✓</strong> Versand aus Deutschland</li>
-      </ul>
-
-      <p class="produkte-legal">
-        Gemäß § 19 UStG (Kleinunternehmerregelung) wird keine Umsatzsteuer ausgewiesen. Alle Preise zzgl.
-        <a href="/agb/">Versandkosten</a>. Es gelten unsere <a href="/agb/">AGB</a> und die
-        <a href="/widerruf/">Widerrufsbelehrung</a>.
-      </p>
-      <p class="produkte-legal">
+    <section class="kt-recht" aria-label="Rechtliche Hinweise">
+      <p>
         Nahrungsergänzungsmittel sind kein Ersatz für eine ausgewogene und abwechslungsreiche Ernährung sowie
         eine gesunde Lebensweise. Die angegebene empfohlene tägliche Verzehrmenge darf nicht überschritten
         werden. Außerhalb der Reichweite von kleinen Kindern aufbewahren.
       </p>
-    </div>
-  </section>
+      <p>
+        Gemäß § 19 UStG (Kleinunternehmerregelung) wird keine Umsatzsteuer ausgewiesen. Alle Preise zzgl.
+        <a href="/agb/">Versandkosten</a>. Es gelten unsere <a href="/agb/">AGB</a> und die
+        <a href="/widerruf/">Widerrufsbelehrung</a>.
+      </p>
+    </section>
+  </div>
 
   <button class="wk-fab" id="wk-fab" type="button" hidden aria-controls="wk-drawer" aria-expanded="false">
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -640,94 +711,167 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
   </script>
 </BaseLayout>
 
+<style is:global>
+  /* Diese Seite ist wie die Etiketten immer schwarz. Kopf- und Fusszeile ziehen
+     nur hier mit; beim Verlassen der Seite gelten wieder die normalen Farben. */
+  @font-face {
+    font-family: 'Archivo Kante';
+    src: url('/assets/fonts/archivo-latin.woff2') format('woff2');
+    font-weight: 100 900;
+    font-stretch: 62% 125%;
+    font-display: swap;
+  }
+  :root:has(.kante) {
+    color-scheme: dark;
+    --k-bg: #0d0c0f;
+    --k-flaeche: #151517;
+    --k-ink: #f3ead2;
+    --k-muted: #b7af9b;
+    --k-linie: rgba(243, 234, 210, 0.18);
+    --k-koerper: #c4ee4a;
+    --k-sport: #ff6f4d;
+    --bg: #0d0c0f;
+    --bg-soft: #0d0c0f;
+    --panel: #151517;
+    --panel-2: #1c1c1f;
+    --text: #f3ead2;
+    --muted: #b7af9b;
+    --soft: #d9d0b9;
+    --line: rgba(243, 234, 210, 0.18);
+    --body-bg: #0d0c0f;
+    --grid-lines: transparent;
+    --header-bg: #0d0c0f;
+    --header-bg-scrolled: #0d0c0f;
+    --chrome-bg: #0d0c0f;
+    --chrome-text: #f3ead2;
+    --chrome-muted: rgba(243, 234, 210, 0.74);
+    --chrome-line: rgba(243, 234, 210, 0.16);
+    --footer-bg: #0d0c0f;
+    --button-bg: #f3ead2;
+    --button-bg-hover: #c4ee4a;
+    --button-text: #0d0c0f;
+  }
+  /* Der Hell/Dunkel-Schalter haette auf dieser Seite keine Wirkung. */
+  :root:has(.kante) .site-header .theme-toggle { display: none; }
+  /* Sonst malt der Browser den Trustpilot-Rahmen weiss aus. */
+  :root:has(.kante) .trustpilot-widget { color-scheme: light; }
+  /* Der Assistent-Knopf wuerde den offenen Warenkorb verdecken. */
+  body:has(.wk-drawer.is-open) .callidus-assistant { display: none; }
+  :root:has(.kante) .site-footer { border-top: 1px solid var(--k-linie); }
+</style>
+
 <style>
-  .produkte-hero { padding-block: clamp(2.5rem, 6vw, 4.5rem) 1rem; }
-  .produkte-intro { max-width: 42rem; }
-  .produkte-intro h1 { margin: 0.4rem 0 0.8rem; }
-  .produkte-section { padding-top: 1.5rem; }
+  .kante, .wk-fab, .wk-drawer { font-family: 'Archivo Kante', ui-sans-serif, system-ui, sans-serif; color: var(--k-ink); }
+  .kante { --rand: clamp(1.1rem, 4vw, 3rem); background: var(--k-bg); overflow-x: clip; }
+  .kante p { color: var(--k-muted); line-height: 1.6; margin: 0; }
+  .kante a:focus-visible, .kante button:focus-visible, .kante summary:focus-visible { outline: 2px solid var(--k-koerper); outline-offset: 3px; }
 
-  .produkte-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 1.5rem;
+  .kt-knopf {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 3.1rem; padding: 0 1.6rem; border: 0; border-radius: 0;
+    background: var(--k-ink); color: var(--k-bg);
+    font: 700 1rem/1 'Archivo Kante', ui-sans-serif, system-ui, sans-serif;
+    text-decoration: none; white-space: nowrap; cursor: pointer;
+    transition: background 0.18s ease, transform 0.12s ease;
   }
-  .produkt-card {
-    position: relative;
-    background: var(--card-bg, #fffef8);
-    border: 1px solid rgba(131, 137, 97, 0.22);
-    border-radius: 16px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    box-shadow: 0 8px 26px rgba(38, 48, 38, 0.06);
-    transition: box-shadow 0.2s ease, transform 0.2s ease;
-  }
-  .produkt-card:hover { box-shadow: 0 16px 40px rgba(38, 48, 38, 0.13); transform: translateY(-3px); }
-  .produkt-band { display: block; height: 5px; width: 100%; }
-  .produkt-img {
-    background: #faf8ef;
-    aspect-ratio: 1 / 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem;
-    border-bottom: 1px solid rgba(131, 137, 97, 0.18);
-  }
-  .produkt-img img { max-width: 100%; max-height: 100%; object-fit: contain; mix-blend-mode: multiply; }
-  .produkt-body { padding: 1.15rem 1.35rem 1.4rem; display: flex; flex-direction: column; flex: 1; }
-  .produkt-cat {
-    display: inline-flex; align-items: center; gap: 0.4rem;
-    font-size: 0.64rem; font-weight: 800; letter-spacing: 0.11em; text-transform: uppercase;
-    color: var(--text-muted, #5e6757); margin-bottom: 0.5rem;
-  }
-  .produkt-dot { width: 0.55em; height: 0.55em; border-radius: 50%; display: inline-block; }
-  .produkt-name { font-size: 1.5rem; line-height: 1.14; margin: 0 0 0.35rem; }
-  .produkt-desc { color: var(--text-muted, #5e6757); font-size: 0.9rem; margin: 0 0 1rem; flex: 1; }
-  .produkt-foot { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-top: auto; }
-  .produkt-pricebox { display: flex; flex-direction: column; line-height: 1.15; }
-  .produkt-price { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-  .produkt-grund { font-size: 0.7rem; color: var(--text-muted, #5e6757); font-variant-numeric: tabular-nums; margin-top: 0.15rem; }
-  .produkt-buy {
-    display: inline-block; background: #3f7f5a; color: #fff; text-decoration: none;
-    font-weight: 800; font-size: 0.9rem; padding: 0.62rem 1.2rem; border-radius: 999px;
-    white-space: nowrap; transition: background 0.18s ease;
-  }
-  .produkt-buy:hover { background: #26301f; }
-  .produkt-meta { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.7rem; }
-  .produkt-secure { font-size: 0.72rem; color: var(--text-muted, #5e6757); }
-  .produkt-lab { font-size: 0.74rem; color: #3f7f5a; font-weight: 700; text-decoration: none; border-bottom: 1px solid transparent; }
-  .produkt-lab:hover { border-bottom-color: #3f7f5a; }
+  .kt-knopf:hover { background: var(--k-koerper); }
+  .kt-knopf:active { transform: translateY(1px); }
 
-  /* --- Platzhalter-Karte fuer kommende Eigenprodukte --- */
-  .produkt-card--soon {
-    background: transparent;
-    border-style: dashed;
-    border-color: rgba(131, 137, 97, 0.4);
-    box-shadow: none;
+  /* --- Einstieg --- */
+  .kt-hero { position: relative; display: grid; align-items: center; max-width: 1440px; margin: 0 auto; }
+  .kt-hero > * { grid-area: 1 / 1; }
+  .kt-hero-bild img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; }
+  .kt-hero-text { position: relative; width: min(33rem, 37%); margin-left: var(--rand); }
+  .kt-hero h1 { font-size: clamp(2.8rem, 4.6vw, 5rem); font-weight: 800; font-stretch: 68%; line-height: 1; letter-spacing: -0.005em; word-spacing: 0.09em; max-width: none; }
+  .kt-hero-text p { margin: 1.3rem 0 1.9rem; font-size: 1.12rem; max-width: 27rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .kt-hero-bild { animation: kt-auf 0.9s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    @keyframes kt-auf { from { opacity: 0; transform: translateY(22px); } }
   }
-  .produkt-card--soon:hover {
-    transform: none;
-    box-shadow: none;
-    border-color: rgba(63, 127, 90, 0.5);
+
+  /* --- Produkte: Farbkante links wie auf dem Etikett --- */
+  .kt-produkte {
+    max-width: 1440px; margin: 0 auto; padding: clamp(2rem, 5vw, 4rem) var(--rand) 0;
+    display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(3rem, 6vw, 5.5rem) clamp(2rem, 5vw, 4.5rem);
+    scroll-margin-top: 4.5rem;
   }
-  .produkt-band--soon { background: repeating-linear-gradient(90deg, rgba(63, 127, 90, 0.55) 0 10px, transparent 10px 20px); }
-  .produkt-img--soon {
-    background: rgba(131, 137, 97, 0.06);
-    border-bottom-style: dashed;
+  .kt-linie--koerper { --k-akzent: var(--k-koerper); }
+  .kt-linie--sport { --k-akzent: var(--k-sport); }
+  .kt-produkt { position: relative; display: grid; padding-left: 2.6rem; align-content: start; }
+  .kt-band { position: absolute; inset: 0 auto 0 0; width: 2.6rem; background: var(--k-akzent); }
+  .kante .kt-band span {
+    position: absolute; left: 50%; top: 1.4rem; writing-mode: vertical-rl; transform: translateX(-50%) rotate(180deg);
+    color: var(--k-bg); font-size: 0.95rem; font-weight: 700; line-height: 1; white-space: nowrap;
   }
-  .produkt-soon-mark {
-    font-size: 2.6rem;
-    font-weight: 300;
-    line-height: 1;
-    color: rgba(63, 127, 90, 0.45);
+  .kt-bild img { display: block; width: 100%; height: auto; }
+  .kt-info { container-type: inline-size; padding-left: clamp(1.2rem, 2.4vw, 2.2rem); }
+  .kt-info h2 { font-size: inherit; line-height: 1; }
+  .kt-gross {
+    display: block; margin-left: -0.04em; text-transform: uppercase; white-space: nowrap;
+    font-size: min(27cqw, 7.6rem); font-weight: 800; font-stretch: 62%; line-height: 0.86; letter-spacing: -0.015em;
   }
-  .produkt-dot--soon { border: 1.5px dashed rgba(63, 127, 90, 0.75); }
-  .produkt-card--soon .produkt-name { color: var(--text-muted, #5e6757); }
-  .produkt-soon-hint {
-    margin: 0;
-    font-size: 0.78rem;
-    font-weight: 700;
-    color: #3f7f5a;
+  .kt-zusatz { display: block; margin-top: 0.8rem; font-size: 1.6rem; font-weight: 700; line-height: 1.1; }
+  .kante .kt-menge { margin-top: 0.9rem; color: var(--k-ink); font-size: 1.08rem; line-height: 1.45; }
+  .kt-menge strong { color: var(--k-akzent); font-weight: 700; }
+  .kante .kt-desc { margin-top: 0.9rem; max-width: 30rem; }
+  .kt-kauf { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.8rem; margin-top: 1.7rem; }
+  .kt-preis strong { display: block; color: var(--k-ink); font-size: 2.1rem; font-weight: 700; font-stretch: 80%; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .kt-preis span { font-size: 0.84rem; }
+  .kante a:not(.kt-knopf) { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+  .kante a:not(.kt-knopf):hover { color: var(--k-ink); text-decoration-thickness: 2px; }
+  .kt-details { margin-top: 1.9rem; border-top: 1px solid var(--k-linie); }
+  .kt-details summary { display: flex; justify-content: space-between; align-items: center; min-height: 3.2rem; font-weight: 700; cursor: pointer; list-style: none; }
+  .kt-details summary::-webkit-details-marker { display: none; }
+  .kt-details summary::after { content: '+'; color: var(--k-akzent); font-size: 1.6rem; font-weight: 500; line-height: 1; }
+  .kt-details[open] summary::after { content: '\2212'; }
+  .kt-details-inhalt { display: grid; gap: 0.8rem; padding: 0.2rem 0 1.5rem; font-size: 0.94rem; }
+  .kt-details-inhalt p strong { color: var(--k-ink); }
+  .kante .kt-klein { font-size: 0.82rem; }
+  .kt-details table { width: 100%; border-collapse: collapse; color: var(--k-ink); font-variant-numeric: tabular-nums; }
+  .kt-details caption { text-align: left; font-weight: 700; padding-bottom: 0.5rem; }
+  .kt-details th { color: var(--k-akzent); text-align: left; font-weight: 700; }
+  .kt-details th, .kt-details td { padding: 0.32rem 0.6rem 0.32rem 0; }
+  .kt-details th:last-child, .kt-details td:last-child { text-align: right; padding-right: 0; }
+  .kt-details .kt-davon td { color: var(--k-muted); }
+  .kt-details .kt-davon td:first-child { padding-left: 1rem; }
+  .kt-labor { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+  .kante .kt-labor { color: var(--k-ink); }
+
+  /* Magnesium quer ueber die ganze Breite, darunter die beiden anderen hochkant */
+  .kt-produkt--magnesium { grid-column: 1 / -1; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); align-items: center; }
+  .kt-produkt--magnesium .kt-gross { font-size: min(22.4cqw, 8.6rem); }
+  .kt-produkt--d3k2 .kt-bild img, .kt-produkt--curcuma .kt-bild img { height: clamp(22rem, 38vw, 34rem); object-fit: contain; }
+
+  /* --- Zusagen --- */
+  .kt-versprechen {
+    max-width: 1440px; margin: 0 auto; padding: clamp(5rem, 10vw, 9rem) var(--rand) clamp(3rem, 6vw, 5rem);
+    display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start;
+  }
+  .kt-versprechen h2 { font-size: clamp(2.6rem, 6vw, 5.4rem); font-weight: 800; font-stretch: 64%; line-height: 1; letter-spacing: -0.005em; word-spacing: 0.09em; }
+  .kante .kt-versprechen-haupt p { margin-top: 1.4rem; max-width: 34rem; font-size: 1.08rem; }
+  .kt-fakten { margin: 0; display: grid; gap: 1.7rem; }
+  .kt-fakten dt { font-size: 1.3rem; font-weight: 700; line-height: 1.2; }
+  .kt-fakten dd { margin: 0.3rem 0 0; color: var(--k-muted); line-height: 1.55; }
+
+  .kt-recht { max-width: 1440px; margin: 0 auto; padding: 0 var(--rand) clamp(4rem, 7vw, 6rem); display: grid; gap: 0.8rem; }
+  .kante .kt-recht p { max-width: 62rem; font-size: 0.84rem; }
+
+  @media (max-width: 1080px) {
+    .kt-hero > * { grid-area: auto; }
+    .kt-hero { padding-top: 2rem; }
+    .kt-hero-text { order: -1; width: auto; margin: 0 var(--rand); }
+    .kt-hero h1 { font-size: clamp(2.7rem, 12.4vw, 4.4rem); }
+    .kt-hero-text p { font-size: 1.05rem; margin: 1rem 0 1.4rem; }
+  }
+  @media (max-width: 820px) {
+    .kt-hero-bild img { aspect-ratio: 12 / 11; }
+    .kt-produkte, .kt-versprechen { grid-template-columns: minmax(0, 1fr); }
+    .kt-produkte { padding-inline: 0; }
+    .kt-produkt, .kt-produkt--magnesium { grid-template-columns: minmax(0, 1fr); padding-left: 2.1rem; }
+    .kt-band { width: 2.1rem; }
+    .kt-info { padding-inline: 1.1rem var(--rand); }
+    .kt-produkt--d3k2 .kt-bild img, .kt-produkt--curcuma .kt-bild img { height: auto; }
+    .kt-kauf { align-items: stretch; flex-direction: column; }
   }
 
   /* --- Schwebender Warenkorb-Button --- */
@@ -741,18 +885,18 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
     gap: 0.6rem;
     padding: 0.85rem 1.35rem 0.85rem 1.1rem;
     border: 0;
-    border-radius: 999px;
-    background: #3f7f5a;
-    color: #fff;
+    border-radius: 0;
+    background: var(--k-ink);
+    color: var(--k-bg);
     font: inherit;
     font-weight: 800;
     font-size: 0.92rem;
     cursor: pointer;
-    box-shadow: 0 10px 30px rgba(38, 48, 38, 0.28);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
     transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
   }
   .wk-fab[hidden] { display: none; }
-  .wk-fab:hover { background: #26301f; transform: translateY(-2px); box-shadow: 0 16px 38px rgba(38, 48, 38, 0.34); }
+  .wk-fab:hover { background: var(--k-koerper); transform: translateY(-2px); box-shadow: 0 16px 38px rgba(0, 0, 0, 0.5); }
   .wk-fab svg {
     width: 22px;
     height: 22px;
@@ -765,12 +909,16 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
   .wk-fab-badge {
     min-width: 1.5rem;
     padding: 0.1rem 0.4rem;
-    border-radius: 999px;
-    background: #fff;
-    color: #26301f;
+    border-radius: 0;
+    background: var(--k-bg);
+    color: var(--k-ink);
     font-size: 0.8rem;
     font-variant-numeric: tabular-nums;
     text-align: center;
+  }
+  /* Auf schmalen Bildschirmen sitzt der Assistent-Knopf unten rechts. */
+  @media (max-width: 640px) {
+    .wk-fab { right: 1rem; bottom: calc(4.9rem + env(safe-area-inset-bottom)); }
   }
   @media (max-width: 480px) {
     .wk-fab-label { display: none; }
@@ -782,7 +930,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
     position: fixed;
     inset: 0;
     z-index: 70;
-    background: rgba(26, 32, 24, 0.45);
+    background: rgba(0, 0, 0, 0.66);
     opacity: 0;
     transition: opacity 0.24s ease;
     backdrop-filter: blur(2px);
@@ -799,9 +947,9 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
     height: 100dvh;
     display: flex;
     flex-direction: column;
-    background: #fffef8;
-    border-left: 1px solid rgba(131, 137, 97, 0.25);
-    box-shadow: -18px 0 50px rgba(38, 48, 38, 0.18);
+    background: var(--k-flaeche);
+    border-left: 1px solid rgba(243, 234, 210, 0.25);
+    box-shadow: -18px 0 50px rgba(0, 0, 0, 0.5);
     transform: translateX(100%);
     transition: transform 0.24s cubic-bezier(0.22, 0.61, 0.36, 1);
   }
@@ -817,46 +965,46 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
     justify-content: space-between;
     gap: 1rem;
     padding: 1.1rem 1.25rem;
-    border-bottom: 1px solid rgba(131, 137, 97, 0.22);
+    border-bottom: 1px solid rgba(243, 234, 210, 0.22);
   }
   .wk-head h2 { margin: 0; font-size: 1.15rem; }
   .wk-close {
     width: 40px;
     height: 40px;
     border: 0;
-    border-radius: 50%;
-    background: rgba(131, 137, 97, 0.14);
-    color: #26301f;
+    border-radius: 0;
+    background: rgba(243, 234, 210, 0.14);
+    color: var(--k-ink);
     font: inherit;
     font-size: 1rem;
     cursor: pointer;
   }
-  .wk-close:hover { background: rgba(63, 127, 90, 0.22); }
+  .wk-close:hover { background: rgba(196, 238, 74, 0.22); }
 
   .wk-body { flex: 1; overflow-y: auto; padding: 1.1rem 1.25rem; }
 
   .wk-progress { margin-bottom: 1.1rem; }
   .wk-progress-bar {
     height: 6px;
-    border-radius: 999px;
-    background: rgba(131, 137, 97, 0.2);
+    border-radius: 0;
+    background: rgba(243, 234, 210, 0.2);
     overflow: hidden;
   }
   .wk-progress-bar span {
     display: block;
     height: 100%;
     width: 0;
-    border-radius: 999px;
-    background: #3f7f5a;
+    border-radius: 0;
+    background: var(--k-koerper);
     transition: width 0.3s ease;
   }
   .wk-progress p {
     margin: 0.45rem 0 0;
     font-size: 0.78rem;
     font-weight: 700;
-    color: var(--text-muted, #5e6757);
+    color: var(--k-muted);
   }
-  .wk-progress[data-done='true'] p { color: #3f7f5a; }
+  .wk-progress[data-done='true'] p { color: var(--k-koerper); }
 
   .wk-list { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.9rem; }
   .wk-list :global(li) {
@@ -866,7 +1014,7 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
     align-items: center;
     gap: 0.35rem 0.75rem;
     padding-bottom: 0.9rem;
-    border-bottom: 1px solid rgba(131, 137, 97, 0.16);
+    border-bottom: 1px solid rgba(243, 234, 210, 0.16);
   }
   .wk-list :global(li:last-child) { border-bottom: 0; padding-bottom: 0; }
   .wk-list :global(.wk-line-name) { grid-area: name; font-weight: 700; font-size: 0.92rem; line-height: 1.25; }
@@ -879,24 +1027,24 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
     align-items: center;
     gap: 0.15rem;
     padding: 0.15rem;
-    border: 1px solid rgba(131, 137, 97, 0.3);
-    border-radius: 999px;
+    border: 1px solid rgba(243, 234, 210, 0.3);
+    border-radius: 0;
   }
   .wk-list :global(.wk-stepper button) {
     flex: 0 0 auto;
     width: 38px;
     height: 38px;
     border: 0;
-    border-radius: 50%;
+    border-radius: 0;
     background: transparent;
-    color: #26301f;
+    color: var(--k-ink);
     font: inherit;
     font-size: 1.1rem;
     font-weight: 800;
     line-height: 1;
     cursor: pointer;
   }
-  .wk-list :global(.wk-stepper button:hover) { background: rgba(63, 127, 90, 0.16); }
+  .wk-list :global(.wk-stepper button:hover) { background: rgba(196, 238, 74, 0.16); }
   .wk-list :global(.wk-stepper span) {
     min-width: 1.6rem;
     text-align: center;
@@ -907,51 +1055,50 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
   .wk-sums {
     margin: 0 0 1.2rem;
     padding-top: 0.9rem;
-    border-top: 1px solid rgba(131, 137, 97, 0.22);
+    border-top: 1px solid rgba(243, 234, 210, 0.22);
     display: grid;
     gap: 0.3rem;
     font-size: 0.9rem;
   }
   .wk-sums > div { display: flex; justify-content: space-between; gap: 0.75rem; }
+  .wk-sums > div[hidden] { display: none; }
   .wk-sums dt, .wk-sums dd { margin: 0; }
   .wk-sums dd { font-variant-numeric: tabular-nums; }
-  .wk-discount dd { color: #3f7f5a; font-weight: 700; }
+  .wk-discount dd { color: var(--k-koerper); font-weight: 700; }
   .wk-discount dt { display: inline-flex; align-items: baseline; gap: 0.45rem; }
   #wk-discount-remove {
     border: 0;
     background: none;
     padding: 0;
-    color: var(--text-muted, #5e6757);
+    color: var(--k-muted);
     font: inherit;
     font-size: 0.76rem;
     text-decoration: underline;
     cursor: pointer;
   }
-  #wk-discount-remove:hover { color: #7d2f1e; }
+  #wk-discount-remove:hover { color: #ff9d86; }
   .wk-total { font-size: 1.1rem; font-weight: 800; padding-top: 0.35rem; }
 
   /* --- VAL-Einlösung in der Schublade --- */
   .wk-val {
     padding: 1rem;
-    border-radius: 12px;
-    background: linear-gradient(135deg, rgba(63, 127, 90, 0.10), rgba(131, 137, 97, 0.07));
-    border: 1px solid rgba(63, 127, 90, 0.2);
+    border-radius: 0;
+    background: var(--k-bg);
+    border: 1px solid rgba(243, 234, 210, 0.2);
   }
   .wk-val h3 {
     margin: 0 0 0.7rem;
-    font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: #3f7f5a;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--k-ink);
   }
-  .wk-val-state { margin: 0; font-size: 0.86rem; line-height: 1.55; color: var(--text-muted, #5e6757); }
+  .wk-val-state { margin: 0; font-size: 0.86rem; line-height: 1.55; color: var(--k-muted); }
   .wk-val-state[hidden] { display: none; }
-  .wk-val-state a { color: #3f7f5a; font-weight: 700; }
+  .wk-val-state a { color: var(--k-koerper); font-weight: 700; }
   .wk-val-state span { display: block; margin-top: 0.3rem; font-size: 0.78rem; }
   #wk-val-form[hidden] { display: none; }
   .wk-val-balance { margin: 0 0 0.8rem; font-size: 0.86rem; }
-  .wk-val-balance strong { color: #3f7f5a; font-variant-numeric: tabular-nums; }
+  .wk-val-balance strong { color: var(--k-koerper); font-variant-numeric: tabular-nums; }
   .wk-val label {
     display: block;
     margin-bottom: 0.3rem;
@@ -964,16 +1111,16 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
     min-height: 44px;
     margin-bottom: 0.7rem;
     padding: 0.55rem 0.7rem;
-    border: 1px solid rgba(131, 137, 97, 0.35);
-    border-radius: 8px;
-    background: #fff;
+    border: 1px solid rgba(243, 234, 210, 0.35);
+    border-radius: 0;
+    background: var(--k-bg);
     color: inherit;
     font: inherit;
   }
   .wk-val select:focus,
   .wk-val input:focus,
   .wk-val button:focus-visible {
-    outline: 2px solid rgba(63, 127, 90, 0.6);
+    outline: 2px solid rgba(196, 238, 74, 0.6);
     outline-offset: 2px;
   }
   .wk-val-row { display: grid; grid-template-columns: 1fr auto; gap: 0.5rem; align-items: start; }
@@ -981,90 +1128,69 @@ const versand = { pauschaleCents: 390, gratisAbCents: 3500 };
   #wk-val-max {
     min-height: 44px;
     padding: 0 0.9rem;
-    border: 1px solid rgba(63, 127, 90, 0.4);
-    border-radius: 8px;
+    border: 1px solid rgba(196, 238, 74, 0.4);
+    border-radius: 0;
     background: transparent;
-    color: #3f7f5a;
+    color: var(--k-koerper);
     font: inherit;
     font-weight: 800;
     cursor: pointer;
   }
-  #wk-val-max:hover { background: #3f7f5a; color: #fff; }
+  #wk-val-max:hover { background: var(--k-koerper); color: var(--k-bg); }
   .wk-val-submit {
     width: 100%;
     min-height: 44px;
     margin-top: 0.8rem;
     border: 0;
-    border-radius: 999px;
-    background: #26301f;
-    color: #fff;
+    border-radius: 0;
+    background: var(--k-ink);
+    color: var(--k-bg);
     font: inherit;
     font-weight: 800;
     cursor: pointer;
   }
-  .wk-val-submit:hover:not([disabled]) { background: #3f7f5a; }
+  .wk-val-submit:hover:not([disabled]) { background: var(--k-koerper); }
   .wk-val-submit[disabled] { opacity: 0.5; cursor: not-allowed; }
   .wk-val-status {
     margin: 0.8rem 0 0;
     padding: 0.65rem 0.75rem;
-    border-radius: 8px;
+    border-radius: 0;
     font-size: 0.82rem;
     line-height: 1.5;
-    background: rgba(131, 137, 97, 0.14);
+    background: rgba(243, 234, 210, 0.14);
   }
   .wk-val-status[hidden] { display: none; }
-  .wk-val-status[data-state='ok'] { background: rgba(63, 127, 90, 0.16); color: #26301f; }
-  .wk-val-status[data-state='error'] { background: rgba(180, 70, 50, 0.12); color: #7d2f1e; }
+  .wk-val-status[data-state='ok'] { background: rgba(196, 238, 74, 0.16); color: var(--k-ink); }
+  .wk-val-status[data-state='error'] { background: rgba(255, 111, 77, 0.14); color: #ff9d86; }
 
   .wk-foot {
     padding: 1rem 1.25rem calc(1rem + env(safe-area-inset-bottom));
-    border-top: 1px solid rgba(131, 137, 97, 0.22);
-    background: #fffef8;
+    border-top: 1px solid rgba(243, 234, 210, 0.22);
+    background: var(--k-flaeche);
   }
   .wk-checkout {
     display: block;
     min-height: 50px;
     padding: 0.85rem 1rem;
-    border-radius: 999px;
-    background: #3f7f5a;
-    color: #fff;
+    border-radius: 0;
+    background: var(--k-ink);
+    color: var(--k-bg);
     font-weight: 800;
     text-align: center;
     text-decoration: none;
     transition: background 0.18s ease;
   }
-  .wk-checkout:hover { background: #26301f; color: #fff; }
+  .wk-checkout:hover { background: var(--k-koerper); color: var(--k-bg); }
   .wk-clear {
     display: block;
     width: 100%;
     margin-top: 0.6rem;
     border: 0;
     background: none;
-    color: var(--text-muted, #5e6757);
+    color: var(--k-muted);
     font: inherit;
     font-size: 0.8rem;
     text-decoration: underline;
     cursor: pointer;
-  }
-
-
-  .produkte-trust {
-    list-style: none; padding: 1.6rem 0 0; margin: 2.4rem 0 0;
-    border-top: 1px solid rgba(131, 137, 97, 0.22);
-    display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem 1.8rem;
-  }
-  .produkte-trust li { font-size: 0.85rem; font-weight: 600; color: var(--text-muted, #5e6757); }
-  .produkte-trust strong { color: #3f7f5a; }
-
-  .produkte-legal {
-    max-width: 46rem; margin: 1.2rem auto 0; text-align: center;
-    font-size: 0.76rem; line-height: 1.55; color: var(--text-muted, #5e6757);
-  }
-  .produkte-legal a { color: inherit; text-decoration: underline; }
-  .produkte-legal a:hover { color: #3f7f5a; }
-
-  @media (max-width: 560px) {
-    .produkt-foot { flex-direction: column; align-items: stretch; }
-    .produkt-buy { text-align: center; }
   }
 </style>
