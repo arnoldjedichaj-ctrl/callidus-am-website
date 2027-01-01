@@ -916,6 +916,10 @@ const versandText = `${euro(versand.pauschaleCents)} pro Bestellung, ab ${euro(v
     font-variant-numeric: tabular-nums;
     text-align: center;
   }
+  /* Auf schmalen Bildschirmen sitzt der Assistent-Knopf unten rechts. */
+  @media (max-width: 640px) {
+    .wk-fab { right: 1rem; bottom: calc(4.9rem + env(safe-area-inset-bottom)); }
+  }
   @media (max-width: 480px) {
     .wk-fab-label { display: none; }
     .wk-fab { padding: 0.85rem 1rem; }
