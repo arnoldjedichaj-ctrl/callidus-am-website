@@ -1,10 +1,10 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 // Buchseite „Beichte bei der Maschine“ (Callidus, KDP, Reihe „Seele trifft Zukunft“, Band 1).
-// Das Buch verweist auf keinen Download. Kindle live seit 27.12.2026 (ASIN B0HXYWR6LP); Taschenbuch noch in Prüfung, danach Link und Hinweis unten anpassen.
+// Das Buch verweist auf keinen Download. Taschenbuch (ASIN B0HY1KJQW9, live seit 28.12.2026) und Kindle (ASIN B0HXYWR6LP), beide Formate auf derselben Amazon-Seite.
 const asset = '/assets/books/beichte-bei-der-maschine';
 const readingSample = `${asset}/leseprobe.pdf`;
-const amazonUrl = 'https://www.amazon.de/dp/B0HXYWR6LP';
+const amazonUrl = 'https://www.amazon.de/dp/B0HY1KJQW9';
 
 const inside = [
   { title: 'Was heute schon geschieht', text: 'Studien, Gerichtsfälle und Produkte, mit Quellen: warum Chatbots uns so oft recht geben, wer mitliest und was gespeichert bleibt.', accent: 'coral' },
@@ -128,7 +128,7 @@ const editions = [
           <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
         </div>
       )}
-      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Das Kindle-E-Book ist schon da, das Taschenbuch folgt in Kürze.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
+      <p class="st-note">Preise für Amazon.de. {amazonUrl ? 'Taschenbuch und Kindle-E-Book findest du auf derselben Amazon-Seite.' : 'Der Link zu Amazon folgt, sobald das Buch dort erhältlich ist.'}</p>
     </div>
   </section>
 

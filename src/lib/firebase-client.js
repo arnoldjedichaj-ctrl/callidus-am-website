@@ -20,7 +20,6 @@ export const db = getFirestore(app);
 export const fns = getFunctions(app, 'us-central1');
 
 export const getValusBalance = () => httpsCallable(fns, 'getValusBalance');
-export const redeemValus = () => httpsCallable(fns, 'redeemValus');
 export const createKinderbuchRedemption = () => httpsCallable(fns, 'createKinderbuchRedemption');
 export const createKursRedemption = () => httpsCallable(fns, 'createKursRedemption');
 export const getStressResetAccess = () => httpsCallable(fns, 'getStressResetAccess');

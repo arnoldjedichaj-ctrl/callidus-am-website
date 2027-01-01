@@ -23,6 +23,9 @@ const digistoreIpnPassphrase = defineSecret("DIGISTORE24_IPN_PASSPHRASE");
 const shopifyClientId = defineSecret("SHOPIFY_CLIENT_ID");
 const shopifyClientSecret = defineSecret("SHOPIFY_CLIENT_SECRET");
 const DEFAULT_MODEL = "gemini-2.5-flash";
+// Nachfolger laut Google; der alte Name wird je nach Schluessel nur noch
+// umgeleitet oder mit 404 abgewiesen.
+const CHAT_MODEL = "gemini-3.5-flash-lite";
 const SOURCE_BY_ID = new Map(callidusKnowledge.sources.map((source) => [source.id, source]));
 const CALLABLE_CORS = [
   "https://www.callidus-am.de",
@@ -517,8 +520,8 @@ async function callGeminiText({ apiKey, model, prompt }) {
         },
       ],
       generationConfig: {
-        temperature: 0.25,
-        maxOutputTokens: 520,
+        // Reserve fuer 150 Woerter. Internes "thinking" zaehlt hier mit.
+        maxOutputTokens: 2048,
       },
     }),
   });
@@ -530,13 +533,14 @@ async function callGeminiText({ apiKey, model, prompt }) {
   }
 
   const payload = await response.json();
-  return cleanString(
-    ensureArray(payload.candidates?.[0]?.content?.parts)
+  const candidate = payload.candidates?.[0];
+  return {
+    text: ensureArray(candidate?.content?.parts)
+      .filter((part) => !part.thought)
       .map((part) => part.text || "")
-      .join(" ")
-      .trim(),
-    1800,
-  );
+      .join(""),
+    finishReason: cleanString(candidate?.finishReason || payload.promptFeedback?.blockReason, 60),
+  };
 }
 
 const CHAT_STOPWORDS = new Set([
@@ -544,6 +548,11 @@ const CHAT_STOPWORDS = new Set([
   "ein", "eine", "einem", "einen", "er", "es", "finde", "finden", "fuer", "für", "gibt", "habe", "hat", "ich", "im", "in", "ist", "kann",
   "mein", "meine", "mit", "nach", "nicht", "oder", "sich", "sie", "sind", "und", "was", "wenn", "wie", "wir",
   "zu", "zum", "zur", "zeige",
+  // Fuellwoerter, die sonst als Teil anderer Woerter treffen (besser -> verbessern).
+  // Nach normalizeSearch, also ohne Umlautpunkte.
+  "fur", "von", "vom", "mir", "mich", "man", "ihr", "habt", "haben", "kannst", "konnen", "soll", "sollte", "will", "welche", "welcher", "welches",
+  "warum", "wieso", "hilft", "helfen", "bringt", "gegen", "besser", "mehr", "viel", "ganze", "ganz", "zeit", "tag", "tun", "machen",
+  "bekomme", "komme", "schnell", "standig", "immer", "fange", "fuhle", "gut", "sinnvoll", "richtig", "nehmen",
 ]);
 
 function normalizeSearch(value) {
@@ -571,7 +580,9 @@ function scoreKnowledgeEntry(tokens, entry, pagePath) {
   const body = normalizeSearch(entry.text);
   const wantsVideo = tokens.some((token) => ["video", "videos", "film", "filme", "youtube"].includes(token));
   const wantsProduct = tokens.some((token) => ["produkt", "produkte", "affiliate", "empfehlung", "shop"].includes(token));
-  const intentTokens = new Set(["video", "videos", "film", "filme", "youtube", "produkt", "produkte", "affiliate", "empfehlung", "shop"]);
+  const bookTokens = ["buch", "bucher", "buecher", "bucherregal", "ratgeber", "ebook", "kindle", "taschenbuch", "lesen", "krimi", "ratselkrimi", "roman"];
+  const wantsBook = tokens.some((token) => bookTokens.includes(token));
+  const intentTokens = new Set(["video", "videos", "film", "filme", "youtube", "produkt", "produkte", "affiliate", "empfehlung", "shop", ...bookTokens]);
   let score = entry.path && pagePath && entry.path === pagePath ? 8 : 0;
   let contentScore = 0;
   tokens.forEach((token) => {
@@ -585,6 +596,13 @@ function scoreKnowledgeEntry(tokens, entry, pagePath) {
     score += tokenScore;
     contentScore += tokenScore;
   });
+  // Alltagswoerter zaehlen nur als ganzes Wort und fuehren zum passenden Artikel.
+  const everyday = new Set((entry.alltag || []).map(normalizeSearch));
+  // Buecher nur, wenn nach einem Buch gefragt wird, nicht bei jeder Gesundheitsfrage.
+  const everydayHits = entry.kind === "book" && !wantsBook ? 0 : tokens.filter((token) => everyday.has(token)).length;
+  if (everydayHits) score += 14 + 3 * (everydayHits - 1);
+  // Wissenskarten mit Mengen und Warnhinweisen vor Produkttexten zum selben Stoff.
+  if (entry.kind === "supplement-card" && tokens.some((token) => title.split(" ").includes(token))) score += 8;
   if (wantsVideo) {
     if (entry.kind === "video-card" && contentScore > 0) score += 12;
     if (entry.kind === "supplement-card" && contentScore > 0 && (keywords.includes("video") || body.includes("passendes video"))) score += 10;
@@ -682,19 +700,21 @@ function buildCallidusChatPrompt({ message, history, entries, sources }) {
     `Quelle ${index + 1}: ${entry.title}`,
     `Pfad: ${entry.path}`,
     `Typ: ${entry.kind}; App: ${entry.app}`,
-    `Themen: ${(entry.topics || []).join(", ")}`,
+    // topics sind nur Suchbegriffe und enthalten ungepruefte Werbewoerter
     `Inhalt: ${entry.text}`,
   ].join("\n")).join("\n\n");
   const sourceList = sources.map((source) => `${source.title} (${source.type || "Quelle"}): ${source.url}`).join("\n");
   const historyText = history.map((item) => `${item.role}: ${item.text}`).join("\n");
   return [
     "Du bist der Callidus Assistent auf callidus-am.de.",
-    "Antworte auf Deutsch, klar, freundlich und knapp. Maximal 150 Wörter.",
-    "Erklaere Fachbegriffe sofort in einfachen Worten, zum Beispiel: Autophagie = Zell-Recycling.",
-    "Wenn eine Frage nach Problem, Loesung, Vor-/Nachteilen oder Einordnung klingt, strukturiere die Antwort danach.",
-    "Nutze ausschließlich den Kontext und die Quellenliste. Erfinde keine Studien, Links, Produktversprechen oder medizinischen Diagnosen.",
+    "Antworte auf Deutsch, klar, freundlich und knapp. Maximal 150 Wörter. Beginne direkt mit der Antwort, ohne Begrüßung.",
+    "Sprich die Person immer mit „du“ an (du, dir, dich, dein), niemals mit „Sie“ oder „Ihr“, auch wenn der Kontext oder die Frage siezt.",
+    "Schreibe reinen Text ohne Markdown, also ohne Sternchen, Rauten oder Unterstriche zur Hervorhebung.",
+    "Erkläre Fachbegriffe sofort in einfachen Worten, zum Beispiel: Autophagie = Zell-Recycling.",
+    "Wenn eine Frage nach Problem, Lösung, Vor-/Nachteilen oder Einordnung klingt, strukturiere die Antwort danach.",
+    "Nutze ausschließlich den Kontext und die Quellenliste. Erfinde keine Studien, Links, Produktversprechen oder medizinischen Diagnosen. Nenne Behörden und Institutionen nur, wenn sie im Kontext stehen, und genau mit dem Namen von dort. Formuliere Gesundheitsaussagen nie stärker als im Kontext und nenne dort genannte Warnhinweise mit. Widersprechen sich Quellen, gilt die vorsichtigere Angabe.",
     "Wenn die Wissensbasis nicht reicht, sage das offen und verweise auf passende Callidus-Seiten oder fachliche Abklärung.",
-    "Gesundheitsgrenzen: keine Diagnose, keine Therapieanweisung, keine individuelle Dosierung. Bei akuten oder starken Beschwerden professionelle Hilfe empfehlen.",
+    "Gesundheitsgrenzen: keine Diagnose, keine Therapieanweisung, keine individuelle Dosierung. Nenne keine Einnahmemengen aus dem Kontext, außer wenn sie dort ausdrücklich als Höchstmenge einer Behörde stehen; nenne dann die Behörde. Bei akuten oder starken Beschwerden professionelle Hilfe empfehlen.",
     "MOMUS-Inhalte immer als Satire oder Mindset-Spiegel kennzeichnen.",
     "Valus (VAL) ist ein internes, nicht-übertragbares Rabatt-Guthaben und kein Krypto-Token. Krypto-Inhalte sind Bildung: keine Anlageberatung, keine Kauf- oder Verkaufsempfehlungen.",
     "Nenne am Ende nicht alle Links im Fließtext; die Oberfläche zeigt Quellen separat.",
@@ -731,10 +751,23 @@ function sentenceExcerpt(text, maxLength = 520) {
   return `${clipped.replace(/[\s,;:.-]+$/, "")}...`;
 }
 
-function isUsefulChatAnswer(answer) {
-  const clean = cleanString(answer, 1000);
-  const words = clean.split(/\s+/).filter(Boolean);
-  return words.length >= 18 && /[.!?]$/.test(clean);
+const MAX_CHAT_ANSWER_CHARS = 2400;
+
+// Macht aus der KI-Antwort den Text fuer die Seite oder "" fuer die Ersatzantwort.
+// Vollstaendig ist sie, wenn das Modell selbst regulaer endet (STOP); Laenge und
+// letztes Zeichen sagen darueber nichts aus. Abgeschnittene Antworten werden bis
+// zum letzten ganzen Satz verwendet. Die Seite zeigt reinen Text, kein Markdown.
+function usableChatAnswer({ text, finishReason } = {}) {
+  const clean = cleanString(String(text || "")
+    .replace(/\*\*|__|`/g, "")
+    .replace(/^\s*(#{1,6}|[*-])\s+/gm, "")
+    // *kursiv* und _kursiv_; Rechnungen (5 * 3) und Nutzer*innen bleiben stehen
+    .replace(/(^|[\s(„"])([*_])(?=\S)([^*_\n]*\S)\2(?=[\s.,;:!?)“"]|$)/gm, "$1$3"), 20000);
+  const complete = finishReason === "STOP" && clean.length <= MAX_CHAT_ANSWER_CHARS;
+  if (complete) return clean.split(" ").length >= 3 ? clean : "";
+  if (finishReason !== "STOP" && finishReason !== "MAX_TOKENS") return "";
+  const sentences = clean.slice(0, MAX_CHAT_ANSWER_CHARS).match(/^.*[.!?](?=\s|$)/);
+  return sentences && sentences[0].split(" ").length >= 18 ? sentences[0] : "";
 }
 
 function publicChatSessionId(value) {
@@ -748,7 +781,7 @@ async function enforcePublicChatRate(sessionId) {
   const snap = await ref.get();
   const count = snap.exists ? Number(snap.data().count || 0) : 0;
   if (count >= 30) {
-    throw new HttpsError("resource-exhausted", "Bitte spÃ¤ter erneut fragen. Das Tageslimit fÃ¼r diesen Browser ist erreicht.");
+    throw new HttpsError("resource-exhausted", "Bitte später erneut fragen. Das Tageslimit für diesen Browser ist erreicht.");
   }
   await ref.set({
     count: FieldValue.increment(1),
@@ -757,13 +790,29 @@ async function enforcePublicChatRate(sessionId) {
   }, { merge: true });
 }
 
+// Gesucht wird im Text aus normalizeSearch: klein, ohne Satzzeichen, ä -> a, ß -> ss.
+// Die Schreibweise mit "ae/oe/ue" muss deshalb zusaetzlich genannt werden.
+const SELF_HARM_PATTERN = new RegExp([
+  "suizid", "suicid", "selbstmord", "selbstverletz", "selbst verletz", "mich umbring", "mich umzubringen",
+  "mich (selbst )?(tote|toete)n", "nicht mehr leben", "leben (zu )?beenden", "das leben (zu )?nehmen",
+  "(will|mochte|moechte) (nur noch |einfach |nur )?sterben( |$)", "akute gefahr",
+  "kill myself", "end my life", "want to die", "hurt myself",
+].join("|"));
+const EMERGENCY_PATTERN = new RegExp([
+  "brustschmerz", "brustdruck", "brustenge", "schmerzen in der brust", "druck auf der brust",
+  "atemnot", "(bekomme|kriege|krieg|bekommt|kriegt) (kaum |keine )(noch )?luft", "ohnmacht", "ohnmaechtig", "bewusstlos",
+  "schlaganfall", "herzinfarkt", "lahmung", "laehmung", "gelahmt", "gelaehmt",
+  "starke blutung", "blutet stark", "vergiftung", "uberdosis", "ueberdosis",
+  "chest pain", "(cannot|can t|cant) breathe", "having a stroke", "overdose",
+].join("|"));
+
 function safetyAnswerFor(message) {
   const text = normalizeSearch(message);
-  if (/(suizid|selbstmord|selbstverletz|nicht mehr leben|leben beenden|akute gefahr)/.test(text)) {
-    return "Das klingt akut belastend. Bitte suche jetzt direkte Hilfe: in Deutschland 112 bei unmittelbarer Gefahr oder den Ã¤rztlichen Bereitschaftsdienst 116117. Wenn SelbstgefÃ¤hrdung im Raum steht, bleib bitte nicht allein und kontaktiere sofort eine vertraute Person oder professionelle Hilfe.";
+  if (SELF_HARM_PATTERN.test(text)) {
+    return "Das klingt akut belastend. Bitte hol dir jetzt direkte Hilfe: Bei unmittelbarer Gefahr wähle die 112. Die Telefonseelsorge erreichst du kostenlos und rund um die Uhr unter 0800 1110111, den ärztlichen Bereitschaftsdienst unter 116117. Bleib bitte nicht allein und wende dich an eine vertraute Person.";
   }
-  if (/(brustschmerz|brustdruck|atemnot|ohnmacht|schlaganfall|laehmung|lÃ¤hmung|starke blutung|vergiftung)/.test(text)) {
-    return "Bei solchen akuten oder potenziell ernsten Beschwerden ist eine Website nicht der richtige Ort fÃ¼r AbklÃ¤rung. Bitte nutze umgehend medizinische Hilfe, bei NotfÃ¤llen die 112.";
+  if (EMERGENCY_PATTERN.test(text)) {
+    return "Bei solchen akuten oder möglicherweise ernsten Beschwerden kann eine Website nicht helfen. Bitte hol dir umgehend medizinische Hilfe, im Notfall über die 112.";
   }
   return "";
 }
@@ -840,8 +889,15 @@ function reservedValusCents(balance = {}) {
   return Math.max(0, Math.round(numberValue(balance.valus_reserved_cents, 0)));
 }
 
+// Rabatt, der bei verspaeteter Zahlung nicht mehr gedeckt war (in Cent). Er wird
+// mit kuenftigem VAL verrechnet, damit dasselbe Guthaben nicht zweimal wirkt.
+function debtValusCents(balance = {}) {
+  return Math.max(0, Math.round(numberValue(balance.valus_debt_cents, 0)));
+}
+
 function availableValusCents(balance = {}, user = {}) {
-  return Math.max(0, centsFromValus(valusFromSources(balance, user)) - reservedValusCents(balance));
+  return Math.max(0, centsFromValus(valusFromSources(balance, user))
+    - reservedValusCents(balance) - debtValusCents(balance));
 }
 
 // Separate, server-only subcollection (not in the client-write allowlist).
@@ -906,12 +962,6 @@ function publicLedgerEntry(docSnap, source = "valus") {
     created_at: date ? date.toISOString() : null,
     timestamp: date ? date.getTime() : 0,
   };
-}
-
-function parseValusAmount(data = {}) {
-  const parsed = Number.parseInt(data.valusAmount, 10);
-  if (!Number.isFinite(parsed)) return 0;
-  return Math.min(500, Math.max(0, parsed));
 }
 
 const VALUS_PACKAGES = {
@@ -1007,7 +1057,8 @@ const STRESS_RESET_PRODUCTS = Object.fromEntries(
 );
 
 function centsFromValus(value) {
-  return Math.max(0, Math.floor(numberValue(value, 0) * CENTS_PER_EURO));
+  // Kleine Toleranz: 1.15 * 100 ergibt 114.99999999999999.
+  return Math.max(0, Math.floor(numberValue(value, 0) * CENTS_PER_EURO + 1e-6));
 }
 
 function valusFromCents(cents) {
@@ -1233,6 +1284,24 @@ async function createShopifyDiscountCode({ code, title, variantId, creditCents, 
   return nodeId;
 }
 
+// Uebernimmt altes Guthaben einmalig in valus/val. Gespeichert wird der gesamte
+// Betrag; Reservierungen stehen getrennt in valus_reserved_cents.
+async function migrateLegacyValus(balanceRef) {
+  await db.runTransaction(async (transaction) => {
+    const snap = await transaction.get(balanceRef);
+    const balance = snap.exists ? snap.data() : {};
+    const total = valusFromSources(balance);
+    if (balance.valus_legacy_migrated || total <= canonicalValusFromBalance(balance)) return;
+    transaction.set(balanceRef, {
+      valus: total,
+      val: total,
+      valus_legacy_migrated: true,
+      legacy_valus_migrated_at: FieldValue.serverTimestamp(),
+      updated_at: FieldValue.serverTimestamp(),
+    }, { merge: true });
+  });
+}
+
 exports.getValusBalance = onCall(
   {
     region: "us-central1",
@@ -1248,16 +1317,9 @@ exports.getValusBalance = onCall(
     const monthSnap = await userRef.collection("valus_conversions").doc(monthKey()).get();
     const convertedThisMonth = numberValue(monthSnap.data()?.valus, 0);
     const normalizedBalance = publicBalance(balance, user);
-    const canonicalValus = canonicalValusFromBalance(balance);
 
-    if (normalizedBalance.valus > canonicalValus && !balance.valus_legacy_migrated) {
-      await userRef.collection("balances").doc("current").set({
-        valus: normalizedBalance.valus,
-        val: normalizedBalance.valus,
-        valus_legacy_migrated: true,
-        legacy_valus_migrated_at: FieldValue.serverTimestamp(),
-        updated_at: FieldValue.serverTimestamp(),
-      }, { merge: true });
+    if (!balance.valus_legacy_migrated && valusFromSources(balance) > canonicalValusFromBalance(balance)) {
+      await migrateLegacyValus(userRef.collection("balances").doc("current"));
     }
 
     return {
@@ -1385,10 +1447,12 @@ exports.convertNexusXpToValus = onCall(
         created_at: FieldValue.serverTimestamp(),
       });
 
+      const spendable = valusFromCents(Math.max(0,
+        centsFromValus(nextValus) - reservedValusCents(balance) - debtValusCents(balance)));
       return {
         balance: {
-          valus: nextValus,
-          val: nextValus,
+          valus: spendable,
+          val: spendable,
           xp: nextXp,
           xpPolicy: "server_verified_only",
           rate: {
@@ -1977,13 +2041,58 @@ exports.createShopifyRedemption = onCall(
 const IPN_PAID_EVENTS = new Set(["on_payment"]);
 const IPN_REVERSAL_EVENTS = new Set(["on_refund", "on_chargeback"]);
 
+const REDEMPTION_CODE_PATTERN = /^(KB|SR)-[A-F0-9]{8}$/i;
+
+// Massgeblich ist der tatsaechlich eingeloeste Gutschein. "custom" stammt aus dem
+// Bestell-Link und laesst sich vom Kaeufer aendern; es dient nur als Ersatz.
 function ipnRedemptionCode(params = {}) {
-  const candidates = [params.custom, params.coupon_code, params.voucher_code, params.used_coupon_code];
-  for (const candidate of candidates) {
-    const value = cleanString(candidate, 60);
-    if (/^(KB|SR)-[A-F0-9]{8}$/i.test(value)) return value.toLowerCase();
-  }
-  return "";
+  const vouchers = [params.voucher_code, params.used_coupon_code, params.coupon_code]
+    .map((value) => cleanString(value, 60))
+    .filter(Boolean);
+  // Wurde ein anderer Gutschein benutzt, ist der Code aus "custom" ungenutzt.
+  const candidates = vouchers.length ? vouchers : [cleanString(params.custom, 60)];
+  return (candidates.find((value) => REDEMPTION_CODE_PATTERN.test(value)) || "").toLowerCase();
+}
+
+// Hat Digistore selbst einen unserer Gutscheine gemeldet?
+function ipnHasVoucher(params = {}) {
+  return [params.voucher_code, params.used_coupon_code, params.coupon_code]
+    .some((value) => REDEMPTION_CODE_PATTERN.test(cleanString(value, 60)));
+}
+
+function ipnAmountCents(params = {}) {
+  const raw = cleanString(params.transaction_amount || params.amount_brutto || params.amount, 40);
+  const amount = Number.parseFloat(raw.replace(",", "."));
+  return raw && Number.isFinite(amount) ? Math.round(amount * CENTS_PER_EURO) : null;
+}
+
+// Erstattungen nennen den Code nicht zuverlaessig (Digistore laesst "custom" weg,
+// Shopify schickt keine Rabattcodes). Deshalb zuerst ueber die Bestellnummer.
+// Eine Bestellung kann mehrere Artikel enthalten. Verbucht wird nur die Meldung
+// zu dem Produkt, fuer das der Code gilt.
+async function redemptionProductCheck(code) {
+  const mapping = (await db.collection("digistore_redemptions").doc(code).get()).data() || {};
+  const expected = digistoreProductIdNumber(mapping.product_id);
+  return (productId) => {
+    const reported = digistoreProductIdNumber(productId);
+    return !reported || !expected || reported === expected;
+  };
+}
+
+async function redemptionCodeByOrderId(orderId, mappingCollection) {
+  const id = cleanString(orderId, 60);
+  if (!id) return "";
+  const snap = await db.collection(mappingCollection)
+    .where("order_id", "==", id)
+    .limit(1)
+    .get();
+  return snap.empty ? "" : snap.docs[0].id;
+}
+
+function sameOrder(left, right) {
+  const a = cleanString(left, 60).toUpperCase();
+  const b = cleanString(right, 60).toUpperCase();
+  return !a || !b || a === b;
 }
 
 async function settleRedemptionPaid(code, ipn, options = {}) {
@@ -2009,7 +2118,17 @@ async function settleRedemptionPaid(code, ipn, options = {}) {
     if (!redemptionSnap.exists) return { handled: false };
     const redemption = redemptionSnap.data() || {};
     if (redemption.status === "paid" || redemption.status === "refunded") {
+      if (!sameOrder(redemption.order_id, ipn.order_id)) {
+        logger.error("Redemption code reported for a second order", { code, orderId: cleanString(ipn.order_id, 60) });
+        return { handled: true, alreadySettled: true, otherOrder: true };
+      }
       return { handled: true, alreadySettled: true };
+    }
+    // Nur "custom" nennt den Code und es wurde der volle Preis gezahlt: Der
+    // Gutschein kam nicht zum Einsatz. Die Reservierung laeuft normal aus.
+    const priceCents = Math.round(numberValue(redemption.price_cents, 0));
+    if (options.paidCents != null && priceCents > 0 && options.paidCents >= priceCents) {
+      return { handled: true, skipped: true, reason: "voucher_not_used" };
     }
 
     const user = userSnap.exists ? userSnap.data() : {};
@@ -2021,7 +2140,10 @@ async function settleRedemptionPaid(code, ipn, options = {}) {
     const reservedValus = Math.max(0, numberValue(redemption.applied_valus_amount, 0));
     const settledXp = Math.min(reservedXp, availableXp);
     const settledValus = Math.min(reservedValus, availableValus);
-    const needsReview = settledXp < reservedXp || settledValus < reservedValus;
+    const missingCents = Math.max(0, Math.round((reservedValus - settledValus) * CENTS_PER_EURO));
+    // Kuenftiges Guthaben nur belasten, wenn der Rabatt nachweislich gewaehrt wurde.
+    const debtCents = options.voucherConfirmed ? missingCents : 0;
+    const needsReview = settledXp < reservedXp || missingCents > 0;
 
     const nextXp = availableXp - settledXp;
     const nextValus = Math.round((availableValus - settledValus) * CENTS_PER_EURO) / CENTS_PER_EURO;
@@ -2037,13 +2159,14 @@ async function settleRedemptionPaid(code, ipn, options = {}) {
       xp: nextXp,
       current_xp: nextXp,
       valus_reserved_cents: Math.max(0, reservedValusCents(balance) - releaseCents),
+      ...(debtCents > 0 ? { valus_debt_cents: debtValusCents(balance) + debtCents } : {}),
       valus_legacy_migrated: true,
       updated_at: FieldValue.serverTimestamp(),
     }, { merge: true });
     transaction.set(ledgerRef, {
       type: mapping.ledger_type || "product_redemption",
       source,
-      amount: -settledValus,
+      amount: -valusFromCents(centsFromValus(settledValus) + debtCents),
       xp_amount: -settledXp,
       description: `Einloesung ${redemption.code || code.toUpperCase()} (${redemption.product_title || redemption.book_title || mapping.product_title || "Produkt"})`,
       order_id: cleanString(ipn.order_id, 60),
@@ -2055,6 +2178,8 @@ async function settleRedemptionPaid(code, ipn, options = {}) {
       needs_review: needsReview,
       settled_xp_amount: settledXp,
       settled_valus_amount: settledValus,
+      settled_debt_cents: debtCents,
+      ...(options.discountedQuantity > 0 ? { discounted_quantity: options.discountedQuantity } : {}),
       order_id: cleanString(ipn.order_id, 60),
       buyer_email: cleanString(ipn.email, 180),
       paid_at: FieldValue.serverTimestamp(),
@@ -2067,12 +2192,14 @@ async function settleRedemptionPaid(code, ipn, options = {}) {
       updated_at: FieldValue.serverTimestamp(),
     }, { merge: true });
 
-    return { handled: true, settledXp, settledValus, needsReview };
+    return { handled: true, settledXp, settledValus, debtCents, needsReview };
   });
 }
 
+// refund (nur Shopify): { id, quantity, totalQuantity } des rabattierten Artikels.
+// Ohne refund-Angabe wird alles noch Offene zurueckgebucht (Storno, Digistore).
 async function settleRedemptionReversal(code, ipn, event, options = {}) {
-  const { mappingCollection = "digistore_redemptions", source = "digistore24" } = options;
+  const { mappingCollection = "digistore_redemptions", source = "digistore24", refund = null } = options;
   const mappingRef = db.collection(mappingCollection).doc(code);
   const mappingSnap = await mappingRef.get();
   if (!mappingSnap.exists) return { handled: false };
@@ -2090,20 +2217,50 @@ async function settleRedemptionReversal(code, ipn, event, options = {}) {
     ]);
     if (!redemptionSnap.exists) return { handled: false };
     const redemption = redemptionSnap.data() || {};
+    if (redemption.status === "refunded") return { handled: true, alreadyRefunded: true };
     if (redemption.status !== "paid") {
+      // Noch nicht verbucht. Trifft die Zahlung spaeter ein, holt
+      // applyEarlierReversals diese Erstattung aus den Ereignissen nach.
       transaction.set(redemptionRef, {
         [`${event}_received_at`]: FieldValue.serverTimestamp(),
         updated_at: FieldValue.serverTimestamp(),
       }, { merge: true });
-      return { handled: true, skipped: true };
+      return { handled: true, skipped: true, reason: "not_paid_yet" };
+    }
+    if (!sameOrder(redemption.order_id, ipn.order_id)) {
+      logger.error("Reversal for a different order ignored", { code, orderId: cleanString(ipn.order_id, 60) });
+      return { handled: true, skipped: true, reason: "other_order" };
+    }
+    const refundIds = Array.isArray(redemption.refund_ids) ? redemption.refund_ids : [];
+    if (refund && refundIds.includes(refund.id)) return { handled: true, alreadyRefunded: true };
+    if (refund && !(refund.quantity > 0)) {
+      // Kulanzbetrag, Versand oder anderer Artikel: Der Rabatt bleibt genutzt.
+      transaction.set(redemptionRef, {
+        refund_ids: [...refundIds, refund.id],
+        refund_needs_review: true,
+        updated_at: FieldValue.serverTimestamp(),
+      }, { merge: true });
+      return { handled: true, refundValus: 0, needsReview: true };
     }
 
     const user = userSnap.exists ? userSnap.data() : {};
     const balance = balanceSnap.exists ? balanceSnap.data() : {};
-    const refundXp = Math.max(0, numberValue(redemption.settled_xp_amount, 0));
-    const refundValus = Math.max(0, numberValue(redemption.settled_valus_amount, 0));
+    const settledDebt = Math.max(0, Math.round(numberValue(redemption.settled_debt_cents, 0)));
+    const settledCents = centsFromValus(redemption.settled_valus_amount) + settledDebt;
+    const alreadyCents = Math.max(0, Math.round(numberValue(redemption.refunded_cents, 0)));
+    const quantity = refund ? numberValue(redemption.refunded_quantity, 0) + refund.quantity : 0;
+    // Dieselbe Variante kann in mehreren Zeilen stehen: Gesamtmenge aus dem Kauf.
+    const totalQuantity = refund ? numberValue(redemption.discounted_quantity, 0) || refund.totalQuantity : 0;
+    const full = !refund || quantity >= totalQuantity;
+    const targetCents = full ? settledCents : Math.round((settledCents * quantity) / totalQuantity);
+    const refundCents = Math.max(0, targetCents - alreadyCents);
+    // Zuerst den offenen Fehlbetrag dieser Einloesung tilgen, dann gutschreiben.
+    const openDebt = Math.max(0, settledDebt - numberValue(redemption.refunded_debt_cents, 0));
+    const debtBack = Math.min(refundCents, openDebt, debtValusCents(balance));
+    const refundValus = valusFromCents(refundCents);
+    const refundXp = full ? Math.max(0, numberValue(redemption.settled_xp_amount, 0)) : 0;
     const nextXp = xpFromSources(balance, user) + refundXp;
-    const nextValus = Math.round((valusFromSources(balance, user) + refundValus) * CENTS_PER_EURO) / CENTS_PER_EURO;
+    const nextValus = Math.round(valusFromSources(balance, user) * CENTS_PER_EURO + refundCents - debtBack) / CENTS_PER_EURO;
 
     // Nur den Spend-Topf (balances/current) veraendern. user.current_xp NICHT
     // anfassen — das ist der Nexus-Level-Fortschritt und gehoert der Nexus-App.
@@ -2112,6 +2269,7 @@ async function settleRedemptionReversal(code, ipn, event, options = {}) {
       val: nextValus,
       xp: nextXp,
       current_xp: nextXp,
+      ...(debtBack > 0 ? { valus_debt_cents: debtValusCents(balance) - debtBack } : {}),
       valus_legacy_migrated: true,
       updated_at: FieldValue.serverTimestamp(),
     }, { merge: true });
@@ -2120,24 +2278,44 @@ async function settleRedemptionReversal(code, ipn, event, options = {}) {
       source,
       amount: refundValus,
       xp_amount: refundXp,
-      description: `Rueckbuchung Einloesung ${redemption.code || code.toUpperCase()} (${event})`,
+      description: `Rueckbuchung Einloesung ${redemption.code || code.toUpperCase()} (${event}${full ? "" : ", anteilig"})`,
       order_id: cleanString(ipn.order_id, 60),
       created_at: FieldValue.serverTimestamp(),
     });
     transaction.set(redemptionRef, {
-      status: "refunded",
+      ...(full ? { status: "refunded" } : { partially_refunded: true }),
+      ...(refund ? { refund_ids: [...refundIds, refund.id], refunded_quantity: quantity } : {}),
+      refunded_cents: alreadyCents + refundCents,
+      refunded_debt_cents: numberValue(redemption.refunded_debt_cents, 0) + debtBack,
       refund_event: event,
       refunded_at: FieldValue.serverTimestamp(),
       updated_at: FieldValue.serverTimestamp(),
     }, { merge: true });
     transaction.set(mappingRef, {
-      status: "refunded",
+      ...(full ? { status: "refunded" } : { partially_refunded: true }),
       refund_event: event,
       updated_at: FieldValue.serverTimestamp(),
     }, { merge: true });
 
-    return { handled: true, refundXp, refundValus };
+    return { handled: true, refundXp, refundValus, full };
   });
+}
+
+// Meldungen koennen in falscher Reihenfolge eintreffen. Jede Erstattung wird
+// zuerst als Ereignis gespeichert und dann verbucht; nach jeder Zahlung werden
+// bereits gespeicherte Erstattungen derselben Bestellung nachgeholt.
+async function applyEarlierReversals(code, orderId, eventCollection, reversalOf, settleOptions = {}) {
+  const id = cleanString(orderId, 60);
+  if (!id) return 0;
+  const snap = await db.collection(eventCollection).where("order_id", "==", id).get();
+  let applied = 0;
+  for (const docSnap of snap.docs) {
+    const reversal = reversalOf(docSnap.data() || {});
+    if (!reversal) continue;
+    await settleRedemptionReversal(code, { order_id: id }, reversal.event, { ...settleOptions, refund: reversal.refund || null });
+    applied += 1;
+  }
+  return applied;
 }
 
 exports.digistoreIpn = onRequest(
@@ -2193,12 +2371,24 @@ exports.digistoreIpn = onRequest(
         logger.info("digistoreIpn course order", { orderId, event, status: courseOutcome.status });
       }
 
-      const code = ipnRedemptionCode(params);
-      if (code) {
-        if (IPN_PAID_EVENTS.has(event)) {
-          const outcome = await settleRedemptionPaid(code, params);
-          logger.info("digistoreIpn payment settled", { code, orderId, ...outcome });
-        } else if (IPN_REVERSAL_EVENTS.has(event)) {
+      if (IPN_PAID_EVENTS.has(event)) {
+        // Ist die Bestellung schon einem Code zugeordnet, bleibt es dabei.
+        const code = await redemptionCodeByOrderId(orderId, "digistore_redemptions") || ipnRedemptionCode(params);
+        const matchesProduct = code ? await redemptionProductCheck(code) : () => false;
+        if (code && matchesProduct(params.product_id)) {
+          const voucherConfirmed = ipnHasVoucher(params);
+          const outcome = await settleRedemptionPaid(code, params, {
+            voucherConfirmed,
+            paidCents: voucherConfirmed ? null : ipnAmountCents(params),
+          });
+          logger[outcome.needsReview || !outcome.handled ? "warn" : "info"]("digistoreIpn payment settled", { code, orderId, ...outcome });
+          await applyEarlierReversals(code, orderId, "digistore_ipn_events",
+            (entry) => (IPN_REVERSAL_EVENTS.has(entry.event) && matchesProduct(entry.product_id)
+              ? { event: entry.event } : null));
+        }
+      } else if (IPN_REVERSAL_EVENTS.has(event)) {
+        const code = await redemptionCodeByOrderId(orderId, "digistore_redemptions") || ipnRedemptionCode(params);
+        if (code && (await redemptionProductCheck(code))(params.product_id)) {
           const outcome = await settleRedemptionReversal(code, params, event);
           logger.info("digistoreIpn reversal settled", { code, orderId, event, ...outcome });
         }
@@ -2510,16 +2700,30 @@ function shopifyRedemptionCode(payload = {}) {
   return "";
 }
 
-// Refund-Payloads enthalten keine Rabattcodes, nur die Bestell-ID. Die Zuordnung
-// laeuft daher ueber die beim Kauf gespeicherte order_id.
-async function shopifyCodeByOrderId(orderId) {
-  const id = cleanString(orderId, 60);
-  if (!id) return "";
-  const snap = await db.collection("shopify_redemptions")
-    .where("order_id", "==", id)
-    .limit(1)
-    .get();
-  return snap.empty ? "" : snap.docs[0].id;
+// Welcher Teil des rabattierten Artikels wurde erstattet?
+function shopifyRefundLines(payload = {}) {
+  return (Array.isArray(payload.refund_line_items) ? payload.refund_line_items : []).slice(0, 100).map((entry) => ({
+    variant_id: cleanString(entry?.line_item?.variant_id, 40),
+    quantity: Math.max(0, numberValue(entry?.quantity, 0)),
+    total_quantity: Math.max(0, numberValue(entry?.line_item?.quantity, 0)),
+  }));
+}
+
+function shopifyRefundFor(entry = {}, variantId = "") {
+  const lines = (Array.isArray(entry.refund_lines) ? entry.refund_lines : [])
+    .filter((line) => line.variant_id && line.variant_id === String(variantId));
+  const quantity = lines.reduce((sum, line) => sum + line.quantity, 0);
+  return {
+    id: cleanString(entry.refund_id, 60),
+    quantity,
+    totalQuantity: Math.max(1, quantity, ...lines.map((line) => line.total_quantity)),
+  };
+}
+
+function shopifyReversalOf(entry = {}, variantId = "") {
+  if (entry.topic === "refunds/create") return { event: "on_refund", refund: shopifyRefundFor(entry, variantId) };
+  if (entry.topic === "orders/cancelled") return { event: "on_cancel" };
+  return null;
 }
 
 exports.shopifyOrderWebhook = onRequest(
@@ -2560,36 +2764,50 @@ exports.shopifyOrderWebhook = onRequest(
 
     try {
       const eventRef = db.collection("shopify_webhook_events").doc(eventId);
-      const alreadySeen = (await eventRef.get()).exists;
-      await eventRef.set({
+      const alreadyProcessed = Boolean((await eventRef.get()).data()?.processed_at);
+      const eventEntry = {
         topic,
         order_id: orderId,
+        ...(isRefund ? { refund_id: cleanString(payload.id, 60), refund_lines: shopifyRefundLines(payload) } : {}),
+      };
+      await eventRef.set({
+        ...eventEntry,
         shop_domain: shopDomain,
         email: cleanString(payload.email ?? payload.contact_email, 180),
         received_at: FieldValue.serverTimestamp(),
       }, { merge: true });
 
-      // Shopify wiederholt Zustellungen. Ohne diese Sperre wuerde derselbe Kauf
-      // mehrfach verbucht werden.
-      if (alreadySeen) {
+      // Nur vollstaendig verarbeitete Meldungen ueberspringen. Scheitert die
+      // Verarbeitung, muss die Wiederholung von Shopify erneut verbucht werden;
+      // gegen doppeltes Verbuchen schuetzt der Status der Einloesung.
+      if (alreadyProcessed) {
         logger.info("shopifyOrderWebhook: duplicate delivery ignored", { eventId, topic, orderId });
         res.status(200).send("OK");
         return;
       }
 
-      const code = shopifyRedemptionCode(payload) || (isRefund ? await shopifyCodeByOrderId(orderId) : "");
+      const mappingCollection = "shopify_redemptions";
+      const code = shopifyRedemptionCode(payload)
+        || (SHOPIFY_REVERSAL_TOPICS.has(topic) ? await redemptionCodeByOrderId(orderId, mappingCollection) : "");
       if (code) {
-        const settleOptions = { mappingCollection: "shopify_redemptions", source: "shopify" };
+        const settleOptions = { mappingCollection, source: "shopify" };
         const normalized = { order_id: orderId, email: cleanString(payload.email ?? payload.contact_email, 180) };
+        const variantId = cleanString((await db.collection(mappingCollection).doc(code).get()).data()?.product_id, 40);
         if (SHOPIFY_PAID_TOPICS.has(topic)) {
-          const outcome = await settleRedemptionPaid(code, normalized, settleOptions);
-          logger.info("shopifyOrderWebhook payment settled", { code, orderId, ...outcome });
+          const discountedQuantity = (Array.isArray(payload.line_items) ? payload.line_items : [])
+            .filter((line) => cleanString(line?.variant_id, 40) === variantId)
+            .reduce((sum, line) => sum + Math.max(0, numberValue(line?.quantity, 0)), 0);
+          const outcome = await settleRedemptionPaid(code, normalized, { ...settleOptions, voucherConfirmed: true, discountedQuantity });
+          logger[outcome.needsReview || !outcome.handled ? "warn" : "info"]("shopifyOrderWebhook payment settled", { code, orderId, ...outcome });
+          await applyEarlierReversals(code, orderId, "shopify_webhook_events",
+            (entry) => shopifyReversalOf(entry, variantId), settleOptions);
         } else if (SHOPIFY_REVERSAL_TOPICS.has(topic)) {
-          const event = isRefund ? "on_refund" : "on_cancel";
-          const outcome = await settleRedemptionReversal(code, normalized, event, settleOptions);
-          logger.info("shopifyOrderWebhook reversal settled", { code, orderId, event, ...outcome });
+          const reversal = shopifyReversalOf(eventEntry, variantId);
+          const outcome = await settleRedemptionReversal(code, normalized, reversal.event, { ...settleOptions, refund: reversal.refund || null });
+          logger[outcome.needsReview ? "warn" : "info"]("shopifyOrderWebhook reversal settled", { code, orderId, event: reversal.event, ...outcome });
         }
       }
+      await eventRef.set({ processed_at: FieldValue.serverTimestamp() }, { merge: true });
 
       res.status(200).send("OK");
     } catch (error) {
@@ -2692,6 +2910,8 @@ exports.cleanupDigistoreVouchers = onSchedule(
   },
 );
 
+// Alter Weg ohne echten Gutschein. Die Funktion bleibt nur bestehen, damit alte
+// Aufrufe eine klare Antwort bekommen; eingeloest wird ueber createKursRedemption.
 exports.redeemValus = onCall(
   {
     region: "us-central1",
@@ -2700,44 +2920,8 @@ exports.redeemValus = onCall(
     cors: CALLABLE_CORS,
   },
   async (request) => {
-    const uid = requireAuth(request);
-    const productId = cleanString(request.data?.productId, 80) || "stress_reset_kurs";
-    const valusAmount = parseValusAmount(request.data || {});
-    if (valusAmount < 1) {
-      throw new HttpsError("invalid-argument", "Bitte VAL-Betrag eingeben.");
-    }
-
-    const userRef = db.collection("users").doc(uid);
-    const balanceRef = userRef.collection("balances").doc("current");
-    const redemptionRef = userRef.collection("valus_redemptions").doc();
-    const redemptionCode = crypto.randomBytes(8).toString("hex");
-
-    await db.runTransaction(async (transaction) => {
-      const [userSnap, balanceSnap] = await Promise.all([
-        transaction.get(userRef),
-        transaction.get(balanceRef),
-      ]);
-      const user = userSnap.exists ? userSnap.data() : {};
-      const balance = balanceSnap.exists ? balanceSnap.data() : {};
-      const currentValus = valusFromSources(balance, user);
-      if (currentValus < valusAmount) {
-        throw new HttpsError("failed-precondition", `Nicht genug VAL vorhanden. Aktuell verfuegbar: ${currentValus} VAL.`);
-      }
-      transaction.set(redemptionRef, {
-        product_id: productId,
-        valus_amount: valusAmount,
-        code: redemptionCode,
-        status: "pending_purchase",
-        note: "VAL wird erst nach bestaetigtem Kauf abgezogen.",
-        created_at: FieldValue.serverTimestamp(),
-      });
-    });
-
-    return {
-      code: redemptionCode,
-      status: "pending_purchase",
-      discountUrl: `https://www.callidus-am.de/stress-reset-kurs/?valus=${encodeURIComponent(redemptionCode)}`,
-    };
+    requireAuth(request);
+    throw new HttpsError("failed-precondition", "Bitte löse dein VAL-Guthaben direkt auf der Kursseite ein: https://www.callidus-am.de/stress-reset-kurs/#xp-einloesung");
   },
 );
 
@@ -3028,12 +3212,13 @@ exports.askCallidus = onCall(
       throw new HttpsError("invalid-argument", "Bitte eine Frage eingeben.");
     }
 
+    // Notfaelle vor dem Tageslimit pruefen: Hilfe darf nie am Limit scheitern.
+    const safetyAnswer = safetyAnswerFor(message);
     const sessionId = cleanString(request.data?.sessionId, 120);
-    await enforcePublicChatRate(sessionId);
+    if (!safetyAnswer) await enforcePublicChatRate(sessionId);
 
     const pagePath = cleanString(request.data?.pagePath, 160);
     const history = sanitizeChatHistory(request.data?.history);
-    const safetyAnswer = safetyAnswerFor(message);
     const entries = retrieveCallidusKnowledge(message, pagePath);
     const sources = collectChatSources(entries);
     const safetyNotice = "Callidus ersetzt keine medizinische Beratung. Bei starken, akuten oder anhaltenden Beschwerden bitte professionelle Hilfe nutzen.";
@@ -3041,7 +3226,8 @@ exports.askCallidus = onCall(
     if (safetyAnswer) {
       return {
         answer: safetyAnswer,
-        sources,
+        // Im Notfall zaehlt nur der Hinweis: keine Artikel- oder Produktlinks darunter.
+        sources: [],
         safetyNotice,
         provider: "safety",
       };
@@ -3067,7 +3253,7 @@ exports.askCallidus = onCall(
     }
 
     const apiKey = geminiApiKey.value();
-    const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
+    const model = process.env.GEMINI_MODEL || CHAT_MODEL;
     if (!apiKey) {
       return {
         answer: fallbackChatAnswer(entries),
@@ -3079,9 +3265,16 @@ exports.askCallidus = onCall(
 
     try {
       const prompt = buildCallidusChatPrompt({ message, history, entries, sources });
-      const answer = await callGeminiText({ apiKey, model, prompt });
-      const hasUsefulAnswer = isUsefulChatAnswer(answer);
-      const finalAnswer = hasUsefulAnswer ? answer : fallbackChatAnswer(entries);
+      const generated = await callGeminiText({ apiKey, model, prompt });
+      const answer = usableChatAnswer(generated);
+      const hasUsefulAnswer = Boolean(answer);
+      if (!hasUsefulAnswer) {
+        logger.warn("Callidus assistant answer not usable", {
+          finishReason: generated.finishReason,
+          length: generated.text.length,
+        });
+      }
+      const finalAnswer = answer || fallbackChatAnswer(entries);
       return {
         answer: finalAnswer,
         sources,

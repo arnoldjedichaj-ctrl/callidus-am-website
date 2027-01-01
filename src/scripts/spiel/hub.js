@@ -8,7 +8,8 @@ import { zeichnePortraet } from './darstellung/calli.js';
 export function erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten, inseln, erreger, offen, naechsteWelt, ruhig, figur, spiele, verlassen, faelltAus }) {
   const $ = (n) => wurzel.querySelector(`[data-lh="${n}"]`); const box = $('hub'); const eingabe = erstelleEingabe($('feld'), $('knauf'), signal);
   let h = null; let bild = null; let leinwand = null; let gebaut = ''; let auf = false; let rahmen = 0; let letzte = 0; let uhr = 0; let rest = 0; let waechter = erstelleTaktwaechter(); let lauf = 0; let hinweisEnde = 0; let halt = '';
-  const RENNEN = { id: K.RENNTOR.id, name: 'Wattrennen', torfarbe: '#063e6b' };
+  // Spiele auf eigener Seite: Sie haben keine Sterne, sondern ein eigenes Zeichen.
+  const EIGENE = [{ id: K.RENNTOR.id, name: 'Wattrennen', torfarbe: '#063e6b', zeichen: '🏁' }, { id: K.ZEITTOR.id, name: 'Die Zeitbande', torfarbe: '#8a3a10', zeichen: '🦖' }]; const eigenes = (id) => EIGENE.find((w) => w.id === id);
   const sterne = (id) => stand.welten[id]?.sterne || [];
   const tagesstand = () => { if (stand.hub.tag !== heute()) stand.hub = { tag: heute(), funken: [], krone: false }; return stand.hub; };
   const setze = (n, t) => { const e = $(n); if (e.textContent !== t) e.textContent = t; };
@@ -25,18 +26,18 @@ export function erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten
   function frage() {
     if (!auf || !bild || halt || !h.nah) return; halt = 'fragen'; eingabe.leere(); ton.spiele('karte'); const tipp = naechsteWelt();
     setze('tipp', `Mein Tipp: ${tipp.name}`); $('tipp').dataset.id = tipp.id; zeichnePortraet($('fragebild'), 'weich', { stimmung: 'froh', nadel: -1.57 });
-    for (const b of ziele) { const i = welten.findIndex((w) => w.id === b.dataset.lhZiel); const frei = i < 0 || offen(i); b.disabled = !frei; const st = sterne(b.dataset.lhZiel); b.querySelector('small').textContent = !frei ? `🔒 Erst besiegen: ${erreger[welten[i - 1].boss].boss.name}` : b.dataset.lhZiel === RENNEN.id ? '🏁' : [0, 1, 2].map((n) => (st[n] ? '★' : '☆')).join(''); }
+    for (const b of ziele) { const i = welten.findIndex((w) => w.id === b.dataset.lhZiel); const frei = i < 0 || offen(i); b.disabled = !frei; const st = sterne(b.dataset.lhZiel); b.querySelector('small').textContent = !frei ? `🔒 Erst besiegen: ${erreger[welten[i - 1].boss].boss.name}` : eigenes(b.dataset.lhZiel) ? eigenes(b.dataset.lhZiel).zeichen : [0, 1, 2].map((n) => (st[n] ? '★' : '☆')).join(''); }
     $('fragen').hidden = false; $('fragen').scrollTop = 0; $('tipp').focus({ preventScroll: true });
   }
   function weiter() { if (!auf) return; halt = ''; $('fragen').hidden = true; letzte = 0; $('feld').focus({ preventScroll: true }); }
-  function zeige(id) { weiter(); if (K.fuehreZu(h, id)) { ton.spiele('sicht'); sage('👇 Folge den Pfeilen', `Folge den Pfeilen zu: ${[...welten, ...inseln, RENNEN].find((w) => w.id === id).name}.`); } }
+  function zeige(id) { weiter(); if (K.fuehreZu(h, id)) { ton.spiele('sicht'); sage('👇 Folge den Pfeilen', `Folge den Pfeilen zu: ${[...welten, ...inseln, ...EIGENE].find((w) => w.id === id).name}.`); } }
   function kleide() { if (!auf || !bild || halt) return; halt = 'figur'; eingabe.leere(); figur.oeffne(() => { if (!auf) return; bild?.trage(); gruppe.setzeFigur(); weiter(); }); }
   function triff(code = '') { if (!auf || !bild || halt) return; halt = 'gruppe'; eingabe.leere(); gruppe.oeffne(weiter, code); }
 
   async function oeffne(von = '', code = '') {
     if (auf) return; auf = true; halt = ''; $('fragen').hidden = true; $('fragknopf').hidden = true; const dieser = ++lauf; const tag = tagesstand();
     box.hidden = false; box.classList.add('ist-laden'); $('kreis').hidden = true; $('hinweis').hidden = true; document.documentElement.classList.add('lc-spielt'); wurzel.querySelectorAll('.section').forEach((s) => { s.inert = true; });
-    h = K.erstelleKoerperwelt({ tore: welten.map((w, i) => ({ id: w.id, offen: offen(i), endlos: Boolean(sterne(w.id)[0]) })), ziel: naechsteWelt().id, gesammelt: tag.funken, krone: tag.krone, von }); zeigeZahlen(); $('geste').hidden = Boolean(von); stumm = von === RENNEN.id; if (!stumm) { ton.wecke(); ton.musik('atemwege'); }
+    h = K.erstelleKoerperwelt({ tore: welten.map((w, i) => ({ id: w.id, offen: offen(i), endlos: Boolean(sterne(w.id)[0]) })), ziel: naechsteWelt().id, gesammelt: tag.funken, krone: tag.krone, von }); zeigeZahlen(); $('geste').hidden = Boolean(von); stumm = Boolean(eigenes(von)); if (!stumm) { ton.wecke(); ton.musik('atemwege'); }
     try {
       const jetzt = merke();
       if (!bild || gebaut !== jetzt) {
@@ -60,7 +61,7 @@ export function erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten
     if (e.art === 'funke') { if (!tag.funken.includes(e.i)) { tag.funken.push(e.i); stand.xp += e.alle ? 11 : 1; sichere(); } ton.spiele(e.alle ? 'sicht' : 'karte'); zeigeZahlen(); huepf('funken'); if (e.alle) { K.freue(h, 3); sage('✨🏆 +10 XP', 'Alle Funken gefunden! 10 Spiel-XP extra.'); } }
     if (e.art === 'krone') { tag.krone = true; stand.xp += 10; sichere(); ton.spiele('sieg'); K.freue(h, 5); sage('👑 +10 XP', 'Du hast die Krone! 10 Spiel-XP.'); }
     if (e.art === 'zu') { const i = welten.findIndex((w) => w.id === e.id); ton.spiele('leer'); K.staune(h); sage(`🔒➜👑 ${erreger[welten[i - 1].boss].boss.name}`, `${welten[i].name} ist noch verschlossen. Besiege zuerst: ${erreger[welten[i - 1].boss].boss.name}.`); }
-    if (e.art === 'tor') durchs([...welten, ...inseln, RENNEN].find((w) => w.id === e.id), e.modus);
+    if (e.art === 'tor') durchs([...welten, ...inseln, ...EIGENE].find((w) => w.id === e.id), e.modus);
   }
   function durchs(welt, modus = 'welt') {
     ton.spiele('schutz'); const k = $('kreis'); k.style.setProperty('--farbe', welt.torfarbe || welt.farben.boden); setze('kreisname', modus === 'endlos' ? `∞ ${welt.name}` : welt.name); k.hidden = false; const dieser = lauf;
@@ -92,7 +93,7 @@ export function erstelleHub({ wurzel, signal, ton, stand, sichere, heute, welten
     if (e.code === 'Escape') { e.preventDefault(); $('raus').click(); } else if (e.code === 'Space') { if (e.target.closest?.('button')) return; e.preventDefault(); if (!e.repeat) springe(); } else if (eingabe.taste(e)) e.preventDefault();
   }, { signal });
   window.addEventListener('resize', messe, { signal });
-  // Wer direkt aus dem Wattrennen kommt, hat hier noch nichts berührt: Ton erst mit der ersten Berührung.
+  // Wer direkt aus dem Wattrennen oder der Zeitbande kommt, hat hier noch nichts berührt: Ton erst mit der ersten Berührung.
   let stumm = false; const wecke = () => { if (stumm && auf) { stumm = false; ton.wecke(); ton.musik('atemwege'); } };
   window.addEventListener('pointerdown', wecke, { signal }); window.addEventListener('keydown', wecke, { signal });
   document.addEventListener('visibilitychange', () => { if (auf) ton.musik(document.hidden ? null : 'atemwege'); }, { signal });

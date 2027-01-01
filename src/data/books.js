@@ -6,6 +6,20 @@
 // das Bücherregal fasst sie zu einer Reihen-Karte zusammen (Angaben in `series` unten).
 export const books = [
   {
+    id: 'satt-essen-mit-leichteren-tellern',
+    series: 'besser-essen-40',
+    band: 6,
+    lang: 'de',
+    group: 'ratgeber',
+    title: 'Satt essen mit leichteren Tellern',
+    subtitle: 'Der Ratgeber für Frauen ab 40: Frühstück, Hauptgerichte und Snacks clever tauschen – ohne Rezepte, ohne Waage, in kleinen Schritten zu weniger Kalorien auf dem Teller',
+    teaser: 'Band 6 von „Einfach besser essen ab 40“: Energiedichte einfach erklärt, 26 Tauschkarten für Frühstück, Hauptgerichte, Snacks und Getränke, drei Tagesbeispiele und ein Vier-Wochen-Plan. Ohne Diät und ohne Kalorienziel.',
+    href: '/buecher/satt-essen-mit-leichteren-tellern/',
+    cover: '/assets/books/satt-essen-mit-leichteren-tellern/cover.jpg',
+    status: 'Neu erschienen',
+    isNew: true,
+  },
+  {
     id: 'zucker-einfach-ersetzen',
     series: 'besser-essen-40',
     band: 3,

@@ -6,197 +6,190 @@
     "category": "Mineralstoff",
     "accent": "mint",
     "icon": "⚡",
-    "summary": "Beteiligt an über 300 enzymatischen Prozessen – essenziell für Nerven, Muskeln und erholsamen Schlaf.",
+    "summary": "Mineralstoff für Muskeln, Nerven und Energiestoffwechsel. Magnesium ist an über 300 enzymatischen Prozessen beteiligt.",
     "wirkung": [
-      "Muskelentspannung & -funktion",
-      "Nervensystem & mentale Ruhe",
-      "Schlafqualität verbessern",
-      "Energiestoffwechsel",
-      "Blutdruckregulation"
+      "Trägt zu einer normalen Muskelfunktion bei",
+      "Trägt zu einer normalen Funktion des Nervensystems bei",
+      "Trägt zur Verringerung von Müdigkeit und Ermüdung bei",
+      "Trägt zu einem normalen Energiestoffwechsel bei",
+      "Trägt zur Erhaltung normaler Knochen bei"
     ],
-    "dosierung": "300–400 mg elementares Magnesium täglich, idealerweise abends eingenommen",
-    "beste_form": "Magnesiumbisglycinat – magenfreundlich, hoch bioverfügbar und ohne laxativen Effekt",
+    "dosierung": "Höchstens 250 mg Magnesium täglich aus Nahrungsergänzung, am besten auf zwei oder mehr Portionen verteilt (Empfehlung des Bundesinstituts für Risikobewertung, BfR)",
+    "beste_form": "Die Form beeinflusst Aufnahme und Verträglichkeit. Größere Mengen können bei jeder Form abführend wirken.",
     "kombinationen": [
-      "Vitamin B6 (verbessert die zelluläre Aufnahme)",
-      "Vitamin D (synergistische Wirkung auf Knochen & Nerven)"
+      "Eine Kombination mit anderen Stoffen ist nicht nötig"
     ],
     "kontraindikationen": [
       "Schwere Niereninsuffizienz: nur nach ärztlicher Rücksprache"
     ],
-    "wissenschaft": "Sehr gut erforscht. Klare Evidenz bei Mangelversorgung. Weit verbreiteter Mikronährstoffmangel in der Bevölkerung – Schätzungen gehen von 30–50 % aus.",
+    "wissenschaft": "Die Aufgaben von Magnesium im Körper sind gut belegt. Für besseren Schlaf gibt es keine von der EU zugelassene Aussage. Wer gut versorgt ist, hat von zusätzlichem Magnesium keinen gesicherten Nutzen.",
     "eigenmarke_url": "/unsere-produkte/"
   },
   {
     "id": "zink",
     "name": "Zink",
-    "subtitle": "Der Allrounder unter den Spurenelementen",
+    "subtitle": "Spurenelement für Immunsystem und Haut",
     "category": "Spurenelement",
     "accent": "mint",
     "icon": "🛡️",
-    "summary": "An über 300 enzymatischen Prozessen beteiligt – vom Immunsystem bis zur Hormonbalance.",
+    "summary": "Zink ist ein lebensnotwendiges Spurenelement, unter anderem für Immunsystem, Haut und Zellteilung.",
     "wirkung": [
-      "Immunsystem stärken",
-      "Wundheilung & Hautgesundheit",
-      "Hormonproduktion (Testosteron)",
-      "Antioxidativer Schutz",
-      "Geschmacks- & Geruchssinn"
+      "Trägt zu einer normalen Funktion des Immunsystems bei",
+      "Trägt zur Erhaltung normaler Haut, Haare und Nägel bei",
+      "Trägt dazu bei, die Zellen vor oxidativem Stress zu schützen",
+      "Trägt zur Erhaltung eines normalen Testosteronspiegels im Blut bei",
+      "Trägt zur Erhaltung normaler Sehkraft bei"
     ],
-    "dosierung": "15–25 mg elementares Zink täglich, mit einer Mahlzeit (nicht auf nüchternen Magen)",
-    "beste_form": "Zinkbisglycinat oder Zinkcitrat – deutlich besser bioverfügbar als Zinkoxid",
+    "dosierung": "Höchstens 6,5 mg Zink täglich aus Nahrungsergänzung (Empfehlung des Bundesinstituts für Risikobewertung, BfR)",
+    "beste_form": "Verschiedene Zinkverbindungen sind üblich. Wichtiger als die Form ist die enthaltene Menge an reinem Zink.",
     "kombinationen": [
-      "Vitamin C (synergistisch für Immunsystem)",
-      "Selen (ergänzt antioxidativen Schutz)"
+      "Nicht mehrere zinkhaltige Präparate gleichzeitig verwenden"
     ],
     "kontraindikationen": [
-      "Langzeitdosierungen über 40 mg täglich können Kupfermangel auslösen",
+      "Obergrenze für Erwachsene aus allen Quellen: 25 mg täglich. Dauerhaft hohe Mengen können Kupfermangel auslösen",
       "Nicht gleichzeitig mit Kalzium oder Eisen einnehmen"
     ],
-    "wissenschaft": "Sehr gut belegt. Studien zeigen signifikante Wirkung bei Erkältungen, Immunfunktion und Wundheilung.",
+    "wissenschaft": "Die Aufgaben von Zink im Körper sind gut belegt. Das heißt nicht, dass zusätzliche Mengen gesunden, gut versorgten Menschen nützen.",
     "affiliate_url": "https://amzn.to/4ufOz9x",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "vitamin-d3-k2",
     "name": "Vitamin D3 + K2",
-    "subtitle": "Das Sonnen-Duo für Knochen & Immunsystem",
+    "subtitle": "Vitamine für Knochen und Immunsystem",
     "category": "Vitamin",
     "accent": "gold",
     "icon": "☀️",
-    "summary": "Vitamin D reguliert über 1.000 Gene. K2 sorgt dafür, dass Kalzium dorthin gelangt, wo es hingehört.",
+    "summary": "Vitamin D unterstützt Knochen, Muskeln und Immunsystem. Vitamin K spielt bei Blutgerinnung und Knochen eine Rolle.",
     "wirkung": [
-      "Immunsystem & Infektabwehr",
-      "Knochen- & Zahngesundheit",
-      "Stimmung & mentale Gesundheit",
-      "Muskelkraft",
-      "Hormonbalance"
+      "Vitamin D trägt zu einer normalen Funktion des Immunsystems bei",
+      "Vitamin D und K tragen zur Erhaltung normaler Knochen bei",
+      "Vitamin D trägt zur Erhaltung einer normalen Muskelfunktion bei",
+      "Vitamin D trägt zur Erhaltung normaler Zähne bei",
+      "Vitamin K trägt zu einer normalen Blutgerinnung bei"
     ],
-    "dosierung": "1.000–5.000 IE Vitamin D3 täglich, zusammen mit 100–200 µg Vitamin K2 (MK-7) und fetthaltiger Mahlzeit",
-    "beste_form": "Öltropfen oder Softgels – die fettlösliche Form wird deutlich besser absorbiert als Tabletten",
+    "dosierung": "Höchstens 20 µg Vitamin D (800 IE) und höchstens 25 µg Vitamin K2 täglich aus Nahrungsergänzung (Empfehlung des Bundesinstituts für Risikobewertung, BfR). Höhere Mengen nur nach ärztlicher Rücksprache.",
+    "beste_form": "Beide Vitamine sind fettlöslich und passen deshalb zu einer Mahlzeit, die etwas Fett enthält.",
     "kombinationen": [
-      "Magnesium (aktiviert Vitamin D im Körper)",
-      "Omega-3 (synergistisch für Entzündungsregulation)"
+      "Vitamin D muss nicht zwingend zusammen mit K2 eingenommen werden"
     ],
     "kontraindikationen": [
+      "Gerinnungshemmende Medikamente: Vitamin K nur nach ärztlicher Rücksprache",
       "Hyperkalzämie",
       "Granulomatöse Erkrankungen (Sarkoidose)",
+      "Obergrenze für Vitamin D aus allen Quellen: 100 µg (4.000 IE) täglich",
       "Bei hohen Dosen: Blutspiegel kontrollieren lassen"
     ],
-    "wissenschaft": "Sehr gut erforscht. Vitamin-D-Mangel ist in Mitteleuropa weit verbreitet (>60 % der Bevölkerung im Winter). K2 verhindert Kalzifizierung der Arterien.",
+    "wissenschaft": "Die Aufgaben beider Vitamine sind gut belegt. Vitamin D bildet der Körper vor allem durch Sonne auf der Haut. Ob ein Mangel vorliegt, zeigt eine Blutuntersuchung.",
     "eigenmarke_url": "/unsere-produkte/"
   },
   {
     "id": "vitamin-c",
     "name": "Vitamin C",
-    "subtitle": "Das klassische Immunvitamin",
+    "subtitle": "Vitamin für Immunsystem und Kollagenbildung",
     "category": "Vitamin",
     "accent": "gold",
     "icon": "🍊",
-    "summary": "Starkes Antioxidans, essenziell für Kollagenbildung und das Immunsystem.",
+    "summary": "Vitamin C ist wichtig für Immunsystem, Kollagenbildung und den Schutz der Zellen vor oxidativem Stress.",
     "wirkung": [
-      "Immunsystem & Infektabwehr",
-      "Kollagensynthese (Haut, Gelenke)",
-      "Antioxidativer Zellschutz",
-      "Eisenaufnahme verbessern",
-      "Stressresistenz"
+      "Trägt zu einer normalen Funktion des Immunsystems bei",
+      "Trägt zu einer normalen Kollagenbildung für Haut und Knorpel bei",
+      "Trägt dazu bei, die Zellen vor oxidativem Stress zu schützen",
+      "Erhöht die Eisenaufnahme",
+      "Trägt zur Verringerung von Müdigkeit und Ermüdung bei"
     ],
-    "dosierung": "500–1.000 mg täglich (über den Tag verteilt, da Vitamin C wasserlöslich ist und nicht gespeichert wird)",
-    "beste_form": "Natürliches Vitamin C aus Acerola oder Hagebutte – enthält Co-Faktoren (Bioflavonoide) für bessere Wirksamkeit",
+    "dosierung": "Höchstens 250 mg Vitamin C täglich aus Nahrungsergänzung (Empfehlung des Bundesinstituts für Risikobewertung, BfR)",
+    "beste_form": "Obst und Gemüse zuerst, zum Beispiel Paprika, Beeren und Zitrusfrüchte.",
     "kombinationen": [
-      "Zink (synergistisch für Immunsystem)",
-      "Bioflavonoide (verbessern Aufnahme und Wirkung)"
+      "Zu eisenhaltigen pflanzlichen Mahlzeiten, weil Vitamin C die Eisenaufnahme erhöht"
     ],
     "kontraindikationen": [
-      "Sehr hohe Dosen (>2 g) können zu Durchfall führen",
+      "Zusätzliche Mengen über 1.000 mg täglich können Magen-Darm-Beschwerden auslösen",
       "Vorsicht bei Eisenspeicherkrankheit (Hämochromatose)"
     ],
-    "wissenschaft": "Klassisch gut belegt. Natürliche Formen zeigen in Studien bessere Wirkung als synthetische Ascorbinsäure allein.",
+    "wissenschaft": "Die Aufgaben von Vitamin C im Körper sind gut belegt. Mehr hilft nicht automatisch mehr, wenn die Versorgung bereits stimmt.",
     "affiliate_url": "https://amzn.to/3OWT6hJ",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "vitamin-b-komplex",
     "name": "Aktiver Vitamin-B-Komplex",
-    "subtitle": "Der Treibstoff für Nerven & Energie",
+    "subtitle": "B-Vitamine für Nerven und Energiestoffwechsel",
     "category": "Vitamin",
     "accent": "blue",
     "icon": "🧠",
-    "summary": "8 B-Vitamine in aktiver Form – essenziell für Energieproduktion, Nervensystem und Homocysteinabbau.",
+    "summary": "Der Komplex enthält acht B-Vitamine. Sie sind unter anderem am Energiestoffwechsel und am Nervensystem beteiligt.",
     "wirkung": [
-      "Energiestoffwechsel & Vitalität",
-      "Nervenfunktion & mentale Klarheit",
-      "Homocystein senken (Herz-Kreislauf-Schutz)",
-      "Stimmungsregulation",
-      "Zellwachstum & Blutbildung"
+      "B6 und B12 tragen zu einem normalen Energiestoffwechsel bei",
+      "B6 und B12 tragen zu einer normalen Funktion des Nervensystems bei",
+      "B6, B12 und Folat tragen zur Verringerung von Müdigkeit und Ermüdung bei",
+      "B6, B12 und Folat tragen zu einem normalen Homocystein-Stoffwechsel bei",
+      "Folat trägt zu einer normalen Blutbildung bei"
     ],
-    "dosierung": "1 Kapsel täglich morgens mit Mahlzeit (B-Vitamine sind wasserlöslich – regelmäßige Zufuhr nötig)",
-    "beste_form": "Aktive Formen: Methylcobalamin (B12), Methylfolat (B9), Pyridoxal-5-Phosphat (B6) – direkt vom Körper verwendbar",
+    "dosierung": "Täglich aus Nahrungsergänzung höchstens 0,9 mg Vitamin B6, 200 µg Folsäure und 25 µg Vitamin B12 (Empfehlung des Bundesinstituts für Risikobewertung, BfR). Viele Komplexe enthalten mehr, deshalb das Etikett prüfen.",
+    "beste_form": "Klar deklarierte Mengen für jedes einzelne Vitamin sind wichtiger als der Zusatz „aktiv“.",
     "kombinationen": [
-      "Magnesium (synergistisch für Nervensystem)",
-      "Omega-3 (gemeinsam für Neuro-Resilienz)"
+      "Nicht mehrere Präparate mit Vitamin B6 gleichzeitig verwenden"
     ],
     "kontraindikationen": [
-      "Niereninsuffizienz bei sehr hohem B6 (>200 mg täglich)",
+      "Dauerhaft zu viel Vitamin B6 kann Nerven schädigen. Obergrenze aus allen Quellen: 12 mg täglich",
+      "Kinderwunsch und Frühschwangerschaft: 400 µg Folsäure täglich werden ausdrücklich empfohlen, bitte ärztlich besprechen",
       "Urin färbt sich gelblich (harmlos, durch Riboflavin/B2)"
     ],
-    "wissenschaft": "Aktive Formen zeigen deutlich höhere Wirksamkeit, besonders für Menschen mit MTHFR-Genvariante (ca. 40–60 % der Bevölkerung).",
+    "wissenschaft": "Die Aufgaben der B-Vitamine sind gut belegt. Bei veganer Ernährung ist zusätzliches Vitamin B12 nötig.",
     "affiliate_url": "https://amzn.to/4ud3WPI",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "omega-3",
     "name": "Omega-3 (EPA & DHA)",
-    "subtitle": "Das essenzielle Fundament für Gehirn & Herz",
+    "subtitle": "Fettsäuren für Herz, Gehirn und Augen",
     "category": "Fettsäure",
     "accent": "blue",
     "icon": "🐟",
-    "summary": "EPA und DHA sind Bausteine jeder Körperzelle – stark entzündungshemmend und essenziell für das Gehirn.",
+    "summary": "EPA und DHA sind Omega-3-Fettsäuren aus fettem Fisch und Algen. Sie sind Bestandteile von Zellmembranen.",
     "wirkung": [
-      "Gehirnfunktion & Konzentration",
-      "Entzündungshemmung im gesamten Körper",
-      "Herz-Kreislauf-Gesundheit",
-      "Sehkraft (DHA)",
-      "Stimmung & Depression"
+      "EPA und DHA tragen zu einer normalen Herzfunktion bei (ab 250 mg täglich)",
+      "DHA trägt zur Erhaltung einer normalen Gehirnfunktion bei (ab 250 mg täglich)",
+      "DHA trägt zur Erhaltung normaler Sehkraft bei (ab 250 mg täglich)"
     ],
-    "dosierung": "1–3 g EPA+DHA täglich, mit fetthaltiger Mahlzeit für optimale Absorption",
-    "beste_form": "Hochwertiges Fischöl (Triglycerid-Form) oder Algenöl (vegan) – auf Reinheit und TOTOX-Wert achten",
+    "dosierung": "Nicht mehr als 1,5 g EPA und DHA täglich aus allen Quellen zusammen (Empfehlung des Bundesinstituts für Risikobewertung, BfR)",
+    "beste_form": "Fetter Fisch oder Algenöl (vegan). Bei Kapseln auf die Menge an EPA und DHA, Reinheit und Frische achten.",
     "kombinationen": [
-      "Vitamin D3 (synergistisch für Entzündungsregulation)",
-      "Vitamin E (schützt Omega-3 vor Oxidation)"
+      "Zu einer Mahlzeit einnehmen, das kann die Verträglichkeit verbessern"
     ],
     "kontraindikationen": [
-      "Blutverdünnende Medikamente: ärztliche Rücksprache",
-      "Bei geplanter OP: 2 Wochen vorher absetzen"
+      "Herzerkrankungen oder Risikofaktoren dafür: nur nach ärztlicher Rücksprache, das Risiko für Vorhofflimmern kann steigen",
+      "Blutverdünnende Medikamente oder geplante Operation: ärztliche Rücksprache"
     ],
-    "wissenschaft": "Einer der am besten erforschten Nährstoffe. Starke Evidenz für kardiovaskuläre Gesundheit, mentale Gesundheit und Entzündungsregulation.",
+    "wissenschaft": "Die Beiträge zu normaler Herz-, Gehirn- und Sehfunktion sind anerkannt. Gesunde Menschen, die regelmäßig Fisch essen, brauchen laut BfR in der Regel keine Kapseln.",
     "affiliate_url": "https://amzn.to/4uSiPXP",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "nmn",
     "name": "NMN",
-    "subtitle": "Vorstufe des Langlebigkeitsmoleküls NAD+",
+    "subtitle": "Vorstufe von NAD+",
     "category": "Longevity",
     "accent": "gold",
     "icon": "🔬",
-    "summary": "NMN erhöht den NAD+-Spiegel – ein Schlüsselcofaktor für zelluläre Energieproduktion und DNA-Reparatur.",
+    "summary": "NMN ist eine Vorstufe von NAD+, einem Hilfsstoff im Energiestoffwechsel der Zellen. Eine Anti-Aging-Wirkung ist beim Menschen nicht belegt.",
     "wirkung": [
-      "NAD+-Spiegel erhöhen",
-      "Zelluläre Energieproduktion (Mitochondrien)",
-      "DNA-Reparatur unterstützen",
-      "Sirtuin-Aktivierung (Anti-Aging-Enzyme)",
-      "Metabolismus & Insulinsensitivität"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: Vorstufe von NAD+",
+      "Problem: viel Longevity-Werbung, wenig belastbare Humanstudien",
+      "Lösung: Zulassung und Hersteller vor dem Kauf prüfen"
     ],
-    "dosierung": "250–500 mg täglich, morgens nüchtern oder mit Mahlzeit (Forschung noch im Gange)",
-    "beste_form": "Reines NMN-Pulver oder Kapseln von verifizierten Herstellern mit Reinheitszertifikat",
+    "dosierung": "In der EU ab 4. Januar 2027 mit höchstens 300 mg täglich zugelassen, nur für Erwachsene und zunächst nur vom Hersteller EffePharm. Das ist eine rechtliche Obergrenze, keine Empfehlung.",
+    "beste_form": "Nur Produkte mit dem in der EU zugelassenen NMN. Andere NMN-Produkte dürfen in der EU nicht als Nahrungsergänzung verkauft werden.",
     "kombinationen": [
-      "Resveratrol (aktiviert Sirtuine synergistisch)",
-      "TMG/Betain (verhindert Methylgruppenverbrauch)"
+      "Keine Kombination ist für einen Nutzen belegt"
     ],
     "kontraindikationen": [
-      "Schwangerschaft & Stillzeit: nicht empfohlen (fehlende Studien)",
+      "Schwangerschaft & Stillzeit: nicht zugelassen",
       "Krebserkrankungen: ärztliche Rücksprache"
     ],
-    "wissenschaft": "Vielversprechend, aber noch frühe Forschungsphase bei Menschen. Tierstudien zeigen beeindruckende Ergebnisse. Erste Humanstudien positiv.",
+    "wissenschaft": "Tierstudien und erste kleine Humanstudien untersuchen vor allem Messwerte. Ob Menschen dadurch gesünder oder länger leben, ist nicht gezeigt.",
     "affiliate_url": "https://amzn.to/4uejh2N",
     "affiliate_provider": "Amazon"
   },
@@ -261,95 +254,93 @@
   {
     "id": "coenzym-q10",
     "name": "Coenzym Q10",
-    "subtitle": "Der Zündfunke der Mitochondrien",
+    "subtitle": "Körpereigener Stoff im Energiestoffwechsel",
     "category": "Longevity",
     "accent": "gold",
     "icon": "⚡",
-    "summary": "Unverzichtbarer Cofaktor in der Energieerzeugung jeder Zelle – nimmt mit dem Alter ab.",
+    "summary": "Coenzym Q10 kommt in jeder Zelle vor. Der Körper bildet es normalerweise selbst in ausreichender Menge.",
     "wirkung": [
-      "Zelluläre Energieproduktion (ATP)",
-      "Herzmuskel-Unterstützung",
-      "Antioxidativer Zellschutz",
-      "Statin-Nebenwirkungen reduzieren",
-      "Fertilität (Eizell- & Spermienqualität)"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: körpereigener Hilfsstoff der Energiegewinnung",
+      "Für gesunde Menschen ist eine Ergänzung laut BfR nicht nötig",
+      "Werbung mit „mehr Leistung“ ist in der EU nicht erlaubt"
     ],
-    "dosierung": "100–300 mg täglich, mit einer fetthaltigen Mahlzeit (fettlöslich)",
-    "beste_form": "Ubiquinol (reduzierte Form) – deutlich besser bioverfügbar als Ubiquinon, besonders ab 40+",
+    "dosierung": "Üblich sind bis zu 100 mg täglich. Eine gesetzliche Höchstmenge gibt es nicht. Bei Medikamenten vor höheren Mengen ärztlich nachfragen.",
+    "beste_form": "Ubiquinon und Ubiquinol sind zwei Formen desselben Stoffes. Ein gesundheitlicher Vorteil der teureren Form ist nicht gesichert.",
     "kombinationen": [
-      "Omega-3 (gemeinsam für Herzgesundheit)",
-      "Selen (synergistisch für Antioxidationsschutz)"
+      "Fettlöslich, daher zu einer Mahlzeit",
+      "Keine Kombination ist für einen Nutzen nötig"
     ],
     "kontraindikationen": [
-      "Blutverdünner (Warfarin): Dosis kann beeinflusst werden – ärztliche Kontrolle",
-      "Kann Blutdruck leicht senken"
+      "Gerinnungshemmer (z. B. Warfarin) oder Blutdruckmittel: vor Mengen über 100 mg ärztliche Rücksprache",
+      "Schwangere, Stillende, Kinder und Jugendliche: nicht ohne ärztliche Rücksprache"
     ],
-    "wissenschaft": "Gut erforscht, besonders für Herzinsuffizienz und als Begleitschutz bei Statin-Therapie. Ubiquinol-Studien zeigen überlegene Bioverfügbarkeit.",
+    "wissenschaft": "Die Aufgabe im Körper ist bekannt. Ein Nutzen zusätzlicher Einnahme ist für gesunde Menschen nicht ausreichend belegt.",
     "affiliate_url": "https://amzn.to/4wnlJVY",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "ashwagandha",
     "name": "Ashwagandha",
-    "subtitle": "Das ayurvedische Anti-Stress-Adaptogen",
+    "subtitle": "Schlafbeere: beliebt, aber mit offenen Risiken",
     "category": "Adaptogen",
     "accent": "coral",
     "icon": "🌿",
-    "summary": "Eines der kraftvollsten Adaptogene der ayurvedischen Medizin – reguliert Kortisol und fördert innere Ruhe.",
+    "summary": "Ashwagandha ist eine Pflanze aus der ayurvedischen Tradition. Das BfR hält die beworbenen Wirkungen für nicht belegt und rät zur Zurückhaltung.",
     "wirkung": [
-      "Stressresistenz & Kortisol senken",
-      "Schlafqualität verbessern",
-      "Testosteron & Vitalität (Männer)",
-      "Muskelkraft & Regeneration",
-      "Schilddrüsenfunktion (T3, T4)"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Beworben wird es bei Stress und Schlafproblemen",
+      "Laut BfR sind diese Wirkungen wissenschaftlich nicht belegt",
+      "Hinweise auf Einfluss auf Hormone und Immunsystem",
+      "Einzelne Berichte über Leberschäden"
     ],
-    "dosierung": "300–600 mg KSM-66 Extrakt täglich (abends oder aufgeteilt morgens/abends)",
-    "beste_form": "KSM-66 oder Sensoril – klinisch geprüfte Extrakte mit standardisiertem Withanolid-Gehalt",
+    "dosierung": "Keine unbedenkliche Menge bekannt. Das BfR konnte bisher keinen Richtwert ableiten.",
+    "beste_form": "Produkte unterscheiden sich stark in Pflanzenteil, Auszug und Inhaltsstoffen. Studien lassen sich deshalb nicht einfach übertragen.",
     "kombinationen": [
-      "Magnesium (synergistisch für Schlaf & Stressabbau)",
-      "Rhodiola Rosea (Adaptogen-Stack für Energie & Fokus)"
+      "Keine Kombination empfohlen"
     ],
     "kontraindikationen": [
-      "Schilddrüsenerkrankungen: ärztliche Rücksprache (kann T3/T4 erhöhen)",
-      "Schwangerschaft: nicht empfohlen",
-      "Autoimmunerkrankungen: Vorsicht"
+      "Kinder, Schwangere und Stillende: nicht einnehmen",
+      "Bestehende oder frühere Lebererkrankung: nicht einnehmen",
+      "Schilddrüsen- und Autoimmunerkrankungen oder Medikamente: vorher ärztlich klären",
+      "Bei gelber Haut, dunklem Urin oder starker Müdigkeit absetzen und ärztlich prüfen lassen"
     ],
-    "wissenschaft": "Gut belegt. Multiple klinische Studien zeigen signifikante Reduktion von Stresshormonen und Verbesserung der Schlafqualität.",
+    "wissenschaft": "Es gibt Studien zu Stress und Schlaf, aber mit sehr verschiedenen Produkten und Mengen. Nebenwirkungen wurden darin kaum systematisch erfasst.",
     "affiliate_url": "https://amzn.to/4wnoOFw",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "reishi",
     "name": "Bio Reishi",
-    "subtitle": "Der Pilz der Unsterblichkeit",
+    "subtitle": "Traditioneller Pilz aus Asien",
     "category": "Vitalpilz",
     "accent": "coral",
     "icon": "🍄",
-    "summary": "Seit Jahrtausenden in der TCM verehrt – Reishi beruhigt das Nervensystem und moduliert das Immunsystem.",
+    "summary": "Reishi wird in der traditionellen chinesischen Medizin seit Langem verwendet. Belastbare klinische Belege für einen gesundheitlichen Nutzen fehlen.",
     "wirkung": [
-      "Immunsystem modulieren & stärken",
-      "Nervensystem beruhigen",
-      "Schlafqualität verbessern",
-      "Adaptogene Stressresistenz",
-      "Leber schützen & entgiften"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: Pilz mit langer Tradition in Asien",
+      "Problem: Laborergebnisse gelten nicht automatisch für Menschen",
+      "Lösung: Qualität und Wechselwirkungen prüfen"
     ],
-    "dosierung": "1.000–3.000 mg Trockenextrakt täglich (oder 500–1.500 mg konzentrierter Extrakt 10:1)",
-    "beste_form": "100% Fruchtkörper-Extrakt (kein Myzel auf Getreide) – in Deutschland abgefüllt und laborgeprüft",
+    "dosierung": "Keine amtlich festgelegte Tagesmenge. Angaben auf Produkten beruhen nicht auf einer behördlichen Empfehlung.",
+    "beste_form": "Klar deklarierte Pilzart und Auszug mit unabhängiger Prüfung auf Schadstoffe.",
     "kombinationen": [
-      "Ashwagandha (synergistisch für Stressresistenz & Schlaf)",
-      "Vitamin D (gemeinsam für Immunmodulation)"
+      "Keine Kombination ist für einen Nutzen belegt"
     ],
     "kontraindikationen": [
-      "Blutverdünner: ärztliche Rücksprache (Reishi hat blutverdünnende Eigenschaften)",
+      "Blutverdünner: ärztliche Rücksprache",
+      "Diabetes oder Blutzuckermittel: Vorsicht, Unterzuckerungen sind beschrieben",
       "Vor Operationen: absetzen"
     ],
-    "wissenschaft": "Traditionsreich und wachsende moderne Evidenz. Beta-Glucane aus Reishi zeigen immunmodulierende Wirkung in klinischen Studien.",
+    "wissenschaft": "Die Studienlage ist lückenhaft. Es fehlen aussagekräftige klinische Studien zu Wirksamkeit und Risiken.",
     "affiliate_url": "https://amzn.to/4d9CIne",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "cordyceps",
     "name": "BIO Cordyceps",
-    "subtitle": "Der Vitalpilz für Energie & Ausdauer",
+    "subtitle": "Pilz mit offener Studienlage",
     "category": "Vitalpilz",
     "accent": "coral",
     "icon": "🏃",
@@ -378,7 +369,7 @@
   {
     "id": "kurkuma",
     "name": "Kurkuma / Curcumin",
-    "subtitle": "Die goldene Wurzel der Heilkunde",
+    "subtitle": "Gewürz und konzentrierter Extrakt im Vergleich",
     "category": "Pflanzenstoff",
     "accent": "gold",
     "icon": "🌟",
@@ -435,7 +426,7 @@
   {
     "id": "l-glutamin",
     "name": "L-Glutamin",
-    "subtitle": "Essenziell für Darm und Regeneration",
+    "subtitle": "Aminosäure, die der Körper meist selbst bildet",
     "category": "Aminosäure",
     "accent": "mint",
     "icon": "🔗",
@@ -464,7 +455,7 @@
   {
     "id": "kollagen",
     "name": "Kollagen Hydrolysat",
-    "subtitle": "Der Baustein für Haut, Gelenke & Darm",
+    "subtitle": "Strukturprotein: was Studien zeigen und was nicht",
     "category": "Protein",
     "accent": "mint",
     "icon": "✨",
@@ -493,422 +484,401 @@
   {
     "id": "probiotika",
     "name": "Probiotika",
-    "subtitle": "Intelligente Unterstützung für das Darmmikrobiom",
+    "subtitle": "Lebende Bakterien für den Darm",
     "category": "Mikrobiom",
     "accent": "mint",
     "icon": "🦠",
-    "summary": "Lebende Bakterienstämme für das Darmmikrobiom – beeinflussen Immunsystem, Stimmung und Verdauung.",
+    "summary": "Probiotika enthalten lebende Mikroorganismen. Mögliche Effekte hängen vom genauen Bakterienstamm und vom Anlass ab.",
     "wirkung": [
-      "Darmflora-Balance wiederherstellen",
-      "Immunsystem stärken (70% im Darm)",
-      "Verdauung verbessern",
-      "Stimmung & Psyche (Darm-Hirn-Achse)",
-      "Allergien & Entzündungen reduzieren"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: lebende Bakterien oder Hefen",
+      "Ergebnisse gelten nur für den untersuchten Stamm",
+      "Kein allgemeiner Nutzen für gesunde Menschen gesichert"
     ],
-    "dosierung": "Mind. 10 Milliarden KBE täglich, über 4–8 Wochen, am besten nüchtern oder mit dem Frühstück",
-    "beste_form": "Multi-Stamm-Komplex (mind. 5–10 verschiedene Stämme: Lactobacillus & Bifidobacterium) mit magensäureresistenter Kapsel",
+    "dosierung": "Keine amtlich festgelegte Tagesmenge. Die passende Menge hängt vom Stamm und vom Anlass ab.",
+    "beste_form": "Produkt mit genau benanntem Stamm und Keimzahl bis zum Ende der Haltbarkeit. Mehr Stämme sind nicht automatisch besser.",
     "kombinationen": [
-      "Präbiotika/Ballaststoffe (z. B. Akazienfaser – nähren Probiotika)",
-      "L-Glutamin (synergistisch für Darmbarriere)"
+      "Eine ballaststoffreiche Ernährung ist die Basis für den Darm"
     ],
     "kontraindikationen": [
       "Stark immungeschwächte Personen: ärztliche Rücksprache",
       "SIBO (bakterielle Überwucherung): erst Diagnose klären"
     ],
-    "wissenschaft": "Sehr gut erforscht. Starke Evidenz für bestimmte Stämme bei Reizdarmsyndrom, Antibiotika-Diarrhoe und Immunfunktion.",
+    "wissenschaft": "Einzelne Stämme sind für bestimmte Anlässe gut untersucht. Das lässt sich nicht auf andere Produkte oder auf Stimmung und Allergien übertragen.",
     "affiliate_url": "https://amzn.to/4tHPNcv",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "chlorella",
     "name": "Chlorella",
-    "subtitle": "Die grüne Alge für Detox & Vitalität",
+    "subtitle": "Grüne Mikroalge",
     "category": "Superfood",
     "accent": "mint",
     "icon": "🌊",
-    "summary": "Mikroalge mit einzigartigem Chlorella Growth Factor – unterstützt Entgiftung und liefert komplettes Aminosäureprofil.",
+    "summary": "Chlorella ist eine Süßwasseralge mit Eiweiß und Chlorophyll. Eine entgiftende Wirkung beim Menschen ist nicht belegt.",
     "wirkung": [
-      "Schwermetall-Entgiftung (bindet Quecksilber, Blei)",
-      "Immunsystem stärken",
-      "Darmgesundheit fördern",
-      "Vollwertiges Protein (alle Aminosäuren)",
-      "Chlorophyll & antioxidativer Schutz"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: eiweißhaltige Mikroalge",
+      "Problem: „Detox“ ist ein Werbewort ohne belegten Nutzen",
+      "Lösung: geprüfte Qualität und kleine Erwartungen"
     ],
-    "dosierung": "3–5 g täglich (aufgeteilt über den Tag, mit viel Wasser), langsam einschleichen",
-    "beste_form": "Aufgebrochene Zellwand (Broken Cell Wall) für optimale Nährstoffverfügbarkeit – zertifizierte Bio-Qualität",
+    "dosierung": "Keine amtlich festgelegte Tagesmenge. Nicht über die Angabe des Herstellers hinausgehen.",
+    "beste_form": "Ware mit unabhängiger Prüfung auf Schwermetalle, Algengifte und Keime.",
     "kombinationen": [
-      "Bärlauch oder Koriander (synergistisch für Schwermetall-Detox)",
-      "Probiotika (gemeinsam für Darmgesundheit)"
+      "Keine Kombination ist für eine „Entgiftung“ belegt"
     ],
     "kontraindikationen": [
       "Jodempfindlichkeit: Jodgehalt beachten",
       "Warfarin/Blutverdünner: Vitamin-K-Gehalt kann Wirkung beeinflussen",
-      "Langsam einschleichen (Detox-Reaktionen möglich)"
+      "Bei Übelkeit oder Durchfall absetzen, das ist kein Zeichen einer „Entgiftung“",
+      "Verdacht auf Schwermetallbelastung: ärztlich abklären lassen"
     ],
-    "wissenschaft": "Gute Evidenz für Schwermetallbindung und antioxidative Wirkung. CGF (Chlorella Growth Factor) zeigt interessante Effekte auf Zellregeneration.",
+    "wissenschaft": "Die Hinweise stammen überwiegend aus Labor, Tierversuchen und kleinen Humanstudien.",
     "affiliate_url": "https://coachcecil.de/r?id=dnjo6s",
     "affiliate_provider": "Coach Cecil"
   },
   {
     "id": "shilajit",
     "name": "Shilajit",
-    "subtitle": "Uralte Kraft aus dem Himalaya",
+    "subtitle": "Harzartiger Stoff aus Gebirgsgestein",
     "category": "Pflanzenstoff",
     "accent": "coral",
     "icon": "🏔️",
-    "summary": "Aus jahrtausendealter Gesteinsverwitterung entstandenes Harz – reich an Fulvinsäure und über 80 Mineralien.",
+    "summary": "Shilajit, auch Mumijo, stammt aus der ayurvedischen Tradition. Ein gesundheitlicher Nutzen ist nicht ausreichend belegt, und Schwermetalle können ein Problem sein.",
     "wirkung": [
-      "Zelluläre Energieproduktion fördern",
-      "Testosteron & Vitalität steigern",
-      "Mineralstoffversorgung optimieren",
-      "Kognitive Funktion & Gedächtnis",
-      "Entzündungshemmung"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: Harz mit Huminstoffen und Mineralien",
+      "Problem: Produkte fielen wiederholt durch Schwermetalle auf",
+      "Lösung: nur mit aktuellem unabhängigem Laborbericht"
     ],
-    "dosierung": "300–500 mg täglich (standardisiert auf ≥50% Fulvinsäure), morgens mit warmem Wasser oder Tee",
-    "beste_form": "Authentisches Himalaya-Shilajit, hochdosierter Extrakt (mind. 50% Fulvinsäure, 12% Huminsäure), schwermetallgeprüft",
+    "dosierung": "Keine amtlich festgelegte Tagesmenge. Eine sichere Menge ist nicht bestimmt.",
+    "beste_form": "Aktueller Laborbericht für die konkrete Charge. Fulvinsäure als eigene Zutat ist in der EU nicht zugelassen.",
     "kombinationen": [
-      "Ashwagandha (klassische ayurvedische Kombination für Vitalität)",
-      "CoQ10 (synergistisch für Mitochondrien-Energie)"
+      "Keine Kombination ist für einen Nutzen belegt"
     ],
     "kontraindikationen": [
       "Schwermetallbelastung: nur geprüfte Qualität verwenden",
       "Gicht: Harnsäure kann leicht ansteigen",
-      "Schwangerschaft: nicht empfohlen"
+      "Schwangerschaft: nicht empfohlen",
+      "Regelmäßige Medikamente: vorher ärztlich klären"
     ],
-    "wissenschaft": "Ayurvedische Tradition mit wachsender moderner Evidenz. Studien zeigen Wirkung auf Testosteron, Muskelkraft und kognitive Funktion.",
+    "wissenschaft": "Es gibt nur wenige kleine Studien. Aussagen zu Testosteron, Energie oder Gedächtnis lassen sich daraus nicht ableiten.",
     "affiliate_url": "https://amzn.to/43fvt7e",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "mariendistel",
     "name": "Mariendistel (Silymarin)",
-    "subtitle": "Botanischer Leberschutz seit Jahrhunderten",
+    "subtitle": "Traditionelle Arzneipflanze",
     "category": "Pflanzenstoff",
     "accent": "mint",
     "icon": "🌸",
-    "summary": "Silymarin, der Wirkstoffkomplex der Mariendistel, schützt und regeneriert die Leberzellen.",
+    "summary": "Aus den Früchten der Mariendistel wird Silymarin gewonnen. Als pflanzliches Arzneimittel wird sie traditionell bei Verdauungsbeschwerden und zur Unterstützung der Leberfunktion verwendet.",
     "wirkung": [
-      "Leberzellschutz (hepatoprotektiv)",
-      "Leberregeneration nach Belastung",
-      "Antioxidativer Zellschutz",
-      "Entzündungshemmung in der Leber",
-      "Unterstützung bei Fettleber"
+      "Traditionelle Anwendung als Arzneimittel, nicht als Nahrungsergänzung",
+      "Die Europäische Arzneimittel-Agentur (EMA) stützt sich auf lange Erfahrung",
+      "Ausreichende Belege aus klinischen Studien fehlen",
+      "Keine von der EU zugelassene Gesundheitsaussage für Nahrungsergänzung"
     ],
-    "dosierung": "200–400 mg Silymarin (70–80% Extrakt) täglich, aufgeteilt auf 2–3 Einnahmen",
-    "beste_form": "Standardisierter Mariendistel-Extrakt mit 70–80% Silymarin, idealerweise Phytosom-Form für bessere Aufnahme",
+    "dosierung": "Bei Arzneimitteln gilt die Packungsbeilage. Für Nahrungsergänzung gibt es keine amtlich festgelegte Tagesmenge.",
+    "beste_form": "Ein registriertes Arzneimittel aus der Apotheke ist in Gehalt und Qualität besser geprüft als Nahrungsergänzung.",
     "kombinationen": [
-      "N-Acetylcystein (NAC) – synergistisch für Lebergesundheit",
-      "Alpha-Liponsäure (gemeinsam für Leberentgiftung)"
+      "Keine Kombination zur „Leberentgiftung“ belegt"
     ],
     "kontraindikationen": [
+      "Leberbeschwerden zuerst ärztlich abklären lassen",
+      "Nur für Erwachsene; halten Beschwerden länger als zwei Wochen an: ärztlicher Rat",
       "Hormonempfindliche Erkrankungen: Vorsicht (schwache östrogene Wirkung)",
       "Allergie gegen Korbblütler"
     ],
-    "wissenschaft": "Sehr gut erforscht für Lebererkrankungen. Klare Evidenz für hepatoprotektive Wirkung. Weit eingesetzt in der Hepatologie.",
+    "wissenschaft": "Laut EMA ist die traditionelle Anwendung plausibel, aber klinisch nicht ausreichend belegt. Eine Lebererkrankung lässt sich damit nicht selbst behandeln.",
     "affiliate_url": "https://amzn.to/4udqIah",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "akazienfaser",
     "name": "Akazienfaser (Präbiotikum)",
-    "subtitle": "Sanfter Ballaststoff-Booster für den Darm",
+    "subtitle": "Löslicher Ballaststoff",
     "category": "Präbiotikum",
     "accent": "mint",
     "icon": "🌱",
-    "summary": "Löslicher Ballaststoff aus der Akazie – nährt nützliche Darmbakterien und wird außergewöhnlich gut vertragen.",
+    "summary": "Akazienfaser ist ein löslicher Ballaststoff aus dem Pflanzensaft der Akazie. Sie kann helfen, mehr Ballaststoffe zu essen.",
     "wirkung": [
-      "Darmflora-Diversität erhöhen",
-      "Stuhlregulierung (Verstopfung & Durchfall)",
-      "Sättigungsgefühl verlängern",
-      "Blutzucker stabilisieren",
-      "Entzündungsmarker senken"
+      "Was es ist: löslicher Ballaststoff",
+      "Kann die tägliche Ballaststoffmenge ergänzen",
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Vollkorn, Hülsenfrüchte und Gemüse bleiben die Basis"
     ],
-    "dosierung": "5–15 g täglich, langsam einschleichen (beginnen mit 5 g/Tag), in Wasser, Joghurt oder Smoothie einrühren",
-    "beste_form": "Reine Bio-Akazienfaser ohne Zusatzstoffe – laborgeprüft auf Reinheit",
+    "dosierung": "Keine amtlich festgelegte Tagesmenge. Klein anfangen, langsam steigern und genug trinken.",
+    "beste_form": "Reine Akazienfaser ohne Zusatzstoffe.",
     "kombinationen": [
-      "Probiotika (Synbiotikum: Prä- + Probiotikum)",
-      "L-Glutamin (umfassender Darmgesundheits-Stack)"
+      "In Wasser, Joghurt oder Smoothie einrühren"
     ],
     "kontraindikationen": [
       "Bei FODMAP-Unverträglichkeit: vorsichtig testen",
-      "Langsam einschleichen – zu schnelles Erhöhen kann Blähungen verursachen"
+      "Langsam einschleichen – zu schnelles Erhöhen kann Blähungen verursachen",
+      "Medikamente mit zeitlichem Abstand einnehmen"
     ],
-    "wissenschaft": "Gut belegt als Präbiotikum. Besonders gelobt für außergewöhnliche Verträglichkeit verglichen mit anderen Ballaststoffen. Fördert Bifidobakterien nachweislich.",
+    "wissenschaft": "Darmbakterien können die Faser verwerten. Aussagen zu Blutzucker, Sättigung oder Entzündung sind für dieses Produkt nicht zugelassen.",
     "affiliate_url": "https://amzn.to/3Rb5fjK",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "vitamin-e",
     "name": "Vitamin E",
-    "subtitle": "Der fettlösliche Zellschutz",
+    "subtitle": "Fettlösliches Vitamin für den Zellschutz",
     "category": "Vitamin",
     "accent": "gold",
     "icon": "🌻",
-    "summary": "Kraftvolles fettlösliches Antioxidans – schützt Zellmembranen vor oxidativem Stress und unterstützt das Immunsystem.",
+    "summary": "Vitamin E ist ein fettlösliches Vitamin. Es steckt vor allem in Pflanzenölen, Nüssen und Samen.",
     "wirkung": [
-      "Antioxidativer Zellmembranschutz",
-      "Immunsystem stärken",
-      "Haut- & Wundheilung",
-      "Herzgesundheit (LDL-Oxidation hemmen)",
-      "Augen- & Netzhautschutz"
+      "Trägt dazu bei, die Zellen vor oxidativem Stress zu schützen",
+      "Weitere Gesundheitsaussagen sind in der EU nicht zugelassen",
+      "Pflanzenöle, Nüsse und Samen sind gute Quellen"
     ],
-    "dosierung": "15–200 mg täglich (RDA: 15 mg, therapeutisch bis 400 IE), mit fetthaltiger Mahlzeit",
-    "beste_form": "Natürliches d-alpha-Tocopherol mit gemischten Tocotrienolen – weit wirksamer als synthetisches dl-alpha-Tocopherol",
+    "dosierung": "Höchstens 30 mg Vitamin E täglich aus Nahrungsergänzung (Empfehlung des Bundesinstituts für Risikobewertung, BfR)",
+    "beste_form": "Lebensmittel zuerst: Sonnenblumen- oder Rapsöl, Mandeln und Haselnüsse.",
     "kombinationen": [
-      "Vitamin C (regeneriert verbrauchtes Vitamin E)",
-      "Selen (synergistisch für Antioxidationsschutz)",
-      "Omega-3 (schützt die empfindlichen Fettsäuren)"
+      "Eine Kombination mit anderen Stoffen ist nicht nötig"
     ],
     "kontraindikationen": [
+      "Männer ab 55 Jahren: unkontrollierte Einnahme kann laut BfR das Risiko für Prostatakrebs erhöhen",
       "Blutverdünner (Warfarin): kann Wirkung verstärken",
-      "Vor Operationen absetzen",
-      "Bei sehr hohen Dosen (>1000 IE) Blutungsrisiko"
+      "Vor Operationen absetzen"
     ],
-    "wissenschaft": "Gut erforscht. Natürliche Form (d-alpha) zeigt deutlich bessere Aufnahme als synthetisch. Tocotrienole zunehmend im Fokus der Forschung.",
+    "wissenschaft": "Der Beitrag zum Zellschutz ist anerkannt. Hoch dosierte Präparate brachten in Studien keinen gesicherten Vorteil und können schaden.",
     "affiliate_url": null,
     "affiliate_provider": null
   },
   {
     "id": "selen",
     "name": "Selen",
-    "subtitle": "Das Spurenelement für Schilddrüse & Antioxidation",
+    "subtitle": "Spurenelement für Schilddrüse und Zellschutz",
     "category": "Spurenelement",
     "accent": "mint",
     "icon": "🔷",
-    "summary": "Essenzielles Spurenelement für die Schilddrüsenhormon-Aktivierung und als Cofaktor der stärksten körpereigenen Antioxidantien.",
+    "summary": "Selen ist ein lebensnotwendiges Spurenelement, unter anderem für Schilddrüse, Immunsystem und Zellschutz.",
     "wirkung": [
-      "Schilddrüsenfunktion (T4→T3 Umwandlung)",
-      "Glutathion-Synthese (stärkstes Antioxidans)",
-      "Immunsystem modulieren",
-      "Fruchtbarkeit & Spermienqualität",
-      "Krebsprävention (Forschung)"
+      "Trägt zu einer normalen Schilddrüsenfunktion bei",
+      "Trägt zu einer normalen Funktion des Immunsystems bei",
+      "Trägt dazu bei, die Zellen vor oxidativem Stress zu schützen",
+      "Trägt zu einer normalen Spermabildung bei",
+      "Trägt zur Erhaltung normaler Haare und Nägel bei"
     ],
-    "dosierung": "100–200 µg täglich (nicht überschreiten! Obergrenze: 300 µg/Tag)",
-    "beste_form": "Selenmethionin (organische Form) – beste Bioverfügbarkeit und sanfteste Form",
+    "dosierung": "Höchstens 40 µg Selen täglich aus Nahrungsergänzung, ab 15 Jahren (Empfehlung des Bundesinstituts für Risikobewertung, BfR)",
+    "beste_form": "Wichtiger als die Form ist die Gesamtmenge aus Ernährung und Präparaten.",
     "kombinationen": [
-      "Jod (zusammen für optimale Schilddrüsenfunktion)",
-      "Vitamin E (synergistisch für Antioxidationsschutz)",
-      "Zink (gemeinsam für Immunsystem)"
+      "Nicht mehrere selenhaltige Präparate gleichzeitig verwenden"
     ],
     "kontraindikationen": [
-      "Selen-Vergiftung bei chronischer Überdosierung (>400 µg/Tag): Haarausfall, Übelkeit",
-      "Selenreich-Diät zusätzlich berücksichtigen (Paranüsse!)"
+      "Obergrenze für Erwachsene aus allen Quellen: 255 µg täglich",
+      "Dauerhaft zu viel Selen kann zu Haarausfall und Übelkeit führen",
+      "Selenreiche Lebensmittel mitrechnen, vor allem Paranüsse",
+      "Schilddrüsenerkrankung: Einnahme ärztlich klären"
     ],
-    "wissenschaft": "Sehr gut erforscht. Essenziell für Schilddrüse. Klare Evidenz für Hashimoto-Unterstützung. Mangelgebiet in großen Teilen Europas.",
+    "wissenschaft": "Die Aufgaben von Selen im Körper sind gut belegt. Ein Schutz vor Krebs ist nicht belegt.",
     "affiliate_url": null,
     "affiliate_provider": null
   },
   {
     "id": "lions-mane",
     "name": "Lion's Mane (Löwenmähne)",
-    "subtitle": "Der Vitalpilz für Gehirn & Nerven",
+    "subtitle": "Igelstachelbart: Speisepilz mit offener Forschung",
     "category": "Vitalpilz",
     "accent": "coral",
     "icon": "🦁",
-    "summary": "Einzigartiger Vitalpilz mit NGF-Stimulation – fördert das Wachstum und die Regeneration von Nervenzellen.",
+    "summary": "Lion’s Mane ist ein Speisepilz. Effekte auf Nervenzellen wurden vor allem im Labor untersucht, ein Nutzen für Menschen ist nicht gesichert.",
     "wirkung": [
-      "Nervenwachstumsfaktor (NGF) anregen",
-      "Kognitive Funktion & Konzentration",
-      "Gedächtnis & Lernen",
-      "Stimmung & leichte Depressionen",
-      "Periphere Nervenheilung"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: essbarer Pilz, auch Igelstachelbart genannt",
+      "Problem: Laborergebnisse werden oft als Wirkung verkauft",
+      "Lösung: größere Humanstudien abwarten"
     ],
-    "dosierung": "500–3.000 mg Fruchtkörper-Extrakt täglich (mind. 30% Beta-Glucane)",
-    "beste_form": "Dual-Extrakt aus Fruchtkörper (kein Myzel auf Reis) – enthält sowohl wasserlösliche Beta-Glucane als auch alkohollösliche Hericenone",
+    "dosierung": "Keine amtlich festgelegte Tagesmenge. Studien nutzten unterschiedliche Produkte und Mengen.",
+    "beste_form": "Klar deklarierter Pilzteil und Auszug mit Prüfung auf Schadstoffe. Als Speisepilz gut geeignet.",
     "kombinationen": [
-      "Reishi (synergistisch für Nervensystem & Schlaf)",
-      "Phosphatidylserin (gemeinsam für kognitive Funktion)",
-      "Lion's Mane am Morgen, Reishi abends"
+      "Keine Kombination ist für einen Nutzen belegt"
     ],
     "kontraindikationen": [
       "Pilzallergien: Vorsicht bei bekannter Allergie",
-      "Schwangerschaft: Datenlage unzureichend"
+      "Schwangerschaft: Datenlage unzureichend",
+      "Gedächtnisprobleme oder gedrückte Stimmung ärztlich abklären lassen"
     ],
-    "wissenschaft": "Sehr vielversprechend. Klinische Studien zeigen kognitive Verbesserungen und Unterstützung bei leichter Demenz. NGF-Stimulation gut dokumentiert.",
+    "wissenschaft": "Die Humanstudien sind klein und kurz. Aussagen zu Demenz, Depression oder Nervenheilung lassen sich daraus nicht ableiten.",
     "affiliate_url": null,
     "affiliate_provider": null
   },
   {
     "id": "rhodiola",
     "name": "Rhodiola Rosea",
-    "subtitle": "Die arktische Wurzel für mentale Energie",
+    "subtitle": "Rosenwurz: traditionelle Arzneipflanze",
     "category": "Adaptogen",
     "accent": "coral",
     "icon": "🏔️",
-    "summary": "Adaptogen aus Sibirien – steigert mentale Leistung, reduziert geistliche Erschöpfung und fördert Stressresistenz.",
+    "summary": "Rhodiola, auch Rosenwurz, wird als pflanzliches Arzneimittel traditionell bei vorübergehenden Stressbeschwerden wie Müdigkeit und Schwächegefühl verwendet.",
     "wirkung": [
-      "Mentale Erschöpfung & Burnout entgegenwirken",
-      "Konzentration & Arbeitsgedächtnis",
-      "Körperliche Ausdauer steigern",
-      "Stimmungsaufhellung",
-      "Kortisol-Dysregulation ausgleichen"
+      "Traditionelle Anwendung als Arzneimittel, nicht als Nahrungsergänzung",
+      "Die Europäische Arzneimittel-Agentur (EMA) stützt sich auf lange Erfahrung",
+      "Die vorhandenen Studien haben laut EMA Mängel",
+      "Keine von der EU zugelassene Gesundheitsaussage für Nahrungsergänzung"
     ],
-    "dosierung": "200–600 mg standardisierter Extrakt täglich (3% Rosavine, 1% Salidroside), morgens nüchtern oder vor dem Training",
-    "beste_form": "Standardisierter Extrakt mit 3% Rosavine + 1% Salidroside – das klinisch geprüfte Verhältnis",
+    "dosierung": "Bei Arzneimitteln gilt die Packungsbeilage. Für Nahrungsergänzung gibt es keine amtlich festgelegte Tagesmenge.",
+    "beste_form": "Ein registriertes Arzneimittel aus der Apotheke ist in Gehalt und Qualität besser geprüft als Nahrungsergänzung.",
     "kombinationen": [
-      "Ashwagandha (ergänzend: Rhodiola aktivierend, Ashwagandha beruhigend)",
-      "B-Vitamine (gemeinsam für Energiestoffwechsel)"
+      "Keine Kombination ist für einen Nutzen belegt"
     ],
     "kontraindikationen": [
+      "Nur für Erwachsene und nicht länger als zwei Wochen ohne ärztlichen Rat",
       "Bipolare Störung: kann manische Phase auslösen",
       "Nicht spät abends einnehmen (stimulierend)",
-      "Schwangerschaft: nicht empfohlen"
+      "Schwangerschaft: nicht empfohlen",
+      "Anhaltende Erschöpfung ärztlich abklären lassen"
     ],
-    "wissenschaft": "Gut belegt. Europäische Arzneimittelbehörde (EMA) erkennt traditionelle Anwendung bei Stresserschöpfung an. Mehrere RCTs bestätigen Wirkung.",
+    "wissenschaft": "Die Einstufung der EMA beruht auf langer Verwendung, nicht auf einem klaren Wirknachweis in Studien.",
     "affiliate_url": null,
     "affiliate_provider": null
   },
   {
     "id": "nac",
     "name": "NAC (N-Acetylcystein)",
-    "subtitle": "Die Vorstufe des stärksten körpereigenen Antioxidans",
+    "subtitle": "Arzneistoff und Baustein von Glutathion",
     "category": "Aminosäure",
     "accent": "mint",
     "icon": "🔋",
-    "summary": "NAC ist Vorstufe von Glutathion – dem wichtigsten körpereigenen Antioxidans. Entgiftung, Lunge, Immun- und psychische Gesundheit.",
+    "summary": "NAC ist eine Vorstufe von Glutathion. In Deutschland ist es vor allem als Arzneimittel bekannt, zum Beispiel als Schleimlöser.",
     "wirkung": [
-      "Glutathion-Spiegel erhöhen",
-      "Leber & Entgiftung unterstützen",
-      "Atemwege & Schleim lösen",
-      "Psychische Gesundheit (OCD, Sucht)",
-      "Insulinresistenz verbessern (PCOS)"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: Abkömmling der Aminosäure Cystein",
+      "Als Arzneimittel zum Schleimlösen im Einsatz",
+      "Nicht zur Selbstbehandlung seelischer oder hormoneller Erkrankungen"
     ],
-    "dosierung": "600–1.800 mg täglich in 2–3 Dosen, mit Mahlzeit (kann Übelkeit auf leeren Magen verursachen)",
-    "beste_form": "Reines NAC-Pulver oder Kapseln – ohne Füllstoffe, in pharmazeutischer Qualität",
+    "dosierung": "Bei Arzneimitteln gilt die Packungsbeilage. Für Nahrungsergänzung gibt es keine amtlich festgelegte Tagesmenge.",
+    "beste_form": "Für eine medizinische Anwendung ein zugelassenes Arzneimittel aus der Apotheke.",
     "kombinationen": [
-      "Selen (synergistisch für Glutathion-Synthese)",
-      "Vitamin C (regeneriert Glutathion)",
-      "Mariendistel (gemeinsam für Leberentgiftung)"
+      "Nicht ohne Rücksprache mit Hustenstillern kombinieren"
     ],
     "kontraindikationen": [
       "Asthma: selten Bronchospasmen möglich",
       "Blutverdünner: ärztliche Rücksprache",
-      "Nitroglyzerin: Wechselwirkung möglich"
+      "Nitroglyzerin: Wechselwirkung möglich",
+      "Überdosis Paracetamol: sofort den Notruf 112 oder den Giftnotruf anrufen, nicht selbst behandeln"
     ],
-    "wissenschaft": "Sehr gut erforscht. In der Notfallmedizin (Paracetamol-Vergiftung), Pneumologie und Psychiatrie klinisch etabliert. Breite Evidenzbasis.",
+    "wissenschaft": "Gut untersucht ist NAC als Arzneimittel in der Medizin. Daraus folgt kein belegter Nutzen als Nahrungsergänzung für gesunde Menschen.",
     "affiliate_url": null,
     "affiliate_provider": null
   },
   {
     "id": "spirulina",
     "name": "Spirulina",
-    "subtitle": "Die blaue Superalge als Nährstoffbombe",
+    "subtitle": "Eiweißhaltige Mikroalge",
     "category": "Superfood",
     "accent": "blue",
     "icon": "💎",
-    "summary": "Spirulina ist das nährstoffreichste Lebensmittel der Welt – 60–70% hochwertiges Protein und ein komplettes Nährstoffprofil.",
+    "summary": "Spirulina besteht getrocknet zu mehr als der Hälfte aus Eiweiß. Bei üblichen kleinen Mengen ist der Beitrag zur Ernährung aber begrenzt.",
     "wirkung": [
-      "Vollständige Proteinversorgung (alle Aminosäuren)",
-      "Eisen & Blutbildung",
-      "Antioxidativer Schutz (Phycocyanin)",
-      "Cholesterin & Blutfette verbessern",
-      "Energie & Ausdauer steigern"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: getrocknete Mikroalge (Cyanobakterien)",
+      "Enthält viel Eiweiß, wird aber nur in kleinen Mengen gegessen",
+      "Keine verlässliche Quelle für Vitamin B12"
     ],
-    "dosierung": "3–10 g täglich (1–2 Teelöffel Pulver oder 6–15 Tabletten), idealerweise aufgeteilt auf 2 Einnahmen",
-    "beste_form": "Zertifiziertes Bio-Spirulina-Pulver oder -Presslinge – auf Schwermetallfreiheit achten (Herkunftsnachweis wichtig!)",
+    "dosierung": "Keine amtlich festgelegte Tagesmenge. Nicht über die Angabe des Herstellers hinausgehen.",
+    "beste_form": "Ware mit unabhängiger Prüfung auf Schwermetalle, Algengifte und Keime.",
     "kombinationen": [
-      "Vitamin C (erhöht Eisenaufnahme aus Spirulina)",
-      "Chlorella (synergistisch für Entgiftung & Nährstoffversorgung)"
+      "Keine Kombination ist für eine „Entgiftung“ belegt"
     ],
     "kontraindikationen": [
       "Phenylketonurie (PKU): enthält Phenylalanin",
       "Autoimmunerkrankungen: Vorsicht (immunstimulierend)",
       "Gerinnungshemmende Medikamente: Rücksprache"
     ],
-    "wissenschaft": "Gut erforscht. Anerkannt von WHO und NASA als Nahrungsergänzung. Klare Evidenz für Lipidsenkung und antioxidative Wirkung.",
+    "wissenschaft": "Es gibt kleine Studien zu Blutfetten, aber keine zugelassene Aussage dazu. Eine ausgewogene Ernährung ersetzt Spirulina nicht.",
     "affiliate_url": null,
     "affiliate_provider": null
   },
   {
     "id": "melatonin",
     "name": "Melatonin",
-    "subtitle": "Das Schlafhormon für den Biorhythmus",
+    "subtitle": "Hormon des Schlaf-Wach-Rhythmus",
     "category": "Hormon",
     "accent": "blue",
     "icon": "🌙",
-    "summary": "Das körpereigene Dunkelheitshormon – reguliert den Schlaf-Wach-Rhythmus und ist ein starkes Antioxidans.",
+    "summary": "Melatonin ist ein körpereigenes Hormon, das den Schlaf-Wach-Rhythmus mitsteuert. Das BfR rät davon ab, es unkontrolliert und über längere Zeit einzunehmen.",
     "wirkung": [
-      "Einschlafen beschleunigen",
-      "Jetlag ausgleichen",
-      "Schlafrhythmus bei Schichtarbeit",
-      "Starkes Antioxidans (Mitochondrienschutz)",
-      "Immunsystem stärken"
+      "Trägt dazu bei, die Einschlafzeit zu verkürzen (1 mg kurz vor dem Schlafengehen)",
+      "Trägt zur Linderung der subjektiven Jetlag-Empfindung bei (mindestens 0,5 mg)",
+      "Weitere Gesundheitsaussagen sind in der EU nicht zugelassen"
     ],
-    "dosierung": "0,5–3 mg, 30–60 Min. vor dem Schlafengehen (niedrigstmögliche effektive Dosis wählen!)",
-    "beste_form": "Niedrigdosiertes Melatonin (0,5–1 mg) – höhere Dosen führen oft zu Schlaftrunkenheit am nächsten Morgen",
+    "dosierung": "Die EU-Aussage zum Einschlafen bezieht sich auf 1 mg kurz vor dem Schlafengehen. Einen sicheren Richtwert konnte das BfR nicht ableiten. Nur kurzzeitig verwenden.",
+    "beste_form": "Klar deklariertes Präparat mit höchstens 1 mg pro Portion und ohne weitere schlaffördernde Zusätze.",
     "kombinationen": [
-      "Magnesium (synergistisch für Schlafqualität)",
-      "L-Theanin (gemeinsam für entspanntes Einschlafen)",
-      "Ashwagandha (Stressreduktion vor dem Schlafen)"
+      "Nicht mit anderen schlaffördernden Stoffen oder Alkohol kombinieren"
     ],
     "kontraindikationen": [
-      "Autoimmunerkrankungen: Vorsicht",
-      "Antidepressiva (SSRI): ärztliche Rücksprache",
-      "Kinder unter 18: nur nach ärztlicher Empfehlung",
-      "Schwangerschaft: nicht empfohlen"
+      "Kinder, Jugendliche, Schwangere und Stillende: nicht ohne ärztliche Aufsicht",
+      "Leber- oder Nierenerkrankung, Autoimmunerkrankung, Epilepsie: nicht ohne ärztliche Aufsicht",
+      "Antidepressiva, Blutdruckmittel, Gerinnungshemmer: ärztliche Rücksprache",
+      "Kann schläfrig machen: danach nicht Auto fahren"
     ],
-    "wissenschaft": "Sehr gut belegt für Jetlag und Einschlafstörungen. In der EU als Lebensmittelzusatz reguliert (nicht verschreibungspflichtig). Langzeitdaten begrenzt.",
+    "wissenschaft": "Zwei Aussagen sind in der EU zugelassen. Als Arzneimittel ist Melatonin verschreibungspflichtig. Langzeitfolgen sind kaum untersucht.",
     "affiliate_url": null,
     "affiliate_provider": null
   },
   {
     "id": "alpha-liponsaeure",
     "name": "Alpha-Liponsäure",
-    "subtitle": "Das universelle Antioxidans",
+    "subtitle": "Körpereigener Stoff, auch Arzneistoff",
     "category": "Antioxidans",
     "accent": "gold",
     "icon": "⚗️",
-    "summary": "Alpha-Liponsäure ist sowohl wasser- als auch fettlöslich – sie wirkt überall im Körper und regeneriert andere Antioxidantien.",
+    "summary": "Alpha-Liponsäure bildet der Körper selbst. Als Nahrungsergänzung ist sie umstritten, weil sie den Blutzucker stark senken kann.",
     "wirkung": [
-      "Sowohl wasser- als auch fettlöslicher Antioxidanzschutz",
-      "Insulinsensitivität verbessern",
-      "Nervenschutz (diabetische Neuropathie)",
-      "Glutathion regenerieren",
-      "Schwermetall-Chelation"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: körpereigener Stoff im Energiestoffwechsel",
+      "Ein Mangel ist nicht bekannt",
+      "Bei Nervenschäden durch Diabetes nur als Arzneimittel und ärztlich begleitet"
     ],
-    "dosierung": "300–600 mg täglich, nüchtern (Mahlzeit reduziert Absorption um 30–40%)",
-    "beste_form": "R-Alpha-Liponsäure (R-ALA) – die biologisch aktive Form, doppelt so wirksam wie das racemische Gemisch",
+    "dosierung": "Keine sichere Menge festgelegt. Die Europäische Behörde für Lebensmittelsicherheit (EFSA) sieht ein mögliches Risiko für plötzliche starke Unterzuckerungen.",
+    "beste_form": "Für eine medizinische Anwendung ein zugelassenes Arzneimittel nach ärztlicher Beratung.",
     "kombinationen": [
-      "Biotin (ALA kann Biotinaufnahme hemmen – ausgleichen)",
-      "CoQ10 (synergistisch für Mitochondrien)",
-      "Acetyl-L-Carnitin (gemeinsam für Nervenschutz)"
+      "Keine Kombination ist für einen Nutzen belegt"
     ],
     "kontraindikationen": [
+      "Diabetes oder Blutzuckermittel: nur nach ärztlicher Rücksprache",
+      "Zittern, Schwitzen, Verwirrtheit können Zeichen einer Unterzuckerung sein: sofort Hilfe holen",
       "Schilddrüsenunterfunktion: kann T3-Spiegel senken",
       "Thiaminmangel: zuerst beheben",
       "Chemotherapie: ärztliche Rücksprache"
     ],
-    "wissenschaft": "Gut erforscht, besonders für diabetische Neuropathie (klinisch zugelassen in Deutschland). Starke Evidenz für Insulinsensitivität.",
+    "wissenschaft": "Untersucht ist vor allem die Anwendung als Arzneimittel bei diabetischer Nervenschädigung. Für gesunde Menschen ist kein Nutzen belegt.",
     "affiliate_url": "https://amzn.to/4gHIgaM",
     "affiliate_provider": "Amazon"
   },
   {
     "id": "berberine",
     "name": "Berberin",
-    "subtitle": "Das pflanzliche Metformin",
+    "subtitle": "Pflanzenstoff mit Sicherheitsbedenken",
     "category": "Pflanzenstoff",
     "accent": "gold",
     "icon": "🌿",
-    "summary": "Berberin ist ein Pflanzenalkaloid mit beeindruckender Wirkung auf Blutzucker und Stoffwechsel – oft mit Metformin verglichen.",
+    "summary": "Berberin ist ein Pflanzenalkaloid. Laut Verbraucherzentrale darf es in der EU nicht als Nahrungsergänzungsmittel verkauft werden.",
     "wirkung": [
-      "Blutzucker & Insulinsensitivität (AMPK-Aktivierung)",
-      "Cholesterin & Triglyzeride senken",
-      "Darmmikrobiom verbessern",
-      "Gewichtsmanagement",
-      "Herzgesundheit"
+      "Keine von der EU zugelassene Gesundheitsaussage",
+      "Was es ist: Alkaloid, zum Beispiel aus Berberitzenrinde",
+      "Kein Ersatz für Metformin oder andere Medikamente",
+      "Die EFSA sah 2026 in einem Entwurf Sicherheitsbedenken"
     ],
-    "dosierung": "500 mg, 2–3x täglich mit den Mahlzeiten (zu Mahlzeiten wegen Verdauungsverträglichkeit)",
-    "beste_form": "Berberin HCl – höchste Bioverfügbarkeit; neuere Dihydroberberin-Formen (Berberine+) zeigen bessere Aufnahme",
+    "dosierung": "Keine Einnahme ohne ärztliche Begleitung. Eine sichere Tagesmenge ließ sich laut EFSA-Entwurf nicht festlegen.",
+    "beste_form": "Keine Produktform empfohlen.",
     "kombinationen": [
-      "Silymarin/Mariendistel (schützt Leber, verbessert Berberin-Metabolismus)",
-      "Probiotika (Berberin verändert Mikrobiom – ausgleichen)"
+      "Keine Kombination empfohlen"
     ],
     "kontraindikationen": [
       "Schwangerschaft & Stillzeit: absolut kontraindiziert",
-      "Metformin oder Blutzuckermittel: ärztliche Rücksprache (additiver Effekt)",
-      "Leberfunktionsstörungen: Kontrolle"
+      "Kinder und Jugendliche: nicht einnehmen",
+      "Diabetes, Leber- oder Herzerkrankung: nicht einnehmen",
+      "Regelmäßige Medikamente: Wechselwirkungen möglich, ärztlich klären"
     ],
-    "wissenschaft": "Hervorragend erforscht. Über 150 klinische Studien. Vergleichbar wirksam mit Metformin bei Typ-2-Diabetes in direkten Vergleichsstudien.",
+    "wissenschaft": "Es gibt Studien zu Blutzucker und Blutfetten, meist mit kranken Menschen und hohen Mengen. Verordnete Medikamente nie eigenmächtig durch Berberin ersetzen.",
     "affiliate_url": null,
     "affiliate_provider": null
   }
