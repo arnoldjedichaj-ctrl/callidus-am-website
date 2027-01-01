@@ -1,0 +1,18 @@
+// Gruppen der 3D-Welt an der echten Datenbank: node tests/welt-netz-echt.mjs. Legt eine Testgruppe an und räumt sie wieder weg.
+import { ADRESSE } from '../src/scripts/spiel/gruppe.js';
+import { lesFigur, lesLage, packeFigur, packeLage } from '../welt-3d/src/gruppen-daten.js';
+import { verbinde } from '../welt-3d/src/gruppen-netz.js';
+let schlecht = 0; const pruef = (ok, was) => { if (!ok) schlecht++; console.log(ok ? 'ok    ' : 'FALSCH', was); }, warte = (ms) => new Promise((r) => { setTimeout(r, ms); }), gleich = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const figur = { art: 'tropfen', oben: '#12abef', hose: '#000000', haut: '#ffffff', haar: undefined, frisur: 'locken' }, ort = (x) => [x, .1, -120.5, 3.1, 2.4, 2, 46];
+pruef(gleich(lesFigur(packeFigur(figur)), figur), 'Figur bleibt erhalten'); pruef(/^([a-z]{1,12}\.){3}[a-z]{1,12}$/.test(packeFigur(figur)), 'Figur passt zur Regel'); pruef(lesFigur('blau.froh.ohne.ohne') === null, 'Figur der Spielwelt wird nicht angenommen');
+const lang = packeLage([-199.99, -5, -199.99, -3.14, 9.9, 2, 60], 998998, 2 ** 23 - 1); pruef(lang.length <= 48, `längste Lage ${lang.length} Zeichen`); pruef(gleich(lesLage(packeLage(ort(119.25), 5123, 9)), { o: [119.25, .1, -120.5, 3.1, 2.4, 2, 46], t: 5123, maske: 9 }), 'Lage bleibt erhalten');
+const neu = async (o) => { const k = { leute: [], orte: new Map(), rufe: [], schatz: null }; k.w = await verbinde({ name: 'Test', figur, lage: ort(1), beiLeute: (l) => { k.leute = l; }, beiOrt: (id, q) => k.orte.set(id, q), beiRuf: (...r) => k.rufe.push(r.join()), beiSchatz: (d) => { k.schatz = d; }, beiEnde: (t) => { k.ende = t; }, ...o }); return k; };
+const fehler = async (o) => { try { const k = await neu(o); await k.w.weg(); return ''; } catch (e) { return e.message; } };
+const a = await neu({ name: 'Ada' }), { code } = a.w, b = await neu({ code: code.toLowerCase(), name: 'Ben Sehrlangername' }), c = await neu({ code, name: 'Cem' }); await warte(700);
+pruef([a, b, c].every((k) => k.leute.length === 2), 'alle drei sehen die anderen'); pruef(gleich(b.leute.find((p) => p.name === 'Ada')?.figur, figur), 'Figur kommt an');
+a.w.lage(ort(60)); await warte(600); pruef(b.orte.get(a.w.id)?.[0] === 60, 'Ort kommt an'); a.w.ruf('e', 9); b.w.ruf('s', 8); await warte(600); pruef(b.rufe[0] === `${a.w.id},e,9` && a.rufe[0] === `${b.w.id},s,8`, 'Emoji und Satz kommen an');
+a.w.schatz('start'); await warte(600); b.w.schatz('fund', 22); c.w.schatz('fund', 0); await warte(700); pruef([a, b, c].every((k) => gleich(k.schatz?.da, { 0: 'Cem', 22: 'Ben Sehrlang' })), 'Sterne bei allen gleich'); pruef(a.schatz.wurf === c.schatz.wurf, 'gleiche Verstecke');
+await c.w.weg(); await warte(700); pruef(a.leute.length === 1, 'wer geht, verschwindet'); const d = await neu({ code, name: 'Dora' }); await warte(800); pruef(Object.keys(d.schatz?.da || {}).length === 2, 'später Dazugekommene sehen alle Sterne, auch von Gegangenen');
+d.w.schatz('start'); await warte(600); pruef(!Object.keys(a.schatz.da).length && a.schatz.wurf === d.schatz.wurf, 'neu verstecken gilt für alle');
+const rest = await Promise.all(Array.from({ length: 5 }, () => neu({ code }))); await warte(500); pruef(/voll/.test(await fehler({ code })), 'die neunte Person bekommt „voll“'); pruef(/keine Gruppe/.test(await fehler({ code: 'ZZZZ2' })), 'unbekannter Code'); pruef(/gibt es nicht/.test(await fehler({ code: 'AB' })), 'zu kurzer Code');
+await Promise.all([a, b, d, ...rest].map((k) => k.w.weg())); await warte(800); pruef(await (await fetch(`${ADRESSE}/g/${code}.json`)).text() === 'null', 'danach ist nichts gespeichert'); console.log('Fehler:', schlecht); process.exit(schlecht ? 1 : 0);

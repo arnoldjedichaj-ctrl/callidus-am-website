@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Sternwarte</title>
+<link rel="icon" href="data:," />
+<style>
+:root{--text:#f3efe2;--leise:#aebbd0;--gold:#f4c56a;--rand:#33435f}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#060a14;color:var(--text);font:15px/1.45 Inter,"Segoe UI",system-ui,sans-serif}
+#himmel{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+aside,#info{position:fixed;background:rgba(14,20,34,.92);border:1px solid var(--rand);border-radius:12px;padding:14px 16px}
+#klappe{position:fixed;left:14px;top:14px;min-height:44px;background:rgba(14,20,34,.8);display:flex;gap:10px;align-items:center}#klappe span{color:var(--leise)}#klappe b{color:var(--gold);font-weight:600}#zu{float:right;margin:-4px -4px 6px 10px}
+aside{left:14px;top:14px;width:290px;max-height:calc(100% - 28px);overflow:auto;scrollbar-width:thin;scrollbar-color:var(--rand) transparent}
+h1{font-size:20px;margin:0 0 8px}h2{font-size:18px;margin:0 32px 4px 0}p{margin:0 0 8px}.leise{color:var(--leise);font-size:13px}
+label{display:grid;gap:4px;font-size:13px;color:var(--leise);margin:0 0 10px}select,button{font:inherit;color:inherit;background:#1a2438;border:1px solid var(--rand);border-radius:8px;padding:8px 10px}button{cursor:pointer}button:hover{background:#26344f}
+input[type=range]{width:100%;accent-color:var(--gold)}:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.reihe{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}#liste{list-style:none;margin:0 0 8px;padding:0}#liste button{width:100%;text-align:left;border:0;border-top:1px solid var(--rand);border-radius:0;background:none;padding:8px 2px}#liste button:hover{background:#1a2438}#liste small{display:block;color:var(--leise);font-size:13px}
+.schalter{display:flex;align-items:center;gap:8px;color:var(--text)}.schalter input{width:17px;height:17px;margin:0;accent-color:var(--gold)}
+#info{right:14px;bottom:14px;width:300px}#info button{position:absolute;right:8px;top:8px;padding:0 9px;font-size:19px}#zoom{position:fixed;right:14px;top:14px;display:grid;gap:6px}#zoom button{width:44px;height:44px;font-size:21px;padding:0}
+summary{cursor:pointer}details p{font-size:13px;color:var(--leise);margin-top:6px}a{color:var(--gold)}#zeit{color:var(--text);font-size:15px;font-weight:600}
+@media(max-width:700px){aside{right:14px;width:auto;max-height:62%;padding:10px 12px}#zoom{top:auto;bottom:14px;right:14px}#info{left:14px;right:70px;width:auto}h1{font-size:17px}}
+</style>
+</head>
+<body>
+<canvas id="himmel" tabindex="0" aria-label="Sternhimmel. Mit den Pfeiltasten umsehen, mit Plus und Minus vergrößern."></canvas>
+<button id="klappe" aria-expanded="false" aria-controls="tafel"><span id="kurz"></span><b>Einstellungen</b></button>
+<aside id="tafel" hidden>
+  <button id="zu">Ausblenden</button>
+  <h1>Dein Himmel heute Nacht</h1>
+  <label>Ort<select id="ort"></select></label>
+  <label><span>Uhrzeit dort: <span id="zeit"></span></span><input type="range" id="regler" min="0" max="1" step="any" /></label>
+  <div class="reihe"><button id="jetzt">Jetzt</button><button id="lauf" aria-pressed="false">Nacht ablaufen lassen</button></div>
+  <ul id="liste"></ul>
+  <label class="schalter"><input type="checkbox" id="linien" checked /> Sternbilder zeigen</label>
+  <details><summary>Quellen</summary><p>Sterne und Sternbilder: <a target="_blank" rel="noopener" href="https://github.com/ofrohn/d3-celestial">d3-celestial</a>, © 2015 Olaf Frohn, <a target="_blank" id="lizenz" href="#">BSD-Lizenz</a>. Planeten und Mond werden auf deinem Gerät berechnet, die Genauigkeit liegt unter einem halben Grad.</p></details>
+</aside>
+<div id="zoom"><button aria-label="Vergrößern">+</button><button aria-label="Verkleinern">−</button></div>
+<section id="info" aria-live="polite" hidden></section>
+<script type="module" src="/src/sternwarte.js"></script>
+</body>
+</html>

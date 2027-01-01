@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex" />
+<title>callidus Welt: die Webseite in 3D</title>
+<link rel="icon" href="/favicon.png" />
+<meta name="description" content="Die Webseite von callidus A&amp;M als begehbares Haus in 3D: herumlaufen, stöbern und entdecken statt scrollen." />
+<meta name="theme-color" content="#838961" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body class="im-start">
+<canvas id="szene" aria-label="Begehbare 3D-Welt von callidus A&M"></canvas>
+
+<section id="start" aria-labelledby="start-titel">
+  <p class="marke">callidus <b>A&amp;M</b></p>
+  <nav class="ansicht" aria-label="Ansicht der Webseite"><a href="https://www.callidus-am.de/">Webseite lesen</a><span aria-current="page">In 3D begehen</span></nav>
+  <h1 id="start-titel">Komm rein und mach es dir gemütlich.</h1>
+  <p class="start-text">Ein warmes Haus mit dem Weltall in der Mitte. Stöbere in der Bücherei, setz dich an den Kamin, geh durch das Tor ins Gartenhaus oder triff dich mit einer Gruppe.</p>
+  <label class="feld">Name über deinem Kopf<input id="name" maxlength="12" autocomplete="off" placeholder="Spitzname, wenn du magst" /></label>
+  <div id="figur"></div>
+  <button id="los" class="knopf gross" type="button" disabled>Welt wird gebaut …</button>
+  <p class="hilfe nur-maus"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> laufen · <kbd>←</kbd><kbd>→</kbd> oder Maus ziehen: umsehen</p>
+  <p class="hilfe nur-touch">Links wischen: laufen · rechts wischen: umsehen</p>
+  <p class="recht"><a href="https://www.callidus-am.de/impressum/" target="_blank" rel="noopener">Impressum</a> · <a href="https://www.callidus-am.de/datenschutz/" target="_blank" rel="noopener">Datenschutz</a></p>
+</section>
+
+<div id="hud">
+  <div id="ort" role="status"></div>
+  <nav id="leiste" aria-label="Welt">
+    <button type="button" id="b-karte">Karte</button>
+    <button type="button" id="b-korb">Merkliste <span id="korb-zahl">0</span></button>
+    <button type="button" id="b-gruppe">Gruppe</button>
+    <button type="button" id="b-figur">Figur</button>
+    <button type="button" id="b-bild">Bild</button>
+    <a id="b-lesen" href="https://www.callidus-am.de/">Webseite lesen</a>
+  </nav>
+  <div id="rufen"><button type="button" id="b-emoji" aria-label="Emoji zeigen" aria-expanded="false" aria-controls="emojis">😀</button><div id="emojis" role="group" aria-label="Emojis" hidden></div></div>
+  <button type="button" id="ton" hidden></button>
+  <button type="button" id="aktion" hidden><kbd>E</kbd><span></span></button>
+  <button type="button" id="b-schatz" hidden></button>
+  <div id="atem" hidden><b role="status"></b><i></i><small></small><em><span></span></em><div><button type="button" data-a="stimme">Stimme aus</button><button type="button" data-a="ton">Rauschen an</button><button type="button" data-a="ende">Beenden</button></div></div>
+  <div id="blick" role="group" aria-label="Ansicht drehen">
+    <button type="button" id="dl" aria-label="Nach links drehen">⟲</button>
+    <button type="button" id="um">Umdrehen</button>
+    <button type="button" id="dr" aria-label="Nach rechts drehen">⟳</button>
+  </div>
+  <div id="stick" aria-hidden="true"><i></i></div>
+  <button type="button" id="sprung" aria-label="Springen">Sprung</button>
+</div>
+
+<section id="holo" aria-label="Hologramm" hidden>
+  <div id="holo-gruppen" role="group" aria-label="Auswahl"></div>
+  <div id="holo-leiste">
+    <button type="button" id="h-l" aria-label="Vorheriges">‹</button>
+    <div id="holo-text" aria-live="polite"><b></b><small></small></div>
+    <button type="button" id="h-r" aria-label="Nächstes">›</button>
+  </div>
+  <div id="holo-taten"><button type="button" class="knopf" id="h-auf">Öffnen</button><button type="button" id="h-zu">Weiterlaufen</button></div>
+</section>
+
+<aside id="tafel" role="dialog" aria-modal="false" aria-labelledby="tafel-titel" hidden>
+  <button type="button" id="zu" aria-label="Schließen">✕</button>
+  <div id="inhalt" tabindex="-1"></div>
+</aside>
+
+<section id="entdecker" aria-label="Vollansicht" hidden><header><button type="button" class="knopf">Zurück in die Welt</button><b></b></header></section>
+
+<div id="kein-3d" hidden>
+  <h1>3D ist hier nicht verfügbar</h1>
+  <p>Dein Browser kann die Welt nicht darstellen. Alle Inhalte findest du auf der normalen Seite.</p>
+  <a class="knopf" href="https://www.callidus-am.de/">Zur Webseite</a>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
