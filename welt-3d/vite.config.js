@@ -15,5 +15,5 @@ export default defineConfig(({ command }) => ({
   envDir: hier('..'), envPrefix: 'PUBLIC_', // dieselben öffentlichen Firebase-Angaben wie die Webseite
   plugins: [nebenbei],
   server: { host: '127.0.0.1', port: 4395, strictPort: true, fs: { allow: [hier('..')] } },
-  build: { outDir: hier('../dist/welt'), emptyOutDir: true, copyPublicDir: false, chunkSizeWarningLimit: 4000, rollupOptions: { input: [hier('./index.html'), hier('./sterne.html')] } },
+  build: { outDir: hier('../dist/welt'), emptyOutDir: true, copyPublicDir: false, chunkSizeWarningLimit: 4000, rollupOptions: { input: [hier('./index.html'), hier('./sterne.html'), hier('./globus/index.html')] } },
 }));

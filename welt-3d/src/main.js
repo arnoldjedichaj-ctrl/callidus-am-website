@@ -10,6 +10,7 @@ import { EMOJIS } from './gruppen-daten.js';
 import { zeigGruppe, gruppeOffen, zeigUebung, zaehle } from './inhalte2.js';
 import { diff } from './karussell.js';
 import { atem } from './atem.js';
+import { zeigFrage } from './infopoint.js';
 import { Schatzsuche } from './schatz.js';
 import { schliesse, tafelOffen, zeigFigur, zeigKarte, zeigKorb, zeigEinstellungen, setzeKarte, figurWahl, nameFeld } from './inhalte.js';
 
@@ -60,7 +61,7 @@ addEventListener('resize', groesse);
 const tasten = new Set(), stick = { x: 0, y: 0, id: null }, TAST = { KeyW: 'v', ArrowUp: 'v', KeyS: 'z', ArrowDown: 'z', KeyA: 'l', KeyD: 'r', ArrowLeft: 'dl', ArrowRight: 'dr', ShiftLeft: 's', ShiftRight: 's', Space: 'h' };
 const umdrehen = () => { cam.soll += Math.PI; gedreht = true; };
 addEventListener('keydown', (e) => {
-  if (!laeuft || welt.pause) return; if (e.target.matches?.('input') && e.code !== 'Escape') return; const auf = tafelOffen(), knopf = e.target.closest?.('button,summary,a');
+  if (!laeuft || welt.pause) return; if (e.target.matches?.('input,textarea') && e.code !== 'Escape') return; const auf = tafelOffen(), knopf = e.target.closest?.('button,summary,a');
   if (e.code === 'Escape') return auf ? schliesse() : sitz ? steh() : verlasse();
   if (e.code === 'KeyM' && !e.repeat) return auf ? schliesse() : zeigKarte();
   if (auf && e.target.closest?.('#tafel') && (e.code === 'Space' || e.code.startsWith('Arrow') || e.code === 'Tab')) return;
@@ -73,6 +74,7 @@ addEventListener('keyup', (e) => tasten.delete(TAST[e.code])); addEventListener(
 
 welt.boden = (p) => sitz ? 0 : bodenHoehe(p.x, p.z, p.y);
 const flaeche = $('#szene'), strahl = new THREE.Raycaster(), maus = new THREE.Vector2(); let zieh = null;
+const tippe = (x, y) => { if (holo || tafelOffen()) return null; const l = welt.tippbar.filter(({ o }) => { const m = o.matrixWorld.elements; return welt.wo(m[12], m[14]) === welt.wo(sp.p.x, sp.p.z) && Math.hypot(m[12] - sp.p.x, m[14] - sp.p.z) < 9; }); maus.set(x / innerWidth * 2 - 1, 1 - y / innerHeight * 2); strahl.setFromCamera(maus, kamera); const t = strahl.intersectObjects(l.map(({ o }) => o), false)[0]; return t ? l.find(({ o }) => o === t.object) : null; };
 const triffPlanet = (x, y) => { if (holo || Math.hypot(sp.p.x, sp.p.z) > 13) return null; maus.set(x / innerWidth * 2 - 1, 1 - y / innerHeight * 2); strahl.setFromCamera(maus, kamera); return strahl.intersectObjects(welt.planeten, true).find((t) => t.object.userData.ort)?.object || null; };
 function triff(x, y) { // Karte unter dem Zeiger
   maus.set(x / innerWidth * 2 - 1, 1 - y / innerHeight * 2); strahl.setFromCamera(maus, kamera); let best = null;
@@ -88,13 +90,13 @@ flaeche.addEventListener('pointerdown', (e) => {
 });
 flaeche.addEventListener('pointermove', (e) => {
   if (e.pointerId === stick.id) { let x = (e.clientX - stick.sx) / 46, y = (e.clientY - stick.sy) / 46; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l; } stick.x = x; stick.y = y; $('#stick i').style.transform = `translate(${x * 34}px,${y * 34}px)`; return; }
-  if (!zieh) { if (e.pointerType === 'mouse' && laeuft) { const t = triff(e.clientX, e.clientY); for (const k of welt.karussells) k.zeig = t?.k === k ? t.karte : null; const pl = t ? null : triffPlanet(e.clientX, e.clientY); for (const m of welt.planeten) { m.userData.zeig = !!pl && pl.parent === m; if (m.userData.zeig) m.userData.halt = .4; } flaeche.style.cursor = t || pl ? 'pointer' : ''; } return; }
+  if (!zieh) { if (e.pointerType === 'mouse' && laeuft) { const t = triff(e.clientX, e.clientY); for (const k of welt.karussells) k.zeig = t?.k === k ? t.karte : null; const pl = t ? null : triffPlanet(e.clientX, e.clientY); for (const m of welt.planeten) { m.userData.zeig = !!pl && pl.parent === m; if (m.userData.zeig) m.userData.halt = .4; } flaeche.style.cursor = t || pl || tippe(e.clientX, e.clientY) ? 'pointer' : ''; } return; }
   if (e.pointerId !== zieh.id) return; const dx = e.clientX - zieh.x, dy = e.clientY - zieh.y; zieh.x = e.clientX; zieh.y = e.clientY; zieh.weg += Math.abs(dx) + Math.abs(dy);
   if (zieh.k) zieh.k.ziehe(dx * (holo ? 3.1 / Math.min(innerWidth, 900) * Math.max(.55, 3.4 / zieh.k.r) : .006));
   else { cam.soll -= dx * .0056; cam.neig = Math.max(welt.offen ? -1.1 : -.3, Math.min(1.2, cam.neig + dy * .004)); cam.frei = 2.5; if (zieh.weg > 60) gedreht = true; }
 });
 const los = (e) => {
-  if (e.pointerId === stick.id) { stick.id = null; stick.x = stick.y = 0; $('#stick i').style.transform = ''; } if (zieh?.id !== e.pointerId) return; const z = zieh; zieh = null; if (z.planet && z.weg < 7 && e.type === 'pointerup') return reise(z.planet); if (!z.k) return; z.k.griff = false;
+  if (e.pointerId === stick.id) { if (e.type === 'pointerup' && Math.hypot(e.clientX - stick.sx, e.clientY - stick.sy) < 7) tippe(e.clientX, e.clientY)?.auf(); stick.id = null; stick.x = stick.y = 0; $('#stick i').style.transform = ''; } if (zieh?.id !== e.pointerId) return; const z = zieh; zieh = null; if (z.planet && z.weg < 7 && e.type === 'pointerup') return reise(z.planet); if (!z.k) { if (z.weg < 7 && e.type === 'pointerup') tippe(e.clientX, e.clientY)?.auf(); return; } z.k.griff = false;
   if (z.weg < 7 && e.type === 'pointerup' && z.karte) { if (!holo) betrete(z.k, z.karte); else if (z.karte === holo.vorne()) oeffneVorn(); else holo.zu(z.karte); }
 };
 flaeche.addEventListener('pointerup', los); flaeche.addEventListener('pointercancel', los);
@@ -135,7 +137,7 @@ atem.gruppe = () => !!gruppe.zu;
 atem.start = (nr, t0) => { verlasse(); steh(); tasten.clear(); if (welt.orte[21] !== welt.orte[welt.wo(sp.p.x, sp.p.z)]) reise(welt.orte[21]); atemPlatz(); sp.v.set(0, 0, 0); sp.blick = 0; for (const a of [ich, welt.atem.vor]) { a.takt0 = t0; a.mach(nr); } cam.fahrt = 0; };
 atem.halt = () => { const { mitte: m, vor } = welt.atem; ich.lass(); vor.takt0 = 0; vor.mach(20 + 1); vor.gruppe.position.x = m.x + 1.15; welt.fest = null; cam.gier = cam.soll = 0; cam.neig = .13; sp.blick = Math.PI; };
 const schatz = new Schatzsuche({ szene, welt, ich, gruppe, spieler: () => sp.p, wo: welt.wo }); schatz.sag = melde; gruppe.beiSchatz = (d) => schatz.empfang(d); welt.tu.schatz = () => schatz.zeig(); setzeKarte({ schatz: () => schatz.zeig() });
-$('#b-gruppe').addEventListener('click', () => gruppenTafel()); $('#b-emoji').addEventListener('click', () => { const l = $('#emojis'); l.hidden = !l.hidden; $('#b-emoji').setAttribute('aria-expanded', !l.hidden); });
+$('#b-gruppe').addEventListener('click', () => gruppenTafel()); $('#b-frage').addEventListener('click', () => zeigFrage(welt.orte[Math.max(0, welt.wo(sp.p.x, sp.p.z))])); $('#b-emoji').addEventListener('click', () => { const l = $('#emojis'); l.hidden = !l.hidden; $('#b-emoji').setAttribute('aria-expanded', !l.hidden); });
 EMOJIS.forEach((x, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x; b.onclick = () => gruppe.rufe('e', i); $('#emojis').append(b); });
 
 /* ---------- Bewegung ---------- */

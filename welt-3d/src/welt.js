@@ -9,12 +9,13 @@ import { Karussell, textKarte } from './karussell.js';
 import * as I from './inhalte.js';
 import { plan, bauen } from './anbau.js';
 import { plan as planNeben, schritte as nebenSchritte, NEBEN, oeffne } from './entdecken.js';
+import { infopoint } from './infopoint.js';
 
 export const HALLE = 13, TIEF = 13, D = HALLE + TIEF / 2, T = Math.tan(Math.PI / 8), H = 4.5, LOCH = 4.4, HX = 120; // HX: Abstand zum zweiten Haus
 export const hb = (z) => (D - z) * T; // halbe Raumbreite an der Stelle z, +6.5 = Tür, -6.5 = Fenster
 
 export function baueWelt(szene, renderer) {
-  const b = new Bau(szene); b.renderer = renderer; b.leute = []; b.sitze = []; b.tore = []; b.tu = {}; const schon = new Set(szene.children); himmel(szene, renderer, b.laufend); const fern = new THREE.Group(), weg = szene.children.filter((o) => !schon.has(o)), zuvor = new Set([...schon, ...weg]);
+  const b = new Bau(szene); b.renderer = renderer; b.leute = []; b.tippbar = []; b.sitze = []; b.tore = []; b.tu = {}; const schon = new Set(szene.children); himmel(szene, renderer, b.laufend); const fern = new THREE.Group(), weg = szene.children.filter((o) => !schon.has(o)), zuvor = new Set([...schon, ...weg]);
   const liste = [
     ['Bücherei', F.gold, { wand: '#d8b98c', boden: 'dielen:#c39a75', teppich: '#8c3b2e', fenster: 1 }, buecherei],
     ['Wissensgarten', F.mint, { holz: 'putz:#838961', wand: '#e9ecd5', boden: 'dielen:#ddbd99', teppich: '#838961', fenster: 2 }, garten],
@@ -30,8 +31,8 @@ export function baueWelt(szene, renderer) {
     const a = -Math.PI / 2 + i * Math.PI / 4, x = Math.cos(a) * D, z = Math.sin(a) * D, r = b.rahmen(x, z, Math.atan2(-x, -z)); r.farbe = farbe; r.art = art; r.name = name;
     b.orte.push({ name, x, z, r: 5, farbe, eingang: r.welt(0, 0, 5.4), blick: r.th + Math.PI }); return { r, einrichten };
   });
-  plan(b); planNeben(b); for (const { r, einrichten } of raeume) { b.stueck = 'halle'; hallenwand(r, r.name, r.farbe); b.stueck = r.name; raum(r, r.art); einrichten(b, r); }
-  b.stueck = 'halle'; halle(b); b.fertig(); for (const o of szene.children) if (!zuvor.has(o)) o.userData.ort ??= 'halle'; const vor = new Set(szene.children); b.stueck = 'aussen'; asteroiden(b); staub(szene, b); b.fertig(); weg.push(...szene.children.filter((o) => !vor.has(o))); szene.add(fern); fern.add(...weg); // Sterne und Planeten ziehen beim Hauswechsel mit
+  plan(b); planNeben(b); for (const { r, einrichten } of raeume) { b.stueck = 'halle'; hallenwand(r, r.name, r.farbe); b.stueck = r.name; raum(r, r.art); einrichten(b, r); infopoint(b, r, b.orte.find((o) => o.name === r.name)); }
+  b.stueck = 'halle'; halle(b); infopoint(b, b.rahmen(0, 0), b.orte[0]); b.fertig(); for (const o of szene.children) if (!zuvor.has(o)) o.userData.ort ??= 'halle'; const vor = new Set(szene.children); b.stueck = 'aussen'; asteroiden(b); staub(szene, b); b.fertig(); weg.push(...szene.children.filter((o) => !vor.has(o))); szene.add(fern); fern.add(...weg); // Sterne und Planeten ziehen beim Hauswechsel mit
   const was = { Bücherei: `${I.regale.reduce((s, r) => s + r.buecher.length, 0)} Bücher und ${I.kategorien.reduce((s, k) => s + k.artikel.length, 0)} Artikel`, Laden: 'Unsere drei Produkte', Kurskino: 'Stress-Reset und Mental Load', Wissensgarten: `${I.wissen.length} Nährstoffe zum Nachlesen`, Kinderhaus: 'Callis Kinderbücher', Klanggarten: `${I.audios.length} Audio-Sitzungen`, 'Apps & Spiele': 'NEXUS, MOMUS, KAIROS, LUCIDUS, Wattrennen, Die Zeitbande', Kaminzimmer: 'Fragen & Antworten und dein Bereich', Sternenhalle: 'Das callidus Universum und der Gesundheits-Kompass' };
   for (const o of b.orte) o.was ??= was[o.name];
   // Zwei Häuser: Nummern 0..8 und 9..17 (jeweils erst die Mitte, dann acht Räume), -1 = außerhalb

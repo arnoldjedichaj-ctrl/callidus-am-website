@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Die Welt, jetzt</title>
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="./globus.css">
+</head>
+<body>
+<canvas id="kugel" aria-label="Drehbare Weltkugel"></canvas>
+<canvas id="namen" aria-hidden="true"></canvas>
+<aside id="links">
+  <header><h1>Die Welt, jetzt</h1><p id="uhr"></p><button type="button" id="klappe" aria-expanded="true" aria-controls="links">Weniger</button></header>
+  <form id="suche"><input id="wort" type="search" placeholder="Land oder Stadt" aria-label="Suchen" list="vorschlag" autocomplete="off"><datalist id="vorschlag"></datalist></form>
+  <p id="suchinfo" role="status"></p>
+  <div id="ebenen"></div>
+  <div class="reihe"><button id="zufall">Zufälliger Ort</button><button id="drehen" aria-pressed="true">Drehen</button></div>
+  <button id="quizlos">Länderquiz: Wo liegt das?</button>
+  <p id="stand" class="leise"></p>
+  <details id="quellen"><summary>Quellen und Lizenzen</summary>
+    <p><b>Erdbeben:</b> <a target="_blank" rel="noopener" href="https://earthquake.usgs.gov/">U.S. Geological Survey</a>.</p>
+    <p><b>Raumstation:</b> Bahndaten der <a target="_blank" rel="noopener" href="https://spotthestation.nasa.gov/">NASA</a>.</p>
+    <p><b>Erdbilder:</b> NASA Earth Observatory, Blue Marble und Black Marble, über <a target="_blank" rel="noopener" href="https://earthdata.nasa.gov/gibs">NASA GIBS</a>.</p>
+    <p><b>Grenzen und Namen:</b> Made with <a target="_blank" rel="noopener" href="https://www.naturalearthdata.com/">Natural Earth</a>.</p>
+    <p><b>Wetter:</b> Messungen an Flughäfen, gesammelt vom <a target="_blank" rel="noopener" href="https://aviationweather.gov/">U.S. National Weather Service (NOAA)</a>.</p>
+    <p><b>Polarlicht und Wirbelstürme:</b> <a target="_blank" rel="noopener" href="https://www.swpc.noaa.gov/">NOAA Space Weather Prediction Center</a>, <a target="_blank" rel="noopener" href="https://www.ncei.noaa.gov/products/international-best-track-archive">NOAA IBTrACS</a> und National Hurricane Center.</p>
+    <p><b>Vulkane:</b> <a target="_blank" rel="noopener" href="https://www.ngdc.noaa.gov/hazard/volcano.shtml">NOAA NCEI</a>, Aschewarnungen über aviationweather.gov, <a target="_blank" rel="noopener" href="https://volcanoes.usgs.gov/">USGS Volcano Hazards Program</a>.</p>
+    <p><b>Livebild der Raumstation:</b> NASA, über YouTube, erst nach deinem Klick.</p>
+    <p><b>Technik:</b> <a target="_blank" rel="noopener" href="https://github.com/mrdoob/three.js/blob/dev/LICENSE">three.js</a> (MIT).</p>
+    <p>NASA, USGS und NOAA unterstützen oder empfehlen diese Seite nicht.</p>
+  </details>
+</aside>
+<section id="info" aria-live="polite" hidden><button id="zu" aria-label="Schließen">×</button><div id="inhalt"></div></section>
+<div id="tipp" hidden></div>
+<script type="module" src="./globus.js"></script>
+</body>
+</html>
