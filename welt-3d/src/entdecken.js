@@ -5,15 +5,16 @@ import * as W from './welt.js';
 import { sternwarte, atemgarten } from './himmelsraeume.js';
 import { gewaechshaus } from './gewaechshaus.js';
 import { leinwand, bildTextur, F, SERIF, SANS } from './bau.js';
+import { infopoint } from './infopoint.js';
 
 export const NEBEN = [[0, 120], [120, 120], [0, 180], [120, 180], [-120, 120]]; // Mittelpunkte, Orte Nummer 18 bis 22; 120 = HX in welt.js (hier beim Laden noch nicht verfügbar)
-const KUGEL = '/welt-globus/', ATLAS = '/welt-atlas/', BILDER = '/assets/welt/', DATEN = `${import.meta.env.BASE_URL}daten/`;
-const VOLL = import.meta.env.DEV; // Vollansichten von Globus und Atlas nur zu Hause: Kamerabilder rechtlich offen, Texte im Atlas fachlich ungeprüft
+const KUGEL = `${import.meta.env.BASE_URL}globus/`, ATLAS = '/welt-atlas/', BILDER = '/assets/welt/', DATEN = `${import.meta.env.BASE_URL}daten/`;
+const VOLL = import.meta.env.DEV; // Körper-Atlas nur zu Hause: Texte fachlich ungeprüft
 const ART = [
   ['Globusraum', F.blau, { wand: '#8fa9b8', boden: 'dielen:#b89272', teppich: '#2f4f68', fenster: 2 }, globus, 'Die Erde mit Tag und Nacht, Raumstation, Erdbeben und Weltzeit'],
   ['Körperraum', F.koralle, { wand: '#dcc4ae', boden: 'dielen:#cfae8c', teppich: '#7f3f38', fenster: 0 }, koerper, 'Skelett, Organe und Muskeln als drehende 3D-Modelle'],
   ['Sternwarte', '#a9c4ff', { wand: '#4a5578', boden: 'dielen:#9c7a5e', teppich: '#2d3a66', fenster: 2, offen: true, ein: [-1.9, 2.6], tor: ['Sternenhalle', 0, F.gold] }, sternwarte((...a) => oeffne(...a)), 'Der echte Himmel heute Nacht mit Planeten, Mond und Sternbildern'],
-  ['Atemgarten', '#ffb3a6', { holz: 'putz:#838961', wand: '#e9ecd5', boden: 'gruen:#a3aa9a', teppich: '#838961', fenster: 2, offen: true, ein: [-2.7, 3.9], blick: Math.PI - .3 }, atemgarten, 'Neun Atemübungen zum Mitmachen: ruhig, mit Bewegung oder anstrengend'],
+  ['Atemgarten', '#ffb3a6', { holz: 'putz:#838961', wand: '#e9ecd5', boden: 'gruen:#a3aa9a', teppich: '#838961', fenster: 2, offen: true, info: [[-4, 3.2], [-3.5, 3], [-4.5, 3.5]], ein: [-2.7, 3.9], blick: Math.PI - .3 }, atemgarten, 'Neun Atemübungen zum Mitmachen: ruhig, mit Bewegung oder anstrengend'],
   ['Gewächshaus', '#a9cf7a', { holz: 'putz:#838961', wand: '#eef0dc', boden: 'dielen:#c3aa88', teppich: '#838961', fenster: 2, offen: true, grund: .66, ein: [.35, 3.4], tor: ['Küche', 14, F.gold] }, gewaechshaus, 'Deine eigene Pflanze wächst mit jeder erledigten Tagesaufgabe'],
 ];
 export function plan(b) {
@@ -22,7 +23,7 @@ export function plan(b) {
 export const schritte = (b) => b.neben.map(({ r, einrichten, o }) => () => {
   b.stueck = r.name; W.raum(r, r.art); const z = W.TIEF / 2;
   r.kiste('holz:#7b5a3f', 6.7, 3.7, .1, 0, 0, z + .02); for (let i = -3; i <= 3; i++) r.kiste('holz:#6a4b34', .05, 3.6, .04, i * .92, 0, z - .05); W.rahmenHolz(r, z - .17, 3.2, 2, 1.5, .4); r.sperre(11, 5, .3, 0, 0, z, { wand: true });
-  W.tor(b, r.x + 4.1, r.z + 5.05, Math.PI + .35, ...(r.art.tor || ['Gartenhaus', 9, F.mint])); einrichten(b, r, o); const g = b.grund; b.grund = r.art.grund || g; b.fertig(r.name); b.grund = g;
+  W.tor(b, r.x + 4.1, r.z + 5.05, Math.PI + .35, ...(r.art.tor || ['Gartenhaus', 9, F.mint])); einrichten(b, r, o); infopoint(b, r, o, r.art.info); const g = b.grund; b.grund = r.art.grund || g; b.fertig(r.name); b.grund = g;
 });
 
 /* ---------- Vollansicht ---------- */
@@ -43,8 +44,8 @@ function globus(b, r, ort) {
   r.zylinder('holz:#78563c', .16, .3, .3, 0, .25, z, 32); r.reif('gold', R + .16, .035, 0, y, z, 0, 0); for (const s of [-1, 1]) r.zylinder('gold', .03, .03, .16, 0, s > 0 ? y + R : y - R - .16, z, 12);
   const g = new THREE.Group(), tag = bildTextur(BILDER + 'tag.jpg'), nacht = bildTextur(BILDER + 'nacht.jpg'), so = { value: sonne(Date.now()) };
   g.add(new THREE.Mesh(new THREE.SphereGeometry(R, 72, 48), new THREE.ShaderMaterial({ uniforms: { t: { value: tag }, n: { value: nacht }, so }, vertexShader: 'varying vec2 u;varying vec3 p,v,w;void main(){u=uv;p=normalize(position);vec4 q=modelViewMatrix*vec4(position,1.);v=normalize(-q.xyz);w=normalize(normalMatrix*normal);gl_Position=projectionMatrix*q;}', fragmentShader: 'varying vec2 u;varying vec3 p,v,w;uniform sampler2D t,n;uniform vec3 so;void main(){float h=smoothstep(-.12,.2,dot(normalize(p),so));vec3 c=mix(texture2D(n,u).rgb*1.5+texture2D(t,u).rgb*.12,texture2D(t,u).rgb*1.25,h);c+=vec3(.25,.5,.9)*pow(1.-max(0.,dot(normalize(w),normalize(v))),3.)*.7;gl_FragColor=vec4(c,1.);\n#include <colorspace_fragment>\n}' })));
-  const iss = new THREE.Mesh(new THREE.SphereGeometry(.035, 14, 10), new THREE.MeshBasicMaterial({ color: '#ffffff' })), beben = new THREE.Group(); iss.visible = false; g.add(iss, beben); r.haenge(g, 0, y, z, -1.75);
-  r.lampe(0, 3.1, z + 1.6, 1.4, '#cfe4ff', 0); r.rund(R + .1, 3, 0, 0, z); if (VOLL) r.ding(0, 1.6, z, 'Weltkugel öffnen', auf, 3.6);
+  const iss = new THREE.Mesh(new THREE.SphereGeometry(.035, 14, 10), new THREE.MeshBasicMaterial({ color: '#ffffff' })), beben = new THREE.Group(); iss.visible = false; g.add(iss, beben); r.haenge(g, 0, y, z, -1.75); b.tippbar.push({ o: g.children[0], auf });
+  r.lampe(0, 3.1, z + 1.6, 1.4, '#cfe4ff', 0); r.rund(R + .1, 3, 0, 0, z); r.ding(0, 1.6, z, 'Weltkugel öffnen', auf, 3.6);
   // Tafel an der Wand: was gerade los ist
   const cv = document.createElement('canvas'); cv.width = 1200; cv.height = 800; const q = cv.getContext('2d'), tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
   let bahn = [], liste = null, wetter = {}, stand = 0, vom = 0, fehler = false;
@@ -64,7 +65,7 @@ function globus(b, r, ort) {
   }, rot = new THREE.MeshBasicMaterial({ color: '#ff5a3c' });
   mal(); { const [x, zz, a] = W.seite(-1, .5, .12); W.bild(r, tex, 3.9, 2.6, x, 2.35, zz, a); } ort.beim = hol;
   let takt = 0; b.laufend.push((t, dt, kam) => { if (Math.hypot(kam.x - r.x, kam.z - r.z) > 14) return; g.rotation.y += dt * .07; if ((takt += dt) > 5) { takt = 0; hol(); mal(); } });
-  if (VOLL) W.pult(r, 2.9, 1.9, -.45, 'Weltkugel öffnen', auf); W.sofa(b, r, 6.4, -2.4, -Math.PI / 2 - .39, '#3f6474', 2.4, '#e3c48f'); W.sessel(b, r, -5.6, -4.3, Math.PI / 3, '#b5673f');
+  W.pult(r, 2.9, 1.9, -.45, 'Weltkugel öffnen', auf); W.sofa(b, r, 6.4, -2.4, -Math.PI / 2 - .39, '#3f6474', 2.4, '#e3c48f'); W.sessel(b, r, -5.6, -4.3, Math.PI / 3, '#b5673f');
   W.stehlampe(r, -7.6, -5.2, 2.4); W.stehlampe(r, 7.9, -5.1, 2.4); W.pflanze(r, -4.6, 4.6, 1.3, 2); W.tisch(r, 4.4, -4.6); W.stapel(r, 4.35, .51, -4.6, 3, .4); { const [x, zz, a] = W.seite(1, .42, .3); W.regal(r, x, zz, a, 2.2); }
   for (const [x, zz] of [[-3.4, 2.8], [3.4, 2.8]]) W.haengelampe(r, x, zz, 3.1, 2.4); r.lampe(0, 3.4, 3.6, 1.3, '#ffcf94', 0); r.lampe(-5, 2.8, -2, 1.3, '#ffdcb0', 0); r.lampe(5, 2.8, -2, 1.3, '#ffdcb0', 0);
 }

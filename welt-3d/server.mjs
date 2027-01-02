@@ -4,7 +4,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { networkInterfaces } from 'node:os';
 import { extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-const ORT = fileURLToPath(new URL('../dist', import.meta.url)), PORT = 4396, host = process.argv.includes('--nur-hier') ? '127.0.0.1' : '0.0.0.0';
+const ORT = fileURLToPath(new URL('../dist', import.meta.url)), PORT = Number(process.env.PORT) || 4396, host = process.argv.includes('--nur-hier') ? '127.0.0.1' : '0.0.0.0';
 const ART = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.mp3': 'audio/mpeg', '.woff2': 'font/woff2', '.pdf': 'application/pdf' };
 createServer(async (req, res) => {
   let p; try { p = decodeURIComponent(new URL(req.url, 'http://x').pathname); } catch { res.writeHead(400); return res.end(); } if (p.endsWith('/')) p += 'index.html';

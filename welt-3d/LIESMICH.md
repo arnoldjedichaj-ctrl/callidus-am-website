@@ -5,7 +5,9 @@ Begehbare 3D-Fassung der Webseite, online unter /welt/ (seit 01.01.2027). Zugang
 ## Online-Betrieb
 - `npm run build` baut erst die Webseite, dann die Welt nach `dist/welt` und zuletzt die Abzüge (`scripts/welt-daten.mjs`). Nur die Welt: `npm run build:welt`. Die Seite wird alle vier Stunden neu gebaut, so bleiben Erdbeben, Raumstation, Temperaturen und Rezeptbilder frisch.
 - Kein eigener Server. Gruppen laufen über die Firebase Realtime Database der Spiele (`src/gruppen-netz.js`, Projekt wattrennen-online, Bereich `g/`, dieselben Regeln wie die LUCIDUS-Spielwelt). Das Format in `src/gruppen-daten.js` ist auf diese Regeln zugeschnitten: Namen höchstens 12 Zeichen, Lage höchstens 48. Prüfung an der echten Datenbank: `node tests/welt-netz-echt.mjs`.
-- Nur zu Hause gibt es die Vollansichten von Weltkugel und Körper-Atlas (`VOLL` in `src/entdecken.js`, Ordner `weltkugel-sauber` und `koerper-atlas` neben dem Projekt). Vor dem Freischalten: Kameras Island und London bestätigen lassen, Datenschutz der Straßenbilder klären, Atlas-Texte fachlich prüfen lassen.
+- Weltkugel (`globus/`, seit 02.01.2027 online): eigene Fassung von `weltkugel-sauber` ohne Kameras und Flugzeuge, die Messwerte kommen als Abzug (`scripts/welt-quellen/`). Grundsatz: Besucher rufen keinen Messdienst selbst auf. Kameras erst nach Klärung von Island und London und des Datenschutzes bei Straßenbildern, Flugzeuge brauchen einen Server.
+- Nur zu Hause gibt es die Vollansicht des Körper-Atlas (`VOLL` in `src/entdecken.js`, Ordner `koerper-atlas` neben dem Projekt). Vor dem Freischalten die Atlas-Texte fachlich prüfen lassen.
+- Infopoints (`src/infopoint.js`): derselbe Assistent wie auf der Webseite (`askCallidus`, 30 Fragen am Tag je Browser). Der Platz im Raum wird beim Bauen gesucht, damit er Möbel, Tore und Sternverstecke nicht verstellt. Die Funktion antwortet nur der Webseite und `localhost:4321`, zum Testen also `dist` dort ausliefern (`PORT=4321 node welt-3d/server.mjs --nur-hier`).
 - Datenschutz: Abschnitt 30 in `src/data/legal-pages.json`. Neue Dienste oder Datenarten dort nachtragen.
 
 ## Aufbau

@@ -177,3 +177,8 @@ body.im-atem #aktion,body.im-atem #blick,body.im-atem #rufen,body.im-atem #sprun
 @media (max-width:640px){#leiste{flex-wrap:wrap}#leiste a{order:-1;padding:.5rem .7rem;font-size:.86rem}}
 #start{justify-content:safe center;scrollbar-width:thin;scrollbar-color:rgba(245,247,233,.4) transparent}
 @media (max-height:820px) and (min-width:641px){#start{gap:.7rem;padding-block:1.1rem}#start h1{font-size:2rem}#start .start-text{font-size:.95rem;line-height:1.4}.ansicht{font-size:.88rem}.ansicht a,.ansicht span{padding:.35rem .8rem}}
+
+/* Infopoint */
+.feld textarea{font:inherit;font-size:1.05rem;font-weight:500;width:100%;padding:.6rem .8rem;border-radius:10px;border:1.5px solid var(--olive);background:#fff;color:var(--tinte);resize:vertical;min-height:72px}.feld textarea::placeholder{color:#626b58}
+.gespraech{display:grid;gap:.6rem;margin:.9rem 0}.gespraech:empty{display:none}.blase{background:#e9ecd5;border-radius:12px;padding:.35rem .95rem;justify-self:start;max-width:100%;overflow-wrap:anywhere}.blase.ich{background:var(--knopf);color:var(--creme);justify-self:end;max-width:85%}.blase details{border:0}.blase a{color:inherit}
+#b-frage{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;background:var(--knopf);color:var(--creme);font:700 1.5rem/1 Baskerville,Georgia,serif}#b-frage:hover{background:#565c3a}
