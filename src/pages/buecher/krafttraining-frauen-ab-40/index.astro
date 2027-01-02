@@ -7,8 +7,8 @@ import { books } from '../../../data/books.js';
 const asset = '/assets/books/krafttraining-frauen-ab-40';
 const companionPdf = '/downloads/krafttraining-frauen-ab-40-vorlagen.pdf';
 const readingSample = `${asset}/leseprobe.pdf`;
-// Amazon.de-Suche nach Titel, bis die deutsche Ausgabe eine ASIN hat.
-const amazonUrl = 'https://www.amazon.de/s?k=Krafttraining+f%C3%BCr+Frauen+ab+40+Callidus';
+// Taschenbuch; die Kindle-Ausgabe (B0HMNWJ6RP) ist auf derselben Amazon-Seite wählbar.
+const amazonUrl = 'https://www.amazon.de/dp/B0HMNCP4HM';
 
 const inside = [
   { title: '24 Einheiten, komplett ausgeschrieben', text: 'Jedes Training des 12-Wochen-Plans mit Übungen, Sätzen, Wiederholungen, Pausen und einer einfachen Regel, wann du mehr Gewicht nimmst.', accent: 'mint' },
@@ -148,7 +148,7 @@ const foodBooks = books.filter((b) => b.series === 'besser-essen-40').sort((a, b
         <a class="button primary" href={amazonUrl} target="_blank" rel="noopener">Bei Amazon ansehen</a>
       </div>
       <p class="st-note">
-        Preise für Amazon.de. Neue Titel erscheinen erst nach einigen Tagen in der Amazon-Suche.
+        Preise für Amazon.de. Taschenbuch und Kindle findest du auf derselben Amazon-Seite.
       </p>
     </div>
   </section>
