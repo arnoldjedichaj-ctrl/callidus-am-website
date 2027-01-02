@@ -114,8 +114,8 @@ export const books = [
     teaser: 'Band 2 von „Seele trifft Zukunft“: eine Familie, vierzehn Jahre, jeder Wendepunkt zweimal erzählt. Zehn Kapitel über Stille, Sehnsucht und Abschied, mit Quellen, zehn Übungen und sieben stillen Abenden.',
     href: '/buecher/die-toten-schreiben-zurueck/',
     cover: '/assets/books/die-toten-schreiben-zurueck/cover.jpg',
-    status: 'Erscheint in Kürze',
-    isNew: false,
+    status: 'Neu erschienen',
+    isNew: true,
   },
   {
     id: 'protein-einfach-ersetzen',
