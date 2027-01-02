@@ -15,6 +15,7 @@ const WORDS = {
   'fette-einfach-tauschen': 'fett fette butter cholesterin omega essen ernährung',
   'protein-einfach-ersetzen': 'protein eiweiß fleisch vegetarisch essen ernährung',
   'ballaststoffe-einfach-steigern': 'ballaststoffe darm verdauung essen ernährung',
+  'reinkarnation-ohne-sterben': 'ki seele reinkarnation wiedergeburt kopie erinnerung spiritualität',
   'dein-feed-ist-dein-karma': 'ki seele feed social spiritualität handy',
   'beichte-bei-der-maschine': 'ki seele beichte glaube spiritualität',
   'die-toten-schreiben-zurueck': 'ki seele tod trauer abschied spiritualität',
