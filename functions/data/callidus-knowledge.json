@@ -3226,7 +3226,7 @@
         "taschenbuch",
         "lesen"
       ],
-      "text": "Im Bücherregal unter /buecher/ stehen alle Bücher von Callidus nach Rubriken, mit kostenlosen Vordrucken und Materialien. Sport & Energie: „Krafttraining ohne Bodenübungen für Frauen ab 40“, „Krafttraining für Frauen ab 40 – Die nächste Stufe“, „Krafttraining für Frauen ab 40“. Körper & Ernährung: „Satt essen mit leichteren Tellern“, „Zucker einfach ersetzen“, „Salz einfach reduzieren“, „Fette einfach tauschen“, „Protein einfach ersetzen“, „Ballaststoffe einfach steigern“. Geist & Seele: „Dein Feed ist dein Karma“ (erscheint in Kürze), „Beichte bei der Maschine“, „Die Toten schreiben zurück“ (erscheint in Kürze), „Heute mal nicht Ja sagen“, „Heute mal nicht weiterdenken“, „ADHS bei Männern – spät erkannt“, „Heute mal nicht alles“. Kinderbücher: „Callis Gesundheits-Kompass“. Sonstiges: „Der falsche Anruf“, „Digitaler Nachlass für Angehörige“. Englische Ausgaben stehen unter /en/books/. Preise und Bezugsquellen stehen auf der jeweiligen Buchseite."
+      "text": "Im Bücherregal unter /buecher/ stehen alle Bücher von Callidus nach Rubriken, mit kostenlosen Vordrucken und Materialien. Sport & Energie: „Krafttraining ohne Bodenübungen für Frauen ab 40“, „Krafttraining für Frauen ab 40 – Die nächste Stufe“, „Krafttraining für Frauen ab 40“. Körper & Ernährung: „Satt essen mit leichteren Tellern“, „Zucker einfach ersetzen“, „Salz einfach reduzieren“, „Fette einfach tauschen“, „Protein einfach ersetzen“, „Ballaststoffe einfach steigern“. Geist & Seele: „Reinkarnation ohne Sterben“ (erscheint in Kürze), „Dein Feed ist dein Karma“ (erscheint in Kürze), „Beichte bei der Maschine“, „Die Toten schreiben zurück“ (erscheint in Kürze), „Heute mal nicht Ja sagen“, „Heute mal nicht weiterdenken“, „ADHS bei Männern – spät erkannt“, „Heute mal nicht alles“. Kinderbücher: „Callis Gesundheits-Kompass“. Sonstiges: „Der falsche Anruf“, „Digitaler Nachlass für Angehörige“. Englische Ausgaben stehen unter /en/books/. Preise und Bezugsquellen stehen auf der jeweiligen Buchseite."
     },
     {
       "title": "Buch: Satt essen mit leichteren Tellern",
@@ -3298,6 +3298,25 @@
         "ernährung"
       ],
       "text": "„Fette einfach tauschen“ – Der Ratgeber für Frauen ab 40: Butter, Wurst, Käse und Sahne clever ersetzen – ohne Rezepte, ohne Waage, in kleinen Schritten zu besseren Fetten am Tag. Band 5 von „Einfach besser essen ab 40“: Selbsttest mit Fett-Hitliste, 26 Tauschkarten für Butter, Wurst, Käse und Sahne, Omega-3 ohne Verwirrung, sechs Tagesbeispiele und ein Vier-Wochen-Plan. Das Buch ist erhältlich. Preis und Bezugsquelle stehen auf der Buchseite /buecher/fette-einfach-tauschen/."
+    },
+    {
+      "title": "Buch: Reinkarnation ohne Sterben",
+      "path": "/buecher/reinkarnation-ohne-sterben/",
+      "kind": "book",
+      "app": "callidus",
+      "topics": [
+        "Geist & Seele"
+      ],
+      "alltag": [
+        "ki",
+        "seele",
+        "reinkarnation",
+        "wiedergeburt",
+        "kopie",
+        "erinnerung",
+        "spiritualität"
+      ],
+      "text": "„Reinkarnation ohne Sterben“ – Wenn KI uns kopiert – kommt unsere Seele mit?. Band 4 von „Seele trifft Zukunft“: eine Orgelbauerin, ihre digitale Kopie, achtzehn Jahre. Zehn Kapitel über Anwesenheit, Erinnerung und Abschied, mit Quellen, zehn Übungen und sieben Weitergaben. Das Buch ist laut Buchseite noch nicht erschienen, es erscheint in Kürze. Preis und Bezugsquelle stehen auf der Buchseite /buecher/reinkarnation-ohne-sterben/."
     },
     {
       "title": "Buch: Dein Feed ist dein Karma",
